@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c6019fff9e887705096d19efa479b33cf466f9a0#diff-687307a2bd37e57ee42f4006701605e52bdca6f33555946a9e0b31aff468ea9a) |
 
 ## Présentation du sujet
 
@@ -15,9 +16,9 @@
 
 **Notions mobilisées** : électromagnétisme (équations de Maxwell, induction, loi de Faraday), électrocinétique (RLC série, régimes transitoires, oscillateurs, ALI en régime linéaire, quadripôles RC), électronique analogique (multiplieur, battements), thermodynamique (gaz parfait, loi de Laplace, premier principe système ouvert, cycles moteurs, rendement isentropique, efficacité d'échangeur), mécanique du solide en rotation (théorème de l'énergie cinétique).
 
-**Difficulté et gestion du temps** : 4 h pour 51 questions (≈ 4–5 min par question en moyenne) ; les questions de cours (Q1, Q22, Q32, Q34) et les applications numériques directes (Q6, Q9, Q26, Q27, Q30, Q35, Q38, Q39, Q41–Q43) rapportent vite des points et ne doivent pas être laissées de côté. Les questions Q8, Q10, Q21, Q37 s'appuient sur des figures : la méthode et les ordres de grandeur déductibles du texte suffisent.
+**Difficulté et gestion du temps** : 4 h pour 51 questions (≈ 4–5 min par question en moyenne) ; les questions de cours (Q1, Q22, Q32, Q34) et les applications numériques directes (Q6, Q9, Q26, Q27, Q30, Q35, Q38, Q39, Q41–Q43) rapportent vite des points et ne doivent pas être laissées de côté. Les questions Q8, Q10, Q21 et Q37 demandent une lecture graphique soignée des figures 4, 6, 11 et 16.
 
-**Limite de la source** : extraction texte sans OCR des figures ; les figures 1 à 18 et les documents 1 à 6 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée.
+**Lectures graphiques** : les réponses aux questions qui s'appuient sur une figure (Q8, Q10, Q21, Q37) sont lues sur les figures du sujet, à la précision du tracé.
 
 ## Problème 1 — Partie I : Principe de fonctionnement (Q1–Q2)
 
@@ -39,7 +40,9 @@ Loi de Faraday : pour un circuit filiforme fermé fixe $\Gamma$, la f.é.m. indu
 
 $$e = -\frac{\mathrm{d}\Phi}{\mathrm{d}t}$$
 
-avec $\Phi = \iint_{S} \vec{B}\cdot \mathrm{d}\vec{S}$ flux du champ magnétique à travers toute surface $S$ s'appuyant sur $\Gamma$. Grandeurs : $\vec{E}$ en V/m, $\vec{B}$ en T, $\Phi$ en Wb, $e$ en V.
+avec $\Phi = \iint_{S} \vec{B}\cdot \mathrm{d}\vec{S}$ flux du champ magnétique à travers toute surface $S$ s'appuyant sur $\Gamma$, orientée par le sens de parcours de $\Gamma$ (règle de la main droite) ; $e$ est comptée dans ce même sens.
+
+Grandeurs : $\vec{E}$ en V/m, $\vec{B}$ en T, $\Phi$ en Wb, $e$ en V.
 
 > [!METHODE]
 > Toujours définir les grandeurs d'une loi : ici $\Phi$ est le flux de $\vec{B}$ (pas de $\vec{E}$) à travers une surface quelconque s'appuyant sur le circuit.
@@ -49,13 +52,13 @@ avec $\Phi = \iint_{S} \vec{B}\cdot \mathrm{d}\vec{S}$ flux du champ magnétique
 > Les courants de Foucault circulent dans quel type de matériau ? Comparer la conductivité des métaux et celle des végétaux/minéraux.
 
 #### Solution
-L'induction ne développe des courants induits que dans les **conducteurs**. Les métaux, riches en électrons libres, sont le siège de courants de Foucault intenses sous l'action du champ magnétique variable de la bobine émettrice ; ces courants créent un champ magnétique propre détecté par la bobine réceptrice. Les végétaux et les minéraux usuels sont des **isolants** : aucun courant induit appréciable, donc aucun champ réfléchi.
+L'induction ne développe des courants induits que dans les **conducteurs**. Les métaux, riches en électrons libres, sont le siège de courants de Foucault intenses sous l'action du champ magnétique variable de la bobine émettrice ; ces courants créent un champ magnétique propre détecté par la bobine réceptrice. Les végétaux et les minéraux usuels sont de **très mauvais conducteurs** : aucun courant induit appréciable, donc aucun champ induit détectable.
 
 #### Compléments de cours — Partie I (induction)
 
 **Équations de Maxwell et induction.** L'équation de Maxwell-Faraday, $\overrightarrow{\mathrm{rot}}\,\vec{E} = -\frac{\partial\vec{B}}{\partial t}$, montre qu'un champ magnétique variable dans le temps engendre un champ électrique tourbillonnaire. Pour un circuit filiforme fermé fixe $\Gamma$, le théorème de Stokes donne la loi de Faraday : $e = \oint_{\Gamma}\vec{E}\cdot\mathrm{d}\vec{l} = -\frac{\mathrm{d}\Phi}{\mathrm{d}t}$, où $\Phi$ est le flux de $\vec{B}$ à travers toute surface s'appuyant sur $\Gamma$. Le signe moins traduit la loi de Lenz : le courant induit s'oppose à la variation de flux qui lui donne naissance.
 
-**Courants de Foucault.** Dans un conducteur massif soumis à un champ magnétique variable, des courants induits volumiques se développent (courants de Foucault) ; ils dissipent de l'énergie par effet Joule et créent un champ magnétique induit. C'est ce champ induit qui est détecté par la bobine réceptrice. Les isolants (végétaux, minéraux usuels) ne laissent pas circuler ces courants.
+**Courants de Foucault.** Dans un conducteur massif soumis à un champ magnétique variable, des courants induits volumiques se développent (courants de Foucault) ; ils dissipent de l'énergie par effet Joule et créent un champ magnétique induit. C'est ce champ induit qui est détecté par la bobine réceptrice. Les très mauvais conducteurs (végétaux, minéraux usuels) ne laissent pas circuler de courants appréciables.
 
 ## Problème 1 — Partie II : Oscillations libres d'un circuit RLC série (Q3–Q10)
 
@@ -84,7 +87,11 @@ $$\boxed{\frac{\mathrm{d}^2 v_C}{\mathrm{d}t^2} + \frac{\omega_0}{Q}\frac{\mathr
 > En régime libre, résoudre l'équation homogène : la pseudo-pulsation d'un oscillateur amorti de facteur de qualité $Q$ est $\omega = \omega_0\sqrt{1-1/(4Q^2)}$.
 
 #### Solution
-En régime libre ($e = 0$) et $Q > 1/2$ : régime pseudo-périodique de pseudo-pulsation
+En régime libre ($e = 0$), l'équation caractéristique
+
+$$x^2 + \frac{\omega_0}{Q}\,x + \omega_0^2 = 0$$
+
+a pour discriminant $\Delta = \omega_0^2\left(\frac{1}{Q^2} - 4\right) < 0$ si $Q > 1/2$ ; ses racines $x = -\frac{\omega_0}{2Q} \pm \mathrm{j}\,\omega$ donnent un régime pseudo-périodique de pseudo-pulsation
 
 $$\omega = \omega_0\sqrt{1 - \frac{1}{4Q^2}}$$
 
@@ -142,18 +149,19 @@ $$\boxed{R_c' = 2\sqrt{\frac{L}{C}}}$$
 > Quels sont les trois régimes d'un circuit RLC série soumis à un échelon, et quelle est la signature de chacun sur la réponse indicielle ?
 
 #### Solution
-- courbe avec **oscillations amorties** autour de la valeur finale : **régime pseudo-périodique** ($R < R_c$, $Q > 1/2$) ;
-- courbe rejoignant le plus vite la valeur finale sans osciller ni dépasser : **régime critique** ($R = R_c$) ;
-- courbe monotone la plus lente : **régime apériodique** ($R > R_c$, $Q < 1/2$).
+- **courbe 3** : elle franchit la valeur finale (elle passe en dessous) avant d'y revenir : **régime pseudo-périodique** ($R < R_c$, $Q > 1/2$) ;
+- **courbe 2** : elle rejoint la valeur finale sans la franchir, plus vite que la courbe 1 : **régime critique** ($R = R_c$, $Q = 1/2$) ;
+- **courbe 1** : monotone, la plus lente : **régime apériodique** ($R > R_c$, $Q < 1/2$).
 
-Sur la figure 4 (voie 1 : échelon ; voie 2 : réponse), l'identification se fait par ces signatures. (L'extraction texte de la figure étant une image, la correspondance numéro par numéro n'est pas restituable.)
+> [!PIEGE]
+> Le régime critique n'est pas la courbe qui s'approche le plus tôt de la valeur finale : la réponse pseudo-périodique y arrive avant, mais la dépasse. Le critique est le retour le plus rapide **sans dépassement**.
 
 ### Q9
 > [!INDICATION]
 > Exprimer $R_c = R_c' - R_g - r$ avec le résultat de Q7 : quelle droite obtient-on en fonction de $1/\sqrt{C}$ ? Quelles sont sa pente et son ordonnée à l'origine ?
 
 > [!INDICATION]
-> L'impédance de sortie du GBF se lit dans le document 2 ; discuter la précision d'une différence de deux grandes valeurs.
+> L'impédance de sortie du GBF se lit dans le document 2 ; discuter la précision d'une différence de deux grandes valeurs, et la difficulté de repérer le régime critique.
 
 #### Solution
 $R_c = 2\sqrt{L}\cdot\frac{1}{\sqrt{C}} - (R_g + r)$ : droite de pente $2\sqrt{L}$ et d'ordonnée $-(R_g + r)$. La modélisation affine donne pente $0{,}58$ SI et ordonnée $-81$ SI :
@@ -164,24 +172,28 @@ cohérent avec Q6. Le document 2 donne $R_g = 50\ \Omega$, d'où
 
 $$\boxed{r = 81 - 50 = 31\ \Omega}$$
 
-La mesure est peu précise : $r$ est une différence de deux valeurs grandes devant elle, l'ordonnée à l'origine est une extrapolation de régression et $R_g$ n'est connue qu'à $\pm 3\ \%$ ($\pm 1{,}5\ \Omega$) ; l'incertitude relative sur $r$ atteint plusieurs dizaines de pour cent.
+La mesure est peu précise : le régime critique se repère mal à l'oscilloscope (il ressemble beaucoup à un régime faiblement apériodique, courbes 2 et 1 de la figure 4), $r$ est une différence de deux valeurs grandes devant elle, l'ordonnée à l'origine est une extrapolation de régression loin des points mesurés et $R_g$ n'est connue qu'à ± 3 % (± 1,5 Ω) ; l'incertitude relative sur $r$ atteint plusieurs dizaines de pour cent.
 
 ### Q10
 > [!INDICATION]
-> Quelles grandeurs a-t-on mesurées en fonction de $C$ ? Quelle relation affine passant par l'origine relie la fréquence propre (ou la période) à $1/\sqrt{C}$ ?
+> La courbe présente un maximum marqué : quel phénomène, observé en régime sinusoïdal forcé, produit un tel pic ? Que représentent vraisemblablement l'abscisse (de 100 à 1000) et l'ordonnée ?
 
 > [!INDICATION]
-> Comment mesurer expérimentalement $f_0$ pour chaque $C$ (résonance en sinusoïdal forcé, ou pseudo-période en régime libre) ? Quelle pente attend-on avec $L \approx 84$ mH ?
+> Comparer l'abscisse du maximum à $f_0 = \frac{1}{2\pi\sqrt{LC}}$ calculée avec $L \approx 84$ mH et $C \leq 1\ \mu$F ; la largeur du pic renseigne sur la résistance totale du circuit.
 
 #### Solution
-La dernière courbe est vraisemblablement la **fréquence propre** en fonction de $1/\sqrt{C}$ :
+La figure 6 présente un maximum marqué (≈ 151 vers 510) et décroît de part et d'autre : c'est une **courbe de résonance**. L'abscisse est la fréquence $f$ en hertz d'une excitation sinusoïdale, l'ordonnée l'amplitude de la réponse, vraisemblablement celle de l'intensité $i$.
 
-$$f_0 = \frac{1}{2\pi\sqrt{L}}\cdot\frac{1}{\sqrt{C}}$$
+**Réalisation** : le GBF délivre une tension sinusoïdale d'amplitude fixée ; à chaque fréquence, en régime sinusoïdal forcé, on relève à l'oscilloscope l'amplitude de la tension aux bornes de $R$, image de $i$, en resserrant les points autour du maximum.
 
-droite passant par l'origine, de pente $\frac{1}{2\pi\sqrt{L}}$. **Réalisation** : pour chaque $C$, on relève la fréquence du GBF donnant le maximum de $v_C$ en régime sinusoïdal forcé (résonance d'amplitude), ou la pseudo-période en régime libre. **Compatibilité** : avec $L \approx 84$ mH, la pente vaut $\approx 0{,}55$ SI et la droite redonne la même inductance, ce qui valide les mesures de Q6 et Q9. (Figure 6 image non OCRisée : identification argumentée depuis le texte.)
+**Compatibilité** : on lit $f_0 \approx 510$ Hz. Avec $L \approx 84$ mH et $C = 1{,}00\ \mu$F, la plus grande capacité disponible :
+
+$$f_0 = \frac{1}{2\pi\sqrt{LC}} \approx 549\ \text{Hz}$$
+
+soit un écart d'environ 7 %, compatible avec les incertitudes sur l'inductance et la capacité. Les fréquences de coupure lues à $151/\sqrt{2} \approx 107$ (environ 350 Hz et 710 Hz) ont pour moyenne géométrique 500 Hz, proche de $f_0$, comme pour une résonance en intensité ; la bande passante $\Delta f \approx 360$ Hz donne $R' = 2\pi L\,\Delta f \approx 190\ \Omega$, plausible puisque $R' \geq R_g + r = 81\ \Omega$.
 
 > [!METHODE]
-> Pour identifier une courbe dont la légende est perdue : lister les relations affines connues entre les grandeurs mesurables, et retenir celle qui est compatible avec les valeurs déjà obtenues.
+> Pour identifier une courbe dont la légende est perdue : repérer sa forme (droite, exponentielle, pic de résonance) et l'ordre de grandeur des abscisses, puis confronter la courbe aux grandeurs déjà mesurées.
 
 #### Compléments de cours — Partie II (circuit RLC série)
 
@@ -189,7 +201,7 @@ droite passant par l'origine, de pente $\frac{1}{2\pi\sqrt{L}}$. **Réalisation*
 
 **Résistance critique.** Le régime critique ($Q = 1/2$) correspond à $R_c' = 2L\omega_0 = 2\sqrt{L/C}$ : c'est la plus petite résistance totale pour laquelle la réponse à un échelon ne dépasse pas la valeur finale.
 
-**Mesure par régression affine.** De $T^2 = \frac{4\pi^2LC}{1 - R'^2C/(4L)}$, on tire $T^2 \approx 4\pi^2 L\,C$ quand $Q \gg 1/2$ (vérifié par une ordonnée à l'origine quasi nulle et un coefficient de corrélation proche de 1) : la pente du tracé de $T^2$ en fonction de $C$ donne $L$. De même, $R_c = 2\sqrt{L}\cdot\frac{1}{\sqrt{C}} - (R_g+r)$ : la pente du tracé de $R_c$ en fonction de $1/\sqrt{C}$ redonne $L$, et l'ordonnée à l'origine donne $R_g + r$. La soustraction de deux grandes valeurs (intercept et $R_g$) explique la faible précision sur $r$.
+**Mesure par régression affine.** De $T^2 = \frac{4\pi^2LC}{1 - R'^2C/(4L)}$, on tire $T^2 \approx 4\pi^2 L\,C$ quand $Q \gg 1/2$ (vérifié par une ordonnée à l'origine quasi nulle et un coefficient de corrélation proche de 1) : la pente du tracé de $T^2$ en fonction de $C$ donne $L$. De même, $R_c = 2\sqrt{L}\cdot\frac{1}{\sqrt{C}} - (R_g+r)$ : la pente du tracé de $R_c$ en fonction de $1/\sqrt{C}$ redonne $L$, et l'ordonnée à l'origine donne $R_g + r$. La soustraction de deux grandes valeurs (ordonnée à l'origine et $R_g$) et le repérage délicat du régime critique expliquent la faible précision sur $r$.
 
 ## Problème 1 — Partie III : Oscillateur quasi-sinusoïdal (Q11–Q15)
 
@@ -206,37 +218,44 @@ $$v_s = v_e - R_3\, i$$
 
 ### Q12
 > [!INDICATION]
-> Le diviseur $R_1$, $R_2$ entre la sortie et la masse a son point milieu en $v_+$ ; avec $i_+ = 0$ et $v_+ = v_- = v_e$, exprimer $v_e$ en fonction de $v_s$.
+> Sur la figure 7, $R_1$ relie la sortie à l'entrée non inverseuse et $R_2$ relie celle-ci à la masse : avec $i_+ = 0$, c'est un diviseur de tension. Avec $v_+ = v_- = v_e$, exprimer $v_e$ en fonction de $v_s$.
 
 #### Solution
-$$v_e = \frac{R_1}{R_1 + R_2}\,v_s$$
+Diviseur de tension ($R_1$ côté sortie, $R_2$ côté masse) :
+
+$$v_e = \frac{R_2}{R_1 + R_2}\,v_s$$
+
+> [!PIEGE]
+> Lire le schéma avant d'appliquer la formule du diviseur : la tension prélevée est celle aux bornes de la résistance reliée à la masse, ici $R_2$.
 
 ### Q13
 > [!INDICATION]
 > Éliminer $v_s$ entre les deux relations précédentes pour obtenir $v_e$ en fonction de $i$ seul.
 
 #### Solution
-$$v_e = \frac{R_1}{R_1+R_2}\left(v_e - R_3\, i\right)$$
+$$v_e = \frac{R_2}{R_1+R_2}\left(v_e - R_3\, i\right)$$
 
-$$v_e\,\frac{R_2}{R_1+R_2} = -\frac{R_1 R_3}{R_1+R_2}\,i$$
+$$v_e\,\frac{R_1}{R_1+R_2} = -\frac{R_2 R_3}{R_1+R_2}\,i$$
 
 $$\boxed{v_e = R_n\, i}$$
 
-$$R_n = -\frac{R_1 R_3}{R_2} < 0$$
+$$R_n = -\frac{R_2 R_3}{R_1} < 0$$
 
-Le dipôle est une **résistance négative** $R_n = -R_1 R_3/R_2$.
+Le dipôle est une **résistance négative** $R_n = -R_2 R_3/R_1$.
 
 ### Q14
 > [!INDICATION]
-> Associer les deux circuits : écrire la loi des mailles avec la résistance totale $R + r + R_n$, éliminer $v_C$ grâce à $i = C\,\mathrm{d}v_C/\mathrm{d}t$, puis dériver.
+> Associer les deux circuits : écrire la loi des mailles avec la résistance totale $R + r + R_n$, éliminer $v_C$ grâce à la relation du condensateur (avec les orientations de la figure 8, $i = -C\,\mathrm{d}v_C/\mathrm{d}t$), puis dériver.
 
 > [!INDICATION]
 > Identifier $2\xi\omega_0 = \frac{R+r+R_n}{L}$.
 
 #### Solution
-$$L\frac{\mathrm{d}i}{\mathrm{d}t} + (R + r + R_n)\,i + v_C = 0$$
+Avec les orientations de la figure 8 ($i$ traverse $C$ de bas en haut, puis $R$, la bobine et le dipôle) :
 
-En dérivant et avec $i = C\,\mathrm{d}v_C/\mathrm{d}t$ :
+$$v_C = L\frac{\mathrm{d}i}{\mathrm{d}t} + (R + r + R_n)\,i$$
+
+En dérivant et avec $i = -C\,\mathrm{d}v_C/\mathrm{d}t$ :
 
 $$\boxed{\frac{\mathrm{d}^2 i}{\mathrm{d}t^2} + 2\xi\omega_0\frac{\mathrm{d}i}{\mathrm{d}t} + \omega_0^2 i = 0}$$
 
@@ -253,13 +272,13 @@ $\xi = 0$ donne
 
 $$\boxed{R_n = -(R + r)}$$
 
-soit $R_3 = \frac{R_2}{R_1}(R+r)$. La source d'énergie est **l'alimentation continue de l'ALI** (non représentée), qui compense les pertes Joule dans $R$ et $r$.
+soit $R_3 = \frac{R_1}{R_2}(R+r)$. La source d'énergie est **l'alimentation continue de l'ALI** (non représentée), qui compense les pertes Joule dans $R$ et $r$.
 
 #### Compléments de cours — Partie III (résistance négative, oscillateur)
 
-**ALI en régime linéaire.** Tant que la sortie n'est pas saturée, l'ALI idéal en contre-réaction vérifie $i_+ = i_- = 0$ et $v_+ = v_-$. Un diviseur de tension $R_1$, $R_2$ entre la sortie et la masse, avec le point milieu sur $v_+$, donne $v_+ = \frac{R_1}{R_1+R_2}v_s$.
+**ALI en régime linéaire.** Tant que la sortie n'est pas saturée, l'ALI idéal en contre-réaction vérifie $i_+ = i_- = 0$ et $v_+ = v_-$. Le diviseur de tension de la figure 7 ($R_1$ entre la sortie et l'entrée non inverseuse, $R_2$ entre celle-ci et la masse) donne $v_+ = \frac{R_2}{R_1+R_2}v_s$.
 
-**Résistance négative.** Le montage de la figure 7 réalise un dipôle de caractéristique $v_e = R_n i$ avec $R_n = -R_1R_3/R_2 < 0$ : parcouru par un courant, il **fournit** de l'énergie au circuit au lieu d'en dissiper. Associé au RLC série, il remplace la résistance totale $R + r$ par $R + r + R_n$ ; l'équation de l'oscillateur s'écrit $\ddot{i} + 2\xi\omega_0\dot{i} + \omega_0^2 i = 0$ avec $\xi = \frac{R+r+R_n}{2}\sqrt{C/L}$. Le réglage $\xi = 0$ ($R_n = -(R+r)$) donne des oscillations sinusoïdales entretenues de pulsation $\omega_0$ : l'énergie est fournie par l'alimentation continue de l'ALI.
+**Résistance négative.** Le montage de la figure 7 réalise un dipôle de caractéristique $v_e = R_n i$ avec $R_n = -R_2R_3/R_1 < 0$ : parcouru par un courant, il **fournit** de l'énergie au circuit au lieu d'en dissiper. Associé au RLC série, il remplace la résistance totale $R + r$ par $R + r + R_n$ ; l'équation de l'oscillateur s'écrit $\ddot{i} + 2\xi\omega_0\dot{i} + \omega_0^2 i = 0$ avec $\xi = \frac{R+r+R_n}{2}\sqrt{C/L}$. Le réglage $\xi = 0$ ($R_n = -(R+r)$) donne des oscillations sinusoïdales entretenues de pulsation $\omega_0$ : l'énergie est fournie par l'alimentation continue de l'ALI.
 
 ## Problème 1 — Partie IV : Détecteur de métaux (Q16–Q21)
 
@@ -339,21 +358,25 @@ $$\boxed{f_c \approx 1\ \text{kHz}}$$
 
 ### Q21
 > [!INDICATION]
-> Le signal enregistré est un battement : la période de l'enveloppe (durée entre deux maxima ou deux annulations) donne l'écart des fréquences. Que reste-t-il après le passe-bas ?
+> D'après Q19, le signal est la somme d'une sinusoïde lente (à $\Delta f$) et d'une sinusoïde rapide (à $f_r + f_d$) : laquelle donne l'allure ondulée de la figure 11 ? Compter ses périodes sur la durée de l'enregistrement. Que reste-t-il après le passe-bas ?
 
 #### Solution
-$$\Delta f = f_r - f_d = \frac{1}{T_{\text{battement}}}$$
+La composante rapide ($f_r + f_d \approx 15$ kHz) épaissit la trace ; la composante lente, à $\Delta f$, donne l'ondulation : environ 9 périodes en 45 ms, soit $T \approx 5{,}0$ ms.
 
-En sortie du filtre passe-bas, il ne reste que la composante à $\Delta f$ : sinusoïde de basse fréquence constituant le signal de détection. (Valeur numérique lue sur la figure 11, image non OCRisée dans la source texte.)
+$$\Delta f = |f_r - f_d| = \frac{1}{T}$$
+
+$$\boxed{\Delta f \approx 2{,}0\times10^{2}\ \text{Hz}}$$
+
+En sortie du filtre passe-bas ($f_c \approx 1$ kHz), il ne reste que la composante à $\Delta f$ : une tension sinusoïdale de 200 Hz environ, d'amplitude de l'ordre de 0,5 V, audible (écouteur), dont la fréquence change quand un métal modifie $f_d$.
 
 > [!PIEGE]
-> Ne pas confondre la porteuse (à $f_r+f_d \approx 15$ kHz, éliminée par le filtre) et l'enveloppe du battement (à $\Delta f$, conservée) : c'est la période de l'enveloppe qu'on mesure, pas celle de la porteuse.
+> Ne pas confondre les deux composantes : la rapide ($f_r+f_d \approx 15$ kHz), éliminée par le filtre, ne fait qu'épaissir la trace ; c'est la période de l'ondulation lente (à $\Delta f$, conservée) qu'on mesure.
 
 #### Compléments de cours — Partie IV (couplage, battement, filtrage)
 
 **Couplage de deux bobines.** Deux bobines d'inductances $L$, $L_m$ et d'inductance mutuelle $M$ vérifient $v_L = ri + L\frac{\mathrm{d}i}{\mathrm{d}t} + M\frac{\mathrm{d}i_m}{\mathrm{d}t}$ et $v_m = L_m\frac{\mathrm{d}i_m}{\mathrm{d}t} + M\frac{\mathrm{d}i}{\mathrm{d}t}$. Si la seconde bobine est une boucle fermée sans source ($v_m = 0$, métal assimilé à une spire de résistance nulle), alors $\frac{\mathrm{d}i_m}{\mathrm{d}t} = -\frac{M}{L_m}\frac{\mathrm{d}i}{\mathrm{d}t}$ et l'ensemble se comporte comme une inductance $L' = L - \frac{M^2}{L_m} = L\left(1-\frac{M^2}{LL_m}\right) < L$. La fréquence $f = \frac{1}{2\pi\sqrt{LC}}$ augmente donc légèrement quand un métal est présent : $\frac{\Delta f}{f} = \frac{M^2}{2LL_m}$.
 
-**Battement et filtrage.** Le multiplieur délivre $v_X = K v_d v_r = \frac{K v_{d0}v_{r0}}{2}[\cos 2\pi(f_r+f_d)t + \cos 2\pi(f_r-f_d)t]$ : deux raies, l'une à la somme des fréquences ($\approx 15$ kHz), l'autre à leur différence $\Delta f$ (battement). Un filtre passe-bas RC de fréquence de coupure $f_c = \frac{1}{2\pi RC}$ intermédiaire ($\Delta f \ll f_c \ll f_r+f_d$, par exemple $f_c \approx 1$ kHz) ne conserve que la composante à $\Delta f$. La période de l'enveloppe du signal enregistré donne $\Delta f = 1/T_{\text{battement}}$.
+**Battement et filtrage.** Le multiplieur délivre $v_X = K v_d v_r = \frac{K v_{d0}v_{r0}}{2}[\cos 2\pi(f_r+f_d)t + \cos 2\pi(f_r-f_d)t]$ : deux raies, l'une à la somme des fréquences ($\approx 15$ kHz), l'autre à leur différence $\Delta f$ (battement). Un filtre passe-bas RC de fréquence de coupure $f_c = \frac{1}{2\pi RC}$ intermédiaire ($\Delta f \ll f_c \ll f_r+f_d$, par exemple $f_c \approx 1$ kHz) ne conserve que la composante à $\Delta f$. La période de l'ondulation lente du signal enregistré donne $\Delta f = 1/T$ (figure 11 : T ≈ 5 ms, soit Δf ≈ 200 Hz).
 
 ## Problème 2 — Partie I : Moteur diesel à admission atmosphérique (Q22–Q27)
 
@@ -373,19 +396,21 @@ Cette partie modélise le moteur 4 temps par un cycle ditherme. **Rappels de cou
 
 #### Solution
 ```text
-      source chaude SC (combustion, T_c)
-               │  Q_c > 0 (reçu par l'air)
-               ▼
-      ┌──────────────────────┐
-      │  air du cycle        │──► W < 0 : l'air fournit du travail
-      │  (admission air      │    au vilebrequin
-      │   frais, échappement │
-      │   des gaz brûlés)    │
-      └──────────────────────┘
-               ▲
-               │  Q_f < 0 (cédé par l'air)
-      source froide SF (atmosphère, T_f)
+                    source chaude (combustion, T_c)
+                                   │
+                                   │ Q_c > 0
+                                   ▼
+ ┌─────────────┐  W < 0  ┌───────────────────┐
+ │ vilebrequin │ ──────► │  air d'admission  │
+ └─────────────┘         │ (fluide du cycle) │
+                         └───────────────────┘
+                                   ▲
+                                   │ Q_f < 0
+                                   │
+                    source froide (atmosphère, T_f)
 ```
+
+Toutes les flèches sont orientées vers l'air (grandeurs reçues, algébriques) : $Q_c > 0$, $Q_f < 0$, $W < 0$ ; en réalité l'air cède du travail au vilebrequin et de la chaleur à l'atmosphère.
 
 ### Q24
 > [!INDICATION]
@@ -396,19 +421,23 @@ Cette partie modélise le moteur 4 temps par un cycle ditherme. **Rappels de cou
 
 #### Solution
 ```text
-p ↑
-  │   C ─────────── D
-  │   │             ╲
-  │   B              ╲
-  │  ╱                E
-  │ ╱                 │
-  │╱                  │
-  A                   │   (A et E à même volume V_A)
-  └───────────────────┴────► V
-     V_B              V_A
+ p
+ ▲
+ │     C ●───────● D
+ │       │        ╲
+ │     B ●          ╲
+ │        ╲           ╲
+ │          ╲            ╲
+ │             ╲            ╲
+ │                ╲           ╲
+ │                    ╲         ● E
+ │                         ╲    │
+ │                           ───● A
+ └───────┼──────────────────────┼─────► V
+        V_B                    V_A
 ```
 
-AB : compression adiabatique ; BC : isochore ; CD : isobare ; DE : détente adiabatique ; EA : isochore. Parcours **horaire** donc $\oint p\,\mathrm{d}V > 0$ et $W = -\oint p\,\mathrm{d}V < 0$ : **cycle moteur**.
+AB : compression adiabatique ; BC : isochore ; CD : isobare ; DE : détente adiabatique ; EA : isochore (A et E au même volume $V_A$). Parcours A → B → C → D → E → A **horaire** donc $\oint p\,\mathrm{d}V > 0$ et $W = -\oint p\,\mathrm{d}V < 0$ : **cycle moteur**.
 
 ### Q25
 > [!INDICATION]
@@ -424,6 +453,8 @@ $$\boxed{\eta = \frac{Q_c + Q_f}{Q_c} = 1 + \frac{Q_f}{Q_c}}$$
 > Pour un cycle de Carnot réversible, Clausius est une égalité : $\frac{Q_f}{T_f} + \frac{Q_c}{T_c} = 0$. Combiner avec Q25.
 
 #### Solution
+Second principe pour l'air sur un cycle : $0 = \frac{Q_c}{T_c} + \frac{Q_f}{T_f} + S_{\text{créée}}$ ; le cycle de Carnot (deux isothermes, deux adiabatiques réversibles) est réversible, $S_{\text{créée}} = 0$, d'où $\frac{Q_f}{Q_c} = -\frac{T_f}{T_c}$. Avec Q25 :
+
 $$\eta_C = 1 + \frac{Q_f}{Q_c} = 1 - \frac{T_f}{T_c}$$
 
 $$\boxed{\eta_C = 1 - \frac{300}{2765} \approx 0{,}89 \ \text{soit}\ 89\ \%}$$
@@ -445,6 +476,9 @@ $$\eta = \frac{91\,875}{6{,}70\times10^5} \approx 0{,}137$$
 $$\boxed{\eta \approx 14\ \%}$$
 
 Très inférieur à Carnot (89 %) : irréversibilités nombreuses (combustion, transferts thermiques finis, frottements, échappement chaud).
+
+> [!PIEGE]
+> Lire à quoi se rapportent les 5 587 J : ici à un cylindre sur un cycle (« deux tours du piston »), d'où le facteur 4. Rapportés au moteur entier, ils donneraient $\eta \approx 55\ \%$, encore inférieur à Carnot.
 
 #### Compléments de cours — Problème 2, partie I (moteur ditherme)
 
@@ -556,15 +590,18 @@ $$\boxed{\eta_C = \frac{T_A}{T_B - T_A}\left(\pi_C^{\frac{\gamma-1}{\gamma}} - 1
 > Repérer le point de fonctionnement sur la carte ($\pi_C = p_B/p_A$, débit réduit $q_C$) et lire l'isorendement ; vérifier avec la formule de Q36 et le tableau 1.
 
 #### Solution
-Point ($\pi_C \approx 2{,}12$, $q_C = 180{,}6$ g/s) : la carte donne
+Le point ($\pi_C \approx 2{,}12$, $q_C \approx 0{,}18$ kg/s) se place sur l'isorendement 70 % (étiquette « 70 % » de droite), entre les vitesses réduites 145 000 et 165 000 tr/min ($N_C = 157\,000$ tr/min) :
 
-$$\boxed{\eta_C \approx 0{,}67}$$
+$$\boxed{\eta_C \approx 0{,}70}$$
 
-cohérent avec le calcul direct depuis le tableau 1 : $\eta_C = \frac{298\times(2{,}12^{0{,}275}-1)}{102} \approx 0{,}674$. (Figure 16 image non OCRisée : valeur confirmée par le tableau 1.)
+Contrôle par Q36 et le tableau 1 : $\eta_C = \frac{298\times(2{,}12^{0{,}275}-1)}{102} \approx 0{,}67$, en accord à la précision de lecture près.
 
 ### Q38
 > [!INDICATION]
 > $T_{B,s} = T_A\pi_C^{(\gamma-1)/\gamma}$ puis $P_{C,s} = q_A c_p (T_{B,s} - T_A)$ ; comparer $T_{B,s}$ à $T_B$ mesurée.
+
+> [!INDICATION]
+> Si « théorique » désigne la prévision de la carte, inverser la formule de Q36 avec le $\eta_C$ lu en Q37 pour obtenir $T_B$, puis $P_C$ par Q35.
 
 #### Solution
 $$T_{B,s} \approx 367\ \text{K} \approx 94\ °\text{C}$$
@@ -574,6 +611,12 @@ $$P_{C,s} = 0{,}1667 \times 1050 \times 68{,}8 \approx 1{,}20\times10^{4}\ \text
 $$\boxed{T_{B,s} \approx 94\ °\text{C}, \qquad P_{C,s} \approx 12{,}0\ \text{kW}}$$
 
 $T_B = 127\ °\text{C} > 94\ °\text{C}$ : la compression réelle dissipe plus, d'où $P_C = 17{,}9$ kW $> P_{C,s}$ (rapport $= \eta_C \approx 0{,}67$).
+
+Avec le rendement de la carte (Q37), la prévision serait :
+
+$$T_B = T_A + \frac{T_{B,s} - T_A}{\eta_C} \approx 298 + \frac{68{,}7}{0{,}70} \approx 396\ \text{K}$$
+
+soit environ 123 °C et $P_C \approx 17{,}2$ kW : la valeur effective, 127 °C, n'en diffère que de 4 K.
 
 ### Q39
 > [!INDICATION]
@@ -586,7 +629,7 @@ $$\frac{\rho_B - \rho_A}{\rho_A} = 2{,}124 \times \frac{298{,}15}{400{,}15} - 1 
 
 $$\boxed{\frac{\rho_B - \rho_A}{\rho_A} \approx +58\ \%}$$
 
-La masse d'air admise par cycle augmente d'environ 58 %, d'où le gain de puissance.
+La masse d'air admise par cycle augmente d'environ 58 %, d'où le gain de puissance. L'échauffement limite ce gain (à température constante, +112 %, comme la pression) : d'où l'échangeur, qui refroidit l'air comprimé avant les cylindres (II.3).
 
 ### Q40
 > [!INDICATION]
@@ -617,24 +660,34 @@ Ordre de grandeur compatible avec un intercooler compact de citadine (face avant
 
 ### Q41
 > [!INDICATION]
-> Un cycle = 2 tours : fréquence des cycles $= N/120$. Masse de gaz par cycle = $\rho_B \times C$ avec $\rho_B = p_B/(rT_B)$.
+> Un cycle = 2 tours : fréquence des cycles $N/120$, avec $N$ en tr/min. Chaque cylindre rejette par cycle son volume balayé $C$ de gaz dans l'état $(T_C, p_C)$, de masse volumique $\rho_C = p_C/(rT_C)$ ; ne pas oublier les quatre cylindres.
+
+> [!INDICATION]
+> Pour comparer à la mesure, penser à la conservation de la masse : débit rejeté = débit d'air admis + débit de carburant.
 
 #### Solution
-$f_{\text{cycle}} = \frac{4400}{120} \approx 36{,}7$ cycles/s ;
+$f_{\text{cycle}} = \frac{4400}{120} \approx 36{,}7$ cycles par seconde ; dans l'état $(T_C, p_C)$ :
 
-$$\rho_B = \frac{201\,800}{287 \times 400{,}15} \approx 1{,}76\ \text{kg/m}^3$$
+$$\rho_C = \frac{p_C}{r\,T_C} = \frac{224\,700}{287 \times 1023} \approx 0{,}765\ \text{kg}\cdot\text{m}^{-3}$$
 
-$$q_g = \rho_B C f_{\text{cycle}} = 1{,}76 \times 2{,}50\times10^{-3} \times 36{,}7 \approx 0{,}16\ \text{kg/s}$$
+Avec quatre cylindres de $C = 2{,}50$ dm³ (« volume d'un cylindre », tableau 1) :
 
-$$\boxed{q_g \approx 161\ \text{g/s}}$$
+$$q_g = 4\,\rho_C\,C\,f_{\text{cycle}} = 4 \times 0{,}765 \times 2{,}50\times10^{-3} \times 36{,}7$$
 
-Mesure du document 5 : 176 g/s ; l'écart (~9 %) = masse de carburant + arrondis.
+$$\boxed{q_g \approx 0{,}28\ \text{kg/s}}$$
+
+Mesure du document 5 : 176 g/s, soit l'air admis plus le carburant (166,7 + 9,3 g/s). Bon ordre de grandeur, mais l'estimation dépasse la mesure d'environ 60 % : le modèle (chaque cylindre vidé d'un volume $C$ de gaz dans l'état $(T_C, p_C)$) est grossier. Le débit d'air mesuré n'est d'ailleurs compatible qu'avec une cylindrée **totale** de 2,50 dm³ ($\rho_B C f_{\text{cycle}} \approx 161$ g/s avec $\rho_B = p_B/(rT_B) \approx 1{,}76\ \text{kg}\cdot\text{m}^{-3}$) ; avec cette lecture, le calcul dans l'état $(T_C, p_C)$ ne donnerait que 70 g/s : c'est la masse admise qui fixe le débit.
+
+> [!PIEGE]
+> L'énoncé impose l'état $(T_C, p_C)$ des gaz à l'entrée de la turbine : ne pas lui substituer celui de l'air admis sans le dire, et signaler sur la copie l'incohérence de la donnée « volume d'un cylindre ».
 
 ### Q42
 > [!INDICATION]
 > Premier principe ouvert sur la turbine, adiabatique, $\Delta e_c \approx \Delta e_p \approx 0$ : $P_T = q_g c_p (T_D - T_C)$. Commenter le signe.
 
 #### Solution
+Avec le débit mesuré $q_g = 176$ g/s (tableau 1), plus fiable que l'estimation de Q41 :
+
 $$P_T = q_g\,c_p\,(T_D - T_C) = 0{,}176 \times 1050 \times (723 - 1023) \approx -5{,}5\times10^{4}\ \text{W}$$
 
 $$\boxed{P_T \approx -55\ \text{kW}}$$
@@ -733,15 +786,15 @@ Sans lubrification : contact métal-métal, échauffement destructeur et usure r
 **Méthodes à retenir** :
 
 - **Induction** : Maxwell-Faraday locale, loi de Faraday $e = -\mathrm{d}\Phi/\mathrm{d}t$ ; seuls les conducteurs développent des courants de Foucault significatifs (Q1–Q2).
-- **RLC série** : équation canonique, $T = T_0/\sqrt{1-1/(4Q^2)}$, $T^2 = \frac{aC}{1-bC}$, $R_c' = 2\sqrt{L/C}$ ; régimes pseudo-périodique/critique/apériodique ; mesure de $L$ et $r$ par régressions affines (Q3–Q10).
-- **Oscillateur à résistance négative** : $R_n = -R_1R_3/R_2$ (ALI + diviseur), oscillations entretenues pour $R_n = -(R+r)$, $\xi = \frac{R+r+R_n}{2}\sqrt{C/L}$ (Q11–Q15).
-- **Battement de fréquence** : couplage mutuel $L' = L(1 - M^2/(LL_m))$, $\Delta f_d/f_d = M^2/(2LL_m)$ ; multiplieur → deux raies ($f_r+f_d$ et $\Delta f$) ; passe-bas $f_c \approx 1$ kHz $\ll 15$ kHz (Q16–Q21).
+- **RLC série** : équation canonique, $T = T_0/\sqrt{1-1/(4Q^2)}$, $T^2 = \frac{aC}{1-bC}$, $R_c' = 2\sqrt{L/C}$ ; régimes pseudo-périodique, critique et apériodique (courbes 3, 2 et 1 de la figure 4) ; mesure de $L$ et $r$ par régressions affines, validée par une courbe de résonance (Q3–Q10).
+- **Oscillateur à résistance négative** : $R_n = -R_2R_3/R_1$ (ALI + diviseur), oscillations entretenues pour $R_n = -(R+r)$, $\xi = \frac{R+r+R_n}{2}\sqrt{C/L}$ (Q11–Q15).
+- **Battement de fréquence** : couplage mutuel $L' = L(1 - M^2/(LL_m))$, $\Delta f_d/f_d = M^2/(2LL_m)$ ; multiplieur → deux raies ($f_r+f_d$ et $\Delta f$) ; passe-bas $f_c \approx 1$ kHz $\ll 15$ kHz ; écart lu sur la figure 11 : Δf ≈ 200 Hz (Q16–Q21).
 - **Thermodynamique du moteur** : cycle ABCDEA en diagramme de Clapeyron (sens horaire = moteur), $\eta = 1 + Q_f/Q_c$, Carnot $\eta_C = 1 - T_f/T_c \approx 89\ \%$, rendement réel $\approx 14\ \%$ (Q22–Q27).
-- **Turbocompresseur** : $\rho = p/(rT)$, $r = R/M \approx 287\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$ ; grandeurs réduites ($p_0 \approx 1013$ hPa, $T_0 \approx 288$ K) ; loi de Laplace, $\pi_C \approx 2{,}12$, $T_{B,s} \approx 94\ °\text{C}$, $\eta_C \approx 0{,}67$, $P_C \approx 17{,}9$ kW, $\Delta\rho/\rho_A \approx +58\ \%$ ; échangeur $\varepsilon = 0{,}56$, $S \approx 0{,}04$–$0{,}08\ \text{m}^2$ ; turbine $P_T \approx -55$ kW, $\eta_{TC} \approx 32\ \%$ (Q28–Q43).
+- **Turbocompresseur** : $\rho = p/(rT)$, $r = R/M \approx 287\ \text{J}\cdot\text{kg}^{-1}\cdot\text{K}^{-1}$ ; grandeurs réduites ($p_0 \approx 1013$ hPa, $T_0 \approx 288$ K) ; loi de Laplace, $\pi_C \approx 2{,}12$, $T_{B,s} \approx 94\ °\text{C}$, $\eta_C \approx 0{,}70$ sur la carte (0,67 d'après le tableau 1), $P_C \approx 17{,}9$ kW, $\Delta\rho/\rho_A \approx +58\ \%$ ; échangeur $\varepsilon = 0{,}56$, $S \approx 0{,}04$–$0{,}08\ \text{m}^2$ ; débit estimé $q_g \approx 0{,}28$ kg/s contre 176 g/s mesurés ; turbine $P_T \approx -55$ kW, $\eta_{TC} \approx 32\ \%$ (Q28–Q43).
 - **Dynamique de rotation** : TEC, $\frac{\mathrm{d}N}{\mathrm{d}t} + \frac{N}{\tau} = \frac{\Gamma_T - \Gamma_C}{J}$, $\tau = J/f$, $N(t) = \frac{\Gamma_T-\Gamma_C}{f}(1-e^{-t/\tau})$, condition $\Gamma_T > \Gamma_C$, intérêt des céramiques ($J$ divisé par 3) (Q44–Q51).
 
 **Pré-requis à revoir** : équations de Maxwell et induction, régimes transitoires du RLC série, ALI en régime linéaire, battements et filtrage, gaz parfait et loi de Laplace, premier principe système ouvert, cycles thermodynamiques et rendement, TEC appliqué à un solide en rotation.
 
 **Questions classiques transposables** : Q3–Q7 (RLC série, facteur de qualité, résistance critique), Q13–Q15 (résistance négative, oscillateur entretenu), Q17–Q18 (couplage mutuel, variation relative de fréquence), Q19–Q21 (battement, filtre passe-bas), Q24–Q27 (cycle moteur, Carnot), Q33–Q38 (isentropique, rendement de compresseur), Q39–Q40 (masse volumique, échangeur), Q46–Q48 (montée en régime d'un rotor).
 
-**Limites** : les questions appuyées sur des figures non OCRisées (Q8, Q10, Q21, Q37 principalement) ont été traitées par la méthode et les réponses déductibles du texte ; aucune valeur de figure n'a été inventée. La revue détaille ces limites.
+**Limites** : les valeurs tirées des figures (Q8, Q10, Q21, Q37) sont des lectures graphiques, à la précision du tracé ; Q27 et Q41 dépendent de la lecture d'une donnée de l'énoncé (énergie par cylindre, cylindrée par cylindre), discutée dans la réponse.

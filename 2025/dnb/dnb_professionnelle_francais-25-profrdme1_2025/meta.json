@@ -1,0 +1,26 @@
+{
+  "slug": "dnb_professionnelle_francais-25-profrdme1_2025",
+  "epreuve": {
+    "concours": "DNB",
+    "filiere": "Professionnelle",
+    "matiere": "Français — 25-PROFRDME1",
+    "annee": 2025
+  },
+  "questions": 1,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-fable-5-2",
+      "provider": "claude-code",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "claude-code",
+    "model": "claude-fable-5-2"
+  }
+}

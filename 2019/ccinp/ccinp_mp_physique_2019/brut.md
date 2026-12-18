@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/70bd6cee2d743fcbb7f4f887196da461a8f3420b#diff-8d88521feef909c8340f46cadd589b893410b4ec09880561fa0f03beda095cfa) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ Cinq parties, dans une large mesure indépendantes, **49 questions** :
 
 Pour les applications numériques, seuls les ordres de grandeur (puissances de 10) sont attendus.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (courbes de la partie II.4, schémas des figures 2 et 3) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée (voir Q17).
+**Figures** : les valeurs tirées des deux courbes de la partie II.4 (Q17–Q18) sont des lectures graphiques, à la précision du tracé ; les schémas des figures 2 et 3 sont décrits en texte.
 
 ## Partie I — Préambule
 
@@ -214,15 +215,25 @@ La boucle `while` produit exactement les mêmes résultats que les lignes 16–1
 
 ### Q17
 #### Solution
-La solution exacte tracée à la ligne 34 est $r(t) = \frac{v_0}{\Omega}e^{-\lambda t}\sin(\Omega t)$ avec $\Omega = \sqrt{\omega^2 - \lambda^2}$. La pseudo-période se lit sur la courbe : $T \approx 4{,}5$, donc $\Omega = 2\pi/T \approx 1{,}4$ rad/s, d'où :
+La fonction `vraie` (ligne 34) trace la solution exacte, avec v₀ = 1 :
 
-$$\boxed{\omega = \sqrt{\Omega^2 + \lambda^2} \approx 1{,}4\ \text{rad/s}}$$
+$$r(t) = \frac{1}{\Omega}\,e^{-\lambda t}\sin(\Omega t)$$
 
-($\lambda = 0{,}03$ est négligeable devant $\Omega$.)
+$$\Omega = \sqrt{\omega^2 - \lambda^2}$$
+
+Le premier maximum est atteint vers $t \approx \pi/(2\Omega)$, où $e^{-\lambda t} \approx 1$ : il vaut environ $1/\Omega$. La courbe de la page 10 donne un premier maximum d'environ 0,33, d'où :
+
+$$\Omega \approx \frac{1}{0{,}33} \approx 3$$
+
+$$\boxed{\omega = \sqrt{\Omega^2 + \lambda^2} \approx 3}$$
+
+(en unités arbitraires du programme ; λ² ≈ 10⁻³ est négligeable devant Ω² ≈ 9). Recoupements : les oscillations de la page 10 sont nettement plus serrées que celles de la page 9 (pseudo-période 2π/3 ≈ 2,1 au lieu de 2π/1,4 ≈ 4,5), et l'enveloppe passe d'environ 0,33 à 0,18 en t = 20, comme $0{,}33\,e^{-0{,}03\times20} \approx 0{,}18$. La valeur masquée n'est donc pas celle de la ligne 6 (omega = 1,4) : les deux courbes ne sont pas tracées avec la même pulsation.
 
 ### Q18
 #### Solution
-Oui. Avec N = 15000, le pas vaut h = T/N = 150/15000 = 0,01, très petit devant la pseudo-période T ≈ 4,5 : la courbe d'Euler (page 9) est quasiment confondue avec la solution exacte (page 10) — mêmes amplitude et pseudo-période, déphasage négligeable. **La méthode d'Euler explicite donne ici une solution satisfaisante.**
+Non, pas sur la durée simulée. Avec N = 15000, le pas vaut h = T/N = 150/15000 = 0,01, très petit devant la pseudo-période (≈ 4,5), et la courbe d'Euler (page 9) restitue bien la pseudo-période et l'amplitude initiale 1/1,4 ≈ 0,7. Mais l'enveloppe de la solution exacte décroît en $e^{-\lambda t}$ avec λ = 0,03, quelle que soit la valeur de ω : entre t = 0 et t = 150, l'amplitude doit être divisée par $e^{4{,}5} \approx 90$, ce que montre la courbe de la page 10 (de 0,33 à quelques millièmes). Sur la courbe d'Euler, elle passe seulement d'environ 0,7 à 0,15–0,2, soit une division par 4 environ : l'amortissement est fortement sous-estimé.
+
+Cause : la méthode d'Euler explicite n'est pas conservative. Pour un oscillateur non amorti, chaque pas multiplie la norme du vecteur (ωr, v) par √(1 + ω²h²) > 1 : l'erreur, faible à chaque pas, s'accumule sur plus de trente pseudo-périodes et compense une bonne part de l'amortissement physique. La ligne 17, qui met à jour v avec l'accélération du pas précédent (voir Q15), accentue encore cet effet. **La méthode d'Euler explicite ne donne donc pas ici une solution satisfaisante** : il faudrait diminuer encore h ou employer un schéma d'ordre plus élevé (par exemple `odeint` de `scipy.integrate`).
 
 ## Partie III — Rayonnement de l'atome de Thomson excité et largeur spectrale de la raie d'émission
 
@@ -283,7 +294,7 @@ $$\boxed{\gamma = \frac{e^2\omega_0^2}{6\pi\varepsilon_0 m_e c^3}}$$
 
 ### Q24
 #### Solution
-Énergie totale rayonnée lors de l'émission d'un photon de pulsation ω₀ (λ₀ dans le visible, ν₀ = c/λ₀ ≈ 6·10^14 Hz) :
+Énergie totale rayonnée lors de l'émission d'un photon de pulsation ω₀ (λ₀ dans le visible, ν₀ = c/λ₀ ≈ 6·10¹⁴ Hz) :
 
 $$E_{photon} = h\nu_0 = \hbar\omega_0 \approx 4\cdot10^{-19}\ \text{J}$$
 
@@ -291,7 +302,7 @@ Bilan d'énergie : la puissance moyenne rayonnée, émise pendant la durée cara
 
 $$\boxed{\tau_{train} \approx \frac{E_{photon}}{\Phi_{ray}} \approx 7\cdot10^{-8}\ \text{s} \sim 10^{-7}\ \text{s}}$$
 
-**Commentaire** : durée très courte à l'échelle macroscopique, mais très grande devant la période $T_0 = 2\pi/\omega_0 \approx 1{,}7\cdot10^{-15}$ s : le train d'onde comporte environ 10^7–10^8 oscillations, l'émission est quasi périodique (raie très fine) ; l'amortissement est rapide, ce qui justifie le modèle d'oscillateur amorti de la partie II.
+**Commentaire** : durée très courte à l'échelle macroscopique, mais très grande devant la période $T_0 = 2\pi/\omega_0 \approx 1{,}7\cdot10^{-15}$ s : le train d'onde comporte environ 10⁷ à 10⁸ oscillations, l'émission est quasi périodique (raie très fine) ; l'amortissement est lent à l'échelle de la période, ce qui justifie l'hypothèse de faible amortissement ($1/\tau \ll \omega_0$) de la partie II.
 
 ### Q25
 #### Solution
@@ -335,11 +346,15 @@ conforme au document 3 (élargissement naturel typiquement de l'ordre de 100 MHz
 
 ### Q29
 #### Solution
-Pour une lame d'air d'épaisseur e_lame éclairée sous l'incidence i (n_air = 1), la différence de marche entre les deux rayons réfléchis est :
+Dans le schéma équivalent de Q28, les deux rayons issus d'un même point de la source semblent provenir de deux sources secondaires S₁ et S₂, images de ce point par M1 et par M2′. Les miroirs M1 et M2′ étant parallèles et distants de e_lame, S₁ et S₂ sont sur une même normale aux miroirs, avec S₁S₂ = 2e_lame. Les deux rayons qui interfèrent en M émergent parallèles, inclinés de i sur cette normale. Soit H le projeté de S₁ sur le rayon issu de S₂ : le plan passant par S₁ et H, orthogonal aux rayons, est une surface d'onde de l'onde qui converge en M (théorème de Malus), donc les chemins optiques de S₁ à M et de H à M sont égaux. Avec n_air = 1, il reste :
+
+$$\delta = S_2H = S_1S_2\cos i$$
 
 $$\boxed{\delta = 2e_{lame}\cos i}$$
 
-Chaque faisceau interférant ayant traversé deux fois la séparatrice (facteurs 0,5), son intensité vaut I₀/4 si I₀ est l'intensité incidente, d'où :
+Chaque rayon subit une réflexion sur la séparatrice et une sur un miroir : aucun déphasage supplémentaire ne s'ajoute entre eux.
+
+Chaque faisceau interférant ayant rencontré deux fois la séparatrice (une réflexion et une transmission, facteurs 0,5), son intensité vaut I₀/4 si I₀ est l'intensité incidente, d'où :
 
 $$\boxed{I(M) = \frac{I_0}{2}\left[1+\cos\left(\frac{2\pi\delta}{\lambda_0}\right)\right]}$$
 
@@ -357,15 +372,15 @@ $$\boxed{\Delta p = p\left(\nu_0+\frac{\Delta\nu}{2}\right) - p(\nu_0) = \frac{e
 
 ### Q31
 #### Solution
-Au centre de la figure (F′, i = 0), la frontière entre anneaux bien contrastés et perte de contraste correspond, semi-quantitativement, à un écart d'ordre de 1 entre les composantes extrêmes de la raie :
+Au centre de la figure (F′, i = 0), la frontière entre anneaux bien contrastés et perte de contraste correspond, semi-quantitativement, à un écart d'ordre de 1 entre les composantes extrêmes de la raie, ν₀ − Δν/2 et ν₀ + Δν/2. C'est le cas Δp ≈ 1/2 de Q30 : l'anneau brillant du bord de la raie tombe alors sur l'anneau sombre de son centre.
 
-$$\frac{e_{lim}\,\Delta\nu}{c} \sim 1$$
+$$\frac{2e_{lim}\,\Delta\nu}{c} \sim 1$$
 
-$$\boxed{e_{lim} \sim \frac{c}{\Delta\nu}}$$
+$$\boxed{e_{lim} \sim \frac{c}{2\Delta\nu}}$$
 
-(car $\Delta\nu = 1/\tau_0$, donc $e_{lim} \sim c\,\tau_0$).
+(car $\Delta\nu = 1/\tau_0$, donc $e_{lim} \sim c\,\tau_0/2$ : le retard $2e_{lim}/c$ entre les deux bras atteint la durée du train d'onde, ce que confirme le calcul exact de Q34).
 
-Ordre de grandeur : avec τ₀ ~ 10⁻⁸ s (Q27), $e_{lim} \sim 3$ m, de l'ordre du **mètre**.
+Ordre de grandeur : avec τ₀ ~ 10⁻⁸ s (Q27), $e_{lim} \sim 1{,}5$ m, de l'ordre du **mètre**.
 
 ### Q32
 #### Solution
@@ -373,7 +388,7 @@ Au foyer F′ (i = 0), la différence de marche vaut $\delta(F') = 2e_{lame} = c
 
 $$\boxed{\tau(F') = \frac{2e_{lame}}{c}}$$
 
-**τ(F′) est le retard temporel entre les deux bras de l'interféromètre** (différence de marche exprimée en durée, temps de cohérence mesuré). Une petite bande spectrale de largeur dν contribue à l'intensité en F′ :
+**τ(F′) est le retard temporel entre les deux bras de l'interféromètre** (différence de marche exprimée en durée : décalage entre les deux copies d'un même train d'onde incident). Une petite bande spectrale de largeur dν contribue à l'intensité en F′ :
 
 $$dI(F') = \frac{I_\nu(\nu)\,d\nu}{2}\left[1+\cos\left(2\pi\nu\tau(F')\right)\right]$$
 
@@ -416,6 +431,8 @@ $$\boxed{\Delta\nu_{exp} = \frac{1}{\tau} = \frac{c}{2e_{lame}} = 1{,}0\cdot10^{
 **Conclusion** : durée du train d'onde
 
 $$\boxed{\tau_0 = \frac{1}{\Delta\nu_{exp}} \approx 10^{-10}\ \text{s}}$$
+
+Cette durée est environ cent fois plus courte que la durée d'émission radiative τ ~ 10⁻⁸ s de Q26–Q27 : la raie mesurée est environ cent fois plus large que la largeur naturelle. D'autres causes d'élargissement (document 3) l'emportent ; la partie V étudie l'effet Doppler.
 
 ## Partie V — Largeur Doppler d'une raie d'émission
 
@@ -469,6 +486,8 @@ $$\boxed{\phi(L) = 0}$$
 
 ### Q41
 #### Solution
+Pour E > 0, on pose $k = \sqrt{2m^*E}/\hbar$ ; la solution générale s'écrit $\phi(x) = A\cos(kx) + B\sin(kx)$. La condition $\phi(0) = 0$ impose A = 0, puis $\phi(L) = 0$ avec B ≠ 0 impose $kL = n\pi$ ; pour E ≤ 0, seule la fonction nulle vérifie les deux conditions.
+
 Les solutions sont $\phi_n(x) = \sin(n\pi x/L)$ avec $n \ge 1$, et :
 
 $$E_n = \frac{\hbar^2}{2m^*}\left(\frac{n\pi}{L}\right)^2$$
@@ -543,7 +562,7 @@ $$\langle E\rangle = \int_0^{+\infty} E f(E)\,dE = \sqrt{\frac{\beta}{\pi}}\int_
 
 $$\boxed{\langle E\rangle = \frac{1}{2\beta} = \frac{k_BT_{gaz}}{2}}$$
 
-C'est un cas particulier du **théorème de l'équipartition de l'énergie** (un seul degré de liberté quadratique en 1D : ½k_BT par atome). Avec $E = \frac{1}{2}m^*u^2$ en moyenne :
+C'est un cas particulier du **théorème de l'équipartition de l'énergie** : pour un système classique à l'équilibre thermique à la température T, chaque degré de liberté intervenant de façon quadratique dans l'énergie contribue pour ½k_BT à l'énergie moyenne. Ici, l'énergie d'un atome, $\frac{1}{2}m^*V_x^2$, ne comporte qu'un terme quadratique. Avec $\langle E\rangle = \frac{1}{2}m^*\langle V_x^2\rangle = \frac{1}{2}m^*u^2$ :
 
 $$u = \sqrt{\frac{k_BT_{gaz}}{m^*}} \approx \sqrt{\frac{10^{-20}}{3\cdot10^{-25}}}$$
 
@@ -567,12 +586,12 @@ $$\Delta\nu_{DOP} \approx \frac{2\times6\cdot10^{14}\times2\cdot10^{2}}{3\cdot10
 
 $$\boxed{\Delta\nu_{DOP} \approx 8\cdot10^{8}\ \text{Hz} \sim 10^{9}\ \text{Hz}}$$
 
-**Comparaison et conclusion** : la largeur naturelle estimée en Q27 vaut $\Delta\nu \sim 10^{8}$ Hz, et la largeur mesurée par interférométrie (Q35) vaut $\Delta\nu_{exp} \sim 10^{10}$ Hz. L'élargissement Doppler ($\sim 10^{9}$ Hz) domine d'un facteur 10 à 100 la largeur naturelle et est du même ordre de grandeur que la largeur mesurée : **la largeur de la raie observée est essentiellement d'origine Doppler thermique** (cohérent avec le document 3 : l'élargissement Doppler est typiquement ~100 fois l'élargissement naturel).
+**Comparaison et conclusion** : la largeur naturelle estimée en Q27 vaut $\Delta\nu \sim 10^{8}$ Hz, et la largeur mesurée par interférométrie vaut $\Delta\nu_{exp} \sim 10^{10}$ Hz (l'énoncé renvoie à Q27, mais cette mesure est celle de Q35). L'élargissement Doppler ($\sim 10^{9}$ Hz) dépasse la largeur naturelle d'environ un ordre de grandeur : **la largeur de la raie n'est pas fixée par la durée de vie radiative, l'élargissement Doppler thermique l'emporte** (cohérent avec le document 3, où il vaut typiquement 100 fois l'élargissement naturel). Il reste cependant environ dix fois inférieur à $\Delta\nu_{exp}$ : l'effet Doppler n'explique qu'une partie de l'écart entre largeur naturelle et largeur mesurée, le reste pouvant venir de l'élargissement collisionnel (document 3) et du caractère grossier du modèle (gaz unidimensionnel, température estimée).
 
 ## Bilan
 
-- **Parties I–II (atome de Thomson)** : théorème de Gauss sur la boule chargée (champ intérieur linéaire en r) ; force de rappel → oscillateur harmonique, $\omega_0 = \sqrt{e^2/(4\pi\varepsilon_0 m_e a^3)} \approx 1{,}4\cdot10^{16}$ rad/s et $\lambda_0 \sim 10^{-7}$ m (UV) ; avec frottement fluide, régime pseudo-périodique et $E_m(t) = \frac{m_e\omega_0^2}{2e^2}p_m(t)^2 = E_m(0)e^{-t/\tau}$ ; méthode d'Euler explicite ($r_{n+1} = r_n + v_nh$, $v_{n+1} = v_n + a_nh$), `euler(3,0,1)` = [50, −50, −300], pas h = 0,01 ≪ pseudo-période → solution satisfaisante (Q2–Q18).
+- **Parties I–II (atome de Thomson)** : théorème de Gauss sur la boule chargée (champ intérieur linéaire en r) ; force de rappel → oscillateur harmonique, $\omega_0 = \sqrt{e^2/(4\pi\varepsilon_0 m_e a^3)} \approx 1{,}4\cdot10^{16}$ rad/s et $\lambda_0 \sim 10^{-7}$ m (UV) ; avec frottement fluide, régime pseudo-périodique et $E_m(t) = \frac{m_e\omega_0^2}{2e^2}p_m(t)^2 = E_m(0)e^{-t/\tau}$ ; méthode d'Euler explicite ($r_{n+1} = r_n + v_nh$, $v_{n+1} = v_n + a_nh$), `euler(3,0,1)` = [50, −50, −300] ; omega masqué ≈ 3, lu sur l'amplitude initiale 1/Ω de la solution exacte ; malgré h = 0,01 ≪ pseudo-période, Euler explicite sous-estime fortement l'amortissement sur la durée simulée → solution non satisfaisante (Q2–Q18).
 - **Partie III (rayonnement)** : zone de rayonnement $a \ll \lambda \ll r$ ; dipôle oscillant : E ∝ (μ₀/4πr) sinθ p̈ e_θ, B ∝ (μ₀/4πrc) sinθ p̈ e_φ ; $\Phi_{ray} = \frac{\omega_0^4 p_m^2}{12\pi\varepsilon_0 c^3} = \gamma E_m$ avec $\gamma = \frac{e^2\omega_0^2}{6\pi\varepsilon_0 m_e c^3}$ ; durée du train d'onde τ = 1/γ ~ 10⁻⁸ s dans le visible, largeur naturelle $\Delta\nu \approx 1/\tau \sim 10^{8}$ Hz (Q19–Q27).
 - **Partie IV (Michelson)** : lame d'air équivalente, $\delta = 2e_{lame}\cos i$, $I = \frac{I_0}{2}[1+\cos(2\pi\delta/\lambda_0)]$ ; profil de raie rectangulaire → $I = \frac{I_0}{2}[1+\mathrm{sinc}(\pi\Delta\nu\tau)\cos(2\pi\nu_0\tau)]$ ; premier brouillage à $\tau = 1/\Delta\nu = \tau_0$ ; pour e_lame = 15,00 mm : $\Delta\nu_{exp} = c/(2e_{lame}) \sim 10^{10}$ Hz, donc $\tau_0 \sim 10^{-10}$ s (Q28–Q35).
-- **Partie V (Doppler)** : $\nu \approx \nu_0(1+V_x/c)$ ; puits infini 1D : $E_n = n^2E_1$, $E_1 \sim 10^{-41}$ J, $n_1 \sim 10^{10}$, spectre quasi continu ; statistique de Boltzmann : $f(E) = \sqrt{\beta/(\pi E)}\,e^{-\beta E}$, $\langle E\rangle = k_BT/2$ (équipartition), $u \sim 10^{2}$ m/s ; $\Delta\nu_{DOP} = 2\nu_0u/c \sim 10^{9}$ Hz ≫ largeur naturelle → la raie mesurée est élargie essentiellement par effet Doppler thermique (Q36–Q49).
-- **Limites** : la valeur de ω masquée en Q17 est lue sur une figure (pseudo-période ≈ 4,5, recoupée par la superposition des deux courbes en Q18) ; les schémas des figures 2 et 3 sont des images, décrits en texte.
+- **Partie V (Doppler)** : $\nu \approx \nu_0(1+V_x/c)$ ; puits infini 1D : $E_n = n^2E_1$, $E_1 \sim 10^{-41}$ J, $n_1 \sim 10^{10}$, spectre quasi continu ; statistique de Boltzmann : $f(E) = \sqrt{\beta/(\pi E)}\,e^{-\beta E}$, $\langle E\rangle = k_BT/2$ (équipartition), $u \sim 10^{2}$ m/s ; $\Delta\nu_{DOP} = 2\nu_0u/c \sim 10^{9}$ Hz ≫ largeur naturelle (10⁸ Hz), mais environ dix fois inférieur à la largeur mesurée (10¹⁰ Hz) : l'effet Doppler thermique l'emporte sur l'élargissement naturel sans expliquer à lui seul la largeur mesurée (Q36–Q49).
+- **Limites** : la valeur de ω masquée en Q17 et les amplitudes comparées en Q18 sont des lectures graphiques (premier maximum ≈ 0,33 de la solution exacte, enveloppe de la courbe d'Euler) ; les schémas des figures 2 et 3 sont décrits en texte.

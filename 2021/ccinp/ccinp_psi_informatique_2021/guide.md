@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f83aee404c54c9407935fb17852f4d2f010285bf#diff-91355df362656cd23062d8323dc2df841c4bcc666a726d4a9d9745b163e61c68) |
 
 ## Présentation du sujet
 
@@ -16,9 +17,7 @@
 
 **Notions du programme mobilisées** : chaînes et listes Python (`split`, slicing, `in`, `ord`/`hex`/`bin`, opérateur XOR `^`), tableaux numpy (`zeros`, `exp`, `abs` sur complexe), récurrence et complexité linéaire, équation différentielle du premier ordre et méthode des trapèzes, transformée de Fourier discrète, fenêtrage de Hann, bases de données relationnelles et SQL (jointure, sous-requête, `UNION`).
 
-**Difficulté et gestion du temps** : 3 h pour 24 questions, soit environ 7 minutes par question en moyenne. Les questions de code sont courtes mais exigent une syntaxe exacte (le sujet rappelle que les programmes doivent être écrits dans leur forme définitive et commentés). **Questions abordables à ne pas manquer** : Q2–Q5 (parsing simple), Q7–Q9 (conversions directes), Q10 (comptage d'octets), Q12–Q13 (filtre classique), Q16 (double boucle directe), Q22–Q23 (SQL simple). La Q24 (explication de requête) et la Q15 (commentaire de fonction) rapportent des points sûrs si on lit attentivement.
-
-**Limite de la source** : extraction texte sans OCR ; les figures 1 à 4 et les quatre propositions de la Q20 sont des images sans texte. Pour ces questions, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (voir la revue).
+**Difficulté et gestion du temps** : 3 h pour 24 questions, soit 7 min 30 par question en moyenne. Les questions de code sont courtes mais exigent une syntaxe exacte (le sujet rappelle que les programmes doivent être écrits dans leur forme définitive et commentés). **Questions abordables à ne pas manquer** : Q2–Q5 (parsing simple), Q7–Q9 (conversions directes), Q10 (comptage d'octets), Q12–Q13 (filtre classique), Q16 (double boucle directe), Q22–Q23 (SQL simple). La Q24 (explication de requête) et la Q15 (commentaire de fonction) rapportent des points sûrs si on lit attentivement.
 
 ## Partie I — Acquisition et traitement des données GPS
 
@@ -29,7 +28,7 @@ Cette partie enchaîne le découpage de la chaîne `donneesGPS` en trames (Q1–
 > Lire la fonction ligne par ligne : à quoi sert le découpage en lignes, que teste la condition `if`, pourquoi enlève-t-on le premier caractère puis l'avant-dernier élément ?
 
 > [!INDICATION]
-> La trame GPGGA se termine par `',,*64'` : quel champ occupy la position `len(ligne)-2` après le `split(',')` ?
+> La trame GPGGA se termine par `',,*64'` : quel champ occupe la position `len(ligne)-2` après le `split(',')` ?
 
 #### Solution
 
@@ -84,7 +83,7 @@ listeGPGGABrute = recupererGPGGA(donneesGPS)
 
 ### Q4
 > [!INDICATION]
-> Parcourir les champs de la trame et tester lesquels peuvent être vides dans une trame invalide ; ne pas oublier le type de trame (indice 0) ni la somme de contrôle (dernier indice).
+> Parcourir les champs de la trame : lesquels sont vides dans la trame invalide donnée par l'énoncé ? Le type de trame (indice 0) et la somme de contrôle (dernier indice) sont toujours renseignés : ce sont les champs situés entre les deux qu'il faut contrôler.
 
 > [!INDICATION]
 > Comparer chaque champ à la chaîne vide `''` ; initialiser un booléen à `True` et le passer à `False` dès qu'un champ est vide.
@@ -100,10 +99,10 @@ def testPresence(trame):
     return presence
 ```
 
-On vérifie que tous les champs situés entre le type de trame (`'GPGGA'`, indice 0) et la somme de contrôle (dernier indice) sont présents et non vides. La trame non valide de l'exemple (`"$GPGGA,092811.00,,,0,00,99.99,,,,*65\n"`) contient des champs vides : la fonction renvoie **False** ; la trame valide renvoie **True**.
+On vérifie que tous les champs situés entre le type de trame (`'GPGGA'`, indice 0) et la somme de contrôle (dernier indice) sont présents et non vides. La trame non valide de l'exemple (`"$GPGGA,092811.00,,,,,0,00,99.99,,,,,,*65\n"`) contient des champs vides : la fonction renvoie **False** ; la trame valide renvoie **True**.
 
 > [!PIEGE]
-> Ne pas tester le champ d'indice `len(trame)-2` s'il est « toujours vide » dans la norme : ici, c'est `recupererGPGGA` (ligne 8, Q1) qui a déjà supprimé ce champ vide ; la trame passée en argument a donc 14 éléments tous renseignés sauf en cas de données manquantes.
+> Le champ « toujours vide » de la norme ne figure plus dans `trame` : `recupererGPGGA` l'a déjà retiré (ligne 8, Q1). Tous les champs restants doivent donc être renseignés : le test n'a aucune exception à prévoir.
 
 ### Q5
 > [!INDICATION]
@@ -224,7 +223,7 @@ $$
 3600 \times 38 = 136\,800\ \text{octets} \approx 1{,}4 \times 10^{5}\ \text{octets}
 $$
 
- soit environ **0,14 Mo par heure** (ordre de grandeur $10^{5}$ octets). Pour 200 h d'activités :
+soit environ **0,14 Mo par heure** (ordre de grandeur $10^{5}$ octets). Pour 200 h d'activités :
 
 $$
 200 \times 136\,800 = 27\,360\,000\ \text{octets} \approx 2{,}7 \times 10^{7}\ \text{octets} \approx 27\ \text{Mo}
@@ -236,7 +235,7 @@ $$
 
 #### Solution
 
-**Proposition : enregistrer les données en binaire plutôt qu'en ASCII** — horaire (entier 32 bits : 4 o), latitude, longitude et altitude (réels 32 bits : 4 o chacun), fréquence cardiaque (entier 16 bits : 2 o), soit 18 octets par point :
+**Proposition : enregistrer les données en binaire plutôt qu'en ASCII** — horaire (entier 32 bits : 4 o), latitude et longitude (entiers 32 bits, en millionièmes de degré, ce qui conserve les 6 décimales : 4 o chacun), altitude (entier 32 bits, en décimètres : 4 o), fréquence cardiaque (entier 16 bits : 2 o), soit 18 octets par point :
 
 $$
 200 \times 3600 \times 18 = 12\,960\,000\ \text{octets} \approx 13\ \text{Mo} < 20\ \text{Mo}
@@ -264,7 +263,7 @@ Cette partie modélise le signal PPG (échantillonné à $T_e = 0{,}02$ s, soit 
 > Partir de l'équation (2) : intégrer la relation entre $s_{k+1}$ et $s_k$ ; approcher l'intégrale de $(e-s)$ sur $[t_k, t_k+T_e]$ par la méthode des trapèzes (deux points : $(e_k-s_k)$ et $(e_{k+1}-s_{k+1})$, pondérés par $T_e/2$).
 
 > [!INDICATION]
-> Regrouper les termes en $s_{k+1}$ à gauche et en $s_k$ à droite ; poser $G = \pi f_c T_e$ pour faire apparaître la forme demandée.
+> Regrouper les termes en $s_{k+1}$ à gauche et en $s_k$ à droite ; la constante $G$ est le facteur qui apparaît devant le crochet. L'exprimer ensuite avec $f_e = 1/T_e$.
 
 #### Solution
 
@@ -354,9 +353,10 @@ Le test du `while` est la négation de la condition de pic : on continue tant qu
 
 Commentaire ligne par ligne de `pulsationCardiaque(signal, Te, seuil)` :
 
+- `pics = []` et `deb = 0` : liste (vide au départ) des indices des pics détectés, et indice de début de la fenêtre courante ;
 - `nbPoints = int(3/Te)` : vaut 150 pour $T_e = 0{,}02$ s ; c'est la largeur de la fenêtre de travail, soit **3 s** de signal ;
 - `while deb+nbPoints < len(signal)` : parcours du signal complet par fenêtres successives de 150 points, à partir de l'indice `deb` ;
-- `deb = deb + detectionPics(signal[deb:deb+nbPoints], seuil)` : `detectionPics` renvoie l'indice **relatif** du premier pic dans la fenêtre ; en l'ajoutant à `deb`, on obtient son indice **absolu** dans `signal` ;
+- `deb = deb + detectionPics(signal[deb:deb+nbPoints], seuil)` : `detectionPics` renvoie l'indice **relatif** du premier pic dans la fenêtre ; en l'ajoutant à `deb`, on obtient son indice **absolu** dans `signal`. La fenêtre suivante commence donc à ce pic et, comme la recherche démarre à l'indice 1 de la fenêtre, c'est le pic **suivant** qui est trouvé au tour d'après ;
 - `pics.append(deb)` : mémorise l'indice absolu de chaque pic détecté ;
 - `periode_moy = (pics[-1]-pics[0])*Te/(len(pics)-1)` : période moyenne entre le premier et le dernier pic, en secondes (entre $p$ pics il y a $p-1$ intervalles) ;
 - `return 60/periode_moy` : convertit la période moyenne (en s) en fréquence.
@@ -366,7 +366,7 @@ Commentaire ligne par ligne de `pulsationCardiaque(signal, Te, seuil)` :
 (La fenêtre de 3 s garantit au moins un pic dès que la période cardiaque est inférieure à 3 s, c'est-à-dire pour toute fréquence supérieure à 20 bpm ; dans la plage [30, 220] bpm retenue ensuite, chaque fenêtre contient donc au moins un pic.)
 
 > [!METHODE]
-> Fréquence cardiaque = 60 / période moyenne entre pics. Pour rendre la détection robuste, on découpe le signal en fenêtres plus larges que la période maximale supposée et on ne garde que le premier pic de chaque fenêtre.
+> Fréquence cardiaque = 60 / période moyenne entre pics. Pour rendre la détection robuste, on cherche chaque pic dans une fenêtre plus large que la période maximale supposée, qui commence au pic précédent, et on n'y garde que le premier pic.
 
 ### Q16
 > [!INDICATION]
@@ -404,7 +404,7 @@ $$
 S(0) = \sum_{n=0}^{N-1} s_n\,e^{0} = \sum_{n=0}^{N-1} s_n
 $$
 
-Le signal PPG comporte une composante continue élevée (valeur quasi constante ≈ 300 sur la figure 1 : absorption par les tissus, flux veineux et partie constante du flux artériel), donc $|S(0)| \approx 300\,N$ : pour $N = 300$ échantillons (6 s à 50 Hz), $|S(0)| \approx 9 \times 10^{4}$. C'est la composante continue (fréquence nulle) qui explique le pic très élevé observé à $f = 0$ sur la figure 2 (ordre de grandeur $10^{5}$).
+Le signal PPG comporte une composante continue élevée (valeur quasi constante ≈ 300 sur la figure 1 : absorption par les tissus, flux veineux et partie constante du flux artériel), donc $|S(0)| \approx 300\,N$ : pour $N = 300$ échantillons (6 s à 50 Hz), $|S(0)| \approx 9 \times 10^{4}$. C'est la composante continue (fréquence nulle) qui explique le pic très élevé observé à $f = 0$ sur la figure 2 (environ $1{,}1 \times 10^{5}$ : un peu plus que $300\,N$, car les pics relèvent la valeur moyenne du signal au-dessus de 300).
 
 > [!METHODE]
 > $S(0)$ est toujours la somme des échantillons (N fois la valeur moyenne) : un signal de moyenne non nulle a un pic à fréquence nulle.
@@ -418,12 +418,14 @@ Le signal PPG comporte une composante continue élevée (valeur quasi constante 
 Les fréquences retenues sont $[0{,}5\ \text{Hz} ; 3{,}67\ \text{Hz}]$ (30/60 à 220/60). On ne calcule $S(k)$ que pour les $k$ tels que $f_k = k f_e/N$ appartient à cet intervalle :
 
 ```python
-def TFD_bpm(signal, Te):
+def TFD(signal, Te):
     N = len(signal)
     fe = 1/Te
     fmin = 30/60     # 0,5 Hz
     fmax = 220/60    # environ 3,67 Hz
     kmin = int(fmin*N/fe)
+    if kmin*fe/N < fmin:     # int arrondit par défaut : on passe à l'indice suivant
+        kmin = kmin + 1
     kmax = int(fmax*N/fe)
     freq = []
     S = []
@@ -435,6 +437,11 @@ def TFD_bpm(signal, Te):
         freq.append(k*fe/N)
     return freq, S
 ```
+
+`kmin` est le plus petit indice tel que $f_k \ge 0{,}5$ Hz et `kmax` le plus grand tel que $f_k \le 220/60$ Hz. La fonction modifiée garde le nom `TFD` : c'est elle qu'appelle le programme de la Q19.
+
+> [!PIEGE]
+> `int` arrondit par défaut : sans la correction de `kmin`, une fréquence située juste sous 0,5 Hz serait calculée dès que $0{,}5\,N/f_e$ n'est pas entier.
 
 ### Q19
 > [!INDICATION]
@@ -448,13 +455,15 @@ $$
 \Delta t = \frac{600}{50} = 12\ \text{s}
 $$
 
-- **Ligne 69** : `HR.append(60*freq[Sk.index(max(Sk))])`. `Sk.index(max(Sk))` donne l'indice du module maximal de la TFD sur la fenêtre ; `freq[...]` est la fréquence dominante $f_{dom}$ de la fenêtre (en Hz) ; `60*freq[...]` la convertit en **battements par minute** ; `HR.append(...)` ajoute cette fréquence cardiaque à la liste `HR`.
+- **Ligne 69** : `HR.append(60*freq[Sk.index(max(Sk))])`. `Sk.index(max(Sk))` donne l'indice du module maximal de la TFD sur la fenêtre ; `freq[...]` est la fréquence dominante $f_{dom}$ de la fenêtre (en Hz) ; `60*freq[...]` la convertit en **battements par minute** ; `HR.append(...)` ajoute cette fréquence cardiaque à la liste `HR`. La fonction `TFD` appelée est celle de la Q18, limitée à la bande cardiaque : sur le spectre complet, le maximum serait la composante continue de la Q17, à $f = 0$.
 - **Lignes 70 et 71** : on fait glisser la fenêtre d'une seconde, soit $f_e = 50$ points :
 
 ```python
 indDepart = indDepart + fe
 indFin = indFin + fe
 ```
+
+Remarque : la ligne 68 transmet `fe` à `TFD`, dont le second argument est la période `Te` (Q16). Pour que `freq` soit bien en hertz, il faut y lire `TFD(partSignal, 1/fe)`.
 
 > [!PIEGE]
 > Ne pas confondre fréquence cardiaque en bpm et fréquence du signal en Hz : la conversion est × 60 (1 Hz = 60 bpm).
@@ -465,7 +474,9 @@ indFin = indFin + fe
 
 #### Solution
 
-La fonction donnée vaut $h(0) = \frac{1}{2} - \frac{1}{2}\cos 0 = 0$, $h(T/2) = \frac{1}{2} - \frac{1}{2}\cos\pi = 1$ et $h(T) = \frac{1}{2} - \frac{1}{2}\cos 2\pi = 0$ (avec $T = t[-1]$) : c'est un **cosinus relevé**, nul aux deux extrémités de la fenêtre et maximal (égal à 1) au milieu. **C'est donc la proposition dont la courbe vaut 0 en $T_d$, monte à 1 au milieu de $[T_d, T_f]$ et redescend à 0 en $T_f$** qui correspond à la fenêtre de Hann.
+La fonction donnée vaut $h(0) = \frac{1}{2} - \frac{1}{2}\cos 0 = 0$, $h(T/2) = \frac{1}{2} - \frac{1}{2}\cos\pi = 1$ et $h(T) = \frac{1}{2} - \frac{1}{2}\cos 2\pi = 0$ (avec $T = t[-1]$) : c'est un **cosinus relevé**, nul aux deux extrémités de la fenêtre et maximal (égal à 1) au milieu.
+
+**Il faut donc entourer la courbe en haut à droite du document réponse** : c'est la seule qui vaut 0 en $T_d$, monte à 1 au milieu de $[T_d, T_f]$ et redescend à 0 en $T_f$. Les trois autres sont exclues : celle en haut à gauche part de 1 et devient négative (cosinus), celle en bas à gauche est nulle aux bords mais devient négative (sinus), celle en bas à droite vaut 1/2 aux deux bords.
 
 ### Q21
 > [!INDICATION]
@@ -489,7 +500,7 @@ La ligne 68 (TFD) et la suite du programme sont inchangées. Le fenêtrage atté
 
 **Filtre passe-bas du premier ordre.** Équation différentielle $\frac{ds}{dt} + 2\pi f_c s = 2\pi f_c e$ ; discrétisée par les trapèzes à la période $T_e$, elle donne la récurrence $s_{k+1} = \frac{(1-G)s_k + G(e_{k+1}+e_k)}{1+G}$ avec $G = \pi f_c T_e = \pi f_c/f_e$ (Q12–Q13). Dans le programme de la Q19, `G = 0.628` correspond à $f_c = G f_e/\pi \approx 10$ Hz.
 
-**Détection de pics.** Un pic local est un échantillon strictement supérieur à ses deux voisins, au-dessus d'un seuil (Q14). En découpant le signal en fenêtres de 3 s (150 points à 50 Hz) et en ne retenant que le premier pic de chaque fenêtre (Q15), on obtient les instants des battements ; la fréquence cardiaque est $60/\bar{T}$ en bpm, où $\bar{T}$ est la période moyenne entre le premier et le dernier pic.
+**Détection de pics.** Un pic local est un échantillon strictement supérieur à ses deux voisins, au-dessus d'un seuil (Q14). En cherchant le premier pic d'une fenêtre de 3 s (150 points à 50 Hz), puis en faisant repartir la fenêtre suivante de ce pic (Q15), on obtient les instants des battements successifs ; la fréquence cardiaque est $60/\bar{T}$ en bpm, où $\bar{T}$ est la période moyenne entre le premier et le dernier pic.
 
 **Transformée de Fourier discrète.** Pour $N$ échantillons à la fréquence $f_e$ : $S(k) = \sum_{n=0}^{N-1} s_n e^{-2i\pi kn/N}$, $0 \le k < N$, aux fréquences $f_k = k f_e/N$ (Q16). Propriétés utiles : $S(0) = \sum s_n$ (composante continue, Q17) ; la fréquence cardiaque se lit au maximum de $|S(k)|$ dans la bande $[0{,}5 ; 3{,}67]$ Hz (Q18–Q19). **Fenêtrage** : la TFD d'une fenêtre rectangulaire présente des lobes secondaires ; multiplier la fenêtre par une fenêtre de Hann (nulle aux bords, 1 au centre, Q20) réduit ces fuites (Q21).
 
@@ -514,10 +525,12 @@ SELECT Ida FROM activite WHERE Idm = 1;
 #### Solution
 
 ```sql
-SELECT Date, Distance/1000 AS Kilometrage_km, 3.6*Distance/Temps AS Vitesse_moyenne_km_h
+SELECT Date, Distance/1000.0 AS Kilometrage_km, 3.6*Distance/Temps AS Vitesse_moyenne_km_h
 FROM activite
 WHERE Idm = 1 AND Type = 'course';
 ```
+
+`Distance` et `Temps` sont des entiers : les constantes réelles `1000.0` et `3.6` évitent une division entière, qui tronquerait le résultat dans plusieurs systèmes (SQLite, PostgreSQL).
 
 ### Q24
 > [!INDICATION]
@@ -544,7 +557,7 @@ Instruction par instruction :
 
 **Modèle relationnel.** Table `activite(Ida, Idm, Date, Type, Distance, Temps, Fichier)` : `Ida` identifie l'activité, `Idm` son propriétaire, `Distance` en mètres, `Temps` en secondes. Table `amis(Idl, Membre1, Membre2)` : une ligne par lien d'amitié, sans doublon (si (A,B) existe, (B,A) n'existe pas).
 
-**Requêtes utiles.** `SELECT ... WHERE ...` (Q22) ; expressions dans le `SELECT` (calcul de vitesse en km/h : $3{,}6 \times D/T$, Q23) ; jointure avec sous-requête et `UNION` pour une relation symétrique (Q24). L'alias (`AS amis1`, `AS idam1`) est obligatoire pour une sous-requête dans le `FROM`.
+**Requêtes utiles.** `SELECT ... WHERE ...` (Q22) ; expressions dans le `SELECT` (calcul de vitesse en km/h : $3{,}6 \times D/T$, Q23) ; jointure avec sous-requête et `UNION` pour une relation symétrique (Q24). L'alias de table (`AS amis1`) nomme la sous-requête pour la désigner dans le `ON` ; l'alias de colonne (`AS idam1`) donne le même nom à la colonne dans les deux branches de l'`UNION`.
 
 ## Bilan
 
@@ -562,5 +575,3 @@ Instruction par instruction :
 **Pré-requis à revoir** : chaînes et listes Python (`split`, slicing, `in`), `ord`/`hex` et XOR, tableaux numpy (`zeros`, `exp` complexe), méthode des trapèzes, définition de la TFD, fenêtrage, bases de données (jointure, sous-requête, `UNION`).
 
 **Questions classiques transposables à d'autres sujets** : Q2 (recherche dans une liste de chaînes), Q6 (somme de contrôle XOR), Q7–Q8 (conversions d'unités), Q10–Q11 (taille mémoire texte vs binaire), Q12–Q13 (filtre passe-bas discrétisé), Q14–Q15 (détection de pics), Q16–Q18 (TFD et bande de fréquences), Q19 (fenêtre glissante), Q20–Q21 (fenêtrage de Hann), Q22–Q24 (SQL de base et relation symétrique).
-
-**Limites** : les figures 1 à 4 et les quatre propositions de la Q20 sont des images non OCRisées ; les réponses concernées (Q17, Q19, Q20) sont déduites des formules et du texte, sans valeur inventée — la revue détaille ces limites.

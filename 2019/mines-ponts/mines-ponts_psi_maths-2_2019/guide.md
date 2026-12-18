@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b38e9dfd5d68572cb096e794ff596ce7d4a2e85e#diff-1284dba92d94ff1ce7f2b0256e893b5f5a449dfc2c046ae622372d9fa724eacd) |
 
 ## Présentation du sujet
 
@@ -64,7 +65,7 @@ La fonction $x\mapsto x^{2p+1}\varphi(x)$ est impaire et intégrable sur $\mathb
 $$\boxed{m_{2p+1}(\varphi)=0}$$
 
 > [!PIEGE]
-> L'argument de parité exige que le moment soit fini, c'est-à-dire $|x|^{2p+1}\varphi(x)$ intégrable : c'est exactement ce que donne Q2. Sans Q2, l'intégrale $\int x^{2p+1}\varphi$ n'aurait pas de sens en tant qu'intégrale de Lebesgue.
+> L'argument de parité exige que le moment soit fini, c'est-à-dire $|x|^{2p+1}\varphi(x)$ intégrable : c'est exactement ce que donne Q2. Sans Q2, l'intégrale $\int_{\mathbb R} x^{2p+1}\varphi$ ne serait pas définie : la nullité des intégrales $\int_{-A}^{A}$, toujours vraie par imparité, ne suffit pas.
 
 ### Q4
 > [!INDICATION]
@@ -93,10 +94,10 @@ sur $\mathbb R$ : elle est continue, positive, et $\int_{\mathbb R}f=\frac{1}{\p
 
 Mais
 $$\int_{\mathbb R}|x|f(x)\,dx=\frac{2}{\pi}\int_0^{+\infty}\frac{x}{1+x^2}\,dx=+\infty$$
-car $\frac{x}{1+x^2}\sim\frac{1}{x}$ en $+\infty$ (série de Bertrand divergente). **Le moment d'ordre 1 de $f$ n'est pas fini.**
+car $\frac{x}{1+x^2}\sim\frac{1}{x}$ en $+\infty$ (intégrale de Riemann $\int_1^{+\infty}\frac{dx}{x}$ divergente). **Le moment d'ordre 1 de $f$ n'est pas fini.**
 
 > [!PIEGE]
-> Ne pas confondre « moment nul » et « moment non fini » : ici l'intégrale de $|x|f(x)$ diverge, le moment d'ordre 1 n'existe pas (et a fortiori $\int x f(x)\,dx$ n'est pas définie comme intégrale de Lebesgue, même si une valeur principale de Cauchy existerait).
+> Ne pas confondre « moment nul » et « moment non fini » : ici l'intégrale de $|x|f(x)$ diverge, le moment d'ordre 1 n'existe pas (donc $\int_{\mathbb R} x f(x)\,dx$ n'est pas définie, bien que $\int_{-A}^{A}xf(x)\,dx=0$ pour tout $A>0$ par imparité).
 
 #### Compléments de cours — Partie I (densités et moments usuels)
 
@@ -110,7 +111,7 @@ car $\frac{x}{1+x^2}\sim\frac{1}{x}$ en $+\infty$ (série de Bertrand divergente
 
 ## Partie II — Théorème de Stone-Weierstrass
 
-Cette partie construit les **polynômes de Bernstein** $B_n$ et prouve la convergence uniforme vers $f$ sur $[0,1]$. **Rappel de cours** : formule du binôme de Newton $(a+b)^n=\sum\binom{n}{k}a^k b^{n-k}$ ; identités $k\binom{n}{k}=n\binom{n-1}{k-1}$ et $k(k-1)\binom{n}{k}=n(n-1)\binom{n-2}{k-2}$ ; si $X\sim\mathcal B(n,x)$, alors $\mathbb E(X)=nx$ et $\operatorname{Var}(X)=nx(1-x)\le n/4$. Toute fonction continue sur un segment y est uniformément continue (théorème de Heine), ce qui justifie l'hypothèse (2) : $|x-y|<\delta\Rightarrow|f(x)-f(y)|<\varepsilon$.
+Cette partie construit les **polynômes de Bernstein** $B_n$ et prouve la convergence uniforme vers $f$ sur $[0,1]$. **Rappel de cours** : formule du binôme de Newton $(a+b)^n=\sum\binom{n}{k}a^k b^{n-k}$ ; identités $k\binom{n}{k}=n\binom{n-1}{k-1}$ et $k(k-1)\binom{n}{k}=n(n-1)\binom{n-2}{k-2}$ ; si $S\sim\mathcal B(n,x)$, alors $\mathbb E(S)=nx$ et $\operatorname{Var}(S)=nx(1-x)\le n/4$. Toute fonction continue sur un segment y est uniformément continue (théorème de Heine), ce qui justifie l'hypothèse (2) : $|x-y|<\alpha\Rightarrow|f(x)-f(y)|<\varepsilon$.
 
 ### Q6
 > [!INDICATION]
@@ -127,7 +128,7 @@ $$\sum_{k=0}^n \binom{n}{k}x^k(1-x)^{n-k}=(x+1-x)^n=1$$
 #### Solution
 Pour $k\ge 1$, $k\binom{n}{k}=n\binom{n-1}{k-1}$. Donc, avec $j=k-1$,
 $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx\sum_{j=0}^{n-1}\binom{n-1}{j}x^j(1-x)^{n-1-j}$$
-et par Q6 appliqué à l'exposant $n-1$,
+et par Q6 appliqué à l'exposant $n-1$ (pour $n\ge 1$ ; si $n=0$, les deux membres sont nuls),
 $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx$$
 
 > [!METHODE]
@@ -140,7 +141,7 @@ $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx$$
 #### Solution
 Pour $k\ge 2$, $k(k-1)\binom{n}{k}=n(n-1)\binom{n-2}{k-2}$, et $k\binom{n}{k}=n\binom{n-1}{k-1}$, donc
 $$k^2\binom{n}{k}=n(n-1)\binom{n-2}{k-2}+n\binom{n-1}{k-1}$$
-En sommant et en appliquant Q6 et Q7 :
+En sommant et en appliquant Q6 à l'exposant $n-2$ (pour $n\ge 2$ ; si $n\le 1$, les termes en $n(n-1)$ sont nuls) et Q7 :
 $$\sum_{k=0}^n k^2\binom{n}{k}x^k(1-x)^{n-k}=n(n-1)x^2+nx$$
 
 ### Q9
@@ -170,26 +171,26 @@ La constante $C=\frac14$ convient.
 #### Solution
 Notons $p_k=\binom{n}{k}x^k(1-x)^{n-k}$. D'après Q6, $f(x)=\sum_{k=0}^n p_k f(x)$, donc
 $$B_n(x)-f(x)=\sum_{k=0}^n p_k\left(f\left(\frac{k}{n}\right)-f(x)\right)$$
-En coupant la somme sur $X$ et $Y$ : pour $k\in X$, $|k/n-x|<\delta$ donc $|f(k/n)-f(x)|<\varepsilon$ d'après (2) ; pour $k\in Y$, $|f(k/n)-f(x)|\le 2\|f\|_\infty$. Ainsi
+En coupant la somme sur $X$ et $Y$ : pour $k\in X$, $|k/n-x|<\alpha$ donc $|f(k/n)-f(x)|<\varepsilon$ d'après (2) ; pour $k\in Y$, $|f(k/n)-f(x)|\le 2\|f\|_\infty$. Ainsi
 $$|B_n(x)-f(x)|\le \varepsilon\sum_{k\in X}p_k+2\|f\|_\infty\sum_{k\in Y}p_k$$
 et comme $\sum_{k\in X}p_k\le 1$,
 $$|B_n(x)-f(x)|\le \varepsilon+2\|f\|_\infty\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}$$
 
 ### Q11
 > [!INDICATION]
-> Sur $Y$, $|k/n-x|\ge\delta$ se réécrit $(k-nx)^2\ge n^2\delta^2$ : en déduire une majoration de chaque $p_k$, $k\in Y$, par $\frac{(k-nx)^2}{n^2\delta^2}p_k$, puis sommer et utiliser Q9.
+> Sur $Y$, $|k/n-x|\ge\alpha$ se réécrit $(k-nx)^2\ge n^2\alpha^2$ : en déduire une majoration de chaque $p_k$, $k\in Y$, par $\frac{(k-nx)^2}{n^2\alpha^2}p_k$, puis sommer et utiliser Q9.
 
 > [!INDICATION]
 > Conclure en choisissant $n$ assez grand pour que le terme restant de Q10 soit $\le\varepsilon$.
 
 #### Solution
-Soit $\varepsilon>0$ et soit $\delta>0$ donné par (2). Pour $k\in Y$, $|k/n-x|\ge\delta$ équivaut à $(k-nx)^2\ge n^2\delta^2$, donc
-$$\sum_{k\in Y}p_k\le \frac{1}{n^2\delta^2}\sum_{k\in Y}(k-nx)^2p_k$$
+Soit $\varepsilon>0$ et soit $\alpha>0$ donné par (2). Pour $k\in Y$, $|k/n-x|\ge\alpha$ équivaut à $(k-nx)^2\ge n^2\alpha^2$, donc
+$$\sum_{k\in Y}p_k\le \frac{1}{n^2\alpha^2}\sum_{k\in Y}(k-nx)^2p_k$$
 D'après Q9, pour tout $x\in[0,1]$,
-$$\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}\le \frac{1}{4n\delta^2}$$
+$$\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}\le \frac{1}{4n\alpha^2}$$
 En reportant dans Q10 :
-$$|B_n(x)-f(x)|\le \varepsilon+\frac{\|f\|_\infty}{2n\delta^2}$$
-Pour $n\ge \frac{\|f\|_\infty}{2\varepsilon\delta^2}$ (si $\|f\|_\infty>0$ ; si $f\equiv 0$, le résultat est trivial), on obtient
+$$|B_n(x)-f(x)|\le \varepsilon+\frac{\|f\|_\infty}{2n\alpha^2}$$
+Pour $n\ge \frac{\|f\|_\infty}{2\varepsilon\alpha^2}$ (si $\|f\|_\infty>0$ ; si $f\equiv 0$, le résultat est trivial), on obtient
 $$\boxed{\|B_n-f\|_\infty\le 2\varepsilon}$$
 
 > [!METHODE]
@@ -204,13 +205,13 @@ $$\boxed{\|B_n-f\|_\infty\le 2\varepsilon}$$
 
 **Loi binomiale $\mathcal B(n,x)$.** Si $p_k=\binom{n}{k}x^k(1-x)^{n-k}$, alors $\sum p_k=1$, $\sum k p_k=nx$, $\sum k^2 p_k=nx+n(n-1)x^2$, d'où $\sum(k-nx)^2p_k=nx(1-x)\le n/4$. C'est l'espérance et la variance de $\mathcal B(n,x)$.
 
-**Continuité uniforme.** Toute fonction continue sur un segment $[0,1]$ y est uniformément continue (théorème de Heine) : c'est l'hypothèse (2), qui fournit $\delta$ pour chaque $\varepsilon$.
+**Continuité uniforme.** Toute fonction continue sur un segment $[0,1]$ y est uniformément continue (théorème de Heine) : c'est l'hypothèse (2), qui fournit $\alpha$ pour chaque $\varepsilon$.
 
 **Polynômes de Bernstein.** $B_n(x)=\sum_{k=0}^n p_k f(k/n)$ est un polynôme en $x$ de degré $\le n$. L'argument Q10–Q11 montre $\|B_n-f\|_\infty\to 0$ : **toute fonction continue sur $[0,1]$ est limite uniforme de polynômes** (Stone-Weierstrass, cas $[0,1]$).
 
 ## Partie III — Le problème des moments sur [0, 1]
 
-Ici $I=[0,1]$ est compact : Stone-Weierstrass s'applique. **Rappel de cours** : linéarité de l'intégrale ; si $u_n\to u$ uniformément sur un segment et les $u_n$ intégrables, alors $\int u_n\to\int u$ ; si $h$ est continue et positive sur un intervalle et d'intégrale nulle, alors $h\equiv 0$.
+Ici $I=[0,1]$ est un segment : Stone-Weierstrass s'applique. **Rappel de cours** : linéarité de l'intégrale ; si $u_n\to u$ uniformément sur un segment et les $u_n$ intégrables, alors $\int u_n\to\int u$ ; si $h$ est continue et positive sur un intervalle et d'intégrale nulle, alors $h\equiv 0$.
 
 ### Q12
 > [!INDICATION]
@@ -227,7 +228,7 @@ $$\int_0^1 (f(x)-g(x))P(x)\,dx=0$$
 > Majorer $\left|\int h(P_n-h)\right|$ par $\|h\|_\infty\|P_n-h\|_\infty$ (longueur du segment = 1), et utiliser la convergence uniforme $P_n\to h=f-g$.
 
 #### Solution
-Posons $h=f-g$, continue sur $[0,1]$, et sachons que $P_n\to h$ uniformément sur $[0,1]$. Alors
+Posons $h=f-g$, continue sur $[0,1]$, et rappelons que $P_n\to h$ uniformément sur $[0,1]$. Alors
 $$\left|\int_0^1 h(x)P_n(x)\,dx-\int_0^1 h(x)^2\,dx\right|\le \int_0^1 |h(x)|\,|P_n(x)-h(x)|\,dx\le \|h\|_\infty\,\|P_n-h\|_\infty$$
 Le membre de droite tend vers 0 quand $n\to+\infty$, donc
 $$\lim_{n\to+\infty}\int_0^1 (f(x)-g(x))P_n(x)\,dx=\int_0^1 (f(x)-g(x))^2\,dx$$
@@ -242,7 +243,7 @@ $$\int_0^1 (f(x)-g(x))^2\,dx=0$$
 Or $(f-g)^2$ est continue et positive sur $[0,1]$ : d'intégrale nulle, elle est identiquement nulle. **Donc $f=g$ sur $[0,1]$.**
 
 > [!METHODE]
-> Sur un intervalle **compact**, les moments déterminent la densité : c'est le point de départ du « problème des moments » de Hausdorff. L'argument clé est Stone-Weierstrass (partie II) + le fait qu'une fonction continue positive d'intégrale nulle est nulle.
+> Sur un **segment**, les moments déterminent la densité : c'est le point de départ du « problème des moments » de Hausdorff. L'argument clé est Stone-Weierstrass (partie II) + le fait qu'une fonction continue positive d'intégrale nulle est nulle.
 
 #### Compléments de cours — Partie III (passage à la limite sous l'intégrale)
 
@@ -252,7 +253,7 @@ Or $(f-g)^2$ est continue et positive sur $[0,1]$ : d'intégrale nulle, elle est
 
 ## Partie IV — Transformée de Fourier de la densité gaussienne
 
-On calcule $\widehat{\varphi}(\xi)=\int_{\mathbb R}e^{it\xi}\varphi(t)\,dt$. **Rappel de cours** : théorème de continuité sous le signe somme (si $|F(t,\xi)|\le g(t)$ avec $g\in L^1$ indépendante de $\xi$, alors $\xi\mapsto\int F(t,\xi)dt$ est continue) ; théorème de dérivation sous le signe somme (mêmes hypothèses sur la dérivée partielle) ; intégration par parties ; EDO linéaire du premier ordre $y'=a(\xi)y$ : les solutions sont $y(\xi)=y(0)e^{\int_0^\xi a}$.
+On calcule $\widehat{\varphi}(\xi)=\int_{\mathbb R}e^{it\xi}\varphi(t)\,dt$. **Rappel de cours** : théorème de continuité sous le signe somme (si $\xi\mapsto F(t,\xi)$ est continue pour tout $t$ et $|F(t,\xi)|\le g(t)$ avec $g$ intégrable indépendante de $\xi$, alors $\xi\mapsto\int F(t,\xi)dt$ est continue) ; théorème de dérivation sous le signe somme (si $\xi\mapsto F(t,\xi)$ est de classe $C^1$ pour tout $t$, $t\mapsto F(t,\xi)$ intégrable pour tout $\xi$, et $|\partial F/\partial\xi(t,\xi)|\le g(t)$ avec $g$ intégrable indépendante de $\xi$, alors $\xi\mapsto\int F(t,\xi)dt$ est de classe $C^1$) ; intégration par parties ; EDO linéaire du premier ordre $y'=a(\xi)y$ : les solutions sont $y(\xi)=y(0)e^{\int_0^\xi a}$.
 
 ### Q15
 > [!INDICATION]
@@ -263,7 +264,7 @@ Pour tout $\xi\in\mathbb R$, $|e^{it\xi}\varphi(t)|=\varphi(t)$ avec $\varphi\in
 
 Continuité : pour $h\in\mathbb R$,
 $$|\widehat{\varphi}(\xi+h)-\widehat{\varphi}(\xi)|\le \int_{\mathbb R}|e^{ith}-1|\,\varphi(t)\,dt$$
-Le membre de droite tend vers 0 quand $h\to 0$ par convergence dominée (l'intégrande tend vers 0 pointwise et est dominé par $2\varphi\in L^1$). **$\widehat{\varphi}$ est continue sur $\mathbb R$.**
+Le membre de droite tend vers 0 quand $h\to 0$ par convergence dominée (l'intégrande tend simplement vers 0 et est dominé par $2\varphi$, intégrable et indépendante de $h$). **$\widehat{\varphi}$ est continue sur $\mathbb R$.**
 
 > [!METHODE]
 > Pour montrer qu'une intégrale à paramètre est continue : majorer la différence par $\int|e^{ith}-1|\varphi(t)dt$ et conclure par convergence dominée — c'est le théorème de continuité sous le signe somme « à la main ».
@@ -273,7 +274,7 @@ Le membre de droite tend vers 0 quand $h\to 0$ par convergence dominée (l'inté
 > Appliquer le théorème de dérivation sous le signe somme : la dérivée partielle par rapport à $\xi$ fait apparaître un facteur $it$, et $|t|\varphi(t)$ est intégrable d'après Q2 (moment d'ordre 1 fini).
 
 #### Solution
-La fonction $(t,\xi)\mapsto it\,e^{it\xi}\varphi(t)$ est continue en $\xi$ pour chaque $t$, et $|it\,e^{it\xi}\varphi(t)|=|t|\varphi(t)\in L^1(\mathbb R)$ d'après Q2. Le théorème de dérivation sous le signe somme donne : $\widehat{\varphi}$ est de classe $C^1$ sur $\mathbb R$ et
+Posons $F(t,\xi)=e^{it\xi}\varphi(t)$. Pour tout $\xi$, $t\mapsto F(t,\xi)$ est intégrable sur $\mathbb R$ (Q15) ; pour tout $t$, $\xi\mapsto F(t,\xi)$ est de classe $C^1$, de dérivée $\frac{\partial F}{\partial\xi}(t,\xi)=it\,e^{it\xi}\varphi(t)$, continue en $t$ ; enfin $\left|\frac{\partial F}{\partial\xi}(t,\xi)\right|=|t|\varphi(t)$, majorant indépendant de $\xi$ et intégrable sur $\mathbb R$ d'après Q2. Le théorème de dérivation sous le signe somme donne : $\widehat{\varphi}$ est de classe $C^1$ sur $\mathbb R$ et
 $$\widehat{\varphi}\, '(\xi)=\frac{1}{\sqrt{2\pi}}\int_{\mathbb R} it\,e^{it\xi}e^{-t^2/2}\,dt$$
 (la continuité de $\widehat{\varphi}\, '$ se prouve comme en Q15, avec la domination $|t|\varphi(t)$).
 
@@ -306,19 +307,19 @@ donc $\widehat{\varphi}(\xi)=\widehat{\varphi}(0)e^{-\xi^2/2}$. Or $\widehat{\va
 $$\boxed{\widehat{\varphi}(\xi)=e^{-\xi^2/2}\quad(\xi\in\mathbb R)}$$
 
 > [!METHODE]
-> L'astuce $e^{\xi^2/2}\widehat{\varphi}(\xi)$ (facteur intégrant) est générale pour les EDO linéaires du premier ordre. Résultat clé : **la gaussienne est invariante par transformée de Fourier**.
+> L'astuce $e^{\xi^2/2}\widehat{\varphi}(\xi)$ (facteur intégrant) est générale pour les EDO linéaires du premier ordre. Résultat clé : $\widehat{\varphi}=\sqrt{2\pi}\,\varphi$, **la gaussienne est invariante par transformée de Fourier, à la constante $\sqrt{2\pi}$ près**.
 
 #### Compléments de cours — Partie IV (intégrales à paramètre, EDO)
 
-**Continuité et dérivation sous le signe somme.** Si $(t,\xi)\mapsto F(t,\xi)$ est continue en $\xi$ pour chaque $t$, et $|F(t,\xi)|\le g(t)$ (resp. $|\partial F/\partial\xi|\le g(t)$) avec $g\in L^1$, alors $\xi\mapsto\int F(t,\xi)dt$ est continue (resp. de classe $C^1$, de dérivée $\int\partial F/\partial\xi$). Ici, $g=\varphi$ pour Q15 et $g=|t|\varphi$ pour Q16.
+**Continuité et dérivation sous le signe somme.** Si $(t,\xi)\mapsto F(t,\xi)$ est continue en $\xi$ pour chaque $t$, et $|F(t,\xi)|\le g(t)$ (resp. de classe $C^1$ en $\xi$, avec $t\mapsto F(t,\xi)$ intégrable et $|\partial F/\partial\xi|\le g(t)$) avec $g$ intégrable indépendante de $\xi$, alors $\xi\mapsto\int F(t,\xi)dt$ est continue (resp. de classe $C^1$, de dérivée $\int\partial F/\partial\xi$). Ici, $g=\varphi$ pour Q15 et $g=|t|\varphi$ pour Q16.
 
 **EDO linéaire du premier ordre.** $y'=a(\xi)y$ a pour solutions $y(\xi)=y(0)\exp\left(\int_0^\xi a(s)ds\right)$ ; on le retrouve par le facteur intégrant $e^{-\int a}$.
 
-**Transformée de Fourier d'une densité.** $\widehat{\varphi}(\xi)=\int e^{it\xi}\varphi(t)dt$ est bien définie, continue, et $\widehat{\varphi}(0)=1$. Pour la gaussienne, $\widehat{\varphi}(\xi)=e^{-\xi^2/2}$, et l'énoncé admet le prolongement $\widehat{\varphi}(z)=e^{-z^2/2}$ pour $z\in\mathbb C$ (fonction entière), utilisé en partie V.
+**Transformée de Fourier d'une densité.** $\widehat{\varphi}(\xi)=\int e^{it\xi}\varphi(t)dt$ est bien définie, continue, et $\widehat{\varphi}(0)=1$. Pour la gaussienne, $\widehat{\varphi}(\xi)=e^{-\xi^2/2}$, et l'énoncé admet le prolongement $\widehat{\varphi}(z)=e^{-z^2/2}$ pour $z\in\mathbb C$, utilisé en partie V.
 
 ## Partie V — Le problème des moments sur [0, +∞[
 
-La densité $f$ est la densité **log-normale** : $f(x)\,dx=\varphi(u)\,du$ avec $u=\ln x$, c'est-à-dire que $\ln X$ suit la loi normale centrée réduite si $X$ a pour densité $f$. **Rappel de cours** : changement de variable $u=\ln x$ dans une intégrale sur $]0,+\infty[$ ; pour $z=a+ib$, $\operatorname{Im}(e^{izu})=e^{au}\sin(bu)$ ; $e^{2i\pi n}=1$ pour tout entier $n$.
+La densité $f$ est la densité **log-normale** : $f(x)\,dx=\varphi(u)\,du$ avec $u=\ln x$, c'est-à-dire que $\ln X$ suit la loi normale centrée réduite si $X$ a pour densité $f$. **Rappel de cours** : changement de variable $u=\ln x$ dans une intégrale sur $]0,+\infty[$ ; pour $z=a+ib$ ($a,b$ réels), $\operatorname{Im}(e^{izu})=e^{-bu}\sin(au)$ (ici $a=2\pi$, $b=-n$) ; $e^{2i\pi n}=1$ pour tout entier $n$.
 
 ### Q19
 > [!INDICATION]
@@ -329,7 +330,7 @@ Pour $x>0$, $f(x)>0$ et $f$ est continue sur $]0,+\infty[$. En $0$, avec $u=-\ln
 $$f(x)=\frac{1}{\sqrt{2\pi}}e^{u-u^2/2}\longrightarrow 0=f(0)$$
 donc $f$ est continue sur $[0,+\infty[$ et positive.
 
-Masse : par le changement de variable $u=\ln x$ ($x=e^u$, $dx=e^u\,du$),
+Masse : par le changement de variable $u=\ln x$ ($x=e^u$, $dx=e^u\,du$, où $u\mapsto e^u$ est une bijection de classe $C^1$ strictement croissante de $\mathbb R$ sur $]0,+\infty[$ ; $f$ est donc intégrable sur $]0,+\infty[$ car $u\mapsto f(e^u)e^u=\varphi(u)$ l'est sur $\mathbb R$),
 $$\int_0^{+\infty}f(x)\,dx=\int_{\mathbb R}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\,du=1$$
 **$f$ est une densité sur $[0,+\infty[$** (moments finis admis par l'énoncé).
 
@@ -341,9 +342,9 @@ $$\int_0^{+\infty}f(x)\,dx=\int_{\mathbb R}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\,du=1
 > Changement de variable $u=\ln x$ : $x^n f(x)dx$ devient $e^{nu}\varphi(u)du$. Exprimer $\sin(2\pi u)$ comme partie imaginaire de $e^{i(2\pi-in)u}$ pour faire apparaître la transformée de Fourier de $\varphi$ en $2\pi-in$.
 
 #### Solution
-Par le changement de variable $u=\ln x$,
+L'intégrale $I_n$ existe : $|x^nf(x)\sin(2\pi\ln x)|\le x^nf(x)$, intégrable (moments de $f$ finis). Par le changement de variable $u=\ln x$ (comme en Q19),
 $$I_n=\int_{\mathbb R}e^{nu}\sin(2\pi u)\,\varphi(u)\,du$$
-Or $e^{nu}\sin(2\pi u)=\operatorname{Im}\!\left(e^{i(2\pi-in)u}\right)$, donc
+Or $e^{nu}\sin(2\pi u)=\operatorname{Im}\!\left(e^{i(2\pi-in)u}\right)$, et $u\mapsto e^{i(2\pi-in)u}e^{-u^2/2}$ est intégrable sur $\mathbb R$ (son module $e^{nu-u^2/2}$ est un $O(u^{-2})$ en $\pm\infty$) ; la partie imaginaire passant sous l'intégrale,
 $$I_n=\operatorname{Im}\left(\frac{1}{\sqrt{2\pi}}\int_{\mathbb R}e^{i(2\pi-in)u}e^{-u^2/2}\,du\right)$$
 c'est-à-dire, en prolongeant $\widehat{\varphi}$ à $\mathbb C$ (admis après Q18),
 $$I_n=\operatorname{Im}\,\widehat{\varphi}(2\pi-in)$$
@@ -366,36 +367,37 @@ Comme $n\in\mathbb N$, $e^{2i\pi n}=1$, si bien que $\widehat{\varphi}(2\pi-in)=
 $$\boxed{I_n=\operatorname{Im}\,\widehat{\varphi}(2\pi-in)=0}$$
 
 > [!METHODE]
-> C'est le cœur du contre-exemple : la périodicité $2\pi$ de $\sin(2\pi\ln x)$ fait que les fréquences $2\pi-in$ tombent exactement sur les zéros imaginaires de la transformée de Fourier de la gaussienne. La gaussienne a des « trous » dans son spectre aux points $2\pi-in$.
+> C'est le cœur du contre-exemple : $\widehat{\varphi}(2\pi-in)=e^{(n^2-4\pi^2)/2}\,e^{2i\pi n}$, et le choix de la fréquence $2\pi$ dans $\sin(2\pi\ln x)$ rend le facteur de phase $e^{2i\pi n}$ égal à 1 pour tout entier $n$. Attention : $\widehat{\varphi}$ ne s'annule jamais ; c'est sa **partie imaginaire** qui est nulle aux points $2\pi-in$, d'où $I_n=0$.
 
 ### Q22
 > [!INDICATION]
-> Pour que $g_\lambda$ soit une densité : positivité impose $|\lambda|\le 1$ (prendre $|\lambda|<1$ pour la positivité stricte) ; la masse fait intervenir $I_0$ ; les moments font intervenir $I_n$.
+> Pour que $g_\alpha$ soit une densité : positivité impose $|\alpha|\le 1$ (prendre $|\alpha|<1$ pour la positivité stricte) ; la masse fait intervenir $I_0$ ; les moments font intervenir $I_n$.
 
 > [!INDICATION]
-> Utiliser Q21 pour annuler $I_0$ et tous les $I_n$, et exhiber un point où $g_\lambda\neq f$ pour $\lambda\neq 0$. Compter les $\lambda$ possibles.
+> Utiliser Q21 pour annuler $I_0$ et tous les $I_n$, et exhiber un point où $g_\alpha\neq f$ pour $\alpha\neq 0$. Compter les $\alpha$ possibles.
 
 #### Solution
-Soit $\lambda\in\,]-1,1[$. On pose $g_\lambda(0)=0$ et, pour $x>0$, $g_\lambda(x)=f(x)(1+\lambda\sin(2\pi\ln x))$. Alors :
+Soit $\alpha\in\,]-1,1[$. On pose $g_\alpha(0)=0$ et, pour $x>0$, $g_\alpha(x)=f(x)(1+\alpha\sin(2\pi\ln x))$. Alors :
 
-- $g_\lambda$ est continue sur $[0,+\infty[$ : en $0$, $|g_\lambda(x)|\le(1+|\lambda|)f(x)\to 0$ ;
-- $g_\lambda$ est strictement positive sur $]0,+\infty[$ car $1+\lambda\sin(2\pi\ln x)\ge 1-|\lambda|>0$ ;
-- $g_\lambda$ est intégrable, majorée par $(1+|\lambda|)f$.
+- $g_\alpha$ est continue sur $[0,+\infty[$ : en $0$, $|g_\alpha(x)|\le(1+|\alpha|)f(x)\to 0$ ;
+- $g_\alpha$ est strictement positive sur $]0,+\infty[$ car $1+\alpha\sin(2\pi\ln x)\ge 1-|\alpha|>0$ ;
+- $g_\alpha$ est intégrable, majorée par $(1+|\alpha|)f$ ;
+- pour tout $n\in\mathbb N$, $0\le x^ng_\alpha(x)\le(1+|\alpha|)x^nf(x)$, intégrable : tous les moments de $g_\alpha$ sont finis.
 
 Masse :
-$$\int_0^{+\infty}g_\lambda(x)\,dx=\int_0^{+\infty}f(x)\,dx+\lambda I_0=1+\lambda\cdot 0=1$$
+$$\int_0^{+\infty}g_\alpha(x)\,dx=\int_0^{+\infty}f(x)\,dx+\alpha I_0=1+\alpha\cdot 0=1$$
 d'après Q21. Moments : pour tout $n\in\mathbb N$,
-$$\int_0^{+\infty}x^n g_\lambda(x)\,dx=m_n(f)+\lambda I_n=m_n(f)$$
-**$g_\lambda$ est donc une densité sur $[0,+\infty[$, de mêmes moments que $f$.**
+$$\int_0^{+\infty}x^n g_\alpha(x)\,dx=m_n(f)+\alpha I_n=m_n(f)$$
+**$g_\alpha$ est donc une densité sur $[0,+\infty[$, de mêmes moments que $f$.**
 
-Si $\lambda\neq 0$, $g_\lambda\neq f$ : en $x=e^{1/4}$, $\sin(2\pi\ln x)=\sin(\pi/2)=1$ et $f(x)>0$, donc $g_\lambda(x)=(1+\lambda)f(x)\neq f(x)$. L'ensemble $]-1,1[\setminus\{0\}$ est infini non dénombrable :
-$$\boxed{\forall\lambda\in\,]-1,1[\setminus\{0\},\quad g_\lambda\text{ est une densité distincte de }f\text{ et }m_n(g_\lambda)=m_n(f)\ \forall n\in\mathbb N}$$
+Si $\alpha\neq 0$, $g_\alpha\neq f$ : en $x=e^{1/4}$, $\sin(2\pi\ln x)=\sin(\pi/2)=1$ et $f(x)>0$, donc $g_\alpha(x)=(1+\alpha)f(x)\neq f(x)$. L'ensemble $]-1,1[\setminus\{0\}$ est infini non dénombrable :
+$$\boxed{\forall\alpha\in\,]-1,1[\setminus\{0\},\quad g_\alpha\text{ est une densité distincte de }f\text{ et }m_n(g_\alpha)=m_n(f)\ \forall n\in\mathbb N}$$
 
 > [!PIEGE]
-> Vérifier la positivité : avec $|\lambda|>1$, $1+\lambda\sin(2\pi\ln x)$ s'annule et devient négatif, $g_\lambda$ n'est plus une densité. D'où le choix $|\lambda|<1$.
+> Vérifier la positivité : avec $|\alpha|>1$, $1+\alpha\sin(2\pi\ln x)$ s'annule et devient négatif, $g_\alpha$ n'est plus une densité. D'où le choix $|\alpha|<1$.
 
 > [!METHODE]
-> Sur un intervalle **non compact** ($[0,+\infty[$ ou $\mathbb R$), les moments ne déterminent plus la densité : c'est le problème (indéterminé) des moments de Stieltjes. La famille $g_\lambda$ en est l'exemple canonique (Heyde, 1963).
+> Sur un intervalle **non borné** ($[0,+\infty[$ ou $\mathbb R$), les moments ne déterminent plus toujours la densité : pour la log-normale, le problème des moments de Stieltjes (sur $[0,+\infty[$) est indéterminé. La famille $g_\alpha$ en est l'exemple canonique (Heyde, 1963).
 
 #### Compléments de cours — Partie V (loi log-normale et problème des moments indéterminé)
 
@@ -405,7 +407,7 @@ $$\boxed{\forall\lambda\in\,]-1,1[\setminus\{0\},\quad g_\lambda\text{ est une d
 
 **Le point clé.** $\widehat{\varphi}(2\pi-in)=e^{-(2\pi-in)^2/2}=e^{(n^2-4\pi^2)/2}e^{2i\pi n}$ est réel car $e^{2i\pi n}=1$ ($n\in\mathbb N$), donc $I_n=0$ : la perturbation $\sin(2\pi\ln x)$ est « orthogonale » à toutes les puissances $x^n$ pour la mesure $f(x)dx$.
 
-**Conclusion.** Les densités $f$ et $g_\lambda$, $\lambda\in\,]-1,1[\setminus\{0\}$, sont distinctes, de mêmes moments : sur $[0,+\infty[$, la suite des moments ne caractérise pas la densité. (Sur $\mathbb R$, l'introduction annonce le même phénomène.)
+**Conclusion.** Les densités $f$ et $g_\alpha$, $\alpha\in\,]-1,1[\setminus\{0\}$, sont distinctes, de mêmes moments : sur $[0,+\infty[$, la suite des moments ne caractérise pas la densité. (Sur $\mathbb R$, l'introduction annonce le même phénomène.)
 
 ## Bilan
 
@@ -415,10 +417,10 @@ $$\boxed{\forall\lambda\in\,]-1,1[\setminus\{0\},\quad g_\lambda\text{ est une d
 - **Stone-Weierstrass sur $[0,1]$ via Bernstein** : les identités $k\binom nk=n\binom{n-1}{k-1}$, $k(k-1)\binom nk=n(n-1)\binom{n-2}{k-2}$ donnent $\sum(k-nx)^2p_k=nx(1-x)\le n/4$ ; la masse de $Y$ est $O(1/n)$, d'où $\|B_n-f\|_\infty\to 0$ (Q6–Q11).
 - **Unicité sur $[0,1]$** : moments égaux $\Rightarrow$ intégrale nulle contre toute polynomiale $\Rightarrow$ par Stone-Weierstrass et passage à la limite, $\int_0^1(f-g)^2=0$ $\Rightarrow$ $f=g$ (Q12–Q14).
 - **Transformée de Fourier de la gaussienne** : continuité et dérivation sous le signe somme (dominations $\varphi$, $|t|\varphi$), IPP donnant $\widehat{\varphi}\, '=-\xi\widehat{\varphi}$, donc $\widehat{\varphi}(\xi)=e^{-\xi^2/2}$, prolongée à $\mathbb C$ (Q15–Q18).
-- **Non-unicité sur $[0,+\infty[$** : densité log-normale $f$ et perturbations $g_\lambda=f(1+\lambda\sin(2\pi\ln x))$, $\lambda\in\,]-1,1[\setminus\{0\}$ ; le changement de variable $u=\ln x$ ramène tout à $\varphi$, et $I_n=\operatorname{Im}\widehat{\varphi}(2\pi-in)=0$ car $e^{2i\pi n}=1$ (Q19–Q22).
+- **Non-unicité sur $[0,+\infty[$** : densité log-normale $f$ et perturbations $g_\alpha=f(1+\alpha\sin(2\pi\ln x))$, $\alpha\in\,]-1,1[\setminus\{0\}$ ; le changement de variable $u=\ln x$ ramène tout à $\varphi$, et $I_n=\operatorname{Im}\widehat{\varphi}(2\pi-in)=0$ car $e^{2i\pi n}=1$ (Q19–Q22).
 
 **Pré-requis à revoir** : croissance comparée et intégrabilité, coefficients binomiaux et loi binomiale, continuité uniforme (Heine), convergence uniforme et intégrale, théorèmes de continuité/dérivation sous le signe somme et convergence dominée, IPP, EDO linéaires du premier ordre, changement de variable, partie imaginaire.
 
-**Questions classiques transposables à d'autres sujets** : Q1 (moments de l'exponentielle, Gamma), Q4 (moments de la gaussienne), Q5 (Cauchy sans moments), Q6–Q9 (moments de la binomiale), Q10–Q11 (preuve de Stone-Weierstrass), Q13–Q14 (unité par les moments sur un compact), Q15–Q18 (transformée de Fourier par EDO), Q20–Q22 (changement de variable log et non-unicité des moments).
+**Questions classiques transposables à d'autres sujets** : Q1 (moments de l'exponentielle, Gamma), Q4 (moments de la gaussienne), Q5 (Cauchy sans moments), Q6–Q9 (moments de la binomiale), Q10–Q11 (preuve de Stone-Weierstrass), Q13–Q14 (unicité par les moments sur un segment), Q15–Q18 (transformée de Fourier par EDO), Q20–Q22 (changement de variable log et non-unicité des moments).
 
-**Réponse au problème posé en introduction** : sur $I=[0,1]$ (compact), oui — les moments déterminent la densité (partie III) ; sur $I=[0,+\infty[$, non — la famille $g_\lambda$ fournit une infinité non dénombrable de contre-exemples (partie V).
+**Réponse au problème posé en introduction** : sur $I=[0,1]$ (segment), oui — les moments déterminent la densité (partie III) ; sur $I=[0,+\infty[$, non — la famille $g_\alpha$ fournit une infinité non dénombrable de contre-exemples (partie V).

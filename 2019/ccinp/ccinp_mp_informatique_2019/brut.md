@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fd1a482796ebbdbb602b895ffe51f31b72ffb63a#diff-4c694ddbd0ba30ebd5370a1aef2b108e78232efb7cc74cbf76d4d79dde7fa833) |
 
 ## Présentation du sujet
 
@@ -14,9 +15,9 @@
 - **Partie II — Théorie des automates et des langages rationnels** (Q11 à Q18) : racine carrée d'un langage (exemples, clôture par racine carrée), modification d'automate, automate de Glushkov et déterminisation.
 - **Partie III — Algorithmique des mots sans facteur carré (OCaml)** (Q19 à Q37) : définitions (carré, facteur, répétition), algorithme naïf, puis algorithme de Main-Lorentz (diviser pour régner, carrés centrés, tables de préfixes/suffixes communs lcp/lcs).
 
-**Notations** : $\Sigma^*$ est l'ensemble des mots finis sur $\Sigma$, $\varepsilon$ le mot vide, $\lfloor x \rfloor$ la partie entière de $x$, $\mathrm{Card}(A)$ le cardinal de $A$. Dans l'extraction texte du sujet, des caractères de contrôle remplacent les symboles $*$, $\sqrt{\phantom{L}}$, $\cap$, $\subset$, $\lfloor\ \rfloor$ ; ils sont décodés ici.
+**Notations** : $\Sigma^*$ est l'ensemble des mots finis sur $\Sigma$, $\varepsilon$ le mot vide, $L \odot L = \{uu, u \in L\}$ le carré d'un langage (définition 6), $\lfloor x \rfloor$ la partie entière de $x$, $\mathrm{Card}(A)$ le cardinal de $A$.
 
-**Limite de la source** : le graphe de l'automate $A$ de la partie II (page 4 du sujet) est illisible dans l'extraction texte. La seule question qui s'appuie sur ce graphe (Q13) se traite par la méthode, qui ne dépend pas des transitions exactes ; la limite est signalée dans la revue.
+**Erreur d'énoncé** : la condition de carré centré sur $v$, admise après Q30, doit se lire $\geq j$ et non $\geq |v| - j$ (remarque de Q30) ; Q36 utilise la condition corrigée.
 
 ## Partie I — Inversions de permutations (Informatique pour tous)
 
@@ -52,7 +53,7 @@ def tri_bulle(L):
 #### Solution
 Un échange porte sur deux positions adjacentes $j - 1$ et $j$, avec $L[j] < L[j-1]$. Avant l'échange, la paire $(j-1, j)$ est une inversion ($j-1 < j$ et $L[j-1] > L[j]$) ; après l'échange, elle ne l'est plus : cette paire contribue donc à **une inversion de moins**.
 
-Soit $k \notin \{j-1, j\}$. Les deux valeurs échangées occupent les mêmes deux positions relativement à $k$ (toutes deux après $k$ si $k < j-1$, toutes deux avant $k$ si $k > j$) ; l'échange ne change donc que l'affectation des valeurs $L[j-1]$ et $L[j]$ aux positions $j-1$ et $j$. Le nombre d'inversions entre $k$ et ces deux positions vaut, avant comme après, $[L[k] > L[j-1]] + [L[k] > L[j]]$ (les deux mêmes valeurs sont comparées à $L[k]$). Aucune autre paire n'est affectée.
+Soit $k \notin \{j-1, j\}$. Les deux valeurs échangées occupent les mêmes deux positions relativement à $k$ (toutes deux après $k$ si $k < j-1$, toutes deux avant $k$ si $k > j$) ; l'échange ne change donc que l'affectation des valeurs $L[j-1]$ et $L[j]$ aux positions $j-1$ et $j$. Le nombre d'inversions entre $k$ et ces deux positions vaut, avant comme après, $[L[k] > L[j-1]] + [L[k] > L[j]]$ si $k < j-1$, et $[L[j-1] > L[k]] + [L[j] > L[k]]$ si $k > j$ : ces expressions sont symétriques en les deux valeurs échangées. Aucune autre paire n'est affectée.
 
 **Bilan** : la nouvelle liste a exactement une inversion de moins.
 
@@ -112,7 +113,7 @@ $$|E_n| = \prod_{k=1}^{n} (n - k + 1)$$
 
 $$|E_n| = n!$$
 
-**Injectivité de Tab.** Soient $\sigma, \tau \in S_n$ avec $\mathrm{Tab}_{\sigma} = \mathrm{Tab}_{\tau} = (\alpha_0, \dots, \alpha_{n-1})$. Montrons par récurrence que $\sigma_i = \tau_i$ pour tout $i$. Pour $i = 0$, c'est Q7 : $\sigma_0 = \alpha_0 = \tau_0$. Supposons $\sigma_j = \tau_j$ pour tout $j < i$, et soit $U = \{\sigma_0, \dots, \sigma_{i-1}\} = \{\tau_0, \dots, \tau_{i-1}\}$. Les valeurs situées après la position $i$ dans $\sigma$ (resp. $\tau$) sont exactement $\{0, \dots, n-1\} \setminus U$, le même ensemble. Or $\alpha_i$ est le nombre de ces valeurs strictement inférieures à $\sigma_i$ (resp. $\tau_i$) ; $\sigma_i$ et $\tau_i$ sont donc tous deux le $(\alpha_i + 1)$-ième plus petit élément de $\{0, \dots, n-1\} \setminus U$ (en comptant à partir de 0 : le élément d'indice $\alpha_i$). D'où $\sigma_i = \tau_i$. Ainsi $\sigma = \tau$ : Tab est injective.
+**Injectivité de Tab.** Soient $\sigma, \tau \in S_n$ avec $\mathrm{Tab}_{\sigma} = \mathrm{Tab}_{\tau} = (\alpha_0, \dots, \alpha_{n-1})$. Montrons par récurrence que $\sigma_i = \tau_i$ pour tout $i$. Pour $i = 0$, c'est Q7 : $\sigma_0 = \alpha_0 = \tau_0$. Supposons $\sigma_j = \tau_j$ pour tout $j < i$, et soit $U = \{\sigma_0, \dots, \sigma_{i-1}\} = \{\tau_0, \dots, \tau_{i-1}\}$. Les valeurs occupant les positions $i$ à $n-1$ dans $\sigma$ (resp. $\tau$) sont exactement $\{0, \dots, n-1\} \setminus U$, le même ensemble. Or $\alpha_i$ est le nombre de ces valeurs strictement inférieures à $\sigma_i$ (resp. $\tau_i$) ; $\sigma_i$ et $\tau_i$ sont donc tous deux le $(\alpha_i + 1)$-ième plus petit élément de $\{0, \dots, n-1\} \setminus U$ (en comptant à partir de 0 : l'élément d'indice $\alpha_i$). D'où $\sigma_i = \tau_i$. Ainsi $\sigma = \tau$ : Tab est injective.
 
 Une application injective entre deux ensembles finis de même cardinal est bijective :
 
@@ -163,11 +164,11 @@ $$\boxed{\sqrt{a^*b^*} = a^* \cup b^*}$$
 
 ### Q12
 #### Solution
-$L = b^*a^*b^*$. Un mot $u$ appartient à $b^*a^*b^*$ ssi il a au plus un bloc de $a$, c'est-à-dire ssi il ne contient pas le facteur $aba$. Si $u$ contient $aba$, alors $uu$ contient $aba$, donc $uu \notin L$. Sinon $u = b^i a^j b^k$ et :
+$L = b^*a^*b^*$. Un mot appartient à $b^*a^*b^*$ ssi ses lettres $a$ forment un seul bloc (aucun $b$ entre deux $a$) ; tout préfixe d'un mot de $L$ est donc encore dans $L$. Si $uu \in L$, son préfixe $u$ est dans $L$, donc $u = b^i a^j b^k$ et :
 
 $$uu = b^i a^j b^{k+i} a^j b^k \in b^*a^*b^* \iff j = 0 \text{ ou } (i = 0 \text{ et } k = 0)$$
 
-Donc $u \in \sqrt{L}$ ssi $u \in b^*$ ou $u \in a^*$ :
+Donc $u \in \sqrt{L}$ ssi $u \in b^*$ ou $u \in a^*$ (réciproquement, $a^p a^p$ et $b^q b^q$ sont dans $L$) :
 
 $$\boxed{\sqrt{b^*a^*b^*} = a^* \cup b^*}$$
 
@@ -177,7 +178,16 @@ Par définition 8, $L_{3,\{1\}}$ est le langage reconnu par l'automate obtenu à
 
 $$\boxed{A_{3,\{1\}} = (Q,\ \Sigma,\ 3,\ \{1\},\ \delta)}$$
 
-Le graphe est celui de $A$, avec la flèche initiale déplacée sur l'état $3$ et l'état $1$ marqué final. (Le graphe de la figure est partiellement illisible dans l'extraction texte ; la construction ne dépend que de la définition 8, pas des transitions exactes de $A$.)
+Le graphe est celui de $A$, avec la flèche initiale déplacée sur l'état $3$, l'état $1$ marqué final et l'état $3$ qui ne l'est plus. Transitions de $A$, conservées :
+
+| état | lu $a$ | lu $b$ |
+|---|---|---|
+| $0$ | $1$ | — |
+| $1$ (seul final) | $1$ | $3$ |
+| $2$ | $0$ | $3$ |
+| $3$ (initial) | $3$ | $1$ |
+
+Les états $0$ et $2$ ne sont pas accessibles depuis $3$ et peuvent être supprimés. Depuis $3$, la lettre $a$ ne change pas d'état et la lettre $b$ fait passer de $3$ à $1$ ou de $1$ à $3$ : $L_{3,\{1\}}$ est l'ensemble des mots de $\{a,b\}^*$ qui contiennent un nombre impair de $b$.
 
 ### Q14
 #### Solution
@@ -193,30 +203,40 @@ $$\boxed{\mathrm{Init}(L') = \{a_1\}}$$
 
 $$\boxed{\mathrm{Der}(L') = \{b_3,\ a_4\}}$$
 
-Les facteurs de longueur 2 possibles sont obtenus en parcourant l'expression : après $a_1$ vient $a_2$, $b_1$ ou $b_3$ ; après $a_2$ vient $a_2$, $b_1$ ou $b_3$ ; après $b_1$ vient $a_3$ ; après $a_3$ vient $a_3$ ou $b_2$ ; après $b_2$ vient $a_2$, $b_1$ ou $b_3$ ; après $b_3$ vient $a_4$ ; après $a_4$ vient $a_4$ :
+Les facteurs de longueur 2 possibles sont obtenus en parcourant l'expression : après $a_1$ vient $a_2$, $b_1$ ou $b_3$ ; après $a_2$ vient $a_2$, $b_1$ ou $b_3$ ; après $b_1$ vient $a_3$ ou $b_2$ (le bloc $a_3^*$ peut être vide) ; après $a_3$ vient $a_3$ ou $b_2$ ; après $b_2$ vient $a_2$, $b_1$ ou $b_3$ ; après $b_3$ vient $a_4$ ; après $a_4$ vient $a_4$ :
 
 $$\boxed{\mathrm{Trans}(L') = \{(x, y) : xy \text{ est un facteur de longueur 2 d'un mot de } L'\}}$$
 
-Ce qui donne les 14 couples : $(a_1,a_2)$, $(a_1,b_1)$, $(a_1,b_3)$, $(a_2,a_2)$, $(a_2,b_1)$, $(a_2,b_3)$, $(b_1,a_3)$, $(a_3,a_3)$, $(a_3,b_2)$, $(b_2,a_2)$, $(b_2,b_1)$, $(b_2,b_3)$, $(b_3,a_4)$, $(a_4,a_4)$.
+Ce qui donne les 15 couples : $(a_1,a_2)$, $(a_1,b_1)$, $(a_1,b_3)$, $(a_2,a_2)$, $(a_2,b_1)$, $(a_2,b_3)$, $(b_1,a_3)$, $(b_1,b_2)$, $(a_3,a_3)$, $(a_3,b_2)$, $(b_2,a_2)$, $(b_2,b_1)$, $(b_2,b_3)$, $(b_3,a_4)$, $(a_4,a_4)$.
 
-**3. Automate de Glushkov $G$.** États : $q_0$ (initial) plus un état par lettre linéarisée $\{a_1, a_2, a_3, a_4, b_1, b_2, b_3\}$, soit 8 états. Transitions : $q_0 \xrightarrow{a_1} a_1$, et $x \xrightarrow{y} y$ pour chaque $(x, y) \in \mathrm{Trans}(L')$ ; états finaux : $\mathrm{Der}(L') = \{b_3, a_4\}$.
+**3. Automate de Glushkov $G$.** États : $q_0$ (initial) plus un état par lettre linéarisée $\{a_1, a_2, a_3, a_4, b_1, b_2, b_3\}$, soit 8 états. Transitions : $q_0 \xrightarrow{a} a_1$ (seul élément de $\mathrm{Init}(L')$), et, pour chaque $(x, y) \in \mathrm{Trans}(L')$, une transition de $x$ vers $y$ étiquetée par la lettre de $y$ sans son indice ; états finaux : $\mathrm{Der}(L') = \{b_3, a_4\}$ ($q_0$ n'est pas final car $\varepsilon \notin L$).
 
-| depuis | étiquette | arrivée |
+| état | lu $a$ | lu $b$ |
 |---|---|---|
-| $q_0$ | $a_1$ | $a_1$ |
-| $a_1$ | $a_2$, $b_1$, $b_3$ | $a_2$, $b_1$, $b_3$ |
-| $a_2$ | $a_2$, $b_1$, $b_3$ | $a_2$, $b_1$, $b_3$ |
-| $b_1$ | $a_3$ | $a_3$ |
-| $a_3$ | $a_3$, $b_2$ | $a_3$, $b_2$ |
-| $b_2$ | $a_2$, $b_1$, $b_3$ | $a_2$, $b_1$, $b_3$ |
-| $b_3$ | $a_4$ | $a_4$ |
-| $a_4$ | $a_4$ | $a_4$ |
+| $q_0$ (initial) | $a_1$ | — |
+| $a_1$ | $a_2$ | $b_1$, $b_3$ |
+| $a_2$ | $a_2$ | $b_1$, $b_3$ |
+| $b_1$ | $a_3$ | $b_2$ |
+| $a_3$ | $a_3$ | $b_2$ |
+| $b_2$ | $a_2$ | $b_1$, $b_3$ |
+| $b_3$ (final) | $a_4$ | — |
+| $a_4$ (final) | $a_4$ | — |
 
 ### Q15
 #### Solution
-Dans $G$, chaque état a **au plus une transition sortante par lettre** : $q_0$ n'a que $a_1$ ; $a_1$, $a_2$, $b_2$ ont chacun les trois étiquettes distinctes $a_2$, $b_1$, $b_3$ ; $a_3$ a $a_3$ et $b_2$ ; $b_1$ a $a_3$ ; $b_3$ a $a_4$ ; $a_4$ a $a_4$. L'automate de Glushkov $G$ est donc **déjà déterministe** : la déterminisation (construction par sous-ensembles) ne crée que des singletons, et l'automate déterminisé est $G$ lui-même :
+$G$ n'est pas déterministe : depuis $a_1$, $a_2$ et $b_2$, la lettre $b$ mène à la fois à $b_1$ et à $b_3$. On applique la construction par sous-ensembles à partir de $\{q_0\}$, en ne gardant que les parties accessibles ; une partie est finale si elle contient $b_3$ ou $a_4$ :
 
-$$\boxed{\text{$G$ est déjà déterministe (8 états) ; l'automate déterminisé est $G$}}$$
+| état déterminisé | lu $a$ | lu $b$ |
+|---|---|---|
+| $\{q_0\}$ (initial) | $\{a_1\}$ | $\emptyset$ |
+| $\{a_1\}$ | $\{a_2\}$ | $\{b_1, b_3\}$ |
+| $\{a_2\}$ | $\{a_2\}$ | $\{b_1, b_3\}$ |
+| $\{b_1, b_3\}$ (final) | $\{a_3, a_4\}$ | $\{b_2\}$ |
+| $\{a_3, a_4\}$ (final) | $\{a_3, a_4\}$ | $\{b_2\}$ |
+| $\{b_2\}$ | $\{a_2\}$ | $\{b_1, b_3\}$ |
+| $\emptyset$ (puits) | $\emptyset$ | $\emptyset$ |
+
+$$\boxed{\text{6 états accessibles non vides, plus le puits } \emptyset \text{ ; états finaux } \{b_1, b_3\} \text{ et } \{a_3, a_4\}}$$
 
 ### Q16
 #### Solution
@@ -242,9 +262,11 @@ $$\boxed{\sqrt{L} \text{ est un langage rationnel}}$$
 
 ### Q18
 #### Solution
-Soit $u \in \sqrt{L^2}$, c'est-à-dire $uu \in L^2 = \{vv : v \in L\}$. Il existe $v \in L$ tel que $uu = vv$. En comparant les longueurs, $2|u| = 2|v|$ donc $|u| = |v|$, et en comparant les $|u|$ premiers caractères, $u = v$. Donc $u \in L$ :
+Soit $w \in \sqrt{L} \odot \sqrt{L}$. Par définition 6, il existe $u \in \sqrt{L}$ tel que $w = uu$. Par définition 7, $u \in \sqrt{L}$ signifie $uu \in L$. Donc $w = uu \in L$ :
 
-$$\boxed{\sqrt{L^2} \subset L}$$
+$$\boxed{\left(\sqrt{L} \odot \sqrt{L}\right) \subset L}$$
+
+L'inclusion peut être stricte : pour $L = a^*b^*$, $\sqrt{L} \odot \sqrt{L} = \{a^{2p}, p \geq 0\} \cup \{b^{2q}, q \geq 0\}$ (Q11) ne contient pas $ab$, qui est dans $L$.
 
 ## Partie III — Algorithmique des mots sans facteur carré
 
@@ -276,9 +298,9 @@ let rec sous_liste l k lg =
 Une répétition est un facteur carré non vide, c'est-à-dire un facteur de la forme $xx$ avec $x \neq \varepsilon$.
 
 1. `aabfa` : contient le facteur $aa = a \cdot a$ → **oui** ;
-2. `abfdanq` : toutes les lettres sont distinctes, aucun facteur ne se répète → **non** ;
+2. `abfdanq` : un facteur carré $xx$ impose deux lettres égales à distance $|x|$ ; la seule lettre répétée, $a$ (positions 0 et 4), donnerait $|x| = 4$, donc un carré de longueur $8 > 7$ → **non** ;
 3. `ababa` : contient le facteur $abab = (ab)(ab)$ → **oui** ;
-4. `avba` : facteurs de longueur 2 : `av`, `vb`, `ba` (tous distincts) ; seul facteur de longueur 4 : `avba` $= av \cdot ba$ avec $av \neq ba$ → **non**.
+4. `avba` : deux lettres consécutives sont toujours distinctes ($a \neq v$, $v \neq b$, $b \neq a$) ; seul facteur de longueur 4 : `avba` $= av \cdot ba$ avec $av \neq ba$ → **non**.
 
 ### Q22
 #### Solution
@@ -312,13 +334,13 @@ On fait glisser sur $w$ une fenêtre de longueur $2m$ et on teste si cette fenê
 ```ocaml
 let rec contientRepetitionAux w m =
   let n = longueur w in
-  if n < 2 * m then false
+  if m < 1 || n < 2 * m then false
   else
     estCarre (sous_liste w 0 (2 * m))
     || contientRepetitionAux (sous_liste w 1 (n - 1)) m
 ```
 
-Chaque fenêtre de longueur $2m$ (positions de départ $0$ à $n - 2m$) est examinée ; la récursion s'arrête dès qu'une fenêtre est un carré.
+Chaque fenêtre de longueur $2m$ (positions de départ $0$ à $n - 2m$) est examinée ; la récursion s'arrête dès qu'une fenêtre est un carré. Pour $m < 1$, la fonction renvoie `false` : une répétition exige $x \neq \varepsilon$ (sans ce test, `estCarre []` vaudrait `true`).
 
 ### Q26
 #### Solution
@@ -368,9 +390,9 @@ $$\boxed{\mathrm{lcp}(u, v) = ababa \ \text{(longueur } 5)}$$
 
 ### Q30
 #### Solution
-Posons $m = |u| - i$. Par convention $u[0, -1] = \varepsilon$ (définition 9), donc pour $i = 0$ on a $\mathrm{lcs}(u[0,-1], u) = 0$.
+Dans les inégalités, $\mathrm{lcp}$ et $\mathrm{lcs}$ désignent les longueurs $|\mathrm{lcp}|$ et $|\mathrm{lcs}|$. Posons $m = |u| - i$. Par convention $u[0, -1] = \varepsilon$ (définition 9), donc pour $i = 0$ on a $\mathrm{lcs}(u[0,-1], u) = 0$.
 
-**Sens direct.** Supposons que $uv$ contienne un carré centré sur $u$ : il existe $w \neq \varepsilon$ et des mots $u'$, $w'$, $w''$, $v''$ avec $u = u'ww'$, $v = w''v''$ et $w = w'w''$ (définition 13), de sorte que $uv = u'wwv''$. Choisissons $i = |u| - |w|$. Alors $u[i, |u|-1]$ est le suffixe de longueur $|w|$ de $u = u'w'w''w'$, c'est-à-dire $w''w'$. On a donc $\mathrm{lcp}(u[i,|u|-1], v) = \mathrm{lcp}(w''w', w''v'') \geq |w''|$. D'autre part $u[0, i-1] = u'w'$ et $u$ se termine par $w'$, donc $\mathrm{lcs}(u[0,i-1], u) \geq |w'|$. Au total :
+**Sens direct.** Supposons que $uv$ contienne un carré centré sur $u$ : il existe $w \neq \varepsilon$ et des mots $u'$, $w'$, $w''$, $v''$ avec $u = u'ww'$, $v = w''v''$ et $w = w'w''$ (définition 13), de sorte que $uv = u'wwv''$. Choisissons $i = |u| - |w|$, qui est bien dans $\{0, \dots, |u|-1\}$ car $1 \leq |w| \leq |u|$. Alors $u[i, |u|-1]$ est le suffixe de longueur $|w|$ de $u = u'w'w''w'$, c'est-à-dire $w''w'$. On a donc $\mathrm{lcp}(u[i,|u|-1], v) = \mathrm{lcp}(w''w', w''v'') \geq |w''|$. D'autre part $u[0, i-1] = u'w'$ et $u$ se termine par $w'$, donc $\mathrm{lcs}(u[0,i-1], u) \geq |w'|$. Au total :
 
 $$\mathrm{lcs}(u[0,i-1], u) + \mathrm{lcp}(u[i,|u|-1], v) \geq |u| - i$$
 
@@ -380,6 +402,12 @@ $$\mathrm{lcs}(u[0,i-1], u) + \mathrm{lcp}(u[i,|u|-1], v) \geq |u| - i$$
 - Si $b < m$ : posons $t = m - b$, donc $1 \leq t \leq a$ (car $a + b \geq m$). Le suffixe $C$ de $u$ de longueur $b$ vérifie $C = u[i-b, i-1] = u[|u|-b, |u|-1]$ ; écrivons $A = A' C$ avec $|A'| = t$. Comme $t \leq a = \mathrm{lcp}(A, v)$, le mot $v$ commence par $A'$. Alors $u = P\,C\,A'\,C$ (avec $P = u[0, i-b-1]$) et $v$ commence par $A'$, donc $uv$ contient le facteur $(CA')^2$ en position $i-b$, de demi-longueur $b + t = m$, centré en $|u| - b \leq |u|$ : c'est un carré centré sur $u$.
 
 Dans les deux cas, la condition sur $i$ entraîne l'existence d'un carré centré sur $u$, ce qui achève la démonstration. (Le cas d'un carré centré sur $v$ se traite symétriquement.)
+
+**Remarque (erreur d'énoncé).** Pour un carré centré sur $v$ ($u = u'w'$, $v = w''wv''$, $w = w'w''$), le même raisonnement mené avec $j = |w|$ donne $\mathrm{lcs}(v[0,j-1], u) \geq |w'|$ et $\mathrm{lcp}(v, v[j,|v|-1]) \geq |w''|$, d'où la condition
+
+$$\mathrm{lcs}(v[0,j-1], u) + \mathrm{lcp}(v, v[j,|v|-1]) \geq j$$
+
+et non $\geq |v| - j$ comme l'écrit l'énoncé (le cas $j = |v|$, exclu de l'énoncé, donne un carré déjà centré sur $u$). Contre-exemple à la version de l'énoncé : pour $u = a$ et $v = babca$, $uv = ababca$ contient le carré $abab$ centré sur $v$ ($w' = a$, $w'' = b$), mais aucun $j \in \{1, \dots, 4\}$ ne vérifie l'inégalité en $|v| - j$, alors que $j = 2$ vérifie la condition corrigée ($1 + 1 \geq 2$). Q36 utilise la condition corrigée.
 
 ### Q31
 #### Solution
@@ -422,7 +450,7 @@ $$\boxed{\mathrm{pref} = [12,\ 2,\ 1,\ 0,\ 8,\ 2,\ 1,\ 0,\ 4,\ 2,\ 1,\ 0]}$$
 #### Solution
 On a $\mathrm{suff}_u[i] = \mathrm{lcs}(u[0,i], u)$. En renversant les mots, un suffixe commun devient un préfixe commun :
 
-$$\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u| - 1 - i\,]$$
+$$\boxed{\mathrm{suff}_u[i] = \mathrm{pref}_{\mathrm{rev}(u)}[\,|u| - 1 - i\,]}$$
 
 Il suffit donc d'appliquer l'algorithme 2 au mot renversé $\mathrm{rev}(u)$, puis de retourner le tableau obtenu :
 
@@ -464,9 +492,21 @@ $$\boxed{O(|u|) \text{ comparaisons de caractères}}$$
 
 ### Q36
 #### Solution
-Principe « diviser pour régner » : une répétition de $w$ est entièrement dans la première moitié $u$, entièrement dans la seconde moitié $v$, ou bien traverse la coupe du milieu — auquel cas c'est un carré centré sur $u$ ou sur $v$ dans $uv$ :
+Principe « diviser pour régner » : une répétition de $w$ est entièrement dans la première moitié $u$, entièrement dans la seconde moitié $v$, ou bien traverse la coupe du milieu — auquel cas c'est un carré centré sur $u$ ou sur $v$ dans $uv$.
+
+Le test symétrique utilise la condition corrigée de la remarque de Q30 : il existe $j \in \{1, \dots, |v|-1\}$ tel que $\mathrm{lcs}(v[0,j-1], u) + \mathrm{lcp}(v, v[j,|v|-1]) \geq j$. On lit $\mathrm{lcp}(v, v[j,|v|-1]) = \mathrm{pref}_v[j]$ (algorithme 2) et, comme en Q33, $\mathrm{lcs}(v[0,j-1], u) = \mathrm{pref}_{\mathrm{rev}(v),\mathrm{rev}(u)}[\,|v|-j\,]$ :
 
 ```ocaml
+let carre_centre_sur_v u v =
+  let n = longueur v in
+  let pv = algorithme2 v in                       (* pv.(j) = lcp(v[j..], v) *)
+  let p = tabpref (renverse v) (renverse u) in    (* p.(n - j) = lcs(v[0..j-1], u) *)
+  let rec test j =
+    if j >= n then false
+    else p.(n - j) + pv.(j) >= j || test (j + 1)
+  in
+  test 1
+
 let rec main_lorentz w =
   let n = longueur w in
   if n < 2 then false
@@ -477,12 +517,12 @@ let rec main_lorentz w =
     main_lorentz u
     || main_lorentz v
     || carre_centre_sur_u u v        (* Q34 *)
-    || carre_centre_sur_v u v        (* symétrique : ∃j, lcs(v[0,j-1],u) + lcp(v, v[j..]) ≥ |v| - j *)
+    || carre_centre_sur_v u v        (* condition corrigée, remarque de Q30 *)
 ```
 
 ### Q37
 #### Solution
-Soit $T(n)$ le nombre de comparaisons pour un mot de longueur $n$. La découpe en deux moitiés et les tests de carrés centrés (tables `pref`/`suff` en $O(n)$ au total d'après Q35) donnent la récurrence :
+Soit $T(n)$ le nombre de comparaisons pour un mot de longueur $n$. La découpe en deux moitiés et les tests de carrés centrés (tables `pref`/`suff` en $O(n)$ au total d'après Q35, et de même pour le test sur $v$ : `algorithme2 v` et `tabpref` en $O(|v|)$) donnent la récurrence :
 
 $$T(n) = 2\,T(n/2) + O(n)$$
 
@@ -493,7 +533,7 @@ $$\boxed{T(n) = O(n \log n) \text{ comparaisons de caractères}}$$
 ## Bilan
 
 - **Partie I** : une inversion est un couple $(i,j)$, $i<j$, $\sigma_i > \sigma_j$ ; un échange adjacent du tri à bulles en supprime exactement une (Q3), d'où le comptage par `nombre_inversions` (Q4). La table d'inversions $\mathrm{Tab}_\sigma$ compte, pour chaque $i$, les $\sigma_j < \sigma_i$ avec $j > i$ ; elle appartient à $E_n$ (Q6), détermine $\sigma_0$ (Q7), et $\mathrm{Tab} : S_n \to E_n$ est bijective (Q8) car $|E_n| = n! = |S_n|$ et Tab est injective (reconstruction : $\sigma_i$ = valeur d'indice $\alpha_i$ parmi les valeurs restantes, Q9–Q10).
-- **Partie II** : $\sqrt{L} = \bigcup_{q \in Q} (L_{q_0,\{q\}} \cap L_{q,F})$ (Q16), donc les rationnels sont stables par racine carrée (Q17, théorème 1 + définition 5) ; $\sqrt{L^2} \subset L$ (Q18). Exemples : $\sqrt{a^*b^*} = \sqrt{b^*a^*b^*} = a^* \cup b^*$ (Q11–Q12). $L_{q',F'}$ se lit sur le même graphe que $A$ (Q13). Automate de Glushkov : linéarisé $L'$, $\mathrm{Init}$, $\mathrm{Der}$, $\mathrm{Trans}$ (facteurs de longueur 2), un état par lettre (Q14) ; ici $G$ est déjà déterministe (Q15).
+- **Partie II** : $\sqrt{L} = \bigcup_{q \in Q} (L_{q_0,\{q\}} \cap L_{q,F})$ (Q16), donc les rationnels sont stables par racine carrée (Q17, théorème 1 + définition 5) ; $(\sqrt{L} \odot \sqrt{L}) \subset L$ (Q18). Exemples : $\sqrt{a^*b^*} = \sqrt{b^*a^*b^*} = a^* \cup b^*$ (Q11–Q12). $L_{q',F'}$ se lit sur le même graphe que $A$ (Q13) : $L_{3,\{1\}}$ est l'ensemble des mots à nombre impair de $b$. Automate de Glushkov : linéarisé $L'$, $\mathrm{Init}$, $\mathrm{Der}$, $\mathrm{Trans}$ (15 facteurs de longueur 2), un état par lettre (Q14) ; $G$ n'est pas déterministe ($b$ mène de $a_1$ à $b_1$ et à $b_3$) et sa déterminisation a 6 états accessibles, plus un puits (Q15).
 - **Partie III** : algorithme naïf en $O(n^3)$ comparaisons (Q25–Q28) ; algorithme de Main-Lorentz en $O(n \log n)$ (Q36–Q37) : diviser pour régner + détection des carrés centrés sur la coupe grâce aux tables $\mathrm{pref}_{u,v}$ et $\mathrm{suff}_u$ (Q30–Q35, algorithme 2 en $O(|u|)$).
 - **Programmation** : Python pour la partie I (tri à bulles modifié, conversions permutation/table), OCaml récursif pour la partie III (`longueur`, `sous_liste`, `estCarre`, `contientRepetitionAux`, `contientRepetition`, `main_lorentz`).
-- **Limites** : le graphe de l'automate $A$ (partie II) est illisible dans la source texte ; seule Q13 y fait référence, et sa réponse (changer initial et finaux) ne dépend pas des transitions.
+- **Erreur d'énoncé** : la condition de carré centré sur $v$ admise après Q30 doit se lire $\geq j$, et non $\geq |v| - j$ (contre-exemple $u = a$, $v = babca$, remarque de Q30) ; Q36 utilise la condition corrigée.

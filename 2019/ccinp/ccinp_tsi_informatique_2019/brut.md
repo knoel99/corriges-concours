@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/17a049827448eebbabfe3eb8b0ff6cb4c502d0db#diff-887f7b88205adf2ac440854b0ea0356bc0673fbd2fc2846ef5d26152fef5996c) |
 
 ## Présentation du sujet
 
@@ -19,7 +20,7 @@
 
 Notions mobilisées : chaînes et listes Python, programmation dynamique, complexité, modèle relationnel et SQL (SELECT, WHERE, JOIN, GROUP BY, COUNT, ORDER BY), arithmétique binaire et bit de poids faible, images avec PIL (`getpixel`, `size`).
 
-**Précision sur les figures.** Les figures 1 (photos d'Einstein) et 2 (trame) sont des images du PDF, non reproduites dans le texte extrait du sujet. Aucune question n'en dépend : la figure 2 ne fait qu'illustrer le placement des 8 blocs décrit en toutes lettres dans la partie V, et tous les exemples numériques utiles (taille de l'image (277, 250), pixel de référence (30, 20) de valeur (2, 57, 139), `bpf` = '011', `position_bloc` = (100, 20)) sont donnés dans le texte de la partie VI.
+**Figures.** La figure 1 (la même photo sans code, puis avec code) est une illustration. La figure 2 schématise la trame de l'exemple : le pixel de référence, qui porte le site 3, puis les blocs D, A, B, G, E, F, C, deux blocs consécutifs étant séparés de delta. Elle concorde avec les exemples de la partie VI (`num_site` donne 3, `lecture_lettres` donne `'DABGEFC'`).
 
 ## Partie I — Présentation
 
@@ -55,6 +56,8 @@ Les deux chaînes commencent par 'Aut' et finissent par 'e' ; seules les 4e, 5e 
 | 1 | `'Auttame'` | substitution du 4e caractère : 't' → 'o' | `s = s[:3] + 'o' + s[4:]` | `'Autoame'` |
 | 2 | `'Autoame'` | substitution du 5e caractère : 'a' → 'm' | `s = s[:4] + 'm' + s[5:]` | `'Automme'` |
 | 3 | `'Automme'` | substitution du 6e caractère : 'm' → 'n' | `s = s[:5] + 'n' + s[6:]` | `'Automne'` |
+
+Une autre suite de même coût emploie les trois opérations citées par l'énoncé : substitution 't' → 'o' (`s = s[:3] + 'o' + s[4:]`, `'Autoame'`), suppression du 'a' (`s = s[:4] + s[5:]`, `'Autome'`), puis insertion d'un 'n' (`s = s[:5] + 'n' + s[5:]`, `'Automne'`).
 
 Coût : trois opérations élémentaires de coût 1 chacune, donc
 
@@ -106,7 +109,7 @@ La matrice $d$ occupe $(n+1)(m+1)$ entiers : la complexité en mémoire est éga
 
 #### Solution
 
-Un code est « mauvais » s'il existe un autre code de la liste dont la distance de Levenshtein est inférieure ou égale à 3 ; il est alors remplacé en place par le code nul `'0000000'`. La fonction ne retourne rien (NoneType) : elle modifie la liste sur place.
+Un code est « mauvais » s'il existe un autre code de la liste dont la distance de Levenshtein est inférieure ou égale à 3 ; il est alors remplacé en place par le code nul `'0000000'`. La fonction ne retourne rien (NoneType) : elle modifie la liste sur place. (L'introduction de la partie II parle d'une distance « inférieure à la valeur 3 » ; on suit le seuil de la question, « inférieure ou égale ».)
 
 ```python
 def levenshtein(chaine1, chaine2):
@@ -168,12 +171,12 @@ def liste_site(valeur):
         return []
     sites = []
     for k in range(5):
-        if valeur & (1 << k):        # test du k-ième bit
+        if (valeur // 2**k) % 2 == 1:    # chiffre de rang k en base 2
             sites.append(k + 1)
     return sites
 ```
 
-Vérifications : `liste_site(21)` → 21 = 16 + 4 + 1 → `[1, 3, 5]` ; `liste_site(50)` → 50 > 31 → `[]` (l'énoncé parle de « chaîne vide » mais l'exemple et la signature `> list` montrent une liste vide : on retourne `[]`).
+Vérifications : `liste_site(21)` → 21 = 16 + 4 + 1 → `[1, 3, 5]` ; `liste_site(50)` → 50 > 31 → `[]` (l'énoncé parle de « chaîne vide » mais l'exemple et la signature `liste_site(int) -> list` montrent une liste vide : on retourne `[]`).
 
 ### Q8
 
@@ -290,11 +293,11 @@ Données de l'exemple : image `a123.bmp` de taille `imx, imy = (277, 250)`, pixe
 
 #### Solution
 
-Le caractère 'A' est associé à 001 (valeur 1), 'B' à 010 (valeur 2), …, 'G' à 111 (valeur 7) : le caractère associé à un triplet de valeur décimale $v$ est donc la lettre d'indice $v - 1$ à partir de 'A'. Avec la fonction `num` de Q15 :
+Le caractère 'A' est associé à 001 (valeur 1), 'B' à 010 (valeur 2), …, 'G' à 111 (valeur 7) : le caractère associé à un triplet de valeur décimale $v$ est donc la lettre d'indice $v - 1$ de la chaîne `'ABCDEFG'`. Avec la fonction `num` de Q15 :
 
 ```python
 def lettre(s):
-    return chr(ord('A') + num(s) - 1)
+    return 'ABCDEFG'[num(s) - 1]
 ```
 
 Vérifications : `lettre('001')` → `num('001') = 1` → `'A'` ; `lettre('101')` → `num('101') = 5` → `'E'`. (Le triplet '000', réservé au caractère 'W', n'est pas traité.)
@@ -315,7 +318,7 @@ Le bit de poids faible de chaque composante vaut `px[k] % 2`. Vérification : `p
 
 #### Solution
 
-La fonction calcule `inter = (R + G + B) % 87 + 40` (car $128 - 41 = 87$), donc `inter` est un entier de $[40, 126]$ ; si `inter` est impair elle retourne `inter + 1`, sinon `inter`. Dans les deux cas la valeur retournée est **paire** et comprise entre 40 et 126, et tout entier pair de cet intervalle est atteignable :
+La fonction calcule, à partir du pixel de référence, l'écart `delta` entre deux blocs consécutifs de la trame. Elle forme `inter = (R + G + B) % 87 + 40` (car $128 - 41 = 87$), donc `inter` est un entier de $[40, 126]$ ; si `inter` est impair elle retourne `inter + 1`, sinon `inter`. Dans les deux cas la valeur retournée est **paire** et comprise entre 40 et 126. Toutes ces valeurs sont atteintes : la somme R + G + B prend toutes les valeurs de 0 à 765, donc son reste modulo 87 toutes celles de 0 à 86.
 
 $$\boxed{\text{valeur\_delta retourne } 2\mathbb{Z} \cap [40, 126] = \{40, 42, \ldots, 126\}}$$
 
@@ -355,7 +358,7 @@ Elle **reconstitue le code complet de l'employé sur 8 caractères** — numéro
 
 - **Dénombrement** : un code à $k$ positions offrant chacune $q$ choix donne $q^k$ codes ; un entier codé sur $p$ bits désigne $2^p$ valeurs (Q1).
 - **Distance de Levenshtein** : programmation dynamique sur une matrice $(n+1) \times (m+1)$, récurrence $d[i,j] = \min(d[i-1,j]+1,\ d[i,j-1]+1,\ d[i-1,j-1]+c)$ avec $c \in \{0,1\}$ selon l'égalité des caractères ; complexité $O(n \times m)$ en temps et en mémoire (Q2 à Q4). Deux codes sont jugés trop proches si leur distance vaut au plus 3 : remplacement par le code nul et pourcentage de codes nuls (Q5, Q6).
-- **Masque binaire** : le champ `site` vaut la somme des puissances de 2 associées aux sites autorisés (1, 2, 4, 8, 16) ; le test du bit $k$ se fait par `valeur & (1 << k)` (Q7).
+- **Masque binaire** : le champ `site` vaut la somme des puissances de 2 associées aux sites autorisés (1, 2, 4, 8, 16) ; le bit de rang $k$ s'obtient par `(valeur // 2**k) % 2` (Q7).
 - **SQL** : projection + sélection (`SELECT … WHERE`), jointure sur clé étrangère (`JOIN … ON`), agrégat avec regroupement (`GROUP BY`, `COUNT(*)`) et tri (`ORDER BY … DESC`) (Q8 à Q11).
 - **RGB** : 8 bits par composante, $256^3 = 2^{24}$ couleurs ; composantes toutes égales = gris (Q12, Q13).
 - **Bits de poids faible** : le bit de poids faible d'une composante vaut `px % 2` ; la trame de 8 pixels (pixel de référence du site + 7 pixels de lettres, espacés de `delta`) se décode avec `getpixel`, `position_bloc`, `bpf`, `lettre` ; les lettres 'A'…'G' sont codées sur 3 bits ('A' = 001, …, 'G' = 111) et `valeur_delta` garantit un écart pair entre 40 et 126 (Q14 à Q20).
