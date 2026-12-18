@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/mines-ponts/mines-ponts_mp_chimie_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -18,7 +19,7 @@
 
 **Difficulté et gestion du temps** : la partie A est la plus longue ; elle mêle cours classique (Q1–Q3) et raisonnement sur des résultats expérimentaux (Q5–Q8, Q10). **Questions abordables à ne pas manquer** : Q1–Q3 (cours direct), Q12–Q14 (formules de maille), Q15–Q16 (ajustement d'équation), Q19 et Q22 (formules directes). Les questions Q6–Q8 et Q10 demandent de bien maîtriser la méthode « point anguleux » et « pente de log K′ vs pH ».
 
-**Limite de la source** : l'extraction textuelle ne conserve pas le tracé des figures 1 et 2. Les données utiles (mesure à 545 nm, point anguleux à q = 1,5 mentionné dans le texte de la Q7) figurent dans l'énoncé ; les allures sont décrites sans inventer de lecture graphique.
+**Lectures graphiques** : les valeurs tirées des figures 1 et 2 du sujet (bande du ligand vers 430 nm, bande du complexe vers 545 nm, absorbance 0,23 à q = 0 et palier vers 1,12, droites qui se coupent en q = 1,5) sont lues à la précision du tracé.
 
 ## Partie A — L'ion Gd³⁺
 
@@ -97,7 +98,7 @@ pH      0        2,2         4,7                   11,8        14
 #### Solution
 545 nm est dans le **vert** ; le complexe, qui absorbe le vert, apparaît de la couleur complémentaire, **rouge violacé (magenta)**.
 
-Sur la figure 1 (courbe n°1 = ligand seul) : lors des ajouts successifs de Gd³⁺, la bande d'absorption du ligand diminue pendant qu'une bande à 545 nm se développe ; les courbes se coupent en des **points isosbestiques**, signature d'une conversion propre entre deux espèces absorbantes seulement (ligand → complexe), sans espèce intermédiaire. À 545 nm, l'absorbance croît donc avec la quantité de complexe formé (figure 2).
+Sur la figure 1 (courbe n°1 = ligand seul, bande intense vers 430 nm) : lors des ajouts successifs de Gd³⁺, la bande du ligand diminue (ligand consommé) et le maximum se décale vers les grandes longueurs d'onde (courbe 3), puis une bande centrée sur 545 nm apparaît et croît (courbes 4 à 7) : c'est le complexe qui se forme. Les spectres 3 à 7 se croisent à peu près en un même point vers 510 nm (**point isosbestique** approché : sur cette série, deux espèces absorbantes seulement, ligand libre et complexe) ; les spectres 1 et 2 passent nettement plus bas, il n'y a donc pas de point isosbestique commun à toute la série. À 545 nm, l'absorbance croît avec la quantité de complexe formé (figure 2).
 
 > [!PIEGE]
 > Ne pas dire « le complexe absorbe le rouge » : c'est la longueur d'onde absorbée (545 nm, vert) qui détermine la couleur observée, par complémentarité.
@@ -125,7 +126,7 @@ $$
 
 $$\boxed{A = l\,C_L\left[\varepsilon_L\left(1-\frac{y}{x}q\right)+\frac{\varepsilon_c}{x}\,q\right]}$$
 
-À 545 nm, $\varepsilon_L \ll \varepsilon_c$, donc $A \approx l\,\varepsilon_c\,q\,C_L/x$ : croissance linéaire en q (branche de la figure 2).
+Gd³⁺ n'absorbant pas, A est affine en q : ordonnée à l'origine $l\,\varepsilon_L\,C_L$ (ligand seul, A ≈ 0,23 pour q = 0 sur la figure 2), pente $l\,C_L\,(\varepsilon_c - y\,\varepsilon_L)/x > 0$ : c'est la branche croissante de la figure 2.
 
 > [!METHODE]
 > Dosage spectrophotométrique d'un réactif par un ligand coloré : on se place à une longueur d'onde où le produit absorbe et le réactif peu, puis on exploite la linéarité de A en fonction de l'avancement.
@@ -138,7 +139,7 @@ $$\boxed{A = l\,C_L\left[\varepsilon_L\left(1-\frac{y}{x}q\right)+\frac{\varepsi
 > Le point anguleux correspond au moment où les deux réactifs sont en proportions stœchiométriques : à quelle valeur de q a-t-il lieu ?
 
 #### Solution
-Deux régimes : tant que le ligand est en excès, tout le Gd³⁺ est complexé et $A \propto q$ (linéaire) ; une fois le ligand entièrement consommé, $[\mathrm{C}] = C_L/y$ est fixé et A est constante (plateau). Le point anguleux a lieu pour q = x/y :
+Deux régimes : tant que le ligand est en excès, tout le Gd³⁺ est complexé, $[\mathrm{C}] \propto q$ et A est affine en q (droite) ; une fois le ligand entièrement consommé, $[\mathrm{C}] = C_L/y$ est fixé et A est constante (plateau). Le point anguleux a lieu pour q = x/y ; sur la figure 2, la droite initiale et le palier (A ≈ 1,12) se coupent en q = 1,5, la courbe expérimentale s'arrondissant autour de ce point :
 
 $$
 \begin{aligned}
@@ -199,7 +200,7 @@ $$\boxed{K_{xyz} = (1{,}5)^{-1{,}5y}\,\alpha\,(1-\alpha)^{-2{,}5y}\,y^{-1}\,C_L^
 > Quelle droite tracer pour obtenir à la fois la pente −z et l'ordonnée à l'origine log K₃₂z ?
 
 #### Solution
-Avec x = 3, y = 2 : $K_{32z} = K'_{32z}[\mathrm{H^+}]^{-z}$ avec $K'_{32z} = \dfrac{(1{,}5)^{-3}\alpha(1-\alpha)^{-5}}{2\,C_L^{4}}$. À q = 1,5 et $C_L$ fixés, on tamponne à plusieurs pH et on mesure α (absorbance à 545 nm, proportionnelle à [C]). Comme $\log K'_{32z} = \log K_{32z} - z\,\mathrm{pH}$, le graphe de log K′ en fonction du pH est une droite de pente −z et d'ordonnée à l'origine log K₃₂z :
+Avec x = 3, y = 2 : $K_{32z} = K'_{32z}[\mathrm{H^+}]^{-z}$ avec $K'_{32z} = \dfrac{(1{,}5)^{-3}\alpha(1-\alpha)^{-5}}{2\,C_L^{4}}$. À q = 1,5 et $C_L$ fixés, on tamponne à plusieurs pH et on mesure α par l'absorbance à 545 nm, affine en α puisque le ligand libre absorbe aussi : $\alpha = (A - A_L)/(A_C - A_L)$, avec $A_L$ l'absorbance du ligand seul et $A_C$ celle de la complexation totale (palier obtenu avec un excès de Gd³⁺). Comme $\log K'_{32z} = \log K_{32z} - z\,\mathrm{pH}$, le graphe de log K′ en fonction du pH est une droite de pente −z et d'ordonnée à l'origine log K₃₂z. L'énoncé en donne le résultat :
 
 $$\boxed{z = 3}$$
 
@@ -208,7 +209,7 @@ $$\boxed{\log K_{323} = 16{,}27}$$
 Le complexe formé est $[\mathrm{Gd_3(HCh)_2H_3}]^{6+}$, noté (3,2,3).
 
 > [!METHODE]
-> Constante conditionnelle : K′ = K[H⁺]ᶻ (H⁺ consommé) → log K′ = log K − z·pH. Pente = −z, ordonnée à l'origine = log K. C'est la méthode standard d détermination simultanée de z et de K.
+> Constante conditionnelle : K′ = K[H⁺]ᶻ (H⁺ consommé) → log K′ = log K − z·pH. Pente = −z, ordonnée à l'origine = log K. C'est la méthode standard de détermination simultanée de z et de K.
 
 ### Q9
 > [!INDICATION]
@@ -218,17 +219,20 @@ Le complexe formé est $[\mathrm{Gd_3(HCh)_2H_3}]^{6+}$, noté (3,2,3).
 > À 545 nm, qui absorbe : le complexe (3,2,3) ou le ligand libre ? Tracer l'allure de A en fonction de la quantité ajoutée, avec un point anguleux à l'équivalence.
 
 #### Solution
-Le complexe malique est de très loin le plus stable (Q11), donc le malate déplace quasi totalement le Gd³⁺ du complexe (3,2,3) : le complexe coloré disparaît, le ligand libre (peu absorbant à 545 nm) est libéré, et l'absorbance **décroît** depuis $A_0$ avec un point anguleux à l'équivalence, puis un plateau :
+Le complexe malique est de très loin le plus stable (Q11), donc le malate déplace quasi totalement le Gd³⁺ du complexe (3,2,3) : le complexe coloré disparaît, le ligand libre (peu absorbant à 545 nm) est libéré, et l'absorbance **décroît** linéairement dès le premier ajout, depuis $A_0$ jusqu'à un point anguleux à l'équivalence, puis reste sur un palier non nul (ligand libre) :
 
 ```
-A ↑
-  │ A₀ ────╮
-  │         ╲
-  │          ╲  pente raide (réaction quasi totale)
-  │           ╲
-  │            ●────────────  plateau (ligand libre)
-  └─────────────┴────────────► n(MalH₂) ajouté
-              n_eq
+    A ↑
+      │
+   A₀ ●
+      │  ╲
+      │    ╲    décroissance linéaire (déplacement quasi total)
+      │      ╲
+      │        ╲
+      │          ●──────────────  palier (ligand libre)
+      │          ┊
+      └──────────┴──────────────► n(acide malique) ajouté
+               n_éq
 ```
 
 > [!METHODE]
@@ -295,9 +299,9 @@ $$
 
 **Diagrammes de prédominance.** Pour un polyacide HₙA, frontière à pH = pKa entre chaque couple ; l'espèce prédominante entre deux frontières ; acide fort = jamais prédominant en solution aqueuse. À pH fixé, on peut définir des constantes conditionnelles en « gelant » [H⁺].
 
-**Spectrophotométrie et dosage.** Beer-Lambert : $A(\lambda) = l\sum_i \varepsilon_i(\lambda)c_i$ (additivité). On choisit une longueur d'onde où le produit absorbe et le réactif peu. Courbe de dosage A = f(q) : deux droites, le point anguleux donne le rapport stœchiométrique x/y (Q6). Points isosbestiques = conversion propre entre deux espèces (Q4).
+**Spectrophotométrie et dosage.** Beer-Lambert : $A(\lambda) = l\sum_i \varepsilon_i(\lambda)c_i$ (additivité). On choisit une longueur d'onde où le produit absorbe et le réactif peu. Courbe de dosage A = f(q) : deux droites, le point anguleux donne le rapport stœchiométrique x/y (Q6). Un point isosbestique commun à une série de spectres signale deux espèces absorbantes seulement (Q4 : spectres 3 à 7).
 
-**Tableau d'avancement à pH fixé et constantes conditionnelles.** Avec H⁺ consommé (z > 0) et pH tamponné, on écrit K = K′[H⁺]⁻ᶻ, d'où log K′ = log K − z·pH : droite de pente −z, ordonnée à l'origine log K (Q8, Q10). Le taux de formation α = ξ/ξmax se mesure par l'absorbance si le produit est le seul absorbant à λ choisie (Q8).
+**Tableau d'avancement à pH fixé et constantes conditionnelles.** Avec H⁺ consommé (z > 0) et pH tamponné, on écrit K = K′[H⁺]⁻ᶻ, d'où log K′ = log K − z·pH : droite de pente −z, ordonnée à l'origine log K (Q8, Q10). Le taux de formation α = ξ/ξmax se déduit de l'absorbance, affine en α quand le ligand absorbe aussi : α = (A − A_L)/(A_C − A_L) (Q8).
 
 ## Partie B — Le gadolinium métal
 
@@ -349,9 +353,9 @@ r &= \frac{1{,}73\times406}{4}\ \mathrm{pm} \\
 \end{aligned}
 $$
 
-(avec $\sqrt3 \approx 1{,}75$ : $r \approx 178$ pm).
+(avec l'approximation $\sqrt3 \approx 7/4$ fournie : $r \approx 178$ pm).
 
-La valeur de référence r(Gd) = 180 pm est cohérente : l'écart d'environ 2 % vient de ce que la compacité de la maille cc (0,68) est inférieure à 1.
+La valeur de référence r(Gd) = 180 pm est cohérente : l'écart, de 1 à 2 %, reste dans la précision du modèle des sphères dures. Le rayon apparent dépend d'ailleurs un peu de la coordinence : la valeur de référence se rapporte à la phase α, stable à température ambiante (hexagonale compacte, coordinence 12), où il est légèrement plus grand qu'en coordinence 8.
 
 ### Q15
 > [!INDICATION]
@@ -372,7 +376,7 @@ Vérification : Gd 2 = 2 ; Cl 10 = 10 ; N 10 = 4 + 6 ; H 40 = 16 + 6 + 18 ; O 3 
 
 ### Q16
 > [!INDICATION]
-> Quels atomes du chlorure mixte retrouvent-t-on dans GdCl₃, et que deviennent les autres ? Quel est l'état de NH₄Cl au-dessus de 350 °C (sublimation à 338 °C) ?
+> Quels atomes du chlorure mixte retrouve-t-on dans GdCl₃, et que deviennent les autres ? Quel est l'état de NH₄Cl au-dessus de 350 °C (sublimation à 338 °C) ?
 
 > [!INDICATION]
 > Sous vide, que devient la pression partielle du produit gazeux, et quel est alors le sens de déplacement de l'équilibre (Le Chatelier) ?
@@ -380,7 +384,7 @@ Vérification : Gd 2 = 2 ; Cl 10 = 10 ; N 10 = 4 + 6 ; H 40 = 16 + 6 + 18 ; O 3 
 #### Solution
 $$\boxed{(\mathrm{NH_4})_2[\mathrm{GdCl_5}]_{\mathrm{(s)}} \longrightarrow \mathrm{GdCl_3}_{\mathrm{(s)}} + 2\,\mathrm{NH_4Cl}_{\mathrm{(g)}}}$$
 
-Au-dessus de 350 °C (> 338 °C), NH₄Cl est gazeux. Le vide maintient $P(\mathrm{NH_4Cl})$ très inférieure à sa pression de vapeur saturante : le produit gazeux est éliminé au fur et à mesure, et d'après Le Chatelier l'équilibre est déplacé dans le **sens direct**, vers la formation de $\mathrm{GdCl_3}$ anhydre.
+Au-dessus de 350 °C (> 338 °C), NH₄Cl est gazeux ; c'est le seul gaz du système : $Q = (p_{\mathrm{NH_4Cl}}/P^\circ)^2$. Le pompage élimine ce gaz au fur et à mesure et maintient $p_{\mathrm{NH_4Cl}}$ très faible, donc $Q < K^\circ$ : la réaction progresse dans le **sens direct** jusqu'à disparition du chlorure mixte (rupture d'équilibre), vers la formation de $\mathrm{GdCl_3}$ anhydre. Le chauffage aide aussi : la réaction crée un gaz ($\Delta_\mathrm r S^\circ > 0$), donc $K^\circ$ augmente avec T.
 
 > [!METHODE]
 > « Chauffage sous vide au-dessus de la température de sublimation d'un produit » = piégeage continu de ce produit gazeux → déplacement de l'équilibre dans le sens de sa formation (Le Chatelier).
@@ -393,7 +397,7 @@ Au-dessus de 350 °C (> 338 °C), NH₄Cl est gazeux. Le vide maintient $P(\math
 > Calculer ΔrH° et ΔrS° à partir des valeurs du tableau (états liquides), puis appliquer l'approximation d'Ellingham à 1623 K. Quel signe doit avoir ΔrG° pour que la réduction soit possible ?
 
 #### Solution
-À 1623 K : Ca(l) (Tf = 1112 K), $\mathrm{GdCl_3}$(l) (Tf = 875 K < 1623 K < 1853 K), Gd(l) (Tf = 1585 K) et $\mathrm{CaCl_2}$(l) (Tf = 1045 K) :
+À 1623 K : Ca(l) (Tf = 1112 K < 1623 K < 1757 K, son ébullition), $\mathrm{GdCl_3}$(l) (Tf = 875 K < 1623 K < 1853 K), Gd(l) (Tf = 1585 K) et $\mathrm{CaCl_2}$(l) (Tf = 1045 K) :
 
 $$\boxed{2\,\mathrm{GdCl_3}_{\mathrm{(l)}} + 3\,\mathrm{Ca}_{\mathrm{(l)}} \longrightarrow 2\,\mathrm{Gd}_{\mathrm{(l)}} + 3\,\mathrm{CaCl_2}_{\mathrm{(l)}}}$$
 
@@ -435,7 +439,7 @@ $$\boxed{\Delta_\mathrm r G^\circ(1350\,^{\circ}\mathrm C) \approx -369\ \mathrm
 > Pourquoi chauffer sous vide de 0,1 Pa ? Comparer les températures données pour atteindre P_sat = 0,1 Pa pour Ca (790 K) et pour Gd (1680 K) à la température de l'expérience (1623 K).
 
 #### Solution
-Le chauffage bref à 1350 °C sous 0,1 Pa **évapore l'excès de calcium** : à 790 K, P_sat(Ca) vaut déjà 0,1 Pa, donc à 1623 K, P_sat(Ca) ≫ 0,1 Pa et le calcium s'évapore (le vide l'entraîne). Pour le gadolinium, il faudrait 1680 K pour atteindre 0,1 Pa : à 1623 K, P_sat(Gd) < 0,1 Pa, le gadolinium ne s'évapore pratiquement pas. On purifie ainsi le bloc de métal (le lavage à l'eau avait déjà éliminé CaCl₂, soluble).
+Le chauffage bref à 1350 °C sous 0,1 Pa **évapore l'excès de calcium** : à 790 K, P_sat(Ca) vaut déjà 0,1 Pa, donc à 1623 K, P_sat(Ca) ≫ 0,1 Pa et le calcium s'évapore (le vide l'entraîne). Pour le gadolinium, il faudrait 1680 K pour atteindre 0,1 Pa : à 1623 K, P_sat(Gd) < 0,1 Pa, le gadolinium s'évapore beaucoup moins. Si près de 1680 K, sa pression de vapeur n'est cependant pas négligeable : le chauffage est **bref** pour limiter la perte de gadolinium. On purifie ainsi le bloc de métal (le lavage à l'eau avait déjà éliminé CaCl₂, soluble).
 
 > [!METHODE]
 > Purification par volatilisation sélective : sous vide poussé à T, le métal dont la température de vapeur saturante est la plus basse s'évapore ; l'autre reste.
@@ -506,24 +510,20 @@ $$\boxed{2\,\mathrm{Gd^{3+}} + 6\,\mathrm{H_2O} + 6\,e^- \longrightarrow 2\,\mat
 > Pour contrôler le potentiel de la cathode, il faut mesurer ce potentiel (électrode de référence) et imposer la tension (potentiostat) tout en laissant passer le courant (contre-électrode). Quels trois électrodes, et comment les relier ?
 
 #### Solution
-Cellule à **trois électrodes** + potentiostat, dans $\mathrm{GdCl_3}$ 0,01 mol/L : électrode de travail (cathode = substrat à recouvrir), électrode de référence (ECS) au voisinage de la cathode par un capillaire de Luggin, contre-électrode en Pt (anode, oxydation de l'eau en O₂ ; Cl⁻ non électroactive ici) :
+Cellule à **trois électrodes** + potentiostat, dans $\mathrm{GdCl_3}$ 0,01 mol/L : électrode de travail (cathode = substrat à recouvrir), électrode de référence (ECS) au voisinage de la cathode par un capillaire de Luggin, contre-électrode en Pt (anode, oxydation de l'eau en O₂ ; Cl⁻ non électroactive ici). Le potentiostat est relié aux trois électrodes : il impose la tension entre cathode et référence et fait passer le courant entre cathode et contre-électrode :
 
 ```
-        ┌────────────── potentiostat ───────────────┐
-        │                                            │
-   ┌────┴─────┐                              ┌─────┴──────┐
-   │   ECS    │                              │   anode    │
-   │(référence)│                             │   (Pt)     │
-   └────┬─────┘                              └─────┬──────┘
-        │ capillaire de Luggin                        │
-        └────────► ┌──────────────────┐ ◄─────────────┘
-                   │   électrolyte    │
-                   │  GdCl₃ 0,01 M    │
-                   │  ┌────────────┐  │
-                   │  │  cathode   │  │
-                   │  │ (travail)  │  │
-                   │  └────────────┘  │
-                   └──────────────────┘
+        ┌────────────────── potentiostat ───────────────────┐
+        │ travail             référence             contre  │
+        └────┬────────────────────┬────────────────────┬────┘
+             │                    │                    │
+     │       │                    │                    │       │
+     │   ┌───┴───┐            ┌───┴───┐            ┌───┴───┐   │
+     │   │cathode│◄─ Luggin ──│  ECS  │            │  Pt   │   │
+     │   └───────┘            └───────┘            └───────┘   │
+     │   (travail)           (référence)            (anode)    │
+     │      solution aqueuse de GdCl₃ à 0,01 mol/L             │
+     └─────────────────────────────────────────────────────────┘
 ```
 
 > [!METHODE]
@@ -583,4 +583,4 @@ $$\boxed{E(\mathrm{Gd^{3+}/Gd}) \approx -2{,}44\ \mathrm V \ll E(\mathrm{H_2O/H_
 
 **Questions classiques transposables à d'autres sujets** : Q3 (diagramme de prédominance d'un polyacide), Q6 (point anguleux d'une courbe de dosage), Q7–Q8 et Q10 (pente de log K′ vs pH), Q13–Q14 (maille cc : ρ et r), Q15–Q16 (ajustement d'équation avec contrainte, sublimation sous vide), Q17 (Ellingham avec états physiques), Q19 (pH de précipitation), Q22 (compétition eau/métal à la cathode).
 
-**Limites** : les figures 1 et 2 de l'énoncé sont illisibles dans la source textuelle ; seules les données textuelles (545 nm, q = 1,5 mentionné dans la Q7) ont été utilisées, les allures (Q4, Q6, Q9) étant décrites qualitativement. La revue détaille ces limites.
+**Lectures graphiques** : les valeurs tirées des figures 1 et 2 (Q4 à Q6, Q8) sont lues à la précision du tracé ; l'allure de la Q9 est déduite du raisonnement, sans courbe expérimentale fournie.
