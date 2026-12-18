@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -18,7 +19,7 @@
 
 Notions mobilisées : premier principe en thermique, échangeur à plaques à contre-courant, analogie thermique-électrocinétique, équations différentielles et forme matricielle, méthode d'Euler explicite, programmation Python (`numpy`), fonctions de transfert, correcteur PI, marges de stabilité, saturation.
 
-**Limite de la source** : les figures 2, 5, 7, 8, 10, les DR1 à DR4 et l'annexe sont des images non OCRisées dans le texte extrait. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; la limite est signalée (voir la revue).
+**Lectures graphiques** : les questions Q5, Q6, Q28, Q29, Q32 et Q41 reposent sur des relevés de courbes (figures 2, 7, 8 et 10, DR3). Les valeurs lues sont données à quelques pour cent près : une copie qui s'en écarte légèrement reste juste si la démarche est la même.
 
 ## Partie I — Introduction
 
@@ -40,51 +41,38 @@ L'échangeur thermique récupère la puissance thermique de l'air extrait du bâ
 
 ### Q4
 #### Solution
-Deux avantages : (1) n'apporter l'air conditionné qu'aux pièces qui en ont besoin (pièces occupées), ce qui économise l'énergie et adapte le confort à chaque pièce ; (2) en maintenant la pression constante dans les conduites, garantir et équilibrer le débit dans chaque branche (le registre crée une perte de charge variable qui répartit les débits).
+Deux avantages : (1) **confort** — la température de chaque pièce se règle indépendamment des autres, alors que les apports thermiques (occupants, ensoleillement) diffèrent d'une pièce à l'autre ; (2) **économie d'énergie** — chaque pièce ne reçoit que le débit d'air conditionné dont elle a besoin (débit réduit ou nul dans une pièce inoccupée), ce qui limite la puissance demandée au climatiseur et au ventilateur. Un seul climatiseur, soufflant partout un air à la même température Tc, suffit alors pour tout le bâtiment.
 
 ## Partie III — Étude des principaux échanges thermiques
 
 ### Q5
 #### Solution
-Méthode : lire sur la figure 2 les quatre puissances à 24 °C et diviser chacune par la puissance totale. Point de calibration donné par l'énoncé à 10 °C (total 160 W) — rayonnement :
+Les courbes de la figure 2 sont **cumulées** : la puissance d'un mode est l'écart vertical entre deux courbes successives. L'exemple de l'énoncé le confirme : à 10 °C, les courbes passent par 73 W, 93 W (73 + 20), 138 W (93 + 45) et 160 W (138 + 22).
 
-$$
-\frac{73}{160} \approx 45{,}6\ \%
-$$
+À 24 °C, on lit de bas en haut environ 37 W, 46 W, 75 W et 122 W. La part de chaque mode est sa puissance divisée par le total de 122 W :
 
-conduction :
+| Mode | Puissance à 24 °C | Part |
+|---|---|---|
+| Rayonnement | ≈ 37 W | ≈ 30 % |
+| Conduction | 46 − 37 ≈ 9 W | ≈ 7 % |
+| Convection | 75 − 46 ≈ 29 W | ≈ 24 % |
+| Évapo-transpiration | 122 − 75 ≈ 47 W | ≈ 39 % |
 
-$$
-\frac{20}{160} = 12{,}5\ \%
-$$
-
-convection :
-
-$$
-\frac{45}{160} \approx 28{,}1\ \%
-$$
-
-évapo-transpiration :
-
-$$
-\frac{22}{160} \approx 13{,}8\ \%
-$$
-
-À 24 °C, la puissance totale par personne vaut 125 W (cohérent avec η = 0,50 kW pour quatre personnes, partie IV) ; les quatre parts se lisent sur la figure 2 (image non lisible dans le texte extrait) : part = Pᵢ(24 °C)/125 W, la tendance étant une baisse du rayonnement et de la convection et une hausse de l'évapo-transpiration quand la température augmente. Limite signalée dans la revue.
+La lecture se fait à 2 ou 3 W près, donc chaque part à un ou deux points près. Par rapport à 10 °C (46 %, 12,5 %, 28 % et 14 % d'après l'exemple de l'énoncé), le rayonnement, la conduction et la convection reculent, et l'évapo-transpiration devient le premier mode d'évacuation.
 
 ### Q6
 #### Solution
-La figure 2 donne à 24 °C une puissance totale de 125 W par personne (cohérent avec la valeur η = 0,50 kW de la partie IV). Pour quatre personnes :
+La courbe supérieure de la figure 2 donne la puissance totale dégagée par une personne à 24 °C : environ 122 W (lecture comprise entre 120 et 125 W). Pour quatre personnes :
 
 $$
-P_{pers} = 4 \times 125\ \text{W}
+P_{pers} = 4 \times 122\ \text{W}
 $$
 
 $$
-\boxed{P_{pers} = 500\ \text{W} = 0{,}50\ \text{kW}}
+\boxed{P_{pers} \approx 4{,}9\cdot 10^{2}\ \text{W} \approx 0{,}5\ \text{kW}}
 $$
 
-Ppers est supposée constante dans la plage de température considérée.
+Cette valeur est cohérente avec la source η = 0,50 kW de la partie IV. Ppers est supposée constante dans la plage de température considérée.
 
 ### Q7
 #### Solution
@@ -132,21 +120,29 @@ $$
 
 ### Q11
 #### Solution
-Premier principe appliqué à la tranche [x, x + dx] d'un flux sortant : il y a N paires de flux, chaque flux a le débit dm/N, et chaque flux sortant échange avec deux flux entrants voisins de sens opposés (effets de bord négligés). La tranche reçoit des deux côtés la puissance 2 Kth dx (TFS − TFE) :
+L'axe x est orienté de l'extérieur (x = 0) vers la pièce (x = L). Il y a N flux sortants : chacun transporte le débit dm/N, dans le sens des x décroissants. On applique le premier principe, en régime stationnaire, à l'air contenu dans la tranche [x, x + dx] d'un flux sortant : il y entre en x + dx à la température TFS(x + dx) et en sort en x à la température TFS(x). À travers les deux plaques qui le séparent des deux flux entrants voisins (effets de bord négligés), il reçoit la puissance 2 Kth dx (TFE − TFS). Le bilan enthalpique s'écrit :
 
 $$
-\frac{d_m}{N}\, c_P\, \frac{dT_{FS}}{dx} = 2 K_{th}\, (T_{FS} - T_{FE})
+\frac{d_m}{N}\, c_P\, \bigl(T_{FS}(x) - T_{FS}(x+dx)\bigr) = 2 K_{th}\, dx\, \bigl(T_{FE}(x) - T_{FS}(x)\bigr)
 $$
 
-Par comparaison avec l'équation (4) :
+soit, en divisant par dx :
+
+$$
+\frac{dT_{FS}}{dx} = -\frac{2 N K_{th}}{d_m\, c_P}\, \bigl(T_{FE}(x) - T_{FS}(x)\bigr)
+$$
+
+C'est l'équation (4), avec :
 
 $$
 \boxed{\lambda = \frac{d_m\, c_P}{2 N K_{th}}}
 $$
 
+λ est homogène à une longueur.
+
 ### Q12
 #### Solution
-Même raisonnement sur une tranche [x, x + dx] du flux entrant, parcourue en sens inverse : ce flux cède aux deux flux sortants voisins la puissance 2 Kth dx (TFE − TFS), d'où le signe opposé dans l'équation (5).
+On écrit le même bilan sur la tranche [x, x + dx] d'un flux entrant, de débit dm/N. Deux signes changent par rapport à la Q11 : ce flux circule dans le sens des x croissants (il entre en x et sort en x + dx), et la puissance qu'il reçoit de ses deux voisins sortants est l'opposée de la précédente, 2 Kth dx (TFS − TFE). Ces deux changements de signe se compensent : on obtient l'équation (5), qui a le même second membre que (4) et le même paramètre λ.
 
 ### Q13
 #### Solution
@@ -170,7 +166,7 @@ $$
 T_{FE}(x) = T_e - \frac{T_{e/p} - T}{\lambda}\, x
 $$
 
-À l'extrémité côté pièce (x = L, TFE(L) = Te/p), on obtient après résolution :
+À l'extrémité côté pièce (x = L), TFE(L) = Te/p, soit Te/p = Te − (Te/p − T) L/λ. En retranchant T aux deux membres, (Te/p − T)(1 + L/λ) = Te − T, d'où :
 
 $$
 T_{e/p} - T = \frac{T_e - T}{1 + \frac{L}{\lambda}}
@@ -178,6 +174,12 @@ $$
 
 $$
 \boxed{T_{e/p} - T = \frac{d_m\, c_P\, (T_e - T)}{d_m\, c_P + 2 N K_{th} L}}
+$$
+
+En reportant dans l'expression de TFE(x), le profil de température du flux entrant est affine :
+
+$$
+\boxed{T_{FE}(x) = T_e - (T_e - T)\, \frac{x}{L + \lambda}}
 $$
 
 ### Q15
@@ -202,25 +204,31 @@ Quand N est grand, 2NKthL/(dm cP) ≫ 1, donc Te/p → T et Pren → 0 : l'air n
 
 ### Q17
 #### Solution
-La fenêtre et l'échangeur sont traversés par le même flux de puissance thermique (air de renouvellement et déperditions par la fenêtre) : ils sont en association série, donc
+La fenêtre et l'échangeur relient tous deux l'air de la pièce (température T) à l'extérieur (température Te). Ils sont soumis à la même différence de température Te − T, et les puissances qu'ils apportent à la pièce s'ajoutent : (Te − T)/Rfen à travers la fenêtre, et Pren = (Te − T)/Rth par le renouvellement d'air (Q15). Ce sont deux résistances en **parallèle** : leurs conductances s'ajoutent.
 
 $$
-\boxed{R_4 = R_{fenêtre} + R_{échangeur}}
+\frac{1}{R_4} = \frac{1}{R_{\text{fen}}} + \frac{1}{R_{th}}
 $$
+
+$$
+\boxed{R_4 = \frac{R_{\text{fen}}\, R_{th}}{R_{\text{fen}} + R_{th}}}
+$$
+
+Rfen désigne la résistance thermique de la fenêtre et Rth celle de l'échangeur (Q15). Le schéma de la figure 4 le confirme : R4 est branchée directement entre la source Te et le nœud 3.
 
 ### Q18
 #### Solution
 η est la **puissance thermique dégagée par les occupants** de la pièce (quatre personnes, Q6) :
 
 $$
-\boxed{\eta = P_{pers} = 0{,}50\ \text{kW} = 500\ \text{W}}
+\boxed{\eta = P_{pers} \approx 0{,}50\ \text{kW}}
 $$
 
-C'est une source de courant car c'est une puissance (un flux thermique) injectée au nœud 3, supposée indépendante des températures du modèle.
+C'est une source de courant car c'est une puissance (un flux thermique) injectée au nœud 3, indépendante des températures du modèle puisque Ppers est supposée constante (Q6).
 
 ### Q19
 #### Solution
-Pour une seule pièce, la relation (2) s'écrit Pclim = Dm cP (T − Tc), où Dm est le débit massique d'air conditionné injecté dans la pièce. Dans le schéma équivalent, la branche (Tc, R3) fournit au nœud de température T la puissance (T − Tc)/R3. Par identification :
+Pour une seule pièce, la relation (2) s'écrit Pclim = Dm cP (T − Tc), où Dm est le débit massique d'air conditionné injecté dans la pièce. Dans le schéma équivalent, la branche (R3, Tc) prélève au nœud de température T la puissance (T − Tc)/R3, qui est la puissance extraite de la pièce. Par identification :
 
 $$
 \frac{T - T_c}{R_3} = D_m\, c_P\, (T - T_c)
@@ -294,13 +302,19 @@ X = np.array([28.0, 28.0, 28.0])
 
 ### Q24
 #### Solution
-Schéma d'Euler explicite :
+Méthode d'Euler explicite : on confond la dérivée en tk avec le taux d'accroissement sur un pas.
 
 $$
-\boxed{X(t_{k+1}) = X(t_k) + \Delta t\, \bigl(A\, X(t_k) + B\, U\bigr)}
+\boxed{X(t_{k+1}) \approx X(t_k) + \Delta t\, \dot{X}(t_k)}
 $$
 
-L'approximation est justifiée si Δt est petit devant la plus petite constante de temps du système, c'est-à-dire devant 1/|λ|max(A) où les λi sont les valeurs propres de A (stabilité et précision de la méthode d'Euler explicite). Ici |λ|max ≈ 1,08·10⁻² s⁻¹, donc τmin ≈ 92 s ≫ Δt = 6 s : le pas de 6 s convient.
+soit, avec l'équation (7) :
+
+$$
+X(t_{k+1}) \approx X(t_k) + \Delta t\, \bigl(A\, X(t_k) + B\, U\bigr)
+$$
+
+L'approximation (développement limité à l'ordre 1) est justifiée si Δt est petit devant la plus petite constante de temps du système, c'est-à-dire devant 1/|λ|max(A) où les λi sont les valeurs propres de A (stabilité et précision de la méthode d'Euler explicite). Ici |λ|max ≈ 1,08·10⁻² s⁻¹, donc τmin ≈ 92 s ≫ Δt = 6 s : le pas de 6 s convient.
 
 ### Q25
 #### Solution
@@ -314,42 +328,72 @@ T.append(X[2])
 
 ### Q26
 #### Solution
-- **DR1** (η en W en fonction du temps en min) : η = 0 avant t = 10 min ; η = 500 W de 10 min à 80 min (quatre personnes dans la pièce) ; η = 0 après 80 min. Tracé en échelons.
-- **DR2** (Dm en kg/h) : Dm = 0 avant t = 40 min ; Dm = 3 500 kg/h de 40 min à 80 min (registre ouvert en grand) ; Dm = 0 après 80 min (climatisation coupée). Tracé en échelons.
+- **DR1** (η en kW en fonction du temps en min) : η = 0 de 0 à 10 min ; η = 0,50 kW de 10 min à 80 min (quatre personnes dans la pièce) ; η = 0 de 80 à 120 min. Tracé en créneau.
+- **DR2** (Dm en 10³ kg/h) : Dm = 0 de 0 à 40 min ; Dm = 3,5·10³ kg/h de 40 min à 80 min (registre ouvert en grand) ; Dm = 0 de 80 à 120 min (climatisation coupée). Tracé en créneau.
+
+Ces deux créneaux expliquent la figure 5 : la température monte de 28 °C vers 29,3 °C à partir de 10 min, chute vers 22,7 °C à partir de 40 min, puis revient vers 28 °C après 80 min.
 
 ### Q27
 #### Solution
-À t = 40 min, l'ouverture en grand du registre simule un échelon de débit Dm. Sur le DR3, la température décroît depuis sa valeur initiale avec une tangente horizontale à l'origine, puis tend de façon monotone vers une asymptote horizontale, sans dépassement ni oscillation : c'est la réponse indicielle caractéristique d'un **passe-bas du premier ordre**. Le modèle H(p) = H0/(1 + τp) est donc approprié.
+À t = 40 min, l'ouverture en grand du registre impose un échelon de débit Dm. Sur le DR3, la température part avec une **pente non nulle** (rupture de pente nette à t = 40 min, sans tangente horizontale), puis décroît de façon monotone, sans dépassement ni oscillation, vers une asymptote horizontale. C'est l'allure exponentielle de la réponse indicielle d'un **passe-bas du premier ordre** ; une tangente horizontale à l'origine aurait signalé un ordre supérieur. Le modèle H(p) = H0/(1 + τp) est donc approprié.
+
+Le modèle d'état est d'ordre 3, mais ses deux autres modes, liés aux murs et au mobilier, ont des constantes de temps de plusieurs heures (coefficients de A de l'ordre de 10⁻⁵ s⁻¹) : ils n'évoluent pratiquement pas pendant les dix minutes observées.
 
 ### Q28
 #### Solution
-Méthode d'identification sur le DR3, en unités SI : l'échelon de débit vaut ΔDm = 3 500 kg/h = 0,972 kg/s.
-
-Gain statique (régime permanent) :
+L'échelon de débit appliqué à t = 40 min vaut, en unités SI :
 
 $$
-\boxed{H_0 = \frac{\Delta T(\infty)}{\Delta D_m}\ \text{en K·s/kg}}
+\Delta D_m = \frac{3{,}5\cdot 10^{3}}{3600} \approx 0{,}97\ \text{kg}\cdot\text{s}^{-1}
 $$
 
-(signe négatif, car T diminue quand Dm augmente). Constante de temps : instant où ΔT(t) atteint 63 % de ΔT(∞) (ou τ = tr5%/3, ou intersection de la tangente à l'origine avec l'asymptote).
-
-Limite : le DR3 est une image non lisible dans le texte extrait. Cohérence déductible du modèle matriciel (Q21) : à l'équilibre, T = [(g1/2 + g4)Te + g3 Tc + η]/(g1/2 + g3 + g4), ce qui donne environ 31,0 °C sans climatisation (η = 500 W) et 21,5 °C avec climatisation maximale, soit ΔT ≈ −9,4 °C pour ΔDm = 0,972 kg/s, d'où H0 ≈ −9,7 K·s/kg.
-
-### Q29
-#### Solution
-Méthode : sur la figure 7, à la pression de fonctionnement choisie de 70 Pa, relever pour chaque inclinaison θ ∈ {0°, 15°, 30°, 45°, 60°} le débit du point de fonctionnement (intersection de la caractéristique du ventilateur et de celle de la conduite ; exemple donné : 3 000 tr/min et θ = 30° → 1 000 m³/h). Les deux ventilateurs doublent le débit. Convertir en débit massique (Dm = ρ Dv avec ρ ≈ 1,2 kg/m³), porter Dm = f(θ) sur le DR4, et modéliser par la droite affine :
+**Gain statique.** Sur le DR3, la température passe de 29,25 °C (palier avant 40 min) à 22,65 °C (asymptote) : ΔT(∞) ≈ −6,6 K. Le gain statique est le rapport des variations en régime permanent :
 
 $$
-\boxed{D_m = K_R\, \theta + D}
+H_0 = \frac{\Delta T(\infty)}{\Delta D_m} \approx \frac{-6{,}6}{0{,}97}
 $$
 
-KR = pente de la droite, D = ordonnée à l'origine. Cohérence : registre fermé à θ = 90° → Dm = 0 → D = −90 KR. (Les valeurs numériques se lisent sur la figure 7, image non lisible dans le texte extrait : limite signalée dans la revue.)
+$$
+\boxed{H_0 \approx -6{,}8\ \text{K}\cdot\text{s}\cdot\text{kg}^{-1}}
+$$
+
+H0 est négatif : la température baisse quand le débit d'air conditionné augmente.
+
+**Constante de temps.** Une réponse du premier ordre a parcouru 63 % de sa variation totale à l'instant 40 min + τ, c'est-à-dire quand T = 29,25 − 0,63 × 6,6 ≈ 25,1 °C. On lit cet instant à t ≈ 41,5 min, d'où :
+
+$$
+\boxed{\tau \approx 1{,}5\ \text{min} = 90\ \text{s}}
+$$
+
+Vérifications : la tangente à l'origine coupe l'asymptote au même instant (41,5 min) ; la température entre dans la bande à 5 % (22,65 + 0,05 × 6,6 ≈ 23,0 °C) vers 44,5 min, soit 3τ après l'échelon ; enfin le coefficient dominant de la matrice A (tableau 3), 1,08·10⁻² s⁻¹, correspond à une constante de temps de 93 s.
 
 ## Partie V — Contrôle du débit d'air conditionné
 
+### Q29
+#### Solution
+On travaille à la pression constante de 70 Pa : la vitesse du ventilateur s'adapte pour la maintenir. Sur la figure 7, on relève donc le débit pour lequel la caractéristique de la conduite, à chaque inclinaison, coupe l'horizontale 70 Pa :
+
+| θ (°) | 15 | 30 | 45 | 60 |
+|---|---|---|---|---|
+| Débit d'un ventilateur (m³/h) | ≈ 1 100 | ≈ 840 | ≈ 600 | ≈ 500 |
+
+La caractéristique θ = 0° n'atteint pas 70 Pa dans le domaine tracé (elle ne vaut que 30 Pa à 1 000 m³/h) : ce point n'est pas exploitable. Reportés sur le DR4, les quatre points sont à peu près alignés. La droite qui les approche au mieux joint presque les points extrêmes : sa pente vaut (500 − 1 100)/(60 − 15) ≈ −13 m³·h⁻¹ par degré, et son ordonnée à l'origine environ 1 300 m³/h.
+
+Les deux ventilateurs doublent le débit. Le modèle affine Dm = KR θ + D (θ en degrés) a donc pour coefficients :
+
+$$
+\boxed{K_R \approx -27\ \text{m}^3\cdot\text{h}^{-1}\ \text{par degré}}
+$$
+
+$$
+\boxed{D \approx 2{,}6\cdot 10^{3}\ \text{m}^3\cdot\text{h}^{-1}}
+$$
+
+KR est négatif : le débit diminue quand les volets se ferment. En débit massique (ρ ≈ 1,2 kg·m⁻³ pour l'air), KR ≈ −32 kg·h⁻¹ par degré ≈ −9·10⁻³ kg·s⁻¹ par degré, et D ≈ 3,1·10³ kg·h⁻¹ ≈ 0,87 kg·s⁻¹ : c'est l'ordre de grandeur du débit maximal de 3,5·10³ kg·h⁻¹ de la partie IV. Le modèle s'annule vers θ ≈ 97°, proche de la fermeture du registre (θ = 90°).
+
 ### Q30
 #### Solution
-Fermeture géométrique de la boucle 0-1-4-3-0 : AB + BC + CD + DA = 0, avec AB = 1,3 x1, BC = 2,5 y0, CD = 2,8 x4 et DA = 1,8 x3 (paramétrage de l'annexe). Projection sur x0 et y0 :
+Fermeture géométrique de la boucle 0-1-4-3-0 : AB + BC + CD + DA = 0, avec (paramétrage de l'annexe) AB = 1,3 l x1, BC = 2,8 l x4, CD = 1,8 l x3 et DA = −AD = −2,5 l y0. Après division par l, la projection sur x0 et y0 donne :
 
 $$
 1{,}3\cos\theta_1 + 2{,}8\cos\theta_4 + 1{,}8\cos\theta_3 = 0
@@ -369,33 +413,35 @@ Cohérent avec la fonction f du tableau 4.
 
 ### Q31
 #### Solution
-Lignes 15 à 18 de la fonction dichotomie (a < b, f(a) et f(b) de signes contraires) :
+Lignes 15 à 18 de la fonction dichotomie (a < b, f(a) et f(b) de signes contraires), en quatre lignes comme dans le tableau 4 :
 
 ```python
 while b-a>eps :
     m=(a+b)/2
-    if f(a)*f(m)>0 :
-        a=m
-    else :
-        b=m
+    if f(a)*f(m)<=0 : b=m
+    else : a=m
 ```
+
+À chaque tour, la racine reste encadrée par [a, b], dont la longueur est divisée par deux. La boucle s'arrête quand b − a ≤ eps ; la ligne 19 renvoie alors a, valeur approchée de la racine à eps près.
 
 ### Q32
 #### Solution
-La simulation (figure 8) donne une droite : θ = 90 + Kc θ1, avec θ et θ1 en degrés, et
+Sur la figure 8, θ décroît d'environ 92° pour θ1 = 0 jusqu'à environ 0° pour θ1 ≈ 90°. La courbe n'est pas exactement une droite (elle passe par θ ≈ 65° pour θ1 = 45°), mais le modèle imposé, θ = 90 + Kc θ1, part du bon point (θ ≈ 90° pour θ1 = 0). On choisit sa pente pour qu'il rejoigne aussi l'autre extrémité de la plage utile, θ ≈ 0° pour θ1 = 90° :
 
 $$
 \boxed{K_c \approx -1 \quad\text{soit}\quad \theta \approx 90° - \theta_1}
 $$
 
-(car θm = 90 − θ1 pour les volets 1 et 2, θ = 45 + θ3 pour le volet 3, et la géométrie des biellettes donne θ3 ≈ 45° − θ1, donc θ ≈ θm).
+(θ et θ1 en degrés, Kc sans dimension ; l'écart avec la courbe simulée atteint une vingtaine de degrés à mi-course). Comme θm = 90 − θ1, ce modèle revient à écrire θ ≈ θm : les trois volets tournent à peu près du même angle, ce que la Q34 utilise.
 
 ### Q33
 #### Solution
-Système isolé : l'ensemble des pièces mobiles (les trois volets et les biellettes qui les relient). Bilan des puissances :
+Système isolé : l'ensemble des pièces mobiles (les trois volets et les biellettes qui les relient). Bilan des puissances, dans le référentiel du bâti 0 :
 
-- **puissances extérieures** : action de l'air sur chaque volet (moments −MA(θm) z0 en A, −ME(θm) z0 en E, −MD(θ) z0 en D) et puissance motrice Pmoteur→1/0 = Cm θ̇m ;
-- **puissances intérieures** : les liaisons sont parfaites, donc leur puissance est nulle.
+- **puissances extérieures** : action de l'air sur chaque volet (moments −MA(θm) z0 en A, −ME(θm) z0 en E, −MD(θ) z0 en D), puissance motrice Pmoteur→1/0 = Cm θ̇m, et actions du bâti dans les liaisons pivots en A, E et D, de puissance nulle car ces liaisons sont parfaites et le bâti est fixe ;
+- **puissances intérieures** : les liaisons entre pièces mobiles (articulations des biellettes) sont parfaites, donc leur puissance est nulle.
+
+La puissance de l'air sur un volet est le comoment de son torseur d'action et du torseur cinématique du volet, par exemple −MA(θm) θ̇m pour le volet 1.
 
 $$
 P_{ext} = C_m \dot{\theta}_m - M_A(\theta_m)\dot{\theta}_m - M_E(\theta_m)\dot{\theta}_m - M_D(\theta)\dot{\theta}
@@ -429,42 +475,46 @@ $$
 \boxed{H_v(p) \approx K_v = 0{,}8\ °/(\text{N·m})}
 $$
 
-Conclusion : le registre à volets se modélise par un gain pur Hv(p) = Kv, ce qui complète la chaîne de la figure 9.
+Conclusion : le registre à volets se modélise par un gain pur Hv(p) = Kv. Avec la loi débit-angle de la Q29, la chaîne couple moteur → angle des volets → débit s'écrit Dm = KR Kv Cm + D : ce sont les blocs Hv(p), KR et D(p) du schéma de la figure 9.
 
 ## Partie VI — Régulation de la température
 
 ### Q35
 #### Solution
-Pour que le comparateur soustrait deux tensions de même échelle et que l'erreur soit nulle quand T = Tcons, l'adaptateur doit avoir le même gain que le capteur :
+Pour que le comparateur soustraie deux tensions de même échelle et que l'erreur soit nulle quand T = Tcons, l'adaptateur doit avoir le même gain que le capteur :
 
 $$
 \boxed{K_a = K_T = 0{,}05\ \text{V}/°\text{C}}
 $$
 
-Intérêt du correcteur PI : l'action proportionnelle accélère la réponse ; l'action intégrale annule l'écart statique, indispensable ici car les perturbations (T e = 28 °C, apports internes des occupants) laisseraient sinon une erreur permanente (exigence d'écart statique ≤ 1 %).
+Intérêt du correcteur PI : l'action proportionnelle accélère la réponse ; l'action intégrale annule l'écart statique. Elle est indispensable ici : sans elle, la boucle ouverte ne contient aucune intégration (classe 0), et les perturbations constantes (terme D du débit, température extérieure de 28 °C, apports des occupants) laisseraient une erreur permanente, alors que l'écart statique exigé est ≤ 1 %.
 
 ### Q36
 #### Solution
-Le pôle dominant de la FTBO est celui du bâtiment, 1 + τp. On pose Ti = τ (compensation du pôle dominant) :
+Le pôle dominant de la FTBO est celui du bâtiment, p = −1/τ (facteur 1 + τp de H(p)). On le compense par le zéro du correcteur en posant Ti = τ :
 
 $$
 H_c(p)\, H(p) = \frac{K_i (1+\tau p)}{\tau p} \cdot \frac{H_0}{1+\tau p} = \frac{K_i H_0}{\tau p}
 $$
 
-La FTBO (sans les perturbations) vaut donc :
+La FTBO (sans les perturbations) est le produit des blocs de la boucle, du comparateur jusqu'au retour par le capteur. L'adaptateur Ka, placé avant le comparateur, n'en fait pas partie :
 
 $$
-\boxed{FTBO(p) = K_a K_T K_m K_v K_R \frac{K_i H_0}{\tau p} = \frac{K_{BO}}{p}}
+\boxed{FTBO(p) = K_T K_m K_v K_R\, \frac{K_i H_0}{\tau p} = \frac{K_{BO}}{p}}
 $$
 
-avec KBO = Ka KT Km Kv KR Ki H0/τ : forme canonique d'un intégrateur pur.
+avec KBO = KT Km Kv KR Ki H0/τ : forme canonique d'un intégrateur pur. KBO est positif pour Ki > 0, car KR (Q29) et H0 (Q28) sont tous deux négatifs.
+
+Ordre de grandeur avec les valeurs relevées : KBO/Ki ≈ 0,05 × 0,01 × 0,8 × 9·10⁻³ × 6,8/90 ≈ 2,7·10⁻⁷ s⁻¹, cohérent avec la valeur 2·10⁻⁷ fournie à la Q39 compte tenu de la précision des lectures.
 
 ### Q37
 #### Solution
-FTBF = FTBO/(1 + FTBO) = KBO/(p + KBO) : unique pôle réel −KBO < 0, donc le système bouclé est **stable**. De plus, la FTBO = KBO/p offre une marge de phase de 90° et une marge de gain infinie, très supérieures aux exigences (45° et 12 dB).
+La FTBO = KBO/p, avec KBO > 0, a une phase constante de −90° : la marge de phase vaut 90° et la marge de gain est infinie (la phase n'atteint jamais −180°), très au-delà des exigences (45° et 12 dB). Le système bouclé est donc **stable**. On le retrouve sur la FTBF = KBO/(p + KBO) (Q38), dont l'unique pôle −KBO est réel négatif.
 
 ### Q38
 #### Solution
+Comme Ka = KT (Q35), le schéma se ramène à un retour unitaire et FTBF = FTBO/(1 + FTBO) :
+
 $$
 \boxed{FTBF(p) = \frac{K_{BO}}{p + K_{BO}} = \frac{1}{1 + \dfrac{p}{K_{BO}}}}
 $$
@@ -495,17 +545,24 @@ $$
 
 ### Q40
 #### Solution
-Il faut ajouter un bloc de **saturation** [0 ; 90°] sur la voie θ (en sortie de Hv(p), ou sur la commande du moteur) pour modéliser la limitation θ ∈ [0, 90°]. Conséquence : dès que la commande exigerait θ hors de [0, 90°], le système n'est plus linéaire — la régulation est ralentie (temps de réponse allongé), un dépassement peut apparaître, et les critères de rapidité et d'amortissement du cahier des charges sont dégradés par rapport au modèle linéaire (avec aussi un risque d'emballement de l'action intégrale, « windup »).
+Il faut ajouter un bloc de **saturation** [0 ; 90°] sur la voie θ (en sortie de Hv(p), ou sur la commande du moteur) pour modéliser la limitation θ ∈ [0, 90°]. Conséquence : dès que la commande exigerait θ hors de [0, 90°], le système n'est plus linéaire — la régulation est ralentie (temps de réponse allongé), un dépassement peut apparaître, et les critères de rapidité et d'amortissement du cahier des charges sont dégradés par rapport au modèle linéaire (avec aussi un risque d'emballement de l'action intégrale, « windup »). La précision n'est pas touchée : l'angle d'équilibre (une trentaine de degrés avec les valeurs des Q28 et Q29) reste dans la plage permise, et l'action intégrale annule toujours l'écart statique.
 
 ### Q41
 #### Solution
-La simulation finale montre la température passer de 28 °C à 24 °C : écart statique nul grâce à l'action intégrale, temps de réponse à 5 % d'environ 2 500 s pour une variation de 4 °C (critère de rapidité réglé par Ki), dépassement limité (D1 ≤ 35 %), et marges de stabilité très supérieures aux exigences (marge de phase 90° ≥ 45°, marge de gain infinie ≥ 12 dB avec la compensation du pôle dominant). **Le cahier des charges de l'asservissement est respecté.** (La figure 10 étant une image non lisible dans le texte extrait, cette conclusion est fondée sur le modèle ; limite signalée dans la revue.)
+Lecture de la figure 10 (la température passe de 28 °C à 24 °C, soit une variation de 4 °C) :
+
+- **Précision** : la température se stabilise à 24 °C. L'écart statique est nul (action intégrale), donc inférieur à 1 % : critère respecté.
+- **Rapidité** : la bande à ±5 % de la variation est 24 ± 0,2 °C. La température y entre définitivement vers t ≈ 2 000 s, quand elle repasse par 23,8 °C en remontant : tr5% ≈ 2 000 s < 2 500 s, critère respecté.
+- **Amortissement** : la température descend jusqu'à environ 22,7 °C (vers t ≈ 350 s) avant de remonter, soit D1 ≈ (24 − 22,7)/4 ≈ 32 % < 35 % : critère respecté, de peu.
+- **Stabilité** : la réponse converge sans oscillation entretenue, et le modèle linéaire donne une marge de phase de 90° et une marge de gain infinie (Q37) : critères respectés.
+
+**Le cahier des charges de l'asservissement est respecté**, avec peu de marge sur le dépassement et sur la rapidité. Le dépassement n'est pas prévu par la FTBF du premier ordre de la Q38, établie sans les perturbations. Il s'explique par le terme constant D de la loi de débit et par la saturation : au départ le registre est grand ouvert (θ = 0), le débit D fait chuter la température avec la constante de temps de la pièce (τ ≈ 90 s), bien plus vite que la boucle ne réagit (1/KBO ≈ 830 s) ; l'action intégrale referme ensuite lentement les volets et ramène la température à 24 °C.
 
 ## Bilan
 
 - **Thermique du bâtiment** : premier principe en régime permanent sur un flux (Q10, Q11) ; échangeur à contre-courant modélisé par deux équations différentielles couplées, dont la différence est constante (Q13), ce qui donne Pren = dm cP (Te − T)/(1 + 2NKthL/(dm cP)) et une résistance thermique équivalente (Q15) ; efficacité de Carnot pour la machine ditherme (Q8).
-- **Analogie électro-thermique** : loi des nœuds aux trois nœuds du schéma équivalent (Q20), mise sous forme Ẋ = A X + B U (Q21), avec R3 = 1/(Dm cP) variable (Q19) et η = Ppers (Q18).
-- **Résolution numérique** : Euler explicite X(tk+1) = X(tk) + Δt(A X(tk) + B U), justifié si Δt ≪ τmin (Q24), complété en Python (Q22, Q23, Q25) ; identification d'un premier ordre par la réponse indicielle (Q27, Q28 : H0 = ΔT(∞)/ΔDm, τ à 63 %).
-- **Registre à volets** : fermeture géométrique projetée puis élimination d'un angle (Q30), dichotomie (Q31), loi linéaire θ ≈ 90° − θ1 (Q32), bilan de puissances et TEC à vitesse négligeable donnant Cm = 1,2 θ et Hv(p) ≈ Kv = 0,8 °/(N·m) (Q33, Q34).
-- **Asservissement** : adaptateur Ka = KT (Q35), correcteur PI avec Ti = τ pour compenser le pôle dominant → FTBO = KBO/p (Q36), FTBF du premier ordre stable (Q37, Q38), réglage tr5% ≈ 3/KBO = 2 500 s → Ki = 6,0·10³ (Q39), saturation [0 ; 90°] et ses conséquences (Q40), vérification du cahier des charges (Q41).
-- **Limites** : questions appuyées sur des figures images non OCRisées (figures 2, 5, 7, 8, 10, DR1–DR4) traitées par la méthode et les réponses déductibles du texte (notamment η = 0,50 kW → 125 W/personne à 24 °C, et la cohérence des matrices A, B avec g3 = Dm cP) ; aucune valeur non déductible n'est inventée, les limites sont détaillées dans la revue.
+- **Analogie électro-thermique** : fenêtre et échangeur en parallèle pour R4 (Q17), loi des nœuds aux trois nœuds du schéma équivalent (Q20), mise sous forme Ẋ = A X + B U (Q21), avec R3 = 1/(Dm cP) variable (Q19) et η = Ppers (Q18).
+- **Résolution numérique** : Euler explicite X(tk+1) = X(tk) + Δt(A X(tk) + B U), justifié si Δt ≪ τmin (Q24), complété en Python (Q22, Q23, Q25) ; identification d'un premier ordre sur la réponse indicielle du DR3 (Q27, Q28 : H0 = ΔT(∞)/ΔDm ≈ −6,8 K·s·kg⁻¹, τ ≈ 90 s lu à 63 %).
+- **Registre à volets** : loi débit-angle affine relevée à 70 Pa, KR ≈ −27 m³·h⁻¹ par degré et D ≈ 2,6·10³ m³·h⁻¹ pour deux ventilateurs (Q29), fermeture géométrique projetée puis élimination d'un angle (Q30), dichotomie (Q31), loi linéaire θ ≈ 90° − θ1 (Q32), bilan de puissances et TEC à vitesse négligeable donnant Cm = 1,2 θ et Hv(p) ≈ Kv = 0,8 °/(N·m) (Q33, Q34).
+- **Asservissement** : adaptateur Ka = KT (Q35), correcteur PI avec Ti = τ pour compenser le pôle dominant → FTBO = KBO/p avec KBO = KT Km Kv KR Ki H0/τ (Q36), FTBF du premier ordre stable (Q37, Q38), réglage tr5% ≈ 3/KBO = 2 500 s → Ki = 6,0·10³ (Q39), saturation [0 ; 90°] et ses conséquences (Q40), cahier des charges vérifié sur la figure 10 : écart statique nul, tr5% ≈ 2 000 s, D1 ≈ 32 % (Q41).
+- **Lectures graphiques** : les valeurs relevées sur les figures 2, 7, 8 et 10 et sur le DR3 (Q5, Q6, Q28, Q29, Q32, Q41) sont connues à quelques pour cent près.
