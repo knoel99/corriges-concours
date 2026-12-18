@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tpc_maths_2020/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f37e500da973523a2abae753da6660df4bd38555#diff-4afc60431f18462d7207d9216a116209fc1db5ab8d367f4b7210c1a9b2bdaac1) |
 
 ## Présentation du sujet
 
