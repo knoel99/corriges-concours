@@ -14,12 +14,12 @@ tend vers $0$, alors $\zeta$ n'a pas de zéro de partie réelle $>\frac12$. Le r
 |---|---|---|---|
 | A-I | Q1–Q3 | $\zeta$ sur $]1,+\infty[$ : convergence normale, continuité, signe | séries de fonctions |
 | A-II | Q4–Q10 | produit eulérien, non-annulation sur $\operatorname{Re}(s)>1$ | familles sommables, séries numériques, logarithme |
-| A-III | Q11 | $\int_0^1|t^{s-1}|^2=\frac1{2\operatorname{Re}(s)-1}$ | intégrales de Riemann |
+| A-III | Q11 | $\int_0^1\vert t^{s-1}\vert ^2=\frac1{2\operatorname{Re}(s)-1}$ | intégrales de Riemann |
 | A-IV | Q12–Q14 | disques $\mathcal D_d$, intersection des $\Delta_d$ | géométrie du plan complexe, étude de fonction |
 | B-I | Q15–Q21 | valeurs et paliers des $f_k$, transformée de Mellin | partie entière, intégrales généralisées |
 | B-II | Q22–Q24 | prolongement $\zeta(s)=\frac1{s-1}+G(s)$ | comparaison série-intégrale, accroissements finis |
 | B-III | Q25–Q26 | $\int_0^1f_k=\frac{\ln k}k$ | passage à la limite, développement limité |
-| C-I | Q27–Q29 | l'espace $L^2$ et la forme $(f|g)=\int fg$ | intégrabilité, comparaison |
+| C-I | Q27–Q29 | l'espace $L^2$ et la forme $(f\vert g)=\int fg$ | intégrabilité, comparaison |
 | C-II | Q30–Q33 | liberté de $(f_k)$, produit scalaire sur $F$ | algèbre linéaire, partie entière |
 | C-III | Q34–Q36 | Gram-Schmidt, distance $d_n$ | espaces préhilbertiens |
 | D | Q37–Q38 | Cauchy-Schwarz et conclusion | synthèse |
