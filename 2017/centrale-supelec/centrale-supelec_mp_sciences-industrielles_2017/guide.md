@@ -583,7 +583,7 @@ Notons $e(t)=\varphi_c(t)-\varphi(t)$. À la distance de $500\ \mathrm m$, l’�
 
 | Phase | Critère physique | Vérification sur la réponse temporelle |
 |---|---|---|
-| Déplacement à $5\ \mathrm{km\,h^{-1}}$ | Rester sur le prisme de rayon $50\ \mathrm{mm}$ | Vérifier $|e(t)|\leq10^{-4}\ \mathrm{rad}$ pendant la rampe. |
+| Déplacement à $5\ \mathrm{km\,h^{-1}}$ | Rester sur le prisme de rayon $50\ \mathrm{mm}$ | Vérifier $\vert e(t)\vert \leq10^{-4}\ \mathrm{rad}$ pendant la rampe. |
 | Arrêt puis mesure | Être à moins de $100\ \mathrm{\mu m}$ du centre en moins de $1\ \mathrm s$ | Repérer l’entrée définitive de $\varphi$ dans la bande $\varphi_c(T_{\rm op})\pm2\times10^{-7}\ \mathrm{rad}$ et vérifier que le délai depuis $T_{\rm op}$ est inférieur à $1\ \mathrm s$. |
 
 **Pendant la marche**, le correcteur a un gain statique $K_{p1}$ car $F(0)=1$. L’erreur de rampe en régime établi est donc celle calculée en Q21 pour le même gain. Même la borne $\omega_1/(g_0\sqrt a)$ de Q24, environ 60, dépasse $5{,}38$ : le gain synthétisé est suffisant sur ce critère. Le contrôle temporel porte en plus sur les éventuels transitoires.
