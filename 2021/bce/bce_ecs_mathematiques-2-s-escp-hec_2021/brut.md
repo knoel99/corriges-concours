@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bce/bce_ecs_mathematiques-2-s-escp-hec_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2a7baa85fbd7a94a401e43c97c614328532489c3#diff-8271bf71da5e7d3673e878b172293202a97ca8692df2c35cc8b3069fa766ff14) |
 
 ## Présentation du sujet
 
