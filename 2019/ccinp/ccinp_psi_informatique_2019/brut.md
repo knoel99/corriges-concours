@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_psi_informatique_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@
 
 Langages imposés : **Python** (modules numpy et matplotlib.pyplot supposés importés) et **SQL** pour les questions de bases de données. Annexe page 12 : rappels de syntaxe Python/numpy.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 4 sont des images sans texte. Pour les questions qui s'y appuient (Q16), la méthode et le commentaire attendu sont donnés, la limite de lecture étant signalée.
+**Lecture des figures** : les figures 1 à 3 illustrent les données ; la figure 4 (taux de réussite en fonction de K), sur laquelle porte Q16, est lue sur le PDF du sujet, à environ 0,5 point près.
 
 ## Partie I — Présentation
 
@@ -140,7 +141,7 @@ La fonction renvoie une liste de N distances euclidiennes entre z et chaque lign
 
 ### Q12
 #### Solution
-C'est le **tri fusion** (*merge sort*). Par rapport au tri par insertion (O(N²) au pire et en moyenne sur un ordre aléatoire), il garantit une complexité **O(N log N) dans tous les cas**. Inconvénient du programme proposé : il n'est **pas en place** — chaque appel construit de nouvelles listes (`tmp1`, `tmp2`, tranches `T1[1:]`, concaténations `[T1[0]] + fct(...)`), d'où une consommation mémoire importante et des copies coûteuses (en Python, la fusion par concaténation de listes dégrade de fait la complexité effective).
+C'est le **tri fusion** (*merge sort*). Par rapport au tri par insertion (O(N²) au pire et en moyenne sur un ordre aléatoire), il garantit une complexité **O(N log N) dans tous les cas**. Inconvénient du programme proposé : il n'est **pas en place** — chaque appel construit de nouvelles listes (`tmp1`, `tmp2`, tranches `T1[1:]`, concaténations `[T1[0]] + fct(...)`), d'où une consommation mémoire importante et des copies coûteuses. Pour fusionner deux listes de longueur totale m, chaque appel de `fct` recopie une tranche et concatène des listes, soit jusqu'à O(m) opérations pour placer un seul élément : la fusion coûte O(m²), et le tri entier O(N²), comme le tri par insertion. De plus, `fct` s'appelle récursivement une fois par élément placé : pour une grande liste (N = 100 000 en Q5), la profondeur de récursion dépasse la limite de Python (1 000 appels par défaut) et le programme s'arrête sur une erreur.
 
 ### Q13
 #### Solution
@@ -177,7 +178,11 @@ $$\begin{pmatrix} 23 & 4 & 7 \\ 7 & 11 & 1 \\ 5 & 2 & 40 \end{pmatrix}$$
 
 ### Q16
 #### Solution
-La figure 4 (image non OCRisée ; seuls les axes sont lisibles dans le texte extrait : taux de réussite entre 60 % et 80 % pour K entre 0 et 20) présente le comportement classique de KNN : pour K petit, la décision est très locale, sensible au bruit et aux points atypiques (variance élevée) ; pour K grand, la classe majoritaire d'un voisinage large l'emporte systématiquement (sous-apprentissage, biais élevé) ; le taux de réussite passe donc par un **maximum pour une valeur intermédiaire de K**. Critique : même au mieux, environ un quart des 100 patients test sont mal classés (taux < 80 %) ; le choix de K ne doit pas se faire sur les données d'apprentissage mais par **validation croisée** sur le jeu test ; un K pair peut en outre créer des égalités dans le vote majoritaire.
+**Lecture de la courbe** (figure 4, à environ 0,5 point près) : le taux de réussite reste compris entre 69 % et 75 %. Il vaut environ 70 % pour K = 1 et 2, passe par son minimum (≈ 69 %) pour K = 3, croît ensuite irrégulièrement jusqu'à ≈ 74 % pour K = 8 (valeur retenue en Q15, dont la matrice donne bien 74 %) et K = 11, puis redescend vers ≈ 71 % pour K = 18 et 19.
+
+**Interprétation** : pour K petit, la décision ne dépend que de quelques voisins et reste sensible au bruit et aux points atypiques ; pour K grand, le voisinage déborde sur les autres classes et le vote favorise la classe la plus représentée. Le meilleur compromis se situe vers K = 8 à 11 : le taux passe par un **maximum pour une valeur intermédiaire de K**.
+
+**Critique** : l'efficacité reste moyenne. Au mieux, environ un patient sur quatre est mal classé, ce qui ne suffit pas pour poser seul un diagnostic médical. Le réglage de K ne fait gagner qu'environ 5 points, et sur 100 patients test des écarts de 1 à 2 points entre valeurs voisines de K ne sont pas significatifs (courbe en dents de scie). Choisir K d'après ce même jeu test rend le taux affiché optimiste : il faudrait régler K par **validation croisée** sur les données d'apprentissage et garder le jeu test pour l'évaluation finale. Avec trois classes, le vote peut donner des égalités dès que K ≥ 2, que K soit pair ou impair ; le code les tranche en faveur du plus petit numéro d'état (comparaison stricte, ligne 18) : « normal » l'emporte dès qu'il est à égalité. Enfin, chaque prédiction recalcule N distances et trie N couples : le coût croît avec la taille de la base.
 
 ## Partie III.2 — Classifieur naïf bayésien
 
@@ -200,7 +205,7 @@ def variance(x):
     return s / n
 ```
 
-Complexité linéaire moyenne O(n) : un parcours pour la somme, un second pour la variance (variance « population », divisée par n, comme rappelé dans l'énoncé).
+Complexité linéaire O(n) dans tous les cas : un parcours pour la somme, un second pour la variance, qui n'appelle `moyenne` qu'une fois, hors de la boucle (variance « population », divisée par n, comme rappelé dans l'énoncé).
 
 ### Q18
 #### Solution
@@ -219,6 +224,8 @@ def synthese(data, etat):
 ```
 
 Renvoie une liste de 3 listes de 6 doublets `[moyenne, variance]`, regroupés par valeur de `etat` (0, 1, 2).
+
+**Incohérence de l'énoncé à signaler** : la question demande la variance, mais le modèle de liste écrit σ et le tableau donné ensuite contient des écarts-types. Lues comme variances, ses valeurs donneraient pour le patient de Q21 une probabilité du groupe 0 de l'ordre de 10⁻⁵² au lieu de 1,1·10⁻¹⁵ ; lues comme écarts-types, on retrouve ≈ 3,5·10⁻¹⁵ avant multiplication par P(Y = y₀). La fonction renvoie bien la variance demandée, celle qu'attend `gaussienne(a, moy, v)` : pour réutiliser le tableau, il faut élever au carré sa seconde valeur.
 
 ### Q19
 #### Solution
@@ -239,7 +246,7 @@ def probabiliteGroupe(z, data, etat):
     nb = len(stats)                        # 3 groupes
     probas = []
     for j in range(nb):
-        p = etat.count(j) / N              # a priori P(Y = yj) = fréquence de la classe
+        p = list(etat).count(j) / N        # a priori P(Y = yj) = fréquence de la classe
         for i in range(n):
             moy, var = stats[j][i]
             p = p * gaussienne(z[i], moy, var)
@@ -247,7 +254,7 @@ def probabiliteGroupe(z, data, etat):
     return probas
 ```
 
-Si `etat` est un array numpy, remplacer `etat.count(j)` par `(etat == j).sum()`. La fonction renvoie la liste des 3 probabilités d'appartenance (numérateur de Bayes sous hypothèse d'indépendance : a priori × produit des gaussiennes).
+`etat` est un array numpy, qui n'a pas de méthode `count` : `list(etat)` le convertit d'abord en liste (on peut aussi écrire `(etat == j).sum()`). La fonction renvoie la liste des 3 probabilités d'appartenance (numérateur de Bayes sous hypothèse d'indépendance : a priori × produit des gaussiennes).
 
 ### Q21
 #### Solution
@@ -273,25 +280,29 @@ Le logarithme étant une fonction croissante, l'argmax est conservé : on retien
 
 ### Q23
 #### Solution
-KNN (K = 8), matrice de la page 8 :
+Le taux de réussite est la trace de la matrice de confusion (patients bien classés) divisée par la somme de tous ses coefficients (patients testés).
+
+KNN (K = 8), matrice de la page 8, effectif 34 + 19 + 47 = 100 :
 
 $$\begin{pmatrix} 23 & 4 & 7 \\ 7 & 11 & 1 \\ 5 & 2 & 40 \end{pmatrix} \qquad \text{trace} = 23 + 11 + 40 = 74$$
 
 $$\boxed{\text{taux de réussite KNN} = \frac{74}{100} = 74\ \%}$$
 
-Classifieur naïf bayésien, matrice de l'énoncé :
+Classifieur naïf bayésien, matrice de l'énoncé, effectif 40 + 20 + 60 = 120 :
 
 $$\begin{pmatrix} 23 & 9 & 8 \\ 9 & 10 & 1 \\ 10 & 1 & 49 \end{pmatrix} \qquad \text{trace} = 23 + 10 + 49 = 82$$
 
-$$\boxed{\text{taux de réussite naïf bayésien} = \frac{82}{100} = 82\ \%}$$
+$$\boxed{\text{taux de réussite naïf bayésien} = \frac{82}{120} \approx 68{,}3\ \%}$$
 
-**Discussion** : sur ce jeu de 100 patients test, le classifieur naïf bayésien (82 %) devance KNN à K = 8 (74 %). Pourtant, l'hypothèse d'indépendance des attributs est discutable ici (les six grandeurs biomécaniques sont manifestement corrélées), tandis que KNN ne fait aucune hypothèse de distribution mais dépend du choix de K et de la normalisation min-max. Les deux méthodes restent simples et atteignent les trois quarts à quatre cinquièmes de réussite ; l'écart observé sur 100 échantillons devrait être confirmé par validation croisée avant de conclure.
+**Erreur d'énoncé à signaler** : l'énoncé annonce le même jeu de 100 données test que pour KNN, mais cette matrice totalise 120 patients, dont 40, 20 et 60 par état réel (34, 19 et 47 pour KNN) : ce n'est pas le même jeu test. Le taux se calcule sur l'effectif de la matrice ; diviser 82 par 100 donnerait 82 %, valeur incompatible avec la matrice.
+
+**Discussion** : sur cet exemple, KNN (74 %) fait un peu mieux que le classifieur naïf bayésien (≈ 68 %), sur des jeux test différents toutefois. Les deux méthodes reconnaissent bien le spondylolisthésis (40/47 ≈ 85 % et 49/60 ≈ 82 %), mais séparent mal les patients normaux des hernies discales (23/34 ≈ 68 % et 11/19 ≈ 58 % pour KNN, 23/40 ≈ 57,5 % et 10/20 = 50 % pour le bayésien) : sur la figure 3, ronds et croix se mêlent. L'hypothèse d'indépendance est fausse ici : le tableau 1 vérifie incidence_bassin = orientation_bassin + pente_sacrum (63,03 = 22,55 + 40,48, et de même, à l'arrondi près, sur les autres lignes), et la figure 2 montre des nuages allongés, donc des attributs corrélés (incidence et angle de lordose, par exemple) ; le bayésien naïf en pâtit. Il a en revanche un coût de prédiction faible : une fois `synthese` calculée, classer un patient demande O(n) opérations par groupe, alors que KNN recalcule N distances et trie à chaque patient. À environ 70 % de réussite, aucune des deux méthodes ne suffit pour poser seule un diagnostic ; pour les départager, il faudrait les évaluer sur le même jeu test, idéalement par validation croisée.
 
 ## Bilan
 
 - **SQL** : `SELECT ... WHERE` (Q1), jointure ou sous-requête `IN` (Q2), `GROUP BY` avec `COUNT(DISTINCT ...)` pour compter des patients et non des relevés (Q3).
 - **Numpy** : tableaux homogènes en mémoire contiguë, calculs vectorisés en C (Q4) ; tailles : float32 = 4 o, uint8 = 1 o → 2,5 Mo pour N = 100 000 patients × 6 attributs (Q5).
 - **Visualisation** : séparation par groupe (Q6) ; matrice n×n de sous-figures `subplot(n, n, i*n+j+1)`, scatter hors diagonale avec un marqueur par classe, histogramme sur la diagonale (Q7–Q8).
-- **KNN** : normalisation min-max (Q9), min/max en O(n) (Q10), distance euclidienne (Q11), tri fusion O(N log N) mais non en place ici (Q12–Q13), vote majoritaire sur les K voisins (Q14), matrice de confusion — ligne = réel, colonne = prédit, trace = succès (Q15), choix de K par validation (Q16).
-- **Naïf bayésien gaussien** : moyenne et variance en O(n) (Q17), synthèse [moyenne, variance] par attribut et par classe (Q18), densité gaussienne (Q19), probabilité de groupe = a priori × produit des conditionnelles (Q20), prédiction par argmax (Q21), passage au logarithme contre le sous-flot (Q22), comparaison des taux de réussite (Q23).
-- **Limites** : la figure 4 (taux de réussite en fonction de K) est une image non lisible dans l'extraction texte ; le commentaire de Q16 est donné par la méthode et les axes lus (60–80 %, K ∈ [0, 20]), la lecture fine de la courbe restant à faire sur le sujet original.
+- **KNN** : normalisation min-max (Q9), min/max en O(n) (Q10), distance euclidienne (Q11), tri fusion O(N log N) en principe, mais O(N²) et non en place dans le programme proposé (Q12–Q13), vote majoritaire sur les K voisins (Q14), matrice de confusion — ligne = réel, colonne = prédit, trace = succès (Q15), taux de 69 % à 74 % selon K, choix de K par validation croisée (Q16).
+- **Naïf bayésien gaussien** : moyenne et variance en O(n) (Q17), synthèse [moyenne, variance] par attribut et par classe (Q18), densité gaussienne (Q19), probabilité de groupe = a priori × produit des conditionnelles (Q20), prédiction par argmax (Q21), passage au logarithme contre le sous-flot (Q22), taux de réussite = trace / effectif de la matrice : 74 % pour KNN, 82/120 ≈ 68 % pour le bayésien (Q23).
+- **Erreurs d'énoncé à signaler** : le tableau de Q18 donne des écarts-types et non des variances ; la matrice du bayésien (Q23) totalise 120 patients et non 100 ; la ligne 7 de `KNN` doit être `T = tri(T)` (Q14). Les valeurs de la figure 4 (Q16) sont lues à environ 0,5 point près.
