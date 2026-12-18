@@ -187,7 +187,7 @@ Pour une rotation, la contribution est $I\omega^2/2$ ; pour une translation pure
 | Arbre moteur | $\omega_m$ | $I_m\omega_m^2/2$ |
 | Réducteur et pignon 1, ramenés en sortie | $\lambda\omega_m$ | $I_r\lambda^2\omega_m^2/2$ |
 | Vis et pignon 2 | $-\lambda\omega_m$ | $I_V\lambda^2\omega_m^2/2$ |
-| Ensemble 3 | $|\lambda\,\mathrm{pas}\,\omega_m/(2\pi)|$ | $m_3(\lambda\,\mathrm{pas}/(2\pi))^2\omega_m^2/2$ |
+| Ensemble 3 | $\vert \lambda\,\mathrm{pas}\,\omega_m/(2\pi)\vert $ | $m_3(\lambda\,\mathrm{pas}/(2\pi))^2\omega_m^2/2$ |
 
 Le signe d'engrènement est indispensable en cinématique mais disparaît dans l'énergie, qui est quadratique en vitesse.
 

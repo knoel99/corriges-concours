@@ -352,7 +352,7 @@ La zone amincie occupe $0\le z<z_l$, dans la limite de la hauteur du cadre.
 
 À tracer avec $z$ descendant : les deux interfaces sont $x_\pm=\pm(e_0/2)\sqrt{z/z_l}$ jusqu'au raccordement, puis $x_\pm=\pm e_0/2$. La calotte est donc une parabole de sommet $O$. Voici les points du tracé des **deux branches symétriques** :
 
-| $2|x|/e_0$ (en valeur absolue) | $0$ | $1/2$ | $1$ |
+| $2\vert x\vert /e_0$ (en valeur absolue) | $0$ | $1/2$ | $1$ |
 |---|---:|---:|---:|
 | $z/e_0$ sur la calotte à $t_1$ | $0$ | $1/40$ | $1/10$ |
 | $z/e_0$ sur la calotte à $t_2$ | $0$ | $5/4$ | $5$ |
@@ -464,8 +464,8 @@ Le plan est négatif, donc $u_0<0$. Allure des courbes, avec une asymptote horiz
 
 | Courbe | $x=0$ au premier ordre | Sens vers $x>0$ | $x\to\infty$ |
 |---|---:|:---:|---:|
-| $c_+$ | $c_0(1+|u_0|)$ | décroissante | $c_0$ par au-dessus |
-| $c_-$ | $c_0(1-|u_0|)$ | croissante | $c_0$ par en dessous |
+| $c_+$ | $c_0(1+\vert u_0\vert )$ | décroissante | $c_0$ par au-dessus |
+| $c_-$ | $c_0(1-\vert u_0\vert )$ | croissante | $c_0$ par en dessous |
 
 **$\lambda_D$ est la longueur d'écrantage** : sur cette distance, le module du potentiel et, au premier ordre, les écarts de concentration au volume sont divisés par $\exp(1)$.
 

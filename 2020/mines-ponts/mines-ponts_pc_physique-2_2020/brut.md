@@ -209,8 +209,8 @@ Un déphasage de $+\pi/2$ ajouté à l’argument complexe multiplie par $i$ l�
 
 | Domaine | $S_2(X)$ | $I_2(X)$ |
 |---|---|---|
-| $|X|>|\gamma|b$ | $i\alpha$ | $|\alpha|^2$ |
-| $|X|<|\gamma|b$ | $i\alpha(1-\varphi_0)$ | $|\alpha|^2(1-\varphi_0)^2$ |
+| $\vert X\vert >\vert \gamma\vert b$ | $i\alpha$ | $\vert \alpha\vert ^2$ |
+| $\vert X\vert <\vert \gamma\vert b$ | $i\alpha(1-\varphi_0)$ | $\vert \alpha\vert ^2(1-\varphi_0)^2$ |
 
 Dans le modèle de champ linéarisé :
 

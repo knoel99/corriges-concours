@@ -5,7 +5,8 @@
     python3 scripts/verifier.py <slug> ...   # une ou plusieurs épreuves
 
 Ne juge pas le fond. Vérifie : titre et avertissement en tête, $$ appariés, constructions que
-KaTeX ne rend pas, figures (fichier existant, chemin relatif figures/<nom>.svg, déclarées dans
+KaTeX ne rend pas, barre | dans une formule d'une ligne de tableau (elle coupe la cellule),
+figures (fichier existant, chemin relatif figures/<nom>.svg, déclarées dans
 meta.json, SVG sans script ni lien externe), et qu'aucun fichier revue*, rapport* ou sujet*
 n'est présent dans le dépôt (ni revues, ni rapports de jury, ni sujets). Code de sortie 1 en
 cas d'erreur.
@@ -40,6 +41,8 @@ SVG_INTERDITS = [
 ]
 
 PREFIXES_INTERDITS = ("revue", "rapport", "sujet")
+LIGNE_TABLEAU = re.compile(r"^\s*\|.*\|\s*$", re.M)
+FORMULE = re.compile(r"\$[^$]+\$")
 
 
 def fichiers_interdits(racine: Path) -> list[str]:
@@ -79,6 +82,9 @@ def verifier(dossier: Path) -> list[str]:
         if corps.count("$$") % 2:
             err.append(f"{nom} : nombre impair de $$")
         err += [f"{nom} : construction non rendue : {m}" for m in INTERDITS if re.search(m, corps)]
+        for ligne in LIGNE_TABLEAU.findall(corps):
+            if any(re.search(r"(?<!\\)\|", f) for f in FORMULE.findall(ligne)):
+                err.append(f"{nom} : | dans une formule de tableau, écrire \\vert : {ligne.strip()[:80]}")
         if HTML.search(corps):
             err.append(f"{nom} : HTML <svg>/<img> interdit, utilisez ![…](figures/<nom>.svg)")
         for cible in IMAGE.findall(corps):

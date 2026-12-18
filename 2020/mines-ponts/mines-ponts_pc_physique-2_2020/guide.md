@@ -330,8 +330,8 @@ Le fond uniforme donne un champ commun $\alpha$ dans l’image. La perturbation 
 
 | Zone image | Amplitude $S_1$ | Intensité calculée avec cette amplitude |
 |---|---|---|
-| $|X|>|\gamma|b$ | $\alpha$ | $|\alpha|^2$ |
-| $|X|<|\gamma|b$ | $\alpha[1-i\,2\pi(n_0-1)e/\lambda]$ | $|\alpha|^2[1+(2\pi(n_0-1)e/\lambda)^2]$ |
+| $\vert X\vert >\vert \gamma\vert b$ | $\alpha$ | $\vert \alpha\vert ^2$ |
+| $\vert X\vert <\vert \gamma\vert b$ | $\alpha[1-i\,2\pi(n_0-1)e/\lambda]$ | $\vert \alpha\vert ^2[1+(2\pi(n_0-1)e/\lambda)^2]$ |
 
 Il n’y a pas de terme d’intensité linéaire en $\varphi_0$ : la perturbation et le fond sont en quadrature. Si l’on calcule le contraste demandé avec ces deux carrés de modules, on trouve
 
@@ -352,8 +352,8 @@ Avec la convention d’un ajout de $+\pi/2$ à l’argument complexe, le disque 
 
 | Zone | Champ résultant | Intensité |
 |---|---|---|
-| $|X|>|\gamma|b$ | $i\alpha$ | $|\alpha|^2$ |
-| $|X|<|\gamma|b$ | $i\alpha(1-\varphi_0)$ | $|\alpha|^2(1-\varphi_0)^2$ |
+| $\vert X\vert >\vert \gamma\vert b$ | $i\alpha$ | $\vert \alpha\vert ^2$ |
+| $\vert X\vert <\vert \gamma\vert b$ | $i\alpha(1-\varphi_0)$ | $\vert \alpha\vert ^2(1-\varphi_0)^2$ |
 
 La différence absolue des intensités est $|\alpha|^2|2\varphi_0-\varphi_0^2|$. En divisant par leur somme :
 

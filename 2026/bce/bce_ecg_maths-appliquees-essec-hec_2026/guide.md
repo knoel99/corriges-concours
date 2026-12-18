@@ -22,7 +22,7 @@
 | Préliminaire informatique | 1–3 | norme, test d'isométrie en Python | `numpy`, boucles, booléens |
 | Lemme de Johnson-Lindenstrauss | 4–10 | une matrice gaussienne normalisée est une isométrie approchée pour un ensemble fini | lois normales, indépendance, théorème de transfert, intégrales impropres, Markov, étude de fonction |
 | Ensembles sporadiques | 11–19 | isométrie sur l'ensemble $\mathcal C_k$ des vecteurs à au plus $k$ composantes non nulles | dénombrement, sous-espaces vectoriels, Cauchy-Schwarz, suites arithmético-géométriques, récurrence, série exponentielle |
-| Acquisition comprimée | 20–27 | $Y$ est l'unique solution de $AX=AY$ qui minimise $\langle X\rangle$, puis $|X|$ | inégalités triangulaires, supports disjoints, rang |
+| Acquisition comprimée | 20–27 | $Y$ est l'unique solution de $AX=AY$ qui minimise $\langle X\rangle$, puis $\vert X\vert $ | inégalités triangulaires, supports disjoints, rang |
 
 **Barème publié (rapport 2026).** Préliminaire 8 %, Johnson-Lindenstrauss 30 %, ensembles sporadiques 36 %, acquisition comprimée 26 % ; l'informatique pèse 11 % au total. Les questions les plus pondérées sont 17.b, 18, 3, 7.a, 7.c, 9.b, 2, 5.b, 6.a, 9.c, 10, 12.b, 12.c, 13.c, 16, 19.b, 19.c, 20.c et 25.a. Sur 2 680 copies, la moyenne est de 9,5 et l'écart-type de 5,1 ; le rapport indique 13/20 avec 32 % du barème et 20/20 avec 50 %.
 
