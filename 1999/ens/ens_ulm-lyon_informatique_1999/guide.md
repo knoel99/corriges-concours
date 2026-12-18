@@ -276,9 +276,9 @@ En dimension 2, la figure 2 demande si les implications suivantes subsistent.
 
 | Marque du sujet | Hypothèse | Conclusion demandée |
 |---|---|---|
-| Trèfle vers le haut | $A$ surjectif | $A|_P$ surjectif |
-| Trèfle vers la droite | Surjectivité de $F_q$ vers $F_{f(q)}$ pour un fond $q$ | $A|_P$ surjectif |
-| Trèfle vers la gauche | $A|_P$ injectif (donc bijectif) | Existence d’un fond donnant une restriction bijective |
+| Trèfle vers le haut | $A$ surjectif | $A\vert _P$ surjectif |
+| Trèfle vers la droite | Surjectivité de $F_q$ vers $F_{f(q)}$ pour un fond $q$ | $A\vert _P$ surjectif |
+| Trèfle vers la gauche | $A\vert _P$ injectif (donc bijectif) | Existence d’un fond donnant une restriction bijective |
 
 Ce sont les trois implications laissées **ouvertes** dans le diagramme multidimensionnel. Le théorème de Kari employé en 4.3 réfute la flèche en forme de cœur qui remonterait directement de l’injectivité sur $P$ à l’injectivité globale. Son argument ne réfute aucun de ces trois trèfles. En dimension un, le cycle extrait dans un graphe fini donne un antécédent périodique. La répétition d’une suite de fenêtres ne suffit pas à refermer un pavage dans les deux directions du plan. Un antécédent apériodique d’une image périodique ne serait pas non plus un contre-exemple au premier trèfle, puisqu’un autre antécédent pourrait être périodique. On peut observer que le premier trèfle, s’il était établi, entraînerait le deuxième grâce à 2.5a.
 
