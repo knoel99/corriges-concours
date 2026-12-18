@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/mines-ponts/mines-ponts_mp_chimie_2020/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/01e2d02548718d14551f6425ab9d8a4f11703775#diff-e91c336059706b581f668556c1816dfa4d3bdf56e243542fac38baf0acaeda9d) |
 
 ## Présentation du sujet
 
