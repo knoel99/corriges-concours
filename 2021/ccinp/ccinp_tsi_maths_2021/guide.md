@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_tsi_maths_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -14,9 +15,9 @@
 - **Problème 2 (Q20–Q30)** : convergence et limite des intégrales $I_n = \int_0^{+\infty}\frac{\sin((2n+1)x)}{\sin x}e^{-x}\,\mathrm{d}x$. La clé est l'identité géométrique finie $\sum_{k=-n}^n e^{2ikx} = \frac{\sin((2n+1)x)}{\sin x}$, un découpage en intervalles de longueur $\pi$, puis le lien avec les coefficients de Fourier de la fonction $2\pi$-périodique égale à $e^{-t/2}$ sur $[0,2\pi[$ et le théorème de Dirichlet.
 - **Problème 3 (Q31–Q52)** : rotations du plan et racines $n$-ièmes de l'unité (géométrie complexe) ; marche aléatoire de la boussole sur $\{1,i,-1,-i\}$ (matrice de transition $M$, spectre, diagonalisation) ; puis structure euclidienne sur l'espace $V_f(\Omega)$ des variables aléatoires discrètes finies muni de $\Phi(X,Y)=\mathrm{E}(XY)$, et orthonormalité de lois de Rademacher indépendantes.
 
-Notions du programme mobilisées : dérivation et croissance comparée, développements limités et série entière de l'exponentielle, intégration par parties et convergence normale, reste des séries alternées, fonctions de deux variables (point critique, plan tangent), séries de Fourier et théorème de Dirichlet, géométrie complexe (rotations, racines de l'unité), probabilités (loi binomiale, indépendance, espérance), réduction des matrices symétriques, produits scalaires sur des espaces de variables aléatoires.
+Notions du programme mobilisées : dérivation et croissance comparée, développements limités et série entière de l'exponentielle, intégration par parties et majoration de restes de séries, fonctions de deux variables (point critique, plan tangent), séries de Fourier et théorème de Dirichlet, géométrie complexe (rotations, racines de l'unité), probabilités (loi binomiale, indépendance, espérance), réduction des matrices symétriques, produits scalaires sur des espaces de variables aléatoires.
 
-Questions abordables à ne pas laisser passer : Q1, Q2, Q3, Q7, Q11, Q20, Q21, Q22, Q26, Q31, Q32, Q33, Q36, Q46, Q47, Q50. Questions plus techniques : Q10 (récurrence), Q12 (convergence normale), Q14 (reste + Python), Q17 (DL composé), Q23 (somme géométrique), Q25 (domination + Chasles), Q27 (changement de variables), Q30 (Dirichlet), Q38–Q39 (probabilités totales), Q44 (dimensions), Q52 (projection). Gestion du temps : compter environ 1 h 20 par problème, et garder 10 minutes pour la question Python (Q14).
+Questions abordables à ne pas laisser passer : Q1, Q2, Q3, Q7, Q11, Q20, Q21, Q22, Q26, Q31, Q32, Q33, Q36, Q46, Q47, Q50. Questions plus techniques : Q10 (récurrence), Q12 (intégration terme à terme), Q14 (reste + Python), Q17 (DL composé), Q23 (somme géométrique), Q25 (domination + Chasles), Q27 (changement de variables), Q30 (Dirichlet), Q38–Q39 (probabilités totales), Q44 (dimensions), Q52 (projection). Gestion du temps : compter environ 1 h 20 par problème, dont 10 minutes pour la question Python (Q14) dans le premier problème.
 
 ## Problème 1 — Fonction $x^x$, somme d'une série et point critique d'une surface
 
@@ -83,7 +84,7 @@ $$\boxed{y = 1 + (x-1) = x.}$$
 > Comparer $g(x)$ à l'équation de la tangente trouvée en Q3 : étudier le signe de la différence, que le DL admis développe à l'ordre 2.
 
 > [!INDICATION]
-> Un équivalent en $(x-1)^2$ positif dit que la différence est positive au voisinage, sauf au point de contact.
+> Quel est le signe du premier terme non nul de cet écart de part et d'autre de $1$ ?
 
 #### Solution
 
@@ -102,24 +103,50 @@ $$g(x) - \big(1+(x-1)\big) = (x-1)^2 + o\big((x-1)^2\big) \underset{x\to 1}{\sim
 > Placer les points et données connus : limite en $0^+$, minimum en $e^{-1}$, point $(1,1)$, valeur en $2$, et la tangente $y=x$.
 
 > [!INDICATION]
-> La position relative (Q4) dit de quel côté de la tangente tracer la courbe.
+> Pour étendre la comparaison de Q4 à tout l'intervalle, étudier le signe de $\ln(g(x)/x)$.
 
 #### Solution
 
-Sur $]0,2]$ : la courbe part de la limite $1$ en $0^+$, décroît jusqu'au minimum $(e^{-1}, e^{-1/e}) \approx (0{,}37\,;\,0{,}69)$, croît en passant par $(1,1)$ où elle touche la tangente $y=x$, et atteint $g(2) = 2^2 = 4$. D'après Q4, elle est strictement au-dessus de la tangente sur $]0,2]$ sauf en $(1,1)$. Allure et points caractéristiques :
+Sur $]0,2]$ : la courbe part de la limite $1$ en $0^+$, décroît jusqu'au minimum $(e^{-1}, e^{-1/e}) \approx (0{,}37\,;\,0{,}69)$, croît en passant par $(1,1)$ où elle touche la tangente $y=x$, et atteint $g(2) = 2^2 = 4$. Pour étendre la conclusion locale de Q4, on remarque que, pour $x>0$ et $x\ne 1$,
+
+$$\frac{g(x)}{x}=\exp\big((x-1)\ln x\big)>1,$$
+
+car $x-1$ et $\ln x$ ont le même signe strict. La courbe est donc au-dessus de la tangente sur tout $]0,2]$, avec égalité seulement en $1$.
+
+Les étoiles tracent la courbe et les points la tangente. Le cercle vide indique la limite en $0$. Les points $M$, $A$ et $B$ repèrent respectivement le minimum, le contact et l'extrémité droite.
 
 ```text
-  y
-  4 |                                          ● (2, 4)
-    |                                     .
-    |                                .
-  1 |....................●(1,1)......................  y = x (tangente)
-    |       .         ´      |                 .
-    |    .        ´          |            .
-0,69|  ●´ (e⁻¹, 0,69)        |       .
-    | ´                       |  .
-  0 +------------------------------------------------> x
-    0          0,37 (e⁻¹)   1               2
+    y
+  4 |                                                     B  y = x^x
+    |                                                    *
+    |                                                    *
+    |                                                   *
+    |                                                   *
+    |                                                  *
+    |                                                 *
+  3 |                                                *
+    |                                               *
+    |                                               *
+    |                                              *
+    |                                             *
+    |                                           **
+    |                                          *
+  2 |                                         *          ··  y = x
+    |                                       **       ····
+    |                                      *     ····
+    |                                    **  ····
+    |                                  **····
+    |                               ***··
+    |                            ***·
+  1 o                        **A*
+    |**                 *****·
+    |  *******M*********··
+    |             ····
+    |         ····
+    |     ····
+    | ····
+  0 +--------------------------+--------------------------+---> x
+    0                          1                          2
 ```
 
 > [!METHODE]
@@ -131,7 +158,7 @@ Sur $]0,2]$ : la courbe part de la limite $1$ en $0^+$, décroît jusqu'au minim
 > Sur $[0,1]$, lire sur le graphique deux constantes qui encadrent $g(x)$ : le minimum lu (ou donné) et la valeur $1$.
 
 > [!INDICATION]
-> Comparer $e^{-1/e}$ à $e^{-1}$, puis intégrer l'encadrement $e^{-1} < g(x) < 1$ sur $[0,1]$.
+> Comparer $e^{-1/e}$ à $e^{-1}$ et repérer où $g(x)<1$ avant d'intégrer sur $[0,1]$.
 
 #### Solution
 
@@ -140,18 +167,18 @@ Sur $[0,1]$, le graphique (Q5) montre que la courbe reste entre les deux horizon
 - le minimum de $g$ sur $[0,1]$ vaut $g(e^{-1}) = e^{-1/e} \approx 0{,}69 > e^{-1} \approx 0{,}37$, donc $g(x) > e^{-1}$ sur $[0,1]$ ;
 - $g(x) < 1$ sur $]0,1[$ (la fonction décroît depuis la limite $1$ en $0^+$, puis croît vers $g(1)=1$).
 
-Par croissance de l'intégrale (les fonctions se prolongent continûment en $0$) :
+Ces fonctions sont continues sur $[0,1]$ ($g$ étant prolongée par $g(0)=1$) et les inégalités sont strictes sur $]0,1[$, donc les intégrales vérifient les mêmes inégalités strictes :
 
 $$e^{-1} = \int_0^1 e^{-1}\,\mathrm{d}x < \int_0^1 x^x\,\mathrm{d}x < \int_0^1 1\,\mathrm{d}x = 1,$$
 
 d'où $\boxed{e^{-1} < \int_0^1 x^x\,\mathrm{d}x < 1}$.
 
 > [!PIEGE]
-> L'intégrale est impropre en $0$, mais $g$ se prolonge continûment en $0$ (valeur 1) : on intègre une fonction continue sur $[0,1]$, ce qui justifie les inégalités strictes.
+> Après prolongement, $g(0)=g(1)=1$. L'inégalité stricte sur $]0,1[$ suffit pour obtenir une inégalité stricte entre les intégrales de ces fonctions continues.
 
 ### Partie II — Une approximation plus précise de $\int_0^1 x^x\,\mathrm{d}x$
 
-Rappel de cours : intégration par parties $\int u\,\mathrm{d}v = [uv] - \int v\,\mathrm{d}u$ sur un segment, en passant par les primitives et en justifiant les limites aux bornes. Pour intégrer terme à terme une série de fonctions sur un segment : la convergence normale suffit (théorème d'intégration terme à terme). Pour une série alternée $\sum (-1)^n a_n$ avec $a_n$ positive décroissante tendant vers 0, le reste est majoré par le premier terme négligé.
+Pour intégrer par parties lorsque le logarithme intervient en $0$, travailler d'abord sur $[a,1]$ avec $0<a<1$, puis faire tendre $a$ vers $0$. Pour intégrer une série terme à terme, on peut majorer l'écart entre la somme et la somme partielle par un nombre indépendant de $x$ qui tend vers $0$.
 
 ### II.1 — Un calcul d'intégrales
 
@@ -174,14 +201,14 @@ $$\int_0^1 x^n\,\mathrm{d}x = \left[\frac{x^{n+1}}{n+1}\right]_0^1 = \boxed{\fra
 
 #### Solution
 
-Soit $n \geq 1$ et $k \in \mathbb{N}$ (hypothèse lue $n \in \mathbb{N}^*$, comme en Q9 ; pour $n=0$ la propriété serait fausse : $k=0$ donne la fonction constante $1$, et $k\geq 1$ diverge en $0$). Par croissance comparée, pour tout $k \in \mathbb{N}$ :
+Soit $(n,k)\in\mathbb{N}^*\times\mathbb{N}$ comme dans l'énoncé. Par croissance comparée, on obtient
 
 $$\lim_{x\to 0^+} x^n (\ln x)^k = 0,$$
 
 puisque $n \geq 1$ donne une puissance strictement positive de $x$, qui l'emporte sur toute puissance de $|\ln x|$. La fonction $x \mapsto x^n(\ln x)^k$ est donc prolongeable par continuité en $0$, la valeur du prolongement en $0$ étant $0$. Dans la suite, on note de la même façon la fonction prolongée.
 
 > [!PIEGE]
-> Le prolongement par continuité exige une limite finie : c'est faux pour $n=0, k\geq 1$ ($(\ln x)^k$ diverge), d'où la lecture $n\in\mathbb{N}^*$.
+> Le prolongement par continuité exige une limite finie : c'est faux pour $n=0, k\geq 1$ ($(\ln x)^k$ diverge), d'où l'importance de l'hypothèse $n\in\mathbb{N}^*$.
 
 ### Q9
 
@@ -193,16 +220,18 @@ puisque $n \geq 1$ donne une puissance strictement positive de $x$, qui l'emport
 
 #### Solution
 
-Soit $(n,k) \in \mathbb{N}^* \times \mathbb{N}^*$ (la formule qui suit vaut pour $k \geq 1$ ; le cas $k=0$ relève de Q7). On pose $u = (\ln x)^k$ et $\mathrm{d}v = x^n\,\mathrm{d}x$, donc $\mathrm{d}u = k(\ln x)^{k-1}\frac{\mathrm{d}x}{x}$ et $v = \frac{x^{n+1}}{n+1}$ :
+La relation demandée suppose $k\geq 1$, bien que l'énoncé autorise $k=0$. Pour $k=0$, l'intégrale de droite contiendrait $x^n/\ln x\sim 1/(x-1)$ en $1$ et divergerait. L'intégrale de gauche vaut alors $1/(n+1)$ par Q7.
 
-$$\int_0^1 x^n(\ln x)^k\,\mathrm{d}x = \left[\frac{x^{n+1}}{n+1}(\ln x)^k\right]_0^1 - \frac{k}{n+1}\int_0^1 x^n(\ln x)^{k-1}\,\mathrm{d}x.$$
+Pour $n,k\geq 1$, on intègre par parties sur $[a,1]$ avec $0<a<1$. On pose $u = (\ln x)^k$ et $\mathrm{d}v = x^n\,\mathrm{d}x$, donc $\mathrm{d}u = k(\ln x)^{k-1}\frac{\mathrm{d}x}{x}$ et $v = \frac{x^{n+1}}{n+1}$.
 
-Le crochet vaut $0$ : en $1$, $\ln 1 = 0$ ; en $0$, $x^{n+1}(\ln x)^k \to 0$ d'après Q8. D'où
+$$\int_a^1 x^n(\ln x)^k\,\mathrm{d}x = \left[\frac{x^{n+1}}{n+1}(\ln x)^k\right]_a^1 - \frac{k}{n+1}\int_a^1 x^n(\ln x)^{k-1}\,\mathrm{d}x.$$
+
+Le terme de bord est nul en $1$ et tend vers $0$ en $a$ quand $a\to0^+$, d'après Q8. Les deux intégrandes se prolongent continûment en $0$ par Q8. En passant à la limite, on obtient
 
 $$\boxed{\int_0^1 x^n(\ln x)^k\,\mathrm{d}x = -\frac{k}{n+1}\int_0^1 x^n(\ln x)^{k-1}\,\mathrm{d}x.}$$
 
 > [!METHODE]
-> IPP « LIATE » : on dérive la fonction logarithmique, on intègre la puissance.
+> Dériver la puissance du logarithme fait baisser son exposant d'une unité. Le facteur $1/x$ ainsi obtenu ramène la puissance de $x$ à $n$.
 
 ### Q10
 
@@ -218,7 +247,7 @@ Fixons $n \in \mathbb{N}^*$ et montrons par récurrence sur $k \in \mathbb{N}$ l
 
 $$\mathcal{P}(k) : \int_0^1 x^n(\ln x)^k\,\mathrm{d}x = \frac{(-1)^k k!}{(n+1)^{k+1}}.$$
 
-- **Initialisation** ($k=0$) : Q7 donne $\int_0^1 x^n\,\mathrm{d}x = \frac{1}{n+1} = \frac{(-1)^0 0!}{(n+1)^1}$. ✓
+- **Initialisation** ($k=0$) : Q7 donne $\int_0^1 x^n\,\mathrm{d}x = \frac{1}{n+1} = \frac{(-1)^0 0!}{(n+1)^1}$.
 - **Hérédité** : si $\mathcal{P}(k-1)$ est vraie, Q9 donne
 
 $$\int_0^1 x^n(\ln x)^k\,\mathrm{d}x = -\frac{k}{n+1}\cdot\frac{(-1)^{k-1}(k-1)!}{(n+1)^k} = \frac{(-1)^k k!}{(n+1)^{k+1}}.$$
@@ -227,7 +256,7 @@ Donc pour tout $k \in \mathbb{N}$ :
 
 $$\boxed{\int_0^1 x^n(\ln x)^k\,\mathrm{d}x = \frac{(-1)^k k!}{(n+1)^{k+1}}.}$$
 
-Pour $(n,k) = (0,0)$ : $\int_0^1 x^0(\ln x)^0\,\mathrm{d}x = \int_0^1 1\,\mathrm{d}x = 1 = \frac{(-1)^0 0!}{1^1}$. ✓
+Pour $(n,k) = (0,0)$ : $\int_0^1 x^0(\ln x)^0\,\mathrm{d}x = \int_0^1 1\,\mathrm{d}x = 1 = \frac{(-1)^0 0!}{1^1}$.
 
 ### II.2 — Expression de $\int_0^1 x^x\,\mathrm{d}x$ à l'aide d'une série
 
@@ -246,7 +275,7 @@ $$\boxed{e^z = \sum_{n=0}^{+\infty}\frac{z^n}{n!}, \quad \text{rayon de converge
 > Écrire $x^x = e^{x\ln x}$ et appliquer Q11 à $z = x\ln x$ : il reste à justifier l'intégration terme à terme sur $[0,1]$.
 
 > [!INDICATION]
-> Majorer $|x\ln x|$ sur $[0,1]$ (maximum en $e^{-1}$) pour obtenir une série numérique convergente qui domine : c'est la convergence normale, qui autorise l'échange somme/intégrale.
+> À l'aide de Q2, borner $|x\ln x|$ sur $[0,1]$. Comment majorer le reste de la série exponentielle indépendamment de $x$ ?
 
 #### Solution
 
@@ -254,16 +283,22 @@ Pour $x \in ]0,1]$, $x^x = e^{x\ln x}$, donc d'après Q11 :
 
 $$x^x = \sum_{n=0}^{+\infty}\frac{(x\ln x)^n}{n!}.$$
 
-Posons $u_n(x) = \frac{(x\ln x)^n}{n!}$ sur $]0,1]$, prolongée en $0$ par $u_0(0)=1$ et $u_n(0)=0$ pour $n\geq 1$. Sur $[0,1]$, la fonction $x\mapsto x\ln x$ (prolongée par $0$ en $0$) atteint son maximum en $e^{-1}$ : $|x\ln x| \leq \frac{1}{e}$. Donc
+Posons $u_n(x) = \frac{(x\ln x)^n}{n!}$ sur $]0,1]$, avec $u_0(0)=1$ et $u_n(0)=0$ pour $n\geq 1$. Ces fonctions sont continues sur $[0,1]$ par Q8. D'après Q2, $x\ln x=\ln g(x)$ atteint son minimum $-1/e$ en $e^{-1}$ et son maximum $0$ aux bornes après prolongement.
 
-$$\|u_n\|_\infty \leq \frac{(1/e)^n}{n!} = M_n, \quad \text{avec } \sum_{n\geq 0} M_n = e^{1/e} < +\infty :$$
+Ainsi $|u_n(x)|\leq M_n$ avec $M_n=(1/e)^n/n!$. Par Q11, la série de ces majorants a pour somme $e^{1/e}$. En majorant le reste pour tout $x\in[0,1]$, on obtient
 
-la série $\sum u_n$ converge normalement sur $[0,1]$. Par le théorème d'intégration terme à terme (convergence normale de fonctions continues sur un segment) :
+$$\begin{aligned}
+\left|\int_0^1 x^x\,\mathrm{d}x-\sum_{n=0}^N\int_0^1 u_n(x)\,\mathrm{d}x\right|
+&\leq \int_0^1\left|x^x-\sum_{n=0}^N u_n(x)\right|\,\mathrm{d}x\\
+&\leq \sum_{n=N+1}^{+\infty} M_n.
+\end{aligned}$$
+
+Ce dernier reste tend vers $0$ quand $N\to+\infty$. On en déduit
 
 $$\boxed{\int_0^1 x^x\,\mathrm{d}x = \sum_{n=0}^{+\infty}\frac{1}{n!}\int_0^1 (x\ln x)^n\,\mathrm{d}x = \sum_{n=0}^{+\infty}\frac{1}{n!}\int_0^1 x^n(\ln x)^n\,\mathrm{d}x.}$$
 
 > [!METHODE]
-> Dès qu'on a une série de fonctions sur un segment, penser « convergence normale » pour échanger $\sum$ et $\int$.
+> Une borne du reste indépendante de $x$ permet de contrôler l'erreur sur l'intégrale en multipliant cette borne par la longueur du segment.
 
 ### Q13
 
@@ -272,57 +307,59 @@ $$\boxed{\int_0^1 x^x\,\mathrm{d}x = \sum_{n=0}^{+\infty}\frac{1}{n!}\int_0^1 (x
 
 #### Solution
 
-D'après Q10 appliquée avec $k=n$ : $\int_0^1 x^n(\ln x)^n\,\mathrm{d}x = \frac{(-1)^n n!}{(n+1)^{n+1}}$. En injectant dans Q12 :
+D'après Q10 appliquée avec $k=n$ (pour $n=0$, c'est le cas $(n,k)=(0,0)$) : $\int_0^1 x^n(\ln x)^n\,\mathrm{d}x = \frac{(-1)^n n!}{(n+1)^{n+1}}$. En injectant dans Q12 :
 
 $$\boxed{\int_0^1 x^x\,\mathrm{d}x = \sum_{n=0}^{+\infty}\frac{(-1)^n}{(n+1)^{n+1}}.}$$
 
 ### Q14
 
 > [!INDICATION]
-> L'inégalité admise sur le reste vient de l'estimation des séries alternées : $|R_p|$ est majoré par le premier terme négligé, ici $\frac{1}{(p+2)^{p+2}}$.
+> La borne admise sur $|R_p|$ dépend du premier terme omis. Quel est son indice si le dernier terme ajouté est celui d'indice $p$ ?
 
 > [!INDICATION]
 > Pour la fonction Python : approcher l'intégrale par la somme partielle $S_p$ et augmenter $p$ jusqu'à ce que la borne $\frac{1}{(p+2)^{p+2}}$ soit $\leq e$. Une boucle `while` convient.
 
 > [!INDICATION]
-> Pour la valeur à $10^{-27}$ près : chercher le plus petit $p$ tel que $(p+2)^{p+2} \geq 10^{27}$, en comparant $20^{20}$ et $21^{21}$ à $10^{27}$.
+> Pour une erreur d'au plus $1/27$, comparer les bornes du reste aux deux premiers rangs à la précision demandée.
 
 #### Solution
 
-La suite $a_n = \frac{1}{(n+1)^{n+1}}$ est positive, décroissante et tend vers $0$ ; la série $\sum (-1)^n a_n$ est donc alternée, et l'estimation classique des restes des séries alternées donne
+On approche $I = \int_0^1 x^x\,\mathrm{d}x$ par la somme partielle $S_p = \sum_{n=0}^{p}\frac{(-1)^n}{(n+1)^{n+1}}$. L'énoncé admet la majoration
 
-$$|R_p| = \left|\sum_{n=p+1}^{+\infty}\frac{(-1)^n}{(n+1)^{n+1}}\right| \leq a_{p+1} = \frac{1}{(p+2)^{p+2}},$$
+$$|I-S_p| = |R_p| \leq \frac{1}{(p+2)^{p+2}}.$$
 
-c'est-à-dire l'inégalité admise. On approche $I = \int_0^1 x^x\,\mathrm{d}x$ par la somme partielle $S_p = \sum_{n=0}^{p}\frac{(-1)^n}{(n+1)^{n+1}}$, avec une erreur $|R_p| \leq \frac{1}{(p+2)^{p+2}}$.
+On utilise `Fraction(a, b)` pour représenter exactement le rationnel $a/b$ et éviter les erreurs d'arrondi dans la somme.
 
 ```python
+from fractions import Fraction
+
 def approximation(e):
     p = 0
-    while (p + 2) ** (p + 2) < 1 / e:
+    while Fraction(1, (p + 2) ** (p + 2)) > e:
         p = p + 1
-    somme = 0.0
+    somme = Fraction(0)
     for n in range(p + 1):
-        somme = somme + (-1) ** n / (n + 1) ** (n + 1)
+        somme = somme + Fraction((-1) ** n, (n + 1) ** (n + 1))
     return somme
 ```
 
-La boucle s'arrête au premier entier $p$ tel que $\frac{1}{(p+2)^{p+2}} \leq e$, ce qui garantit $|I - S_p| \leq e$ ; la fonction renvoie $S_p$ (coût en $O(p)$).
+La borne tend vers $0$, donc la boucle s'arrête pour tout $e>0$ au premier entier $p$ tel que $\frac{1}{(p+2)^{p+2}} \leq e$. La fonction renvoie alors $S_p$ et $|I-S_p|\leq e$.
 
-Pour $e = 10^{-27}$ : il faut $(p+2)^{p+2} \geq 10^{27}$. Or $20^{20} \approx 1{,}05\cdot 10^{26} < 10^{27}$ et $21^{21} \approx 5{,}8\cdot 10^{27} > 10^{27}$ : le premier $p$ qui convient est $p = 19$ (vingt termes, $n=0$ à $19$). D'où
+Pour $e=1/27$, la borne vaut $1/4$ au rang $0$ et $1/27$ au rang $1$. Il suffit donc de deux termes.
 
-$$\boxed{\int_0^1 x^x\,\mathrm{d}x \approx 0{,}783430510712134407059264738 \quad \text{à } 10^{-27} \text{ près}.}$$
+$$\boxed{S_1=1-\frac14=\frac34},\qquad \left|\int_0^1 x^x\,\mathrm{d}x-\frac34\right|\leq\frac1{27}.$$
 
 > [!PIEGE]
-> Ne pas confondre le paramètre `e` (la précision demandée) avec la constante d'Euler : ici `e` est un réel strictement positif quelconque, et la condition d'arrêt porte sur $(p+2)^{p+2} \geq 1/e$.
+> Le paramètre `e` désigne la précision demandée. Pour tester exactement le seuil $1/27$, appeler `approximation(Fraction(1, 27))`. L'écriture `1/27` en Python donne un flottant légèrement inférieur au seuil et fait ajouter un terme de plus.
 
 ### Partie III — Étude du point critique de la surface $z = x^y - x$
 
-Rappel de cours : pour $f : (x,y) \mapsto f(x,y)$ de classe $C^1$, un point critique annule les deux dérivées partielles ; le plan tangent en $(a,b)$ a pour équation $z = f(a,b) + \frac{\partial f}{\partial x}(a,b)(x-a) + \frac{\partial f}{\partial y}(a,b)(y-b)$. La position relative s'étudie par le signe de $f(x,y) - z_{\text{tangente}}$, via un DL à deux variables.
+Rappel de cours : pour $f : (x,y) \mapsto f(x,y)$ de classe $C^1$, un point critique annule les deux dérivées partielles ; le plan tangent en $(a,b)$ a pour équation $z = f(a,b) + \frac{\partial f}{\partial x}(a,b)(x-a) + \frac{\partial f}{\partial y}(a,b)(y-b)$. La position relative s'étudie par le signe de $f(x,y) - z_{\text{tangente}}$, en comparant par exemple les valeurs obtenues dans deux directions.
 
 ### Q15
 
 > [!INDICATION]
-> $x^y = e^{y\ln x}$ n'est définie que si $x > 0$ : quel est le domaine de $f$ ?
+> Reprendre la définition de $x^y$ donnée au début du problème. Quelle contrainte impose le logarithme ?
 
 #### Solution
 
@@ -330,7 +367,19 @@ $f(x,y) = x^y - x = e^{y\ln x} - x$ est définie si et seulement si $x > 0$ :
 
 $$\boxed{D_f = \left]0,+\infty\right[\times\mathbb{R},}$$
 
-représenté dans le plan par le demi-plan ouvert situé à droite de l'axe des ordonnées ($x>0$).
+représenté dans le plan par le demi-plan ouvert situé à droite de l'axe des ordonnées ($x>0$). La zone hachurée exclut l'axe en pointillés.
+
+```text
+          y
+          ^
+          :  / / / / / /
+          : / / / / / /
+          :  / / / / / /
+  --------O--------------> x
+          :  / / / / / /
+          : / / / / / /
+          :  / / / / / /
+```
 
 ### Q16
 
@@ -392,7 +441,7 @@ $$f(1+h,1+h) = g(1+h) - (1+h) = h^2 + o(h^2) > 0 \text{ pour } h\neq 0 \text{ as
 D'autre part, Q17 donne, le long de la direction $(1,-1)$ : $f(1+h,1-h) = -h^2 + o(h^2) < 0$ pour $h\neq 0$ assez petit. Dans tout voisinage de $(1,1)$, $f$ prend donc des valeurs strictement supérieures et strictement inférieures à $f(1,1)=0$ : **le point critique $(1,1)$ n'est pas un extremum local** (point col).
 
 > [!METHODE]
-> Pour exclure un extremum local en un point critique, il suffit d'exhiber deux directions le long desquelles la différence change de signe.
+> Pour exclure un extremum local en un point critique, il suffit de trouver, arbitrairement près de ce point, des valeurs strictement plus grandes et d'autres strictement plus petites.
 
 ### Q19
 
@@ -400,7 +449,7 @@ D'autre part, Q17 donne, le long de la direction $(1,-1)$ : $f(1+h,1-h) = -h^2 +
 > Écrire l'équation du plan tangent en $(1,1)$ avec la formule du cours, en utilisant les dérivées partielles de Q16.
 
 > [!INDICATION]
-> Pour la position relative, reprendre le DL de Q17 à deux variables : $f(1+h,1+k)$ s'exprime en fonction de $h$ et $k$ à l'ordre 2.
+> Que montre Q18 sur la position de la surface par rapport à ce plan ? Pour préciser le signe de $f(x,y)$, mettre $x$ en facteur.
 
 #### Solution
 
@@ -408,7 +457,11 @@ Le plan tangent à la surface $z=f(x,y)$ au point $(1,1,0)$ a pour équation
 
 $$z = f(1,1) + \frac{\partial f}{\partial x}(1,1)(x-1) + \frac{\partial f}{\partial y}(1,1)(y-1) = 0,$$
 
-soit $\boxed{z = 0}$ (plan horizontal passant par $(1,1,0)$). Position relative : au voisinage de $(1,1)$, le même développement limité que Q17 donne $f(1+h,1+k) = hk + o(h^2+k^2)$, donc $f(x,y)$ change de signe selon les quadrants autour de $(1,1)$ : **la surface traverse son plan tangent** en $(1,1,0)$ (intersection locale : les deux droites $x=1$ et $y=1$) ; le plan tangent n'est localement ni au-dessus ni au-dessous de la surface.
+soit $\boxed{z = 0}$ (plan horizontal passant par $(1,1,0)$). D'après Q18, **la surface traverse son plan tangent** en $(1,1,0)$. Plus précisément,
+
+$$f(x,y)=x\left(e^{(y-1)\ln x}-1\right).$$
+
+Comme $x>0$ et que $\ln x$ a le signe de $x-1$, cette expression a le signe de $(x-1)(y-1)$. La surface est au-dessus du plan lorsque ce produit est positif et au-dessous lorsqu'il est négatif. Dans $D_f$, l'intersection avec le plan correspond à $x=1$ ou $y=1$.
 
 ## Problème 2 — Calcul d'une limite à l'aide d'une série de Fourier
 
@@ -467,7 +520,7 @@ D'après Q22, $e^{2i(2n+1)x}-1 = 2i\,e^{i(2n+1)x}\sin((2n+1)x)$ et $e^{2ix}-1 = 
 
 $$\sum_{k=-n}^{n} e^{2ikx} = e^{-2inx}\cdot e^{2inx}\cdot\frac{\sin((2n+1)x)}{\sin x} = \boxed{\frac{\sin((2n+1)x)}{\sin x}}.$$
 
-Pour $x \in \pi\mathbb{Z}$, les deux membres valent $2n+1$ : l'égalité vaut pour tout $x \in \mathbb{R}$.
+En $x=p\pi$ avec $p\in\mathbb Z$, le quotient n'est pas défini. La somme de gauche est continue et chacun de ses $2n+1$ termes vaut alors $1$. Le quotient admet donc en chacun de ces points un **prolongement continu de valeur $2n+1$**, que l'on utilise dans la suite.
 
 > [!METHODE]
 > C'est l'identité « noyau de Dirichlet » sous forme finie : à retenir, elle réapparaît dans toutes les sommes de sinus en progression arithmétique.
@@ -479,36 +532,39 @@ Pour $x \in \pi\mathbb{Z}$, les deux membres valent $2n+1$ : l'égalité vaut po
 
 #### Solution
 
-Pour $x>0$, d'après Q23 et l'inégalité triangulaire :
+Pour $x\geq 0$, d'après Q23 et l'inégalité triangulaire :
 
 $$\left|\frac{\sin((2n+1)x)}{\sin x}\right|e^{-x} = \left|\sum_{k=-n}^{n} e^{2ikx}\right|e^{-x} \leq \left(\sum_{k=-n}^{n}1\right)e^{-x},$$
 
-d'où $\boxed{\left|\frac{\sin((2n+1)x)}{\sin x}\right|e^{-x} \leq (2n+1)\,e^{-x}}$ pour tout $x>0$.
+d'où $\boxed{\left|\frac{\sin((2n+1)x)}{\sin x}\right|e^{-x} \leq (2n+1)\,e^{-x}}$ pour tout $x\geq 0$.
 
 ### Q25
 
 > [!INDICATION]
-> En $0$, le quotient $\frac{\sin((2n+1)x)}{\sin x}$ a une limite finie : prolonger l'intégrande. En $+\infty$, dominer par Q24.
+> En chaque multiple de $\pi$, utiliser le prolongement de Q23. Pour la convergence à l'infini, se servir de la majoration de Q24.
 
 > [!INDICATION]
 > Pour la réécriture, découper $[0,+\infty[$ en intervalles $[p\pi,(p+1)\pi]$ (valable car l'intégrale converge) et appliquer Q23 sur chaque morceau.
 
 #### Solution
 
-**Convergence.** Posons $h_n(x) = \frac{\sin((2n+1)x)}{\sin x}e^{-x}$. En $0$, $\frac{\sin((2n+1)x)}{\sin x} \to 2n+1$ : $h_n$ est prolongeable par continuité en $0$ (valeur $(2n+1)$). Sur $]0,+\infty[$, Q24 donne $|h_n(x)| \leq (2n+1)e^{-x}$, fonction intégrable sur $]0,+\infty[$. L'intégrale $I_n$ converge donc (absolument).
+**Convergence.** Avec le prolongement de Q23, la fonction $h_n(x) = \frac{\sin((2n+1)x)}{\sin x}e^{-x}$ est continue sur $[0,+\infty[$. Par Q24, $|h_n(x)| \leq (2n+1)e^{-x}$, dont l'intégrale est finie d'après Q20. L'intégrale $I_n$ converge donc absolument.
 
-**Réécriture.** Par convergence de l'intégrale, $\int_0^{+\infty} = \sum_{p\geq 0}\int_{p\pi}^{(p+1)\pi}$ (Chasles). Sur chaque intervalle $]p\pi,(p+1)\pi[$, Q23 s'applique et la somme sur $k$ est finie, donc
+**Réécriture.** Par la relation de Chasles, pour tout $N\in\mathbb N$,
+
+$$\sum_{p=0}^{N}\int_{p\pi}^{(p+1)\pi}h_n(x)\,\mathrm{d}x
+=\int_0^{(N+1)\pi}h_n(x)\,\mathrm{d}x.$$
+
+Le membre de droite tend vers $I_n$ quand $N\to+\infty$. En utilisant Q23 dans chaque intégrale, on obtient
 
 $$\boxed{I_n = \sum_{p=0}^{+\infty}\int_{p\pi}^{(p+1)\pi}\left(\sum_{k=-n}^{n} e^{2ikx}\right)e^{-x}\,\mathrm{d}x.}$$
 
-(les points $x=p\pi$ sont négligeables).
-
 > [!PIEGE]
-> On ne peut découper $\int_0^{+\infty} = \sum_p \int_{p\pi}^{(p+1)\pi}$ que parce que l'intégrale converge : c'est pourquoi la convergence (Q24) est démontrée avant la réécriture.
+> La convergence de la série des intégrales sur les intervalles successifs ne contrôlerait que les bornes supérieures multiples de $\pi$. On justifie donc d'abord la convergence de l'intégrale grâce à la majoration de Q24.
 
 ### Partie II — Étude de la convergence de $(I_n)$
 
-Rappel de cours : $f$ est ici la fonction $2\pi$-périodique égale à $e^{-t/2}$ sur $[0,2\pi[$ ; ses coefficients de Fourier sont $a_k(f) = \frac{1}{\pi}\int_0^{2\pi}f(t)\cos(kt)\,\mathrm{d}t$ et $b_k(f) = \frac{1}{\pi}\int_0^{2\pi}f(t)\sin(kt)\,\mathrm{d}t$, de sorte que $\int_0^{2\pi} f(t)e^{ikt}\,\mathrm{d}t = \pi(a_k(f)+i b_k(f))$. Par parité, $a_{-k}=a_k$ et $b_{-k}=-b_k$.
+Rappel de cours : $f$ est ici la fonction $2\pi$-périodique égale à $e^{-t/2}$ sur $[0,2\pi[$ ; ses coefficients de Fourier sont $a_k(f) = \frac{1}{\pi}\int_0^{2\pi}f(t)\cos(kt)\,\mathrm{d}t$ et $b_k(f) = \frac{1}{\pi}\int_0^{2\pi}f(t)\sin(kt)\,\mathrm{d}t$, de sorte que $\int_0^{2\pi} f(t)e^{ikt}\,\mathrm{d}t = \pi(a_k(f)+i b_k(f))$. La parité de $\cos$ et l'imparité de $\sin$ relient les coefficients d'indices $k$ et $-k$.
 
 ### Q26
 
@@ -524,7 +580,7 @@ $$\boxed{a_k(f)+a_{-k}(f) = 2a_k(f), \qquad b_k(f)+b_{-k}(f) = 0.}$$
 ### Q27
 
 > [!INDICATION]
-> Dans chaque intégrale $\int_{p\pi}^{(p+1)\pi}$, poser $t = 2x-2p\pi$ ; alors $e^{-x}$ fait apparaître $e^{-t/2}=f(t)$ et un facteur $e^{-p\pi}$, et $e^{2ikx}$ devient $e^{ikt}$ car $e^{2ikp\pi}=1$.
+> Dans chaque intégrale $\int_{p\pi}^{(p+1)\pi}$, poser $t = 2x-2p\pi$ ; alors $e^{-x}$ fait apparaître $e^{-t/2}=f(t)$ pour $0\leq t<2\pi$ et un facteur $e^{-p\pi}$, et $e^{2ikx}$ devient $e^{ikt}$ car $e^{2ikp\pi}=1$.
 
 > [!INDICATION]
 > Ne pas oublier le jacobien $\mathrm{d}x = \mathrm{d}t/2$.
@@ -577,10 +633,10 @@ $$\frac{a_0(f)}{2} + \sum_{k=1}^{+\infty}a_k(f) = \frac{f(0^+)+f(0^-)}{2} = \fra
 
 Par Q29, quand $n\to+\infty$ :
 
-$$\boxed{I_n \underset{n\to+\infty}{\longrightarrow} \frac{\pi}{1-e^{-\pi}}\cdot\frac{1+e^{-\pi}}{2} = \frac{\pi}{2}\cdot\frac{1+e^{-\pi}}{1-e^{-\pi}} = \frac{\pi}{2}\coth\frac{\pi}{2}.}$$
+$$\boxed{I_n \underset{n\to+\infty}{\longrightarrow} \frac{\pi}{1-e^{-\pi}}\cdot\frac{1+e^{-\pi}}{2} = \frac{\pi}{2}\cdot\frac{1+e^{-\pi}}{1-e^{-\pi}}.}$$
 
 > [!METHODE]
-> Dirichlet en un point de discontinuité : la série de Fourier converge vers la demi-somme des limites à droite et à gauche, pas vers $f(0)$.
+> En un point de saut, le théorème de Dirichlet donne la demi-somme des deux limites latérales. Ici, cette moyenne diffère de $f(0)$.
 
 ## Problème 3 — Variables aléatoires à valeurs dans $\{-1,1\}$
 
@@ -659,7 +715,7 @@ $$\boxed{\omega_0 = 1,\quad \omega_1 = i,\quad \omega_2 = -1,\quad \omega_3 = -i
 ### Q37
 
 > [!INDICATION]
-> Distinguer les deux valeurs de $D_n$ : $D_n=1$ donne le facteur $e^{i\pi/2}=i$ (sens direct), $D_n=-1$ donne $e^{-i\pi/2}=-i$. Dans les deux cas, $A_{n+1}$ s'obtient en multipliant $A_n$ par $e^{i\pi D_n/2}$.
+> Par quelle rotation passe-t-on d'un point de la boussole au suivant dans le sens trigonométrique ? Dans le sens inverse ? Traduire chaque cas avec $r_\theta$, en distinguant les deux valeurs de $D_n$.
 
 #### Solution
 
@@ -757,7 +813,7 @@ Les colonnes de $M$ sont $c_1 = c_3 = (0,\frac{1}{2},0,\frac{1}{2})^T$ et $c_2 =
 
 $$\operatorname{Im} M = \operatorname{Vect}(c_1,c_2), \quad \boxed{\text{une base de } \operatorname{Im} M \text{ est } \left\{(0,\tfrac{1}{2},0,\tfrac{1}{2})^T,\;(\tfrac{1}{2},0,\tfrac{1}{2},0)^T\right\}, \quad \dim\operatorname{Im} M = 2.}$$
 
-Sous-espaces propres : $E_1 = \operatorname{Vect}((1,1,1,1)^T)$ (Q43, dimension 1), $E_{-1} = \operatorname{Vect}((1,-1,1,-1)^T)$ (Q42, dimension 1), et $E_0 = \ker M = \{v : v_2+v_4=0,\ v_1+v_3=0\} = \operatorname{Vect}((1,0,-1,0)^T,(0,1,0,-1)^T)$ (dimension 2, d'après le théorème du rang : $\dim\ker M = 4-\dim\operatorname{Im}M = 2$). Ainsi
+Sous-espaces propres : $E_0 = \ker M = \{v : v_2+v_4=0,\ v_1+v_3=0\} = \operatorname{Vect}((1,0,-1,0)^T,(0,1,0,-1)^T)$ est de dimension 2 (théorème du rang : $\dim\ker M = 4-\dim\operatorname{Im}M = 2$). D'après Q43 et Q42, $1$ et $-1$ sont valeurs propres, donc $\dim E_1 \geq 1$ et $\dim E_{-1} \geq 1$. Les sous-espaces propres étant en somme directe, la somme de leurs dimensions est au plus $4$, ce qui impose $\dim E_1 = \dim E_{-1} = 1$ : $E_1 = \operatorname{Vect}((1,1,1,1)^T)$ et $E_{-1} = \operatorname{Vect}((1,-1,1,-1)^T)$. Ainsi
 
 $$\dim E_1 + \dim E_{-1} + \dim E_0 = 1+1+2 = 4 = \dim\mathbb{R}^4,$$
 
@@ -769,7 +825,7 @@ ce qui prouve que $\mathbb{R}^4$ est somme directe des sous-espaces propres de $
 > Q38–Q39 s'écrivent matriciellement : $U_{n+1} = M U_n$, donc $U_n = M^n U_0$.
 
 > [!INDICATION]
-> Pour calculer $M^n$ sans peine : diagonaliser $M$ (valeurs propres et vecteurs propres des Q42–Q44), écrire $M = PDP^{-1}$, puis $M^n = PD^nP^{-1}$ avec $D^n = \operatorname{diag}(1,(-1)^n,0,0)$ pour $n\geq 1$. Il reste à appliquer à $U_0$ et à lire les composantes.
+> Les puissances d'une matrice diagonale sont immédiates : comment les résultats de Q40 à Q44 permettent-ils d'en déduire $M^n$ ?
 
 #### Solution
 
@@ -801,7 +857,7 @@ $$E(X) = (-1)\cdot\frac{1}{2} + 1\cdot\frac{1}{2} = \boxed{0}.$$
 
 #### Solution
 
-La fonction nulle appartient à $V_f(\Omega)$. Si $X,Y \in V_f(\Omega)$ et $\lambda \in \mathbb{R}$ : $(X+Y)(\Omega) \subset X(\Omega)+Y(\Omega)$ est fini, et $(\lambda X)(\Omega) = \lambda X(\Omega)$ est fini ; donc $X+Y \in V_f(\Omega)$ et $\lambda X \in V_f(\Omega)$. Ainsi $\boxed{V_f(\Omega) \text{ est un } \mathbb{R}\text{-espace vectoriel}.}$
+$V_f(\Omega)$ est une partie de l'espace vectoriel des fonctions de $\Omega$ dans $\mathbb{R}$. La fonction nulle appartient à $V_f(\Omega)$. Si $X,Y \in V_f(\Omega)$ et $\lambda \in \mathbb{R}$ : $(X+Y)(\Omega) \subset X(\Omega)+Y(\Omega)$ est fini, et $(\lambda X)(\Omega) = \lambda X(\Omega)$ est fini ; donc $X+Y \in V_f(\Omega)$ et $\lambda X \in V_f(\Omega)$. C'en est donc un sous-espace vectoriel, et $\boxed{V_f(\Omega) \text{ est un } \mathbb{R}\text{-espace vectoriel}.}$
 
 ### Q48
 
@@ -866,32 +922,37 @@ $$\boxed{X \in F^\perp.}$$
 ### Q52
 
 > [!INDICATION]
-> Compter $J = \#\{i : X_i=1\}$ : quelle loi a $J$ ? Exprimer $X$ en fonction de $J$.
+> Quelles valeurs prend $\frac{X_i+1}{2}$, et avec quelles probabilités ? Reconnaître ensuite la loi d'une somme de $n$ variables indépendantes de ce type.
 
 > [!INDICATION]
-> Pour la distance, calculer la projection orthogonale de $X$ sur $F$ dans la base orthonormée $(X_i)$ : $\Phi(X,X_i)$ se factorise par indépendance. Que vaut $p_F(X)$ ?
+> Pour la distance, séparer dans $X$ la combinaison linéaire des $X_i$ et la partie constante. Où se situe une variable constante par rapport à $F$ (Q46 ou Q51) ?
 
 #### Solution
 
-**Loi de $X$.** Posons $J = \#\{i : X_i = 1\}$ ; par indépendance des $X_i$, $J \sim \mathcal{B}(n,\frac{1}{2})$, et $X = \frac{1}{2}\sum_{i=1}^n X_i = \frac{2J-n}{2} = J-\frac{n}{2}$. Donc $X$ prend les valeurs $j-\frac{n}{2}$, $j\in\{0,\dots,n\}$, avec
+**Loi de $X$.** Pour tout $i$, posons $B_i = \frac{X_i+1}{2}$. Cette variable vaut $1$ si $X_i = 1$ et $0$ si $X_i = -1$ : elle suit la loi de Bernoulli de paramètre $\frac{1}{2}$. Les $B_i$ sont mutuellement indépendantes, car les $X_i$ le sont. Leur somme $X$ compte les indices $i$ tels que $X_i = 1$ et suit donc la loi binomiale $\mathcal{B}(n,\frac{1}{2})$. Ainsi $X(\Omega) = \{0,\dots,n\}$ et
 
-$$\boxed{P\left(X = j-\frac{n}{2}\right) = \binom{n}{j}\frac{1}{2^n}, \quad j\in\{0,\dots,n\}.}$$
+$$\boxed{P(X = j) = \binom{n}{j}\frac{1}{2^n}, \quad j\in\{0,\dots,n\}.}$$
 
-**Distance à $F$.** Pour chaque $i$ : $\Phi(X,X_i) = \frac{1}{2}\sum_{j=1}^n E(X_jX_i) = \frac{1}{2}\left(E(X_i^2)+\sum_{j\neq i}E(X_j)E(X_i)\right) = \frac{1}{2}(1+0) = \frac{1}{2}$. La base $(X_1,\dots,X_n)$ de $F$ étant orthonormale, la projection orthogonale de $X$ sur $F$ est
+**Distance à $F$.** Notons $C$ la variable aléatoire constante égale à $1$, qui appartient à $V_f(\Omega)$, et $Y = \frac{1}{2}\sum_{i=1}^n X_i$, qui appartient à $F$. Alors
 
-$$p_F(X) = \sum_{i=1}^n \Phi(X,X_i)\,X_i = \frac{1}{2}\sum_{i=1}^n X_i = X.$$
+$$X = \sum_{i=1}^n \frac{X_i}{2} + \frac{n}{2} = Y + \frac{n}{2}\,C.$$
 
-Ainsi $X \in F$ et $\boxed{d(X,F) = \|X-p_F(X)\| = 0.}$ (Au passage, $\|X\|^2 = E(X^2) = \frac{n}{4}$.)
+Pour tout $i$, $\Phi(C,X_i) = E(X_i) = 0$ d'après Q46 (c'est aussi Q51, une variable constante étant indépendante de chaque $X_i$). Par bilinéarité, $C \in F^\perp$. Comme $Y \in F$ et $X - Y = \frac{n}{2}C \in F^\perp$, $Y$ est le projeté orthogonal de $X$ sur $F$. Enfin $\lVert C\rVert^2 = E(C^2) = 1$, donc
+
+$$\boxed{d(X,F) = \lVert X-Y\rVert = \frac{n}{2}\,\lVert C\rVert = \frac{n}{2}.}$$
 
 > [!METHODE]
-> Une combinaison linéaire des vecteurs d'une base orthonormée est toujours dans le sous-espace engendré : ici $X$ est dans $F$ « par construction », et la distance est nulle. Le calcul de $p_F(X)$ le confirme.
+> Pour calculer $d(X,F)$, écrire $X = Y + Z$ avec $Y \in F$ et $Z \in F^\perp$ : alors $Y = p_F(X)$ et $d(X,F) = \lVert Z\rVert$. La formule $p_F(X) = \sum_i \Phi(X,X_i)\,X_i$ redonne ici $Y$, car $\Phi(X,X_i) = \frac{1}{2}$ pour tout $i$.
+
+> [!PIEGE]
+> Ne pas oublier le « $+1$ » de l'énoncé : $X$ n'est pas $\frac{1}{2}\sum X_i$ et n'appartient pas à $F$. La constante $\frac{n}{2}$ est orthogonale à $F$ : c'est elle qui donne la distance.
 
 ## Bilan
 
-- **Problème 1** : $g(x)=x^x$ se lit comme $e^{x\ln x}$ ; dérivée $(1+\ln x)x^x$, minimum $e^{-1/e}$ en $e^{-1}$, limites $1$ en $0^+$ et $+\infty$ en $+\infty$ ; tangente en 1 : $y=x$, courbe au-dessus (Q4) ; graphiquement $e^{-1}<\int_0^1 x^x\,\mathrm{d}x<1$, et exactement $\int_0^1 x^x\,\mathrm{d}x = \sum_{n\geq 0}\frac{(-1)^n}{(n+1)^{n+1}} \approx 0{,}7834305107$ (vingt termes suffisent à $10^{-27}$ près, reste d'une série alternée) ; $f(x,y)=x^y-x$ a pour unique point critique $(1,1)$ (valeur 0), point col : $f(1+h,1+h)\sim h^2$ (Q4) et $f(1+h,1-h)\sim -h^2$ (Q17) ; plan tangent $z=0$, traversé par la surface.
+- **Problème 1** : $g(x)=x^x$ se lit comme $e^{x\ln x}$ ; dérivée $(1+\ln x)x^x$, minimum $e^{-1/e}$ en $e^{-1}$, limites $1$ en $0^+$ et $+\infty$ en $+\infty$ ; tangente en 1 : $y=x$, courbe au-dessus (Q4–Q5) ; graphiquement $e^{-1}<\int_0^1 x^x\,\mathrm{d}x<1$, et exactement $\int_0^1 x^x\,\mathrm{d}x = \sum_{n\geq 0}\frac{(-1)^n}{(n+1)^{n+1}}$ (à $1/27$ près, $S_1=3/4$) ; $f(x,y)=x^y-x$ a pour unique point critique $(1,1)$ (valeur 0), point col : $f(1+h,1+h)\sim h^2$ (Q4) et $f(1+h,1-h)\sim -h^2$ (Q17) ; plan tangent $z=0$, traversé par la surface.
 - **Problème 2** : l'identité $\sum_{k=-n}^n e^{2ikx}=\frac{\sin((2n+1)x)}{\sin x}$ permet de dominer l'intégrande par $(2n+1)e^{-x}$ (convergence de $I_n$) puis de découper en paquets de longueur $\pi$ ; après le changement de variables $t=2x-2p\pi$, on reconnaît les coefficients de Fourier de $f(t)=e^{-t/2}$ : $I_n = \frac{\pi}{1-e^{-\pi}}\left(\frac{a_0(f)}{2}+\sum_{k=1}^n a_k(f)\right)$, et Dirichlet en 0 donne $\lim I_n = \frac{\pi}{2}\frac{1+e^{-\pi}}{1-e^{-\pi}}$.
-- **Problème 3** : rotation complexe $z\mapsto e^{i\theta}z$ ; racines $n$-ièmes $\omega_k = e^{2k\pi i/n}$ permutées cycliquement par $r_{2\pi/n}$ ; la marche sur le carré a pour matrice de transition $M$ (symétrique, de spectre $\{1,-1,0,0\}$), d'où $U_n = M^nU_0$ et $P(A_n=\pm1)=\frac{1+(-1)^n}{4}$, $P(A_n=\pm i)=\frac{1-(-1)^n}{4}$ pour $n\geq 1$ ; $\Phi(X,Y)=E(XY)$ munit $V_f(\Omega)$ d'une structure euclidienne, les lois de Rademacher indépendantes forment une famille orthonormale, et $X=\frac{1}{2}\sum X_i$ (loi $P(X=j-n/2)=\binom{n}{j}/2^n$) est dans $F$, à distance nulle.
+- **Problème 3** : rotation complexe $z\mapsto e^{i\theta}z$ ; racines $n$-ièmes $\omega_k = e^{2k\pi i/n}$ permutées cycliquement par $r_{2\pi/n}$ ; la marche sur le carré a pour matrice de transition $M$ (symétrique, de spectre $\{1,-1,0,0\}$), d'où $U_n = M^nU_0$ et $P(A_n=\pm1)=\frac{1+(-1)^n}{4}$, $P(A_n=\pm i)=\frac{1-(-1)^n}{4}$ pour $n\geq 1$ ; $\Phi(X,Y)=E(XY)$ munit $V_f(\Omega)$ d'une structure euclidienne, les lois de Rademacher indépendantes forment une famille orthonormale, et $X=\sum_{i=1}^n\frac{X_i+1}{2}$ suit la loi binomiale $\mathcal{B}(n,\frac{1}{2})$ ; son projeté orthogonal sur $F$ est $\frac{1}{2}\sum X_i$, d'où $d(X,F)=\frac{n}{2}$.
 
-Méthodes à retenir : passer par $e^{x\ln x}$ pour $x^x$ ; croissance comparée pour les limites en $0^+$ ; IPP en dérivant le logarithme, puis récurrence (Q9–Q10) ; convergence normale pour intégrer terme à terme (Q12) ; reste des séries alternées pour la précision d'une somme (Q14) ; DL composés pour les points critiques (Q17–Q19) ; identité géométrique finie du noyau de Dirichlet (Q23) ; domination puis découpage en paquets (Q24–Q25) ; changement de variables $t=2x-2p\pi$ et $e^{2ikp\pi}=1$ (Q27) ; Dirichlet en un point de discontinuité = demi-somme des limites (Q30) ; théorème spectral pour $M$ symétrique (Q40) ; indépendance $\Rightarrow$ $E(XY)=E(X)E(Y)$ (Q49, Q51) ; loi binomiale pour une somme de Rademacher (Q52).
+Méthodes à retenir : passer par $e^{x\ln x}$ pour $x^x$ ; croissance comparée pour les limites en $0^+$ ; IPP en dérivant le logarithme, puis récurrence (Q9–Q10) ; majoration du reste pour intégrer terme à terme (Q12) et choisir le rang de troncature (Q14) ; DL composés pour les points critiques (Q17–Q19) ; identité géométrique finie du noyau de Dirichlet (Q23) ; domination puis découpage en paquets (Q24–Q25) ; changement de variables $t=2x-2p\pi$ et $e^{2ikp\pi}=1$ (Q27) ; Dirichlet en un point de discontinuité = demi-somme des limites (Q30) ; théorème spectral pour $M$ symétrique (Q40) ; indépendance $\Rightarrow$ $E(XY)=E(X)E(Y)$ (Q49, Q51) ; loi binomiale pour une somme de variables de Bernoulli indépendantes, puis décomposition sur $F$ et $F^\perp$ pour calculer une distance (Q52).
 
-Prérequis à revoir si besoin : croissance comparée et DL usuels, théorème d'intégration terme à terme, séries alternées et théorème de Dirichlet, théorème spectral et réduction, espérance et indépendance, produits scalaires et projection orthogonale.
+Prérequis à revoir si besoin : croissance comparée et DL usuels, restes de séries, théorème de Dirichlet, théorème spectral et réduction, espérance et indépendance, produits scalaires et projection orthogonale.
