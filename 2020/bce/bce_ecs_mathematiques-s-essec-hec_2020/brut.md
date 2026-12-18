@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_ecs_mathematiques-s-essec-hec_2020/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/84311d169c02504c70a21299a8396c07c953d8b4#diff-81d5560e653aa99cb2dbe57ff1113d317f2a965491920054db646ac28c2b5915) |
 
 ## Présentation du sujet
 
