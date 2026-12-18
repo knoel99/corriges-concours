@@ -5,19 +5,18 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/daeea3df011cc0d1ac70c2fc8071ff44b360a7be#diff-5f07c1e97ec8af00c769f5e4b738422c433d982e1b6621ea89a2a0d434a2114c) |
 
 ## Présentation du sujet
 
 Épreuve spécifique filière PSI de Physique-Chimie du concours CCINP, session 2021 (PSI2PC, durée 4 h, calculatrices interdites). Le sujet, « Étude de quelques phénomènes naturels et environnementaux », comporte **six parties indépendantes et 43 questions** :
 
 - **Partie I — Séisme** (Q1–Q12) : oscillateur mécanique amorti forcé (sismographe) et filtrage passe-haut, puis numérisation du signal (échantillonnage, théorème de Shannon, repliement spectral) et électronique (sommateur à A.Li., multiplieur) ;
-- **Partie II — Eutrophisation** (Q13–Q15) : thermochimie des solutions aqueuses (diagramme de prédominance, pKa, produit de solubilité de la struvite) ;
+- **Partie II — Eutrophisation** (Q13–Q15) : équilibres en solution aqueuse (diagramme de prédominance, pKa, produit de solubilité de la struvite) ;
 - **Partie III — Composition et fonte de la banquise** (Q16–Q20) : diagramme binaire eau–NaCl (liquidus, eutectique), courbes de refroidissement, poussée d'Archimède, bilan de hauteur d'eau ;
 - **Partie IV — Tornade** (Q21–Q27) : équations de Maxwell en régime permanent, conservation de la charge et de la masse, tourbillon de Rankine, théorème de Bernoulli, dépression et tenue des tuiles ;
 - **Partie V — Nécessité de la chlorophylle** (Q28–Q30) : bilan de la photosynthèse, gaz parfait, enthalpie libre de réaction et quotient de réaction ;
 - **Partie VI — Séchage des sols** (Q31–Q43) : diffusion de la vapeur d'eau (loi de Fick), évaporation à l'interface, bilan à l'interface mobile, temps de séchage et hauteur limite.
-
-**Limite de la source** : l'extraction texte du sujet ne contient pas le contenu des figures 1 à 12 ni des photos (images non OCRisées). Lorsqu'une question s'appuie sur une figure, la méthode est donnée et seules les valeurs déductibles du texte sont indiquées (base de temps 250 µs/div, 2 480 échantillons, fmax = 496 kHz repérée par le curseur 2, f = 1 kHz lu par le curseur X1 de l'oscillogramme 3) ; la limite est signalée dans la revue.
 
 ## Partie I — Séisme
 
@@ -25,9 +24,9 @@ La partie I comporte deux sous-parties : I.1 (étude du sismographe, Q1–Q5) et
 
 ### Q1
 #### Solution
-Dans le référentiel galiléen, la cote de la masse M est $z_S(t) + z(t)$ et celle du sommet H du support est $z_S(t) + h$ ; la masse étant suspendue sous H, la longueur du ressort vaut $h - z$. Bilan des forces sur M dans le référentiel galiléen : poids $-mg\,\vec{e_z}$, rappel du ressort $+k(h - z - l_0)\,\vec{e_z}$, force de l'amortisseur $-\lambda(\dot{z} - \dot{z}_S)\,\vec{e_z}$ (vitesse relative de M par rapport au support). D'où :
+Dans le référentiel galiléen, la cote de la masse M est $z_S(t) + z(t)$ et celle du sommet H du support est $z_S(t) + h$ ; la masse étant suspendue sous H, la longueur du ressort vaut $h - z$. Bilan des forces sur M dans le référentiel galiléen : poids $-mg\,\vec{e_z}$, rappel du ressort $+k(h - z - l_0)\,\vec{e_z}$, force de l'amortisseur $-\lambda\dot{z}\,\vec{e_z}$ (expression de l'énoncé, qui porte sur la cote de M relative au sol, donc au support). Le principe fondamental de la dynamique, en projection verticale, donne :
 
-$$m\left(\ddot{z} + \ddot{z}_S\right) = k(h - z - l_0) - mg - \lambda\left(\dot{z} - \dot{z}_S\right)$$
+$$m\left(\ddot{z} + \ddot{z}_S\right) = k(h - z - l_0) - mg - \lambda\dot{z}$$
 
 Position d'équilibre (sans séisme, $z_S = 0$ et $z$ constante) :
 
@@ -35,29 +34,31 @@ $$z_{\mathrm{eq}} = h - l_0 - \frac{mg}{k}$$
 
 Avec $u(t) = z(t) - z_{\mathrm{eq}}$, l'équation précédente se met sous la forme :
 
-$$m\ddot{u} + \lambda\dot{u} + ku = \lambda\dot{z}_S - m\ddot{z}_S$$
+$$m\ddot{u} + \lambda\dot{u} + ku = -m\ddot{z}_S$$
+
+Le mouvement du sol n'intervient que par le terme d'inertie $-m\ddot{z}_S$, qui vaut $m\omega^2 Z_0\cos(\omega t)$ pour $z_S = Z_0\cos(\omega t)$.
 
 ### Q2
 #### Solution
 En régime sinusoïdal forcé de pulsation $\omega$, on pose $u = U\,e^{j\omega t}$ et $z_S = Z_S\,e^{j\omega t}$ ($j^2 = -1$). L'équation de Q1 donne :
 
-$$\left(k - m\omega^2 + j\lambda\omega\right)U = \left(m\omega^2 + j\lambda\omega\right)Z_S$$
+$$\left(k - m\omega^2 + j\lambda\omega\right)U = m\omega^2\,Z_S$$
 
-$$H(j\omega) = \frac{U}{Z_S} = \frac{m\omega^2 + j\lambda\omega}{k - m\omega^2 + j\lambda\omega}$$
+$$H(j\omega) = \frac{U}{Z_S} = \frac{m\omega^2}{k - m\omega^2 + j\lambda\omega}$$
 
-C'est un filtre **passe-haut du second ordre** : $|H| \to 0$ quand $\omega \to 0$ (la masse suit le sol) et $|H| \to 1$ quand $\omega \to \infty$ (la masse reste immobile dans le référentiel galiléen).
+C'est un filtre **passe-haut du second ordre** : $|H| \to 0$ quand $\omega \to 0$ (la masse suit le sol) et $|H| \to 1$ quand $\omega \to \infty$ (la masse reste immobile dans le référentiel galiléen). On reconnaît la seconde forme de la figure 2, avec $H_0 = -1$, $\omega_0 = \sqrt{k/m}$ et $\sigma = \lambda/(2\sqrt{km})$.
 
 ### Q3
 #### Solution
 L'amplitude de la réponse forcée vaut $U = |H(j\omega)|\,Z_0$, soit :
 
-$$U = Z_0\,\frac{\omega\sqrt{m^2\omega^2 + \lambda^2}}{\sqrt{(k - m\omega^2)^2 + \lambda^2\omega^2}}$$
+$$U = Z_0\,\frac{m\omega^2}{\sqrt{(k - m\omega^2)^2 + \lambda^2\omega^2}}$$
 
 ### Q4
 #### Solution
 $U = Z_0$ équivaut à $|H| = 1$. En divisant numérateur et dénominateur de $|H|^2$ par $m^2\omega^4$ :
 
-$$|H|^2 = \frac{1 + \left(\dfrac{\lambda}{m\omega}\right)^2}{\left(1 - \dfrac{k}{m\omega^2}\right)^2 + \left(\dfrac{\lambda}{m\omega}\right)^2}$$
+$$|H|^2 = \frac{1}{\left(1 - \dfrac{k}{m\omega^2}\right)^2 + \left(\dfrac{\lambda}{m\omega}\right)^2}$$
 
 Les deux conditions sont donc :
 
@@ -69,41 +70,61 @@ Dans ce cas $H(j\omega) \approx -1$ : l'amplitude $U \approx Z_0$. La suspension
 
 ### Q5
 #### Solution
-Pour un filtre du second ordre, tout dépassement d'amplitude (résonance) est absent lorsque le facteur de qualité est limité, c'est-à-dire lorsque l'amortissement réduit vérifie $z \geq 1/\sqrt{2}$. Ici, en écrivant le dénominateur $m(\omega_0^2 - \omega^2 + 2jz\omega_0\omega)$ avec $\omega_0^2 = k/m$ et $2z\omega_0 = \lambda/m$ :
+Avec les notations de la figure 2 ($\omega_0 = \sqrt{k/m}$, coefficient d'amortissement $\sigma$ tel que $2\sigma\omega_0 = \lambda/m$) et $x = \omega/\omega_0$ :
 
-$$z = \frac{\lambda}{2m\omega_0} = \frac{\lambda}{2\sqrt{km}}$$
+$$\sigma = \frac{\lambda}{2m\omega_0} = \frac{\lambda}{2\sqrt{km}}$$
 
-La condition supplémentaire s'écrit donc :
+$$|H| = \frac{x^2}{\sqrt{(1 - x^2)^2 + 4\sigma^2 x^2}}$$
+
+En posant $y = 1/x^2$, on a $1/|H|^2 = (y - 1)^2 + 4\sigma^2 y$. Ce polynôme en $y$ est minimal pour $y = 1 - 2\sigma^2$ : il n'y a un maximum de $|H|$ (résonance) à une pulsation réelle que si $1 - 2\sigma^2 > 0$.
+
+La résonance est donc évitée pour $\sigma \geq 1/\sqrt{2}$, ce qu'illustre la figure 2 (pic marqué pour $\sigma = 0{,}02$, aucun dépassement pour $\sigma = 3$). La condition supplémentaire s'écrit :
 
 $$\frac{\lambda}{\sqrt{km}} \geq \sqrt{2}$$
 
 ### Q6
 #### Solution
-La durée d'enregistrement vaut $10 \times 250\ \mu\mathrm{s} = 2{,}5\ \mathrm{ms}$. Les 2 480 échantillons sont répartis sur cette durée, donc la fréquence d'échantillonnage vaut :
+La durée d'enregistrement vaut $10 \times 250\ \mu\mathrm{s} = 2{,}5\ \mathrm{ms}$. Sur l'oscillogramme 1, on compte environ 3,75 périodes sur les 10 carreaux de l'écran, soit un peu moins de 2,7 carreaux par période :
 
-$$f_e = \frac{2480}{2{,}5\times10^{-3}\ \mathrm{s}} = 992\ \mathrm{kHz} \approx 9{,}92\times10^{5}\ \mathrm{Hz}$$
+$$T \approx \frac{2{,}5\ \mathrm{ms}}{3{,}75} \approx 0{,}67\ \mathrm{ms}$$
 
-La période $T$ du signal sinusoïdal se lit sur l'oscillogramme 1 (nombre de carreaux occupés par une période $\times$ 250 µs/div ; figure image non OCRisée) et $f = 1/T$. La plus haute fréquence du spectre vaut, d'après le théorème de Shannon :
+$$f = \frac{1}{T} \approx 1{,}5\ \mathrm{kHz}$$
+
+C'est la valeur indiquée par le fréquencemètre de l'oscilloscope, en bas de l'écran (1,49995 kHz).
+
+Les 2 480 échantillons sont répartis sur la durée d'enregistrement, donc la fréquence d'échantillonnage vaut :
+
+$$f_e = \frac{2480}{2{,}5\times10^{-3}\ \mathrm{s}} = 992\ \mathrm{kHz} \approx 1\ \mathrm{MHz}$$
+
+La plus haute fréquence du spectre est la moitié de la fréquence d'échantillonnage :
 
 $$f_{\max} = \frac{f_e}{2} = 496\ \mathrm{kHz}$$
 
-ce qui correspond bien à la valeur repérée par le curseur 2 : $f_{\max}$ est la **fréquence de Shannon** $f_e/2$.
+ce qui correspond bien à la valeur repérée par le curseur 2. D'après le critère de Shannon ($f_e > 2f$), $f_e/2$ est la plus haute fréquence qu'un échantillonnage à $f_e$ restitue sans ambiguïté.
 
 ### Q7
 #### Solution
-Pour dilater l'échelle des fréquences autour du pic (le repérer finement avec le curseur X1), il faut diminuer $f_{\max} = f_e/2$, donc diminuer $f_e$, donc augmenter la durée d'enregistrement : on **augmente la base de temps** de l'oscilloscope. C'est cohérent avec l'oscillogramme 2 si la base de temps indiquée en bas de cet écran est supérieure à 250 µs/div et si le curseur 2 y lit un $f_{\max}$ plus petit. La nouvelle valeur de $f_{\max}$ était prévisible :
+Pour dilater l'échelle des fréquences autour du pic (le repérer finement avec le curseur X1), il faut diminuer $f_{\max} = f_e/2$, donc diminuer $f_e$, donc augmenter la durée d'enregistrement : on **augmente la base de temps** de l'oscilloscope, en gardant $f_e > 2f$. C'est cohérent avec l'oscillogramme 2 : la base de temps y vaut 25 ms/div, cent fois plus qu'à la Q6 ; l'axe des fréquences s'arrête à 4,96 kHz (curseur X2) et le pic se pointe sans difficulté à 1,500 kHz (curseur X1), fréquence trouvée à la Q6. La nouvelle valeur de $f_{\max}$ était prévisible :
 
-$$f_{\max} = \frac{f_e}{2} = \frac{2480}{2 \times 10 \times \text{base}} = \frac{124}{\text{base}}$$
+$$f_{\max} = \frac{f_e}{2} = \frac{124}{\text{base}}$$
 
-(avec la base de temps en secondes) : multiplier la base de temps par 10 divise $f_{\max}$ par 10.
+(avec la base de temps en secondes, puisque $f_e = 2480/(10 \times \text{base})$), soit ici :
+
+$$f_{\max} = \frac{124}{25\times10^{-3}\ \mathrm{s}} = 4{,}96\ \mathrm{kHz}$$
+
+La base de temps a été multipliée par 100, donc $f_{\max}$ a été divisée par 100.
 
 ### Q8
 #### Solution
-En renouvelant l'opération (base de temps encore augmentée), la fréquence d'échantillonnage $f_e = 248/\text{base}$ devient inférieure à $2f_0$ où $f_0$ est la fréquence propre du signal du GBF : le théorème de Shannon n'est plus respecté et le spectre se **replie** (aliasing). La raie observée à $f = 1\ \mathrm{kHz}$ par le curseur X1 est la fréquence apparente :
+Sur l'oscillogramme 3, la base de temps est passée à 100 ms/div : la durée d'enregistrement vaut 1 s, donc
 
-$$f_{\mathrm{affichée}} = \left| f_0 - k f_e \right| \ \text{(repliement spectral)}$$
+$$f_e = \frac{2480}{1\ \mathrm{s}} = 2{,}48\ \mathrm{kHz}$$
 
-c'est-à-dire $f_0 = f_e \pm 1\ \mathrm{kHz}$ (modulo $f_e$), avec $f_e = 248/\text{base}$ (base de temps de l'oscillogramme 3 lue sur la figure 5, image non OCRisée). La fréquence affichée de 1 kHz n'est donc pas la fréquence du signal : c'est son image repliée.
+et $f_{\max} = f_e/2 = 1{,}24\ \mathrm{kHz}$, valeur lue par le curseur X2. La fréquence du signal, $f = 1{,}5\ \mathrm{kHz}$, est désormais supérieure à $f_e/2$ : le critère de Shannon ($f_e > 2f = 3\ \mathrm{kHz}$) n'est plus respecté et le spectre se **replie**. La raie apparaît à la fréquence image :
+
+$$f_e - f = 2{,}48 - 1{,}50 = 0{,}98\ \mathrm{kHz} \approx 1\ \mathrm{kHz}$$
+
+C'est la valeur pointée par le curseur X1, à la résolution de l'affichage près. La fréquence affichée de 1 kHz n'est donc pas la fréquence du signal : c'est son image par repliement spectral.
 
 ### Q9
 #### Solution
@@ -117,7 +138,7 @@ C'est un **sommateur inverseur** (montage mélangeur).
 
 ### Q10
 #### Solution
-Si $R_0 = R_1 = R_2 = R_3$, alors $V_s = -(V_1 + V_2 + V_m)$ avec $V_m = kV_1V_2$. Avec $V_1 = V_0\cos(2\pi f_1 t)$ et $V_2 = V_0\cos(2\pi f_2 t)$, la formule de trigonométrie donnée (produit-to-somme) donne :
+Si $R_0 = R_1 = R_2 = R_3$, alors $V_s = -(V_1 + V_2 + V_m)$ avec $V_m = kV_1V_2$. Avec $V_1 = V_0\cos(2\pi f_1 t)$ et $V_2 = V_0\cos(2\pi f_2 t)$, la formule de trigonométrie fournie (produit de deux cosinus) donne :
 
 $$kV_1V_2 = \frac{kV_0^2}{2}\cos\bigl(2\pi(f_1+f_2)t\bigr) + \frac{kV_0^2}{2}\cos\bigl(2\pi(f_1-f_2)t\bigr)$$
 
@@ -128,14 +149,15 @@ Le spectre théorique de $V_s$ comporte **quatre raies** :
 
 ```text
 amplitude
-  │      │           │            │
-  │  V0  │     V0    │  kV0²/2    │  kV0²/2
-  │  │   │     │     │     │      │     │
-  └──┴───┴─────┴─────┴─────┴──────┴─────┴──► f
-      f1        f2   |f1−f2|      f1+f2
+    V0 ┤               │       │
+       │               │       │
+kV0²/2 ┤       │       │       │               │
+       │       │       │       │               │
+       └───────┴───────┴───────┴───────────────┴────► f
+             f2−f1     f1      f2            f1+f2
 ```
 
-(le signe moins global de $V_s$ ne change pas les amplitudes).
+Le tracé est fait pour $f_1 < f_2 < 2f_1$ (cas de la Q12) et $V_0 < 20\ \mathrm{V}$, de sorte que $kV_0^2/2 < V_0$ ; le signe moins global de $V_s$ ne change pas les amplitudes.
 
 ### Q11
 #### Solution
@@ -143,13 +165,15 @@ Si $R_0 = R_1 = R_2 = 2R_3$, alors $V_s = -(V_1 + V_2 + 2V_m)$. Le spectre compo
 
 ### Q12
 #### Solution
-Le spectre de $V_s$ (oscillogramme 4, figure 8 image non OCRisée) présente quatre pics. Avec les curseurs X1 et X2, on lit les fréquences des raies, notamment la plus petite $f_- = |f_1 - f_2|$ et la plus grande $f_+ = f_1 + f_2$ (les deux autres étant $f_1$ et $f_2$). On en déduit :
+Le spectre de $V_s$ (oscillogramme 4) présente quatre pics. Avec une base de temps de 50 ms/div, $f_{\max} = 124/0{,}05 = 2{,}48\ \mathrm{kHz}$ pour 10 carreaux, soit environ 250 Hz par carreau (valeur « Div » affichée). Le curseur X1 pointe le premier pic à 300 Hz et le curseur X2 le troisième à 900 Hz ; avec l'échelle, le deuxième pic (à 2,4 carreaux) est à 600 Hz et le quatrième (à 6 carreaux) à 1 500 Hz.
 
-$$f_1 = \frac{f_+ - f_-}{2}$$
+Les pics à 300 Hz et 1 500 Hz ont la même hauteur (4,0 dB au curseur X1), plus faible que celle des pics à 600 Hz et 900 Hz (9,4 dB au curseur X2) : ce sont les deux raies du produit, $f_- = |f_1 - f_2| = 300\ \mathrm{Hz}$ et $f_+ = f_1 + f_2 = 1\,500\ \mathrm{Hz}$, et les deux pics les plus hauts sont les raies directes $f_1$ et $f_2$. En prenant $f_1 < f_2$ :
 
-$$f_2 = \frac{f_+ + f_-}{2}$$
+$$f_1 = \frac{f_+ - f_-}{2} = 600\ \mathrm{Hz}$$
 
-Les valeurs numériques de $f_1$ et $f_2$ se lisent directement sur les quatre pics de la figure 8 (méthode ci-dessus ; valeurs non présentes dans le texte extrait).
+$$f_2 = \frac{f_+ + f_-}{2} = 900\ \mathrm{Hz}$$
+
+**Les deux fréquences valent 600 Hz et 900 Hz**, valeurs qui sont bien celles des deux pics les plus hauts (les rôles de $f_1$ et $f_2$ sont interchangeables).
 
 ## Partie II — Eutrophisation
 
@@ -168,11 +192,15 @@ $$Q = [\mathrm{Mg^{2+}}][\mathrm{PO_4^{3-}}][\mathrm{NH_4^+}] \geq K_s = 10^{-11
 
 La concentration en $\mathrm{PO_4^{3-}}$ se déduit de l'équilibre $\mathrm{HPO_4^{2-} \rightleftharpoons PO_4^{3-} + H^+}$ ($K_{a3} = 10^{-12{,}3}$) :
 
-$$[\mathrm{PO_4^{3-}}] = [\mathrm{HPO_4^{2-}}]\,\frac{K_{a3}}{[\mathrm{H^+}]} = C_P \times 10^{\,pH - pK_{a3}} = 5\times10^{-3} \times 10^{-3} = 5\times10^{-6}\ \mathrm{mol\cdot L^{-1}}$$
+$$[\mathrm{PO_4^{3-}}] = [\mathrm{HPO_4^{2-}}]\,\frac{K_{a3}}{[\mathrm{H^+}]} = C_P \times 10^{\,pH - pK_{a3}}$$
+
+$$[\mathrm{PO_4^{3-}}] = 5\times10^{-3} \times 10^{-3} = 5\times10^{-6}\ \mathrm{mol\cdot L^{-1}}$$
 
 D'où la concentration minimale en magnésium :
 
-$$[\mathrm{Mg^{2+}}]_{\min} = \frac{K_s}{[\mathrm{PO_4^{3-}}][\mathrm{NH_4^+}]} = \frac{10^{-11}}{5\times10^{-6} \times 8\times10^{-3}} = 2{,}5\times10^{-4}\ \mathrm{mol\cdot L^{-1}}$$
+$$[\mathrm{Mg^{2+}}]_{\min} = \frac{K_s}{[\mathrm{PO_4^{3-}}][\mathrm{NH_4^+}]} = \frac{10^{-11}}{5\times10^{-6} \times 8\times10^{-3}}$$
+
+$$[\mathrm{Mg^{2+}}]_{\min} = 2{,}5\times10^{-4}\ \mathrm{mol\cdot L^{-1}}$$
 
 ### Q15
 #### Solution
@@ -186,47 +214,50 @@ $$m = 0{,}25\ \mathrm{mol} \times 95\ \mathrm{g\cdot mol^{-1}} = 23{,}75\ \mathr
 
 ### Q16
 #### Solution
-D'après la position des domaines sur le diagramme binaire (eau–NaCl) sous pression atmosphérique :
+L'abscisse du diagramme binaire (eau–NaCl) est le pourcentage massique en NaCl. Les deux branches du liquidus se rejoignent en P ; à gauche de P (mélange pauvre en sel), c'est la glace qui cristallise la première, à droite c'est le sel. D'où :
 
 - **I** : liquide + glace (solution aqueuse en équilibre avec la glace) ;
 - **II** : liquide homogène (solution aqueuse de NaCl) ;
-- **III** : liquide + solide $\mathrm{NaCl\cdot 2H_2O}$ (hydrohalite) ;
-- **IV** : glace + $\mathrm{NaCl\cdot 2H_2O(s)}$ (deux solides).
+- **III** : liquide + sel solide (solution saturée en équilibre avec $\mathrm{NaCl(s)}$ ; en toute rigueur, à ces températures, le sel cristallise sous la forme hydratée $\mathrm{NaCl\cdot 2H_2O}$) ;
+- **IV** : deux solides non miscibles, glace + sel solide.
 
 ### Q17
 #### Solution
-Allure de la courbe de refroidissement d'un verre d'eau de mer (≈ 3,5 % massique en sels) initialement à 15 °C, placé dans un congélateur à −30 °C :
+L'eau de mer contient environ 34 g de sels par kg d'eau d'après les données, soit environ 3 % en masse : sa composition est très à gauche de P. Allure de sa courbe de refroidissement de 15 °C à −30 °C :
 
 ```text
-T(°C)
- 15 ┤●
-    │  \   liquide : T diminue
-−1,8┤    ●
-    │     \  début de la congélation : la glace précipite,
-    │      \ la saumure se concentre, on suit le liquidus (T continue de baisser)
-    │       \
-−21,2┤       ●═════════════●  plateau eutectique : solidification
-    │                        du liquide restant (glace + NaCl·2H2O) à T constante
-    │                         \
- −30 ┤                          ●
-    └──────────────────────────────► t
+T (°C)
+   15 ┤●
+      │ \   liquide seul : T diminue
+ −1,8 ┤  ●   rupture de pente : les premiers cristaux de glace apparaissent
+      │     \
+      │        \   glace + saumure qui se concentre : T baisse moins vite (on suit le liquidus)
+      │           \
+≈ −21 ┤              ●═════════════●   palier eutectique : le liquide restant
+      │                             \  se solidifie à T constante (glace + sel)
+      │                              \   deux solides : T diminue
+  −30 ┤                               ●   température du congélateur
+      └──────────────────────────────────► t
 ```
 
-Pas de plateau à −1,8 °C (la composition du liquide évolue) ; plateau à la température du point P (eutectique, ≈ −21 °C).
+Pas de palier à −1,8 °C, mais une simple rupture de pente : la composition du liquide évolue pendant que la glace se forme, et l'énergie libérée par la solidification ralentit le refroidissement. Le seul palier est à la température du point P (eutectique, ≈ −21 °C), où trois phases coexistent.
 
 ### Q18
 #### Solution
 Le point **P** est le point **eutectique** du système eau–NaCl (≈ −21 °C, ≈ 23 % massique en NaCl) : seul point où liquide et deux solides coexistent à l'équilibre. Pour une saumure de composition eutectique initialement à 15 °C :
 
 ```text
-T(°C)
- 15 ┤●
-    │  \   liquide homogène : T diminue (pas de changement de pente)
-−21,2┤    ●═══════════════●  plateau : solidification totale à T constante
-    │                       \
- −30 ┤                        ●
-    └───────────────────────────► t
+T (°C)
+   15 ┤●
+      │ \   liquide homogène : T diminue (pas de rupture de pente)
+      │  \
+≈ −21 ┤   ●═══════════════●   palier : solidification totale à T constante
+      │                    \   deux solides : T diminue
+  −30 ┤                     ●   température du congélateur
+      └───────────────────────────────► t
 ```
+
+Le mélange eutectique se solidifie à température constante, comme un corps pur.
 
 ### Q19
 #### Solution
@@ -238,11 +269,17 @@ $$\frac{v}{V} = 1 - \frac{\rho_{\mathrm{gl}}}{\rho_{\mathrm{oc}}} = 1 - \frac{0{
 
 ### Q20
 #### Solution
-La banquise arctique pérenne a une épaisseur $e \approx 4\ \mathrm{m}$ et occupe $S_b \approx 1{,}5\ \%$ de la surface du globe, contre $S_{\mathrm{oc}} \approx 70\ \%$ pour les océans. Lors de la fonte, c'est la partie émergée (fraction $v/V \approx 0{,}18$ d'après Q19) qui s'ajoute au volume océanique. La montée des eaux vaut, en ordre de grandeur :
+La banquise arctique pérenne a une épaisseur $e \approx 4\ \mathrm{m}$ et occupe $S_b \approx 1{,}5\ \%$ de la surface du globe, contre $S_{\mathrm{oc}} \approx 70\ \%$ pour les océans. Son volume est $V = e\,S_b$. Comme elle flotte, elle déplace déjà le volume d'eau de mer $V_{\mathrm{im}} = V\,d_{\mathrm{gl}}/d_{\mathrm{oc}}$ (Q19). En fondant, cette glace d'eau douce donne, par conservation de la masse, un volume d'eau liquide $V_{\mathrm{eau}} = V\,d_{\mathrm{gl}}$ (densité 1). Seule la différence s'ajoute au volume des océans :
 
-$$\Delta h \approx \frac{v}{V} \times e \times \frac{S_b}{S_{\mathrm{oc}}} = 0{,}18 \times 4\ \mathrm{m} \times \frac{1{,}5}{70} \approx 1{,}5\times10^{-2}\ \mathrm{m}$$
+$$\Delta V = V_{\mathrm{eau}} - V_{\mathrm{im}} = V\,d_{\mathrm{gl}}\left(1 - \frac{1}{d_{\mathrm{oc}}}\right)$$
 
-**Ordre de grandeur : une montée des océans d'environ 1 à 2 cm (≈ 1,5 cm)** en cas de fonte totale de la banquise arctique pérenne — faible devant la fonte des glaces continentales, car la glace flottante ne contribue que par sa partie émergée.
+Ce volume se répartit sur la surface des océans :
+
+$$\Delta h = \frac{\Delta V}{S_{\mathrm{oc}}} = e\,\frac{S_b}{S_{\mathrm{oc}}}\,d_{\mathrm{gl}}\left(1 - \frac{1}{d_{\mathrm{oc}}}\right)$$
+
+$$\Delta h \approx 4\ \mathrm{m} \times \frac{1{,}5}{70} \times 0{,}9 \times \frac{0{,}1}{1{,}1} \approx 7\times10^{-3}\ \mathrm{m}$$
+
+**Ordre de grandeur : une montée des océans de l'ordre du centimètre (≈ 7 mm)** en cas de fonte totale de la banquise arctique pérenne. C'est très peu : la glace flottante déplace déjà un volume d'eau de mer presque égal à celui de son eau de fonte (la montée serait nulle si l'océan avait la densité de l'eau douce). Seule la fonte des glaces continentales élève notablement le niveau des mers.
 
 ## Partie IV — Tornade
 
@@ -250,39 +287,47 @@ $$\Delta h \approx \frac{v}{V} \times e \times \frac{S_b}{S_{\mathrm{oc}}} = 0{,
 #### Solution
 En régime permanent, les deux équations de Maxwell relatives au champ magnétique sont :
 
-$$\overrightarrow{\mathrm{div}}\,B = 0$$
+$$\mathrm{div}\,\vec{B} = 0$$
 
-$$\overrightarrow{\mathrm{rot}}\,B = \mu_0\,\vec{j}$$
+$$\overrightarrow{\mathrm{rot}}\,\vec{B} = \mu_0\,\vec{j}$$
 
-(équation de Maxwell-Gauss magnétique et théorème d'Ampère en régime statique, sans courant de déplacement).
+(équation de Maxwell-Thomson, ou Maxwell-flux, et équation de Maxwell-Ampère sans courant de déplacement).
 
 ### Q22
 #### Solution
-En coordonnées cartésiennes à une dimension (selon $x$), la conservation locale de la charge s'écrit :
+On note $\rho(x,t)$ la charge volumique et $\vec{j} = j_x(x,t)\,\vec{e_x}$ le vecteur densité de courant.
+
+On fait le bilan de charge, pendant $\mathrm{d}t$, de la tranche de section $S$ comprise entre $x$ et $x + \mathrm{d}x$. La charge se conserve : la variation de la charge de la tranche est égale à la charge entrée par la face d'abscisse $x$ moins la charge sortie par l'autre face :
+
+$$\bigl[\rho(x,t+\mathrm{d}t) - \rho(x,t)\bigr]\,S\,\mathrm{d}x = \bigl[j_x(x,t) - j_x(x+\mathrm{d}x,t)\bigr]\,S\,\mathrm{d}t$$
+
+En divisant par $S\,\mathrm{d}x\,\mathrm{d}t$, on obtient l'équation locale de conservation de la charge :
 
 $$\frac{\partial\rho}{\partial t} + \frac{\partial j_x}{\partial x} = 0$$
 
-Par analogie, pour un fluide en écoulement : $\dfrac{\partial\rho}{\partial t} + \overrightarrow{\mathrm{div}}(\rho\vec{v}) = 0$.
+À trois dimensions, elle s'écrit $\dfrac{\partial\rho}{\partial t} + \mathrm{div}\,\vec{j} = 0$. Par analogie (masse volumique $\mu$ à la place de $\rho$, densité de courant de masse $\mu\vec{v}$ à la place de $\vec{j}$), on admet pour un fluide en écoulement : $\mathrm{div}(\mu\vec{v}) + \dfrac{\partial\mu}{\partial t} = 0$.
 
 ### Q23
 #### Solution
-En régime stationnaire ($\partial\rho/\partial t = 0$) et incompressible ($\rho = \mathrm{cste}$), l'équation de conservation de la masse devient :
+En régime stationnaire ($\partial\mu/\partial t = 0$) et incompressible ($\mu = \rho_0$ uniforme), l'équation de conservation de la masse devient :
 
-$$\overrightarrow{\mathrm{div}}\,\vec{v} = 0$$
+$$\mathrm{div}\,\vec{v} = 0$$
 
-Par analogie avec le théorème d'Ampère (ou par le théorème de Stokes appliqué à $\vec{v}$), la formulation intégrale analogue est :
+Le champ des vitesses vérifie $\mathrm{div}\,\vec{v} = 0$ et $\overrightarrow{\mathrm{rot}}\,\vec{v} = 2\vec{\omega}$, comme le champ magnétique permanent vérifie $\mathrm{div}\,\vec{B} = 0$ et $\overrightarrow{\mathrm{rot}}\,\vec{B} = \mu_0\vec{j}$ : $2\vec{\omega}$ joue le rôle de $\mu_0\vec{j}$.
+
+Le théorème de Stokes appliqué à $\vec{v}$ donne la formulation intégrale analogue au théorème d'Ampère :
 
 $$\oint_{\Gamma} \vec{v}\cdot\vec{dl} = \iint_{\Sigma} \overrightarrow{\mathrm{rot}}\,\vec{v}\cdot\vec{dS}$$
 
 $$\iint_{\Sigma} \overrightarrow{\mathrm{rot}}\,\vec{v}\cdot\vec{dS} = 2\iint_{\Sigma} \vec{\omega}\cdot\vec{dS}$$
 
-La circulation du champ de vitesses le long d'un contour fermé égale le flux du tourbillon à travers toute surface s'appuyant sur ce contour.
+La circulation du champ des vitesses le long d'un contour fermé orienté est égale au double du flux du vecteur tourbillon à travers toute surface s'appuyant sur ce contour.
 
 ### Q24
 #### Solution
-Par symétrie cylindrique, $\vec{v} = v(r)\,\vec{e_\theta}$. Pour un cercle de rayon $r$ centré sur l'axe, la circulation vaut $2\pi r\,v(r)$.
+La situation est l'analogue du fil cylindrique infini parcouru par un courant volumique uniforme : la répartition du tourbillon est invariante par rotation autour de $Oz$ et par translation selon $z$, et, comme le champ magnétique de ce fil, le champ des vitesses est orthoradial et ne dépend que de $r$ : $\vec{v} = v(r)\,\vec{e_\theta}$. Pour un cercle de rayon $r$ centré sur l'axe, la circulation vaut $2\pi r\,v(r)$.
 
-- Pour $r \leq R_T$ : le flux du tourbillon vaut $2\omega_0\,\pi r^2$, donc $2\pi r\,v = 2\omega_0\pi r^2$, soit :
+- Pour $r \leq R_T$ : le flux de $2\vec{\omega}$ à travers le disque vaut $2\omega_0\,\pi r^2$, donc $2\pi r\,v = 2\omega_0\pi r^2$, soit :
 
 $$v(r) = \omega_0\,r \qquad (r \leq R_T)$$
 
@@ -293,20 +338,19 @@ $$v(r) = \frac{\omega_0 R_T^2}{r} \qquad (r \geq R_T)$$
 Allure de $v(r)$ : croissance linéaire jusqu'à $v_{\max} = \omega_0 R_T$ atteinte en $r = R_T$, puis décroissance en $1/r$ (tourbillon de Rankine) :
 
 ```text
-v(r)
- ω0RT ┤         ●
-      │        / \
-      │       /   \___   v = ω0RT²/r
-      │      /         ‾‾‾‾‾
-      │     /
-      │    /   v = ω0 r
-    0 ┼───┴──────────────────► r
-      0                   RT
+ v(r)
+ω0·RT ┤          ●
+      │        /   \
+      │      /       ‾‾──__       v = ω0·RT²/r
+      │    /               ‾‾‾───____
+      │  /    v = ω0·r
+    0 ┼──────────┴────────────────────────► r
+      0          RT
 ```
 
 ### Q25
 #### Solution
-Hypothèses du théorème de Bernoulli : fluide **parfait** (inviscide), écoulement **stationnaire**, fluide **incompressible**, théorème appliqué **le long d'une ligne de courant** (ici l'écoulement est irrotationnel hors du cylindre, donc la constante est la même partout). Le long d'une ligne de courant horizontale, loin de la tornade ($v \to 0$, $P \to P^\circ$) :
+Hypothèses du théorème de Bernoulli : fluide **parfait** (inviscide), écoulement **stationnaire**, fluide **incompressible** et homogène, dans un référentiel galiléen ; théorème appliqué **le long d'une ligne de courant** (ici l'écoulement est irrotationnel hors du cylindre, donc la constante est la même partout, ce qui permet de comparer deux points qui ne sont pas sur le même cercle). À altitude donnée, entre un point très éloigné de la tornade ($v \to 0$, $P \to P^\circ$) et un point quelconque de la zone $r > R_T$ :
 
 $$P + \frac{1}{2}\rho_0 v^2 = P^\circ$$
 
@@ -344,7 +388,7 @@ $$V(\mathrm{O_2}) = \frac{nRT}{P} = \frac{6\,m\,R\,T}{M_g\,P}$$
 
 ### Q30
 #### Solution
-$\Delta_r G^\circ_1(298\ \mathrm{K}) = +2870\ \mathrm{kJ\cdot mol^{-1}} > 0$ : la réaction est **non spontanée** en conditions standard. Dans les conditions atmosphériques ($T \approx 300\ \mathrm{K}$, $x_{\mathrm{O_2}} = 0{,}20$, $x_{\mathrm{CO_2}} = 0{,}03\ %$, $P = 1$ bar), le quotient de réaction vaut (solide et liquide d'activité 1) :
+$\Delta_r G^\circ_1(298\ \mathrm{K}) = +2870\ \mathrm{kJ\cdot mol^{-1}} > 0$ : la réaction est **non spontanée** en conditions standard. Dans les conditions atmosphériques ($T \approx 300\ \mathrm{K}$, $x_{\mathrm{O_2}} = 0{,}20$, $x_{\mathrm{CO_2}} = 0{,}03\ \%$, $P = 1$ bar), le quotient de réaction vaut (solide et liquide d'activité 1) :
 
 $$Q_r = \left(\frac{x_{\mathrm{O_2}}}{x_{\mathrm{CO_2}}}\right)^6 = \left(\frac{0{,}20}{3\times10^{-4}}\right)^6 \approx (667)^6 \approx 8{,}8\times10^{16}$$
 
@@ -370,11 +414,11 @@ Loi de Fick : $\vec{j} = -D\,\overrightarrow{\mathrm{grad}}\,n_{\mathrm{vap}}$, 
 
 $$j_z = -D\,\frac{\partial n_{\mathrm{vap}}}{\partial z}$$
 
-Unités SI : $j_z$ en molécules·m⁻²·s⁻¹ (ou mol·m⁻²·s⁻¹) ; $D$ en m²·s⁻¹ ; $n_{\mathrm{vap}}$ en molécules·m⁻³ (ou mol·m⁻³) ; le gradient en m⁻¹.
+Unités SI : $j_z$ en molécules·m⁻²·s⁻¹ (ou mol·m⁻²·s⁻¹) ; $D$ en m²·s⁻¹ ; $n_{\mathrm{vap}}$ en molécules·m⁻³ (ou mol·m⁻³), donc son gradient en m⁻⁴.
 
 ### Q34
 #### Solution
-Dans la zone sèche, le bilan local de molécules s'écrit $\partial n_{\mathrm{vap}}/\partial t + \overrightarrow{\mathrm{div}}\,\vec{j} = 0$. En régime stationnaire, $\partial n_{\mathrm{vap}}/\partial t = 0$, donc $\overrightarrow{\mathrm{div}}\,\vec{j} = 0$ : la composante $j_z$ est uniforme, et comme la section $S$ est constante, le débit $\Phi_s = j_z S$ est **uniforme**.
+Dans la zone sèche, le bilan local de molécules s'écrit $\partial n_{\mathrm{vap}}/\partial t + \mathrm{div}\,\vec{j} = 0$. En régime stationnaire, $\partial n_{\mathrm{vap}}/\partial t = 0$, donc $\mathrm{div}\,\vec{j} = \mathrm{d}j_z/\mathrm{d}z = 0$ : la composante $j_z$ est uniforme, et comme la section $S$ est constante, le débit $\Phi_s = j_z S$ est **uniforme**.
 
 ### Q35
 #### Solution
@@ -420,40 +464,57 @@ En combinant Q39 et Q40 :
 
 $$\left(1 + \frac{hRT(H - z_m)}{N_A D}\right)\frac{dz_m}{dt} = -\frac{h\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})}{n_{\mathrm{liq}}}$$
 
-En intégrant de $z_m(0) = H$ à $z_m(\tau_s) = 0$ (séparation des variables, le membre de gauche s'intègre en $H + \frac{hRT}{2N_A D}H^2$) :
+En intégrant de $z_m(0) = H$ à $z_m(\tau_{\text{séchage}}) = 0$ (séparation des variables, le membre de gauche s'intègre en $H + \frac{hRT}{2N_A D}H^2$) :
 
-$$\tau_{séchage} = \frac{n_{\mathrm{liq}}}{h\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})}\left(H + \frac{h\,R\,T}{2N_A D}\,H^2\right)$$
+$$\tau_{\text{séchage}} = \frac{n_{\mathrm{liq}}}{h\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})}\left(H + \frac{h\,R\,T}{2N_A D}\,H^2\right)$$
 
 soit encore :
 
-$$\tau_{séchage} = \frac{n_{\mathrm{liq}}\,H}{h\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})} + \frac{n_{\mathrm{liq}}\,R\,T\,H^2}{2\,N_A\,D\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})}$$
+$$\tau_{\text{séchage}} = \frac{n_{\mathrm{liq}}\,H}{h\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})} + \frac{n_{\mathrm{liq}}\,R\,T\,H^2}{2\,N_A\,D\,(P_{\mathrm{sat}} - P_{\mathrm{ext}})}$$
 
 ### Q42
 #### Solution
-L'évaporation à la surface et la diffusion dans la couche sèche agissent comme deux « résistances » en série : $1/h$ pour l'évaporation, et $RT(H - z_m)/(N_A D)$ pour la diffusion. La hauteur limite où les deux phénomènes sont comparables s'obtient en égalant les deux résistances :
+L'évaporation à la surface et la diffusion dans la couche sèche agissent comme deux « résistances » en série : $1/h$ pour l'évaporation, et $RT(H - z_m)/(N_A D)$ pour la diffusion.
 
-$$H_{\lim} = \frac{N_A\,D}{h\,R\,T}$$
+Le temps de séchage de la Q41 est ainsi la somme de deux termes : le premier, $\tau_{\text{évap}}$, proportionnel à $H$, ne dépend que de l'évaporation (coefficient $h$) ; le second, $\tau_{\text{diff}}$, proportionnel à $H^2$, ne dépend que de la diffusion (coefficient $D$). Leur rapport vaut :
 
-Pour $H \ll H_{\lim}$, c'est l'**évaporation** qui est déterminante ($\tau \propto H$) ; pour $H \gg H_{\lim}$, c'est la **diffusion** dans la couche sèche ($\tau \propto H^2$).
+$$\frac{\tau_{\text{diff}}}{\tau_{\text{évap}}} = \frac{h\,R\,T\,H}{2\,N_A\,D}$$
+
+Les deux contributions sont égales pour la hauteur limite :
+
+$$H_{\lim} = \frac{2\,N_A\,D}{h\,R\,T}$$
+
+Pour $H \ll H_{\lim}$, c'est l'**évaporation** qui est déterminante ($\tau \propto H$) ; pour $H \gg H_{\lim}$, c'est la **diffusion** dans la couche sèche ($\tau \propto H^2$). $H_{\lim}$ est l'abscisse du point de concours de ces deux lois asymptotiques.
+
+Cette frontière entre deux régimes asymptotiques n'est définie qu'à un facteur numérique près : égaler les deux résistances en fin de séchage ($z_m = 0$) donnerait $N_A D/(hRT)$, moitié moindre.
 
 ### Q43
 #### Solution
 Application numérique avec $T = 300\ \mathrm{K}$, $D = 5\times10^{-6}\ \mathrm{m^2\cdot s^{-1}}$, $h = 5\times10^{17}\ \mathrm{m^{-2}\,s^{-1}\,Pa^{-1}}$ :
 
-$$H_{\lim} = \frac{6{,}022\times10^{23} \times 5\times10^{-6}}{5\times10^{17} \times 8{,}31 \times 300} \approx 2{,}4\times10^{-3}\ \mathrm{m} \approx 2{,}4\ \mathrm{mm}$$
+$$H_{\lim} = \frac{2 \times 6{,}022\times10^{23} \times 5\times10^{-6}}{5\times10^{17} \times 8{,}31 \times 300} \approx 4{,}8\times10^{-3}\ \mathrm{m} \approx 5\ \mathrm{mm}$$
 
-Positionnement des zones sur les figures 11 et 12 (échelles différentes) :
+Lecture des courbes. Sur la figure 12 (hauteurs en mm), la courbe part de l'origine avec une pente d'environ 2,4 h/mm : on lit $\tau \approx 1{,}2\ \mathrm{h}$ pour $H = 0{,}5\ \mathrm{mm}$. C'est le régime d'évaporation, $\tau_{\text{évap}} \approx 2{,}4\ \mathrm{h/mm} \times H$.
 
-- **figure 12** (hauteur en **mm**, 0 à 2 mm) : zone $H \lesssim H_{\lim} \approx 2{,}4\ \mathrm{mm}$, séchage limité par l'**évaporation** à l'interface sol-atmosphère, temps de séchage quasi **linéaire** en $H$ ;
-- **figure 11** (hauteur en **cm**, 0 à 2 cm) : zone $H \gg H_{\lim}$, séchage limité par la **diffusion** de la vapeur dans la couche sèche, temps de séchage quasi **quadratique** en $H$ ;
-- la courbe complète présente un **coude** au voisinage de $H_{\lim} \approx 2{,}4\ \mathrm{mm}$.
+D'après la Q42, $H_{\lim}$ est la hauteur pour laquelle le temps de séchage vaut le double de $\tau_{\text{évap}}$. Sur la figure 11 (hauteurs en cm), on lit $\tau \approx 1\ \text{jour} = 24\ \mathrm{h}$ pour $H = 0{,}5\ \mathrm{cm}$, soit le double de $2{,}4 \times 5 = 12\ \mathrm{h}$ :
+
+$$H_{\lim} \approx 0{,}5\ \mathrm{cm} = 5\ \mathrm{mm}$$
+
+en accord avec la valeur calculée.
+
+Positionnement des zones :
+
+- pour $H < H_{\lim}$ (au plus quelques millimètres), l'**évaporation** à l'interface sol-atmosphère est déterminante. C'est la zone de la figure 12 (0 à 2 mm) : le temps de séchage, de quelques heures, est presque **proportionnel** à $H$ ;
+- pour $H > H_{\lim}$ (le centimètre et au-delà), la **diffusion** de la vapeur dans la couche sèche est déterminante. C'est l'essentiel de la figure 11 (0 à 2 cm) : le temps de séchage, de plusieurs jours, a une allure **parabolique** (environ 3 jours pour 1 cm, près de 9 jours pour 1,9 cm) ;
+- le passage d'un régime à l'autre est progressif, autour de $H_{\lim} \approx 5\ \mathrm{mm}$.
 
 ## Bilan
 
-- **Partie I** : sismographe = oscillateur amorti forcé, équation $m\ddot{u} + \lambda\dot{u} + ku = \lambda\dot{z}_S - m\ddot{z}_S$, fonction de transfert passe-haut $H(j\omega) = \frac{m\omega^2 + j\lambda\omega}{k - m\omega^2 + j\lambda\omega}$ ; mesure fidèle si $\omega \gg \omega_0$ et $\omega \gg \lambda/m$ (suspension souple, opposition de phase) ; pas de résonance si $\lambda/\sqrt{km} \geq \sqrt{2}$. Numérisation : $f_e = 2480/(\text{durée})$, $f_{\max} = f_e/2 = 124/\text{base}$ (Shannon), repliement spectral sinon. Électronique : sommateur inverseur $V_s = -R_0\sum V_i/R_i$ ; produit de deux sinusoïdes = raies à $f_1 \pm f_2$.
+- **Partie I, sismographe** : oscillateur amorti forcé, équation $m\ddot{u} + \lambda\dot{u} + ku = -m\ddot{z}_S$, fonction de transfert passe-haut $H(j\omega) = \frac{m\omega^2}{k - m\omega^2 + j\lambda\omega}$ ; mesure fidèle si $\omega \gg \omega_0$ et $\omega \gg \lambda/m$ (suspension souple, opposition de phase) ; pas de résonance si $\lambda/\sqrt{km} \geq \sqrt{2}$.
+- **Partie I, numérisation** : signal à 1,5 kHz ; $f_e = 2480/(\text{durée})$, $f_{\max} = f_e/2 = 124/\text{base}$ (Shannon) ; à 100 ms/div, $f_e = 2{,}48\ \mathrm{kHz} < 2f$ et la raie se replie à $f_e - f \approx 1\ \mathrm{kHz}$.
+- **Partie I, électronique** : sommateur inverseur $V_s = -R_0\sum V_i/R_i$ ; produit de deux sinusoïdes = raies à $f_1 \pm f_2$ ; pics à 300, 600, 900 et 1 500 Hz, donc $f_1 = 600\ \mathrm{Hz}$ et $f_2 = 900\ \mathrm{Hz}$.
 - **Partie II** : à pH 9,3, phosphore sous $\mathrm{HPO_4^{2-}}$ et azote sous $\mathrm{NH_4^+ = NH_3}$ ; précipitation si $Q \geq K_s$ ; $[\mathrm{Mg^{2+}}]_{\min} = 2{,}5\times10^{-4}\ \mathrm{mol/L}$, soit ≈ 24 g de $\mathrm{MgCl_2}$ par m³.
-- **Partie III** : diagramme eau–NaCl (liquidus, eutectique P ≈ −21 °C) ; eau de mer : congélation de la glace dès ≈ −1,8 °C sans plateau, plateau eutectique ; $v/V = 1 - 0{,}9/1{,}1 \approx 0{,}18$ ; fonte totale de la banquise ≈ 1,5 cm de montée des océans.
-- **Partie IV** : $\mathrm{div}\,B = 0$, $\mathrm{rot}\,B = \mu_0 j$ ; conservation locale ; tourbillon de Rankine $v = \omega_0 r$ puis $\omega_0 R_T^2/r$ ; Bernoulli : $P(R_T) = P^\circ - \frac{1}{2}\rho_0\omega_0^2R_T^2$ ; dépression ≈ 1500 Pa pour 180 km/h ; force d'aspiration sur une tuile ≈ 105 N > poids ≈ 27,5 N → collage nécessaire.
+- **Partie III** : diagramme eau–NaCl (liquidus, eutectique P ≈ −21 °C) ; eau de mer : congélation de la glace dès ≈ −1,8 °C sans plateau, plateau eutectique ; $v/V = 1 - 0{,}9/1{,}1 \approx 0{,}18$ ; fonte totale de la banquise : seule la différence entre le volume d'eau de fonte et le volume déjà immergé compte, soit ≈ 7 mm de montée des océans (ordre du centimètre).
+- **Partie IV** : $\mathrm{div}\,\vec{B} = 0$, $\overrightarrow{\mathrm{rot}}\,\vec{B} = \mu_0\vec{j}$ ; conservation locale ; tourbillon de Rankine $v = \omega_0 r$ puis $\omega_0 R_T^2/r$ ; Bernoulli : $P(R_T) = P^\circ - \frac{1}{2}\rho_0\omega_0^2R_T^2$ ; dépression ≈ 1500 Pa pour 180 km/h ; force d'aspiration sur une tuile ≈ 105 N > poids ≈ 27,5 N → collage nécessaire.
 - **Partie V** : $6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \to \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}$ ; $V(\mathrm{O_2}) = 6mRT/(M_g P)$ ; $\Delta_r G \approx +2970\ \mathrm{kJ/mol}$ dans l'atmosphère : réaction provoquée, d'où le rôle des forêts chlorophylliennes.
-- **Partie VI** : Fick $j_z = -D\,\partial n_{\mathrm{vap}}/\partial z$ ; profil linéaire de $n_{\mathrm{vap}}$ dans la zone sèche ; $\Phi_s = \frac{hS(P_{\mathrm{sat}} - P_{\mathrm{ext}})}{1 + hRT(H-z_m)/(N_A D)}$ ; $\tau_{séchage} = \frac{n_{\mathrm{liq}}}{h(P_{\mathrm{sat}}-P_{\mathrm{ext}})}\left(H + \frac{hRT}{2N_A D}H^2\right)$ ; $H_{\lim} = N_A D/(hRT) \approx 2{,}4\ \mathrm{mm}$ (évaporation dominante en dessous, diffusion au-dessus).
-- **Limites** : questions appuyées sur les figures 1 à 12 (images non OCRisées) traitées par la méthode, avec les seules valeurs déductibles du texte ; voir la revue.
+- **Partie VI** : Fick $j_z = -D\,\partial n_{\mathrm{vap}}/\partial z$ ; profil linéaire de $n_{\mathrm{vap}}$ dans la zone sèche ; $\Phi_s = \frac{hS(P_{\mathrm{sat}} - P_{\mathrm{ext}})}{1 + hRT(H-z_m)/(N_A D)}$ ; $\tau_{\text{séchage}} = \frac{n_{\mathrm{liq}}}{h(P_{\mathrm{sat}}-P_{\mathrm{ext}})}\left(H + \frac{hRT}{2N_A D}H^2\right)$ ; $H_{\lim} = 2N_A D/(hRT) \approx 5\ \mathrm{mm}$, valeur retrouvée sur les figures 11 et 12 (évaporation déterminante en dessous, diffusion au-dessus).
