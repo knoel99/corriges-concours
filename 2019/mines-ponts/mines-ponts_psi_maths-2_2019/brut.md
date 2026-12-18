@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/mines-ponts/mines-ponts_psi_maths-2_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ Problème de 22 questions à traiter en 3 heures sans calculatrice : **le probl�
 - **Partie II** : polynômes de Bernstein et théorème de Stone-Weierstrass sur $[0,1]$ (toute fonction continue y est limite uniforme de polynômes), via les trois premiers moments de la loi binomiale ;
 - **Partie III** : réponse **oui** sur $I=[0,1]$ ;
 - **Partie IV** : transformée de Fourier de la gaussienne, $\widehat{\varphi}(\xi)=e^{-\xi^2/2}$, obtenue par une équation différentielle ;
-- **Partie V** : réponse **non** sur $I=[0,+\infty[$ — une infinité non dénombrable de densités distinctes de mêmes moments (densité log-normale perturbée par $\lambda\sin(2\pi\ln x)$).
+- **Partie V** : réponse **non** sur $I=[0,+\infty[$ — une infinité non dénombrable de densités distinctes de mêmes moments (densité log-normale perturbée par $\alpha\sin(2\pi\ln x)$).
 
 Notions mobilisées : intégration et changement de variable, croissance comparée, sommes binomiales, continuité uniforme, convergence uniforme et passage à la limite sous l'intégrale, continuité et dérivation sous le signe somme, intégration par parties, équations différentielles linéaires du premier ordre, partie imaginaire d'un complexe.
 
@@ -77,7 +78,7 @@ $$\sum_{k=0}^n \binom{n}{k}x^k(1-x)^{n-k}=(x+1-x)^n=1$$
 
 Pour $k\ge 1$, $k\binom{n}{k}=n\binom{n-1}{k-1}$. Donc, avec $j=k-1$,
 $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx\sum_{j=0}^{n-1}\binom{n-1}{j}x^j(1-x)^{n-1-j}$$
-et par Q6 appliqué à l'exposant $n-1$,
+et par Q6 appliqué à l'exposant $n-1$ (pour $n\ge 1$ ; si $n=0$, les deux membres sont nuls),
 $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx$$
 
 ### Q8
@@ -85,7 +86,7 @@ $$\sum_{k=0}^n k\binom{n}{k}x^k(1-x)^{n-k}=nx$$
 
 Pour $k\ge 2$, $k(k-1)\binom{n}{k}=n(n-1)\binom{n-2}{k-2}$, et $k\binom{n}{k}=n\binom{n-1}{k-1}$, donc
 $$k^2\binom{n}{k}=n(n-1)\binom{n-2}{k-2}+n\binom{n-1}{k-1}$$
-En sommant et en appliquant Q6 et Q7 :
+En sommant et en appliquant Q6 à l'exposant $n-2$ (pour $n\ge 2$ ; si $n\le 1$, les termes en $n(n-1)$ sont nuls) et Q7 :
 $$\sum_{k=0}^n k^2\binom{n}{k}x^k(1-x)^{n-k}=n(n-1)x^2+nx$$
 
 ### Q9
@@ -102,7 +103,7 @@ La constante $C=\frac14$ convient.
 
 Notons $p_k=\binom{n}{k}x^k(1-x)^{n-k}$. D'après Q6, $f(x)=\sum_{k=0}^n p_k f(x)$, donc
 $$B_n(x)-f(x)=\sum_{k=0}^n p_k\left(f\left(\frac{k}{n}\right)-f(x)\right)$$
-En coupant la somme sur $X$ et $Y$ : pour $k\in X$, $|k/n-x|<\delta$ donc $|f(k/n)-f(x)|<\varepsilon$ d'après (2) ; pour $k\in Y$, $|f(k/n)-f(x)|\le 2\|f\|_\infty$. Ainsi
+En coupant la somme sur $X$ et $Y$ : pour $k\in X$, $|k/n-x|<\alpha$ donc $|f(k/n)-f(x)|<\varepsilon$ d'après (2) ; pour $k\in Y$, $|f(k/n)-f(x)|\le 2\|f\|_\infty$. Ainsi
 $$|B_n(x)-f(x)|\le \varepsilon\sum_{k\in X}p_k+2\|f\|_\infty\sum_{k\in Y}p_k$$
 et comme $\sum_{k\in X}p_k\le 1$,
 $$|B_n(x)-f(x)|\le \varepsilon+2\|f\|_\infty\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}$$
@@ -110,13 +111,13 @@ $$|B_n(x)-f(x)|\le \varepsilon+2\|f\|_\infty\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n
 ### Q11
 #### Solution
 
-Soit $\varepsilon>0$ et soit $\delta>0$ donné par (2). Pour $k\in Y$, $|k/n-x|\ge\delta$ équivaut à $(k-nx)^2\ge n^2\delta^2$, donc
-$$\sum_{k\in Y}p_k\le \frac{1}{n^2\delta^2}\sum_{k\in Y}(k-nx)^2p_k$$
+Soit $\varepsilon>0$ et soit $\alpha>0$ donné par (2). Pour $k\in Y$, $|k/n-x|\ge\alpha$ équivaut à $(k-nx)^2\ge n^2\alpha^2$, donc
+$$\sum_{k\in Y}p_k\le \frac{1}{n^2\alpha^2}\sum_{k\in Y}(k-nx)^2p_k$$
 D'après Q9, pour tout $x\in[0,1]$,
-$$\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}\le \frac{1}{4n\delta^2}$$
+$$\sum_{k\in Y}\binom{n}{k}x^k(1-x)^{n-k}\le \frac{1}{4n\alpha^2}$$
 En reportant dans Q10 :
-$$|B_n(x)-f(x)|\le \varepsilon+\frac{\|f\|_\infty}{2n\delta^2}$$
-Pour $n\ge \frac{\|f\|_\infty}{2\varepsilon\delta^2}$ (si $\|f\|_\infty>0$ ; si $f\equiv 0$, le résultat est trivial), on obtient
+$$|B_n(x)-f(x)|\le \varepsilon+\frac{\|f\|_\infty}{2n\alpha^2}$$
+Pour $n\ge \frac{\|f\|_\infty}{2\varepsilon\alpha^2}$ (si $\|f\|_\infty>0$ ; si $f\equiv 0$, le résultat est trivial), on obtient
 $$\boxed{\|B_n-f\|_\infty\le 2\varepsilon}$$
 
 ## Partie III — Le problème des moments sur [0, 1]
@@ -132,7 +133,7 @@ $$\int_0^1 (f(x)-g(x))P(x)\,dx=0$$
 ### Q13
 #### Solution
 
-Posons $h=f-g$, continue sur $[0,1]$, et sachons que $P_n\to h$ uniformément sur $[0,1]$. Alors
+Posons $h=f-g$, continue sur $[0,1]$, et rappelons que $P_n\to h$ uniformément sur $[0,1]$. Alors
 $$\left|\int_0^1 h(x)P_n(x)\,dx-\int_0^1 h(x)^2\,dx\right|\le \int_0^1 |h(x)|\,|P_n(x)-h(x)|\,dx\le \|h\|_\infty\,\|P_n-h\|_\infty$$
 Le membre de droite tend vers 0 quand $n\to+\infty$, donc
 $$\lim_{n\to+\infty}\int_0^1 (f(x)-g(x))P_n(x)\,dx=\int_0^1 (f(x)-g(x))^2\,dx$$
@@ -153,12 +154,12 @@ Pour tout $\xi\in\mathbb R$, $|e^{it\xi}\varphi(t)|=\varphi(t)$ avec $\varphi\in
 
 Continuité : pour $h\in\mathbb R$,
 $$|\widehat{\varphi}(\xi+h)-\widehat{\varphi}(\xi)|\le \int_{\mathbb R}|e^{ith}-1|\,\varphi(t)\,dt$$
-Le membre de droite tend vers 0 quand $h\to 0$ par convergence dominée (l'intégrande tend vers 0 pointwise et est dominé par $2\varphi\in L^1$). **$\widehat{\varphi}$ est continue sur $\mathbb R$.**
+Le membre de droite tend vers 0 quand $h\to 0$ par convergence dominée (l'intégrande tend simplement vers 0 et est dominé par $2\varphi$, intégrable et indépendante de $h$). **$\widehat{\varphi}$ est continue sur $\mathbb R$.**
 
 ### Q16
 #### Solution
 
-La fonction $(t,\xi)\mapsto it\,e^{it\xi}\varphi(t)$ est continue en $\xi$ pour chaque $t$, et $|it\,e^{it\xi}\varphi(t)|=|t|\varphi(t)\in L^1(\mathbb R)$ d'après Q2. Le théorème de dérivation sous le signe somme donne : $\widehat{\varphi}$ est de classe $C^1$ sur $\mathbb R$ et
+Posons $F(t,\xi)=e^{it\xi}\varphi(t)$. Pour tout $\xi$, $t\mapsto F(t,\xi)$ est intégrable sur $\mathbb R$ (Q15) ; pour tout $t$, $\xi\mapsto F(t,\xi)$ est de classe $C^1$, de dérivée $\frac{\partial F}{\partial\xi}(t,\xi)=it\,e^{it\xi}\varphi(t)$, continue en $t$ ; enfin $\left|\frac{\partial F}{\partial\xi}(t,\xi)\right|=|t|\varphi(t)$, majorant indépendant de $\xi$ et intégrable sur $\mathbb R$ d'après Q2. Le théorème de dérivation sous le signe somme donne : $\widehat{\varphi}$ est de classe $C^1$ sur $\mathbb R$ et
 $$\widehat{\varphi}\, '(\xi)=\frac{1}{\sqrt{2\pi}}\int_{\mathbb R} it\,e^{it\xi}e^{-t^2/2}\,dt$$
 (la continuité de $\widehat{\varphi}\, '$ se prouve comme en Q15, avec la domination $|t|\varphi(t)$).
 
@@ -189,16 +190,16 @@ Pour $x>0$, $f(x)>0$ et $f$ est continue sur $]0,+\infty[$. En $0$, avec $u=-\ln
 $$f(x)=\frac{1}{\sqrt{2\pi}}e^{u-u^2/2}\longrightarrow 0=f(0)$$
 donc $f$ est continue sur $[0,+\infty[$ et positive.
 
-Masse : par le changement de variable $u=\ln x$ ($x=e^u$, $dx=e^u\,du$),
+Masse : par le changement de variable $u=\ln x$ ($x=e^u$, $dx=e^u\,du$, où $u\mapsto e^u$ est une bijection de classe $C^1$ strictement croissante de $\mathbb R$ sur $]0,+\infty[$ ; $f$ est donc intégrable sur $]0,+\infty[$ car $u\mapsto f(e^u)e^u=\varphi(u)$ l'est sur $\mathbb R$),
 $$\int_0^{+\infty}f(x)\,dx=\int_{\mathbb R}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\,du=1$$
 **$f$ est une densité sur $[0,+\infty[$** (moments finis admis par l'énoncé).
 
 ### Q20
 #### Solution
 
-Par le changement de variable $u=\ln x$,
+L'intégrale $I_n$ existe : $|x^nf(x)\sin(2\pi\ln x)|\le x^nf(x)$, intégrable (moments de $f$ finis). Par le changement de variable $u=\ln x$ (comme en Q19),
 $$I_n=\int_{\mathbb R}e^{nu}\sin(2\pi u)\,\varphi(u)\,du$$
-Or $e^{nu}\sin(2\pi u)=\operatorname{Im}\!\left(e^{i(2\pi-in)u}\right)$, donc
+Or $e^{nu}\sin(2\pi u)=\operatorname{Im}\!\left(e^{i(2\pi-in)u}\right)$, et $u\mapsto e^{i(2\pi-in)u}e^{-u^2/2}$ est intégrable sur $\mathbb R$ (son module $e^{nu-u^2/2}$ est un $O(u^{-2})$ en $\pm\infty$) ; la partie imaginaire passant sous l'intégrale,
 $$I_n=\operatorname{Im}\left(\frac{1}{\sqrt{2\pi}}\int_{\mathbb R}e^{i(2\pi-in)u}e^{-u^2/2}\,du\right)$$
 c'est-à-dire, en prolongeant $\widehat{\varphi}$ à $\mathbb C$ (admis après Q18),
 $$I_n=\operatorname{Im}\,\widehat{\varphi}(2\pi-in)$$
@@ -218,20 +219,21 @@ $$\boxed{I_n=\operatorname{Im}\,\widehat{\varphi}(2\pi-in)=0}$$
 ### Q22
 #### Solution
 
-Soit $\lambda\in\,]-1,1[$. On pose $g_\lambda(0)=0$ et, pour $x>0$, $g_\lambda(x)=f(x)(1+\lambda\sin(2\pi\ln x))$. Alors :
+Soit $\alpha\in\,]-1,1[$. On pose $g_\alpha(0)=0$ et, pour $x>0$, $g_\alpha(x)=f(x)(1+\alpha\sin(2\pi\ln x))$. Alors :
 
-- $g_\lambda$ est continue sur $[0,+\infty[$ : en $0$, $|g_\lambda(x)|\le(1+|\lambda|)f(x)\to 0$ ;
-- $g_\lambda$ est strictement positive sur $]0,+\infty[$ car $1+\lambda\sin(2\pi\ln x)\ge 1-|\lambda|>0$ ;
-- $g_\lambda$ est intégrable, majorée par $(1+|\lambda|)f$.
+- $g_\alpha$ est continue sur $[0,+\infty[$ : en $0$, $|g_\alpha(x)|\le(1+|\alpha|)f(x)\to 0$ ;
+- $g_\alpha$ est strictement positive sur $]0,+\infty[$ car $1+\alpha\sin(2\pi\ln x)\ge 1-|\alpha|>0$ ;
+- $g_\alpha$ est intégrable, majorée par $(1+|\alpha|)f$ ;
+- pour tout $n\in\mathbb N$, $0\le x^ng_\alpha(x)\le(1+|\alpha|)x^nf(x)$, intégrable : tous les moments de $g_\alpha$ sont finis.
 
 Masse :
-$$\int_0^{+\infty}g_\lambda(x)\,dx=\int_0^{+\infty}f(x)\,dx+\lambda I_0=1+\lambda\cdot 0=1$$
+$$\int_0^{+\infty}g_\alpha(x)\,dx=\int_0^{+\infty}f(x)\,dx+\alpha I_0=1+\alpha\cdot 0=1$$
 d'après Q21. Moments : pour tout $n\in\mathbb N$,
-$$\int_0^{+\infty}x^n g_\lambda(x)\,dx=m_n(f)+\lambda I_n=m_n(f)$$
-**$g_\lambda$ est donc une densité sur $[0,+\infty[$, de mêmes moments que $f$.**
+$$\int_0^{+\infty}x^n g_\alpha(x)\,dx=m_n(f)+\alpha I_n=m_n(f)$$
+**$g_\alpha$ est donc une densité sur $[0,+\infty[$, de mêmes moments que $f$.**
 
-Si $\lambda\neq 0$, $g_\lambda\neq f$ : en $x=e^{1/4}$, $\sin(2\pi\ln x)=\sin(\pi/2)=1$ et $f(x)>0$, donc $g_\lambda(x)=(1+\lambda)f(x)\neq f(x)$. L'ensemble $]-1,1[\setminus\{0\}$ est infini non dénombrable :
-$$\boxed{\forall\lambda\in\,]-1,1[\setminus\{0\},\quad g_\lambda\text{ est une densité distincte de }f\text{ et }m_n(g_\lambda)=m_n(f)\ \forall n\in\mathbb N}$$
+Si $\alpha\neq 0$, $g_\alpha\neq f$ : en $x=e^{1/4}$, $\sin(2\pi\ln x)=\sin(\pi/2)=1$ et $f(x)>0$, donc $g_\alpha(x)=(1+\alpha)f(x)\neq f(x)$. L'ensemble $]-1,1[\setminus\{0\}$ est infini non dénombrable :
+$$\boxed{\forall\alpha\in\,]-1,1[\setminus\{0\},\quad g_\alpha\text{ est une densité distincte de }f\text{ et }m_n(g_\alpha)=m_n(f)\ \forall n\in\mathbb N}$$
 
 ## Bilan
 
@@ -239,4 +241,4 @@ $$\boxed{\forall\lambda\in\,]-1,1[\setminus\{0\},\quad g_\lambda\text{ est une d
 - **Stone-Weierstrass via Bernstein** : les sommes $\sum k^j p_k$ sont les moments de la loi binomiale $\mathcal B(n,x)$ ; la variance $nx(1-x)\le n/4$ contrôle la masse de $Y$ et prouve $\|B_n-f\|_\infty\to 0$.
 - **Sur $[0,1]$, les moments déterminent la densité** : toute polynomiale est d'intégrale nulle contre $f-g$ ; on approche $f-g$ uniformément par des polynômes ; $\int_0^1(f-g)^2=0$ conclut par continuité et positivité.
 - **Transformée de Fourier de la gaussienne** : $\widehat{\varphi}$ bien définie et $C^1$ (domination par $\varphi$ puis $|t|\varphi$), équation différentielle $\widehat{\varphi}\, '=-\xi\widehat{\varphi}$ (IPP), donc $\widehat{\varphi}(\xi)=e^{-\xi^2/2}$, prolongée à $\mathbb C$.
-- **Sur $[0,+\infty[$, les moments ne déterminent pas la densité** : la densité log-normale $f$ et ses perturbations $g_\lambda=f(1+\lambda\sin(2\pi\ln x))$, $\lambda\in\,]-1,1[\setminus\{0\}$, forment une infinité non dénombrable de densités distinctes ayant exactement les mêmes moments, car $I_n=\operatorname{Im}\widehat{\varphi}(2\pi-in)=0$ (réalité de $e^{2i\pi n}$).
+- **Sur $[0,+\infty[$, les moments ne déterminent pas toujours la densité** : la densité log-normale $f$ et ses perturbations $g_\alpha=f(1+\alpha\sin(2\pi\ln x))$, $\alpha\in\,]-1,1[\setminus\{0\}$, forment une infinité non dénombrable de densités distinctes ayant exactement les mêmes moments, car $I_n=\operatorname{Im}\widehat{\varphi}(2\pi-in)=0$ (réalité de $e^{2i\pi n}$).
