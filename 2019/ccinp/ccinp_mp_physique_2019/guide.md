@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_mp_physique_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 49 questions, soit environ 5 minutes par question en moyenne — il faut avancer sans s'arrêter. Les questions de calcul rapide rapportent vite : Q1, Q2, Q5, Q8, Q9, Q15, Q17, Q24, Q26, Q27, Q29, Q30, Q35, Q36–Q38, Q41, Q42, Q48, Q49. Ne pas bloquer sur les questions de modélisation (Q20, Q31, Q33) : elles se traitent par des arguments d'ordre et de symétrie. **Questions abordables à ne pas manquer** : Q3–Q8 (Gauss + oscillateur), Q14–Q16 (Euler, code donné), Q22–Q23 (Larmor), Q29 (lame d'air), Q33 (sinc), Q40–Q48 (puits + Boltzmann, calculs guidés).
 
-**Limite de la source** : extraction texte sans OCR ; les figures (courbes de la partie II.4, schémas des figures 2 et 3) sont des images. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (voir Q17).
+**Figures** : les valeurs tirées des deux courbes de la partie II.4 (Q17–Q18) sont des lectures graphiques, à la précision du tracé ; les schémas des figures 2 et 3 sont décrits en texte.
 
 ## Partie I — Préambule
 
@@ -151,7 +152,7 @@ $$\boxed{\lambda_0 \approx 1{,}3\cdot10^{-7}\ \text{m} \sim 10^{-7}\ \text{m}}$$
 Ce rayonnement appartient au domaine **ultraviolet**.
 
 > [!PIEGE]
-> Ne pas confondre la pulsation propre mécanique ω₀ (rad/s, ~10¹⁶) et la pulsation du photon émis : la longueur d'onde se calcule avec c, pas avec la vitesse de l'électron.
+> Le dipôle oscille à ω₀ : dans ce modèle classique, le rayonnement émis a la même pulsation ω₀ (~10¹⁶ rad/s). La longueur d'onde se calcule avec c, pas avec la vitesse de l'électron.
 
 **II.3 — Introduction d'une force de frottements fluides**
 
@@ -250,7 +251,7 @@ Système du premier ordre : $\dot{r} = v$, $\dot{v} = a = -2\lambda v - \omega_0
 
 ### Q15
 > [!INDICATION]
-> Dé dérouler la boucle à la main : N = 3, h = T/N = 50, x₀ = 0, v₀ = 1, a₀ = −2λv₀ − ω²x₀. Quelles valeurs de x après chaque itération ?
+> Dérouler la boucle à la main : N = 3, h = T/N = 50, x₀ = 0, v₀ = 1, a₀ = −2λv₀ − ω²x₀. Quelles valeurs de x après chaque itération ?
 
 #### Solution
 Avec omega = 1,4 et lamda = 0,03 : a₀ = −0,06.
@@ -282,28 +283,41 @@ while i < N:
     i = i + 1
 ```
 
-Même résultats que la boucle `for` des lignes 16–19.
+Mêmes résultats que la boucle `for` des lignes 16–19.
 
 ### Q17
 > [!INDICATION]
-> La solution exacte tracée est r(t) = (v₀/Ω)e^{−λt} sin(Ωt) avec Ω = √(ω²−λ²). Lire la pseudo-période T sur la courbe, en déduire Ω = 2π/T, puis ω.
+> La solution exacte tracée est r(t) = (v₀/Ω)e^{−λt} sin(Ωt) avec Ω = √(ω²−λ²) et v₀ = 1. Que vaut son premier maximum, atteint quand e^{−λt} ≈ 1 ?
+
+> [!INDICATION]
+> Lire ce premier maximum sur la courbe de la page 10, en déduire Ω puis ω. Les oscillations sont-elles aussi serrées que sur la courbe d'Euler de la page 9 ?
 
 #### Solution
-Pseudo-période lue sur la courbe de la solution exacte : $T \approx 4{,}5$, donc $\Omega = 2\pi/T \approx 1{,}4$ rad/s, d'où
+Le premier maximum de la solution exacte, atteint vers $t \approx \pi/(2\Omega)$ où $e^{-\lambda t} \approx 1$, vaut environ $1/\Omega$. On lit sur la courbe de la page 10 un premier maximum d'environ 0,33 :
 
-$$\boxed{\omega = \sqrt{\Omega^2 + \lambda^2} \approx 1{,}4\ \text{rad/s}}$$
+$$\Omega \approx \frac{1}{0{,}33} \approx 3$$
 
-($\lambda = 0{,}03$ négligeable devant Ω.)
+$$\boxed{\omega = \sqrt{\Omega^2 + \lambda^2} \approx 3}$$
+
+(en unités arbitraires du programme ; λ² ≈ 10⁻³ est négligeable devant Ω²). Recoupement : les oscillations de la page 10 sont environ deux fois plus serrées que celles de la page 9 (pseudo-période ≈ 2,1 au lieu de ≈ 4,5). La valeur masquée n'est donc pas omega = 1,4 de la ligne 6.
+
+> [!PIEGE]
+> Ne pas lire la pseudo-période sur la courbe d'Euler de la page 9, tracée avec omega = 1,4 : la ligne 27 redéfinit omega, et c'est la courbe de la page 10 qu'il faut exploiter.
 
 ### Q18
 > [!INDICATION]
-> Comparer le pas h = T/N = 150/15000 à la pseudo-période : que vaut le rapport h/T ? Les deux courbes (Euler page 9, exacte page 10) sont-elles superposées ?
+> Les deux courbes n'ont pas la même pulsation (Q17), mais l'enveloppe exacte décroît en e^{−λt} quelle que soit ω. Par combien l'amplitude doit-elle être divisée entre t = 0 et t = 150 ?
+
+> [!INDICATION]
+> Par combien est-elle divisée sur la courbe d'Euler de la page 9 ? Le pas h = 0,01, petit devant la pseudo-période, suffit-il à garantir une solution fidèle sur plus de trente périodes ?
 
 #### Solution
-Oui. h = 0,01 ≪ T ≈ 4,5 : la courbe d'Euler est quasiment confondue avec la solution exacte (mêmes amplitude et pseudo-période, déphasage négligeable). **La méthode d'Euler explicite donne ici une solution satisfaisante.**
+Non. Avec λ = 0,03, l'amplitude exacte doit être divisée par $e^{4{,}5} \approx 90$ entre t = 0 et t = 150, ce que montre la courbe de la page 10 (de 0,33 à quelques millièmes). La courbe d'Euler (page 9) restitue bien la pseudo-période (≈ 4,5) et l'amplitude initiale (≈ 0,7), mais son amplitude ne passe que de 0,7 à 0,15–0,2 environ, soit une division par 4 : l'amortissement est fortement sous-estimé.
+
+La méthode d'Euler explicite n'est pas conservative : pour un oscillateur non amorti, chaque pas multiplie la norme du vecteur (ωr, v) par √(1 + ω²h²) > 1. Cette erreur, faible à chaque pas (h = 0,01 ≪ 4,5), s'accumule sur plus de trente pseudo-périodes ; la mise à jour de v avec l'accélération du pas précédent (ligne 17, voir Q15) l'accentue encore. **La méthode d'Euler explicite ne donne donc pas ici une solution satisfaisante** : il faudrait diminuer h ou employer un schéma d'ordre plus élevé.
 
 > [!METHODE]
-> Pour valider un schéma numérique : comparer à la solution exacte quand elle existe, et vérifier que le pas h est très petit devant les échelles de temps du problème (ici la pseudo-période).
+> Pour valider un schéma numérique, comparer à la solution exacte quand elle existe, sur toute la durée simulée : un pas petit devant la pseudo-période ne suffit pas, car l'erreur d'Euler explicite s'accumule d'une période à l'autre (amplification artificielle des oscillations).
 
 #### Compléments de cours — Partie II (électrostatique de la boule chargée, oscillateur amorti, Euler explicite)
 
@@ -311,7 +325,7 @@ Oui. h = 0,01 ≪ T ≈ 4,5 : la courbe d'Euler est quasiment confondue avec la 
 
 **Oscillateur harmonique amorti** (Q10–Q13). L'équation $\ddot{x} + \frac{1}{\tau}\dot{x} + \omega_0^2 x = 0$ admet, en régime pseudo-périodique ($1/\tau \ll \omega_0$), la solution $x(t) = x_0 e^{-t/(2\tau)}\sin(\Omega t + \phi)$ avec $\Omega \approx \omega_0$. L'amplitude s'amortit sur la durée 2τ, l'énergie $E_m \propto x_0^2 e^{-t/\tau}$ sur la durée τ : **l'énergie s'amortit deux fois plus vite que l'amplitude** (car elle est quadratique).
 
-**Méthode d'Euler explicite** (Q14–Q18). Pour $\dot{y} = f(t,y)$ : $y_{n+1} = y_n + h f(t_n, y_n)$, avec $h = T/N$. Pour une équation du second ordre, on pose $v = \dot{r}$ et on itère simultanément sur (r, v). Erreur globale en O(h) : la méthode est d'autant meilleure que h est petit devant les échelles de temps. Le test `euler(3,0,1)` = [50, −50, −300] se vérifie à la main en déroulant trois itérations avec h = 50.
+**Méthode d'Euler explicite** (Q14–Q18). Pour $\dot{y} = f(t,y)$ : $y_{n+1} = y_n + h f(t_n, y_n)$, avec $h = T/N$. Pour une équation du second ordre, on pose $v = \dot{r}$ et on itère simultanément sur (r, v). Erreur globale en O(h) : la méthode est d'autant meilleure que h est petit devant les échelles de temps. Appliquée à un oscillateur, elle n'est pas conservative : sans amortissement, chaque pas multiplie l'énergie par 1 + ω²h², d'où un amortissement sous-estimé sur une longue durée (Q18). Le test `euler(3,0,1)` = [50, −50, −300] se vérifie à la main en déroulant trois itérations avec h = 50.
 
 ## Partie III — Rayonnement de l'atome de Thomson excité et largeur spectrale de la raie d'émission
 
@@ -386,7 +400,7 @@ $$\boxed{\gamma = \frac{e^2\omega_0^2}{6\pi\varepsilon_0 m_e c^3}}$$
 > Énergie d'un photon : E = hν₀ = ℏω₀. Ordre de grandeur de Φ_ray (Q22) en prenant p_m ~ e·a. En déduire τ_train ≈ E_photon/Φ_ray.
 
 #### Solution
-ν₀ = c/λ₀ ≈ 6·10^14 Hz (λ₀ ≈ 500 nm) :
+ν₀ = c/λ₀ ≈ 6·10¹⁴ Hz (λ₀ ≈ 500 nm) :
 
 $$E_{photon} = h\nu_0 = \hbar\omega_0 \approx 4\cdot10^{-19}\ \text{J}$$
 
@@ -394,7 +408,7 @@ Avec $p_m \sim e a \approx 1{,}6\cdot10^{-29}$ C·m et $\omega_0 = 2\pi\nu_0 \ap
 
 $$\boxed{\tau_{train} \approx \frac{E_{photon}}{\Phi_{ray}} \approx 7\cdot10^{-8}\ \text{s} \sim 10^{-7}\ \text{s}}$$
 
-**Commentaire** : durée très courte macroscopiquement, mais très grande devant T₀ ≈ 1,7·10⁻¹⁵ s : le train comporte ~10⁷–10⁸ oscillations (raie très fine), et l'amortissement est rapide — ce qui justifie le modèle amorti de la partie II.
+**Commentaire** : durée très courte macroscopiquement, mais très grande devant T₀ ≈ 1,7·10⁻¹⁵ s : le train comporte ~10⁷–10⁸ oscillations (raie très fine) : l'amortissement est lent à l'échelle de la période, ce qui justifie l'hypothèse de faible amortissement de la partie II.
 
 ### Q25
 > [!INDICATION]
@@ -449,16 +463,18 @@ Cette partie mesure la largeur de la raie verte du mercure avec un Michelson : o
 
 ### Q28
 > [!INDICATION]
-> Quel est l'image de M2 à travers la séparatrice Sp ? Le montage est équivalent à quelle lame d'épaisseur ? Représenter deux rayons issus de S qui interfèrent en M.
+> Quelle est l'image de M2 à travers la séparatrice Sp ? Le montage est équivalent à quelle lame d'épaisseur ? Représenter deux rayons issus de S qui interfèrent en M.
 
 #### Solution
 L'image de M2 dans Sp est M2′ : le montage équivaut à une **lame d'air** d'épaisseur e_lame entre M1 et M2′. Deux rayons issus de S interfèrent en M : l'un réfléchi sur M1 (S → Sp → M1 → Sp → L → M), l'autre sur M2 (S → Sp → M2 → Sp → L → M) ; en schéma équivalent, deux réflexions sur les deux faces de la lame, sous l'inclinaison $i(M) = (\overrightarrow{CF'},\overrightarrow{CM})$. Franges localisées à l'infini, observées au foyer image F′ de L.
 
 ### Q29
 > [!INDICATION]
-> Différence de marche de la lame d'air : δ = 2e cos i (à justifier par le trajet géométique). Intensité : deux faisceaux d'intensité I₀/4 chacun (séparatrice 50/50 traversée deux fois).
+> Différence de marche de la lame d'air : δ = 2e cos i, à justifier avec les deux images de la source par M1 et M2′. Intensité : deux faisceaux d'intensité I₀/4 chacun (une réflexion et une transmission sur la séparatrice 50/50).
 
 #### Solution
+Dans le schéma équivalent, les deux rayons issus d'un même point de la source semblent provenir de ses images S₁ par M1 et S₂ par M2′, situées sur une même normale aux miroirs avec S₁S₂ = 2e_lame. Les deux rayons qui interfèrent en M émergent parallèles, inclinés de i sur cette normale. D'après le théorème de Malus, les chemins optiques jusqu'à M sont égaux à partir d'un même plan d'onde orthogonal aux rayons : la différence de marche est la projection de S₁S₂ sur leur direction (n_air = 1).
+
 $$\boxed{\delta = 2e_{lame}\cos i}$$
 
 $$\boxed{I(M) = \frac{I_0}{2}\left[1+\cos\left(\frac{2\pi\delta}{\lambda_0}\right)\right]}$$
@@ -471,7 +487,7 @@ $$\boxed{I(M) = I_0\cos^2\left(\frac{\pi\delta}{\lambda_0}\right)}$$
 
 ### Q30
 > [!INDICATION]
-> Chaque composante ν de la raie crée ses anneaux avec l'ordre p = δν/c. Que se passe-t-il quand l'écart d'ordre entre ν₀ et ν₀+Δν/2 atteint ~1 ?
+> Chaque composante ν de la raie crée ses anneaux avec l'ordre p = δν/c. Que se passe-t-il quand l'écart d'ordre entre ν₀ et ν₀+Δν/2 atteint ~1/2 ?
 
 #### Solution
 Brouillage : les anneaux brillants d'une composante recouvrent les anneaux sombres d'une autre → perte de contraste, d'autant plus précoce que p est grand. Avec $p(\nu) = \frac{2e_{lame}\cos i\,\nu}{c}$ :
@@ -480,12 +496,17 @@ $$\boxed{\Delta p = \frac{e_{lame}\cos i\,\Delta\nu}{c}}$$
 
 ### Q31
 > [!INDICATION]
-> Au centre (i = 0), le brouillage apparaît quand Δp ~ 1 : e_lim Δν/c ~ 1. Avec Δν = 1/τ₀, exprimer e_lim, puis ordre de grandeur (τ₀ ~ 10⁻⁸ s).
+> Au centre (i = 0), le contraste se perd quand l'écart d'ordre entre les bords de la raie, ν₀ − Δν/2 et ν₀ + Δν/2, atteint ~1, c'est-à-dire quand le Δp de Q30 atteint ~1/2 : l'anneau brillant du bord tombe sur l'anneau sombre du centre.
+
+> [!INDICATION]
+> Écrire 2e_lim Δν/c ~ 1. Avec Δν = 1/τ₀, exprimer e_lim, puis ordre de grandeur (τ₀ ~ 10⁻⁸ s).
 
 #### Solution
-$$\boxed{e_{lim} \sim \frac{c}{\Delta\nu} = c\,\tau_0}$$
+$$\frac{2e_{lim}\,\Delta\nu}{c} \sim 1$$
 
-Avec τ₀ ~ 10⁻⁸ s : $e_{lim} \sim 3$ m, de l'ordre du **mètre**.
+$$\boxed{e_{lim} \sim \frac{c}{2\Delta\nu} = \frac{c\,\tau_0}{2}}$$
+
+Le retard 2e_lim/c entre les deux bras atteint alors la durée du train d'onde, ce que confirme le calcul exact de Q34. Avec τ₀ ~ 10⁻⁸ s : $e_{lim} \sim 1{,}5$ m, de l'ordre du **mètre**.
 
 ### Q32
 > [!INDICATION]
@@ -536,6 +557,8 @@ $$\tau = \frac{2\times15{,}00\cdot10^{-3}}{3{,}0\cdot10^{8}} = 1{,}0\cdot10^{-10
 $$\boxed{\Delta\nu_{exp} = \frac{c}{2e_{lame}} = 1{,}0\cdot10^{10}\ \text{Hz} \sim 10^{10}\ \text{Hz}}$$
 
 $$\boxed{\tau_0 = \frac{1}{\Delta\nu_{exp}} \approx 10^{-10}\ \text{s}}$$
+
+Cette durée est environ cent fois plus courte que la durée d'émission radiative τ ~ 10⁻⁸ s de Q26–Q27 : la raie mesurée est environ cent fois plus large que la largeur naturelle. D'autres causes d'élargissement (document 3) l'emportent ; la partie V étudie l'effet Doppler.
 
 #### Compléments de cours — Partie IV (Michelson, cohérence temporelle)
 
@@ -608,6 +631,10 @@ $$\boxed{\phi(L) = 0}$$
 > Solutions φ_n = sin(nπx/L) ; E_n = ℏ²k_n²/(2m*) avec k_n = nπ/L. Application numérique avec ℏ ≈ 10⁻³⁴, L = 0,1 m, m* ≈ 3·10⁻²⁵ kg.
 
 #### Solution
+Avec $k = \sqrt{2m^*E}/\hbar$ (E > 0), la solution générale est $\phi(x) = A\cos(kx) + B\sin(kx)$ ; $\phi(0) = 0$ impose A = 0, puis $\phi(L) = 0$ impose $kL = n\pi$ avec n ≥ 1.
+
+D'où $\phi_n(x) = \sin(n\pi x/L)$ et $E_n = \hbar^2k_n^2/(2m^*)$ :
+
 $$\boxed{E_n = n^2 E_1}$$
 
 avec
@@ -679,7 +706,7 @@ $$\langle E\rangle = \sqrt{\frac{\beta}{\pi}}\cdot\frac{\sqrt{\pi}}{2\beta^{3/2}
 
 $$\boxed{\langle E\rangle = \frac{1}{2\beta} = \frac{k_BT_{gaz}}{2}}$$
 
-C'est le **théorème de l'équipartition de l'énergie** (1 degré de liberté quadratique en 1D). D'où :
+C'est un cas particulier du **théorème de l'équipartition de l'énergie** : à l'équilibre thermique, chaque degré de liberté quadratique d'un système classique contribue pour ½k_BT à l'énergie moyenne ; ici, un seul terme $\frac{1}{2}m^*V_x^2$. D'où, avec $\langle E\rangle = \frac{1}{2}m^*u^2$ :
 
 $$u = \sqrt{\frac{k_BT_{gaz}}{m^*}} \approx \sqrt{\frac{10^{-20}}{3\cdot10^{-25}}}$$
 
@@ -708,7 +735,7 @@ $$\Delta\nu_{DOP} \approx \frac{2\times6\cdot10^{14}\times2\cdot10^{2}}{3\cdot10
 
 $$\boxed{\Delta\nu_{DOP} \approx 8\cdot10^{8}\ \text{Hz} \sim 10^{9}\ \text{Hz}}$$
 
-**Conclusion** : Δν_DOP ~ 10⁹ Hz domine la largeur naturelle (Q27 : ~10⁸ Hz) d'un facteur ~10 et est du même ordre que la largeur mesurée en Q35 (~10¹⁰ Hz) : la raie observée est élargie **essentiellement par effet Doppler thermique** (cohérent avec le document 3 : Doppler ~100× naturel).
+**Conclusion** : Δν_DOP ~ 10⁹ Hz domine la largeur naturelle (Q27 : ~10⁸ Hz) d'un facteur ~10 : la largeur de la raie n'est pas fixée par la durée de vie radiative, **l'élargissement Doppler thermique l'emporte** (cohérent avec le document 3 : Doppler ~100× naturel). Il reste cependant environ dix fois inférieur à la largeur mesurée en Q35 (~10¹⁰ Hz ; l'énoncé renvoie à Q27) : l'effet Doppler n'explique qu'une partie de l'écart, le reste pouvant venir de l'élargissement collisionnel (document 3) et du caractère grossier du modèle (gaz unidimensionnel).
 
 #### Compléments de cours — Partie V (Doppler, puits infini, Boltzmann)
 
@@ -718,7 +745,7 @@ $$\boxed{\Delta\nu_{DOP} \approx 8\cdot10^{8}\ \text{Hz} \sim 10^{9}\ \text{Hz}}
 
 **Statistique de Boltzmann en énergie** (Q45–Q48). La densité de probabilité de l'énergie vaut $f(E) = \rho(E)e^{-\beta E}/Z$ ; avec la densité d'états du puits 1D, $f(E) = \sqrt{\beta/(\pi E)}e^{-\beta E}$, d'où $\langle E\rangle = \frac{1}{2}k_BT$ (équipartition, 1 ddl quadratique) et $u = \sqrt{k_BT/m^*}$ (~200 m/s à 1000 K pour Hg).
 
-**Élargissement Doppler** (Q49). $\Delta\nu_{DOP} = 2\nu_0u/c$ (~10⁹ Hz pour la raie verte à 1000 K), très supérieur à la largeur naturelle (~10⁸ Hz) : c'est l'effet dominant dans une lampe à décharge.
+**Élargissement Doppler** (Q49). $\Delta\nu_{DOP} = 2\nu_0u/c$ (~10⁹ Hz pour la raie verte à 1000 K), très supérieur à la largeur naturelle (~10⁸ Hz) : il l'emporte sur l'élargissement naturel dans une lampe à décharge, sans expliquer à lui seul la largeur mesurée en Q35 (~10¹⁰ Hz).
 
 ## Bilan
 
@@ -726,14 +753,14 @@ $$\boxed{\Delta\nu_{DOP} \approx 8\cdot10^{8}\ \text{Hz} \sim 10^{9}\ \text{Hz}}
 
 - **Électrostatique à symétrie sphérique** (Q3–Q5) : invariance → E radial ; théorème de Gauss sur une sphère ; à l'intérieur d'une boule uniformément chargée, E ∝ r, donc force de rappel linéaire sur une charge : oscillateur harmonique, $\omega_0 = \sqrt{e^2/(4\pi\varepsilon_0 m_e a^3)}$.
 - **Oscillateur amorti** (Q10–Q13) : régime pseudo-périodique si 1/τ ≪ ω₀ ; amplitude amortie sur 2τ, énergie $E_m = \frac{m_e\omega_0^2}{2e^2}p_m^2$ amortie sur τ.
-- **Euler explicite** (Q14–Q18) : $y_{n+1} = y_n + h f(t_n,y_n)$ ; système du 1er ordre en posant v = ṙ ; validité si h ≪ échelles de temps ; `euler(3,0,1)` = [50, −50, −300] se vérifie à la main.
+- **Euler explicite** (Q14–Q18) : $y_{n+1} = y_n + h f(t_n,y_n)$ ; système du 1er ordre en posant v = ṙ ; un pas h ≪ pseudo-période ne suffit pas sur une longue durée, car la méthode amplifie artificiellement les oscillations et sous-estime ici l'amortissement (Q18) ; omega masqué ≈ 3, lu sur l'amplitude initiale de la solution exacte (Q17) ; `euler(3,0,1)` = [50, −50, −300] se vérifie à la main.
 - **Rayonnement dipolaire** (Q19–Q23) : zone de rayonnement $a \ll \lambda \ll r$ ; E ∝ p̈/r selon e_θ, B ∝ p̈/(rc) selon e_φ ; $\Phi_{ray} = \frac{\omega_0^4p_m^2}{12\pi\varepsilon_0 c^3} = \gamma E_m$ (Larmor), $\gamma = \frac{e^2\omega_0^2}{6\pi\varepsilon_0 m_e c^3}$.
 - **Largeur naturelle** (Q24–Q27) : $dE_m/dt = -\gamma E_m$ → τ = 1/γ ~ 10⁻⁸ s, Δν ≈ 1/τ ~ 10⁸ Hz.
 - **Michelson en lame d'air** (Q28–Q35) : δ = 2e cos i, I = (I₀/2)[1+cos(2πδ/λ)] ; profil rectangulaire → $I = \frac{I_0}{2}[1+\mathrm{sinc}(\pi\Delta\nu\tau)\cos(2\pi\nu_0\tau)]$ ; premier brouillage à τ = 1/Δν = τ₀ ; e_lame = 15,00 mm → Δν_exp = c/(2e) ~ 10¹⁰ Hz, τ₀ ~ 10⁻¹⁰ s.
-- **Doppler et statistique** (Q36–Q49) : ν ≈ ν₀(1+V_x/c) ; puits infini 1D : E_n = n²E₁, quasi-continuité à l'échelle thermique ; Boltzmann : f(E) = √(β/πE)e^{−βE}, ⟨E⟩ = k_BT/2, u ~ 10² m/s ; Δν_DOP = 2ν₀u/c ~ 10⁹ Hz ≫ largeur naturelle → élargissement essentiellement Doppler.
+- **Doppler et statistique** (Q36–Q49) : ν ≈ ν₀(1+V_x/c) ; puits infini 1D : E_n = n²E₁, quasi-continuité à l'échelle thermique ; Boltzmann : f(E) = √(β/πE)e^{−βE}, ⟨E⟩ = k_BT/2, u ~ 10² m/s ; Δν_DOP = 2ν₀u/c ~ 10⁹ Hz ≫ largeur naturelle, mais environ dix fois inférieur à la largeur mesurée (10¹⁰ Hz).
 
 **Pré-requis à revoir** : théorème de Gauss et symétries, oscillateur harmonique (libre et amorti), rayonnement dipolaire et vecteur de Poynting, interférences à deux ondes et visibilité des franges, puits de potentiel infini, statistique de Boltzmann et équipartition, effet Doppler non relativiste, méthode d'Euler explicite.
 
 **Questions classiques transposables à d'autres sujets** : Q4–Q5 (boule chargée + oscillateur), Q10–Q13 (oscillateur amorti, énergie), Q15–Q16 (Euler en Python, boucle while), Q21–Q23 (Larmor), Q29 (lame d'air), Q33 (sinc et visibilité), Q41–Q48 (puits 1D + Boltzmann), Q49 (Doppler thermique).
 
-**Limites** : la valeur de ω masquée en Q17 est lue sur une figure (pseudo-période ≈ 4,5, recoupée par la superposition des deux courbes en Q18) ; les schémas des figures 2 et 3 sont des images, décrits en texte ; la revue détaille ces points.
+**Limites** : la valeur de ω masquée en Q17 et les amplitudes comparées en Q18 sont des lectures graphiques (premier maximum ≈ 0,33 de la solution exacte, enveloppe de la courbe d'Euler) ; les schémas des figures 2 et 3 sont décrits en texte.
