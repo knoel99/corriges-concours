@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tsi_informatique_2019/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/17a049827448eebbabfe3eb8b0ff6cb4c502d0db#diff-b2bb48bee9d2b4618d238aeb22454c9972dd2e1fb4b7e6fab73a744811d9d5db) |
 
 ## Présentation du sujet
 
