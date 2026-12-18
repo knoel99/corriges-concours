@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tpc_maths_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@
 - **Exercice 2 (Q7–Q15)** — probabilités : nombre $X_n$ d'élèves distincts interrogés au hasard après $n$ questions parmi $N$ élèves (problème du « collecteur de coupons ») ; loi de $X_2$, relation de récurrence sur la loi de $X_n$, matrice de transition $A_N$, cas $N=5$, espérance $E(X_n)$.
 - **Exercice 3 (Q16–Q25)** — analyse : séries de Gregory $G_\alpha=\sum_{n\geq 0}(-1)^n\frac{\alpha^n}{2n+1}$ ; convergence de $G_1$ par les suites adjacentes, série de Fourier de la fonction créneau impaire et théorème de Dirichlet (somme de $G_1$ : formule de Leibniz), convergence absolue pour $\alpha\in]0,1[$ et expression de $G(\alpha)$ à l'aide de $\arctan$ via les séries entières.
 
-**Limite de la source** : le sujet a été extrait en texte brut ; quelques exposants ont été perdus par l'extraction (dernière ligne de $M_a$, coefficients de Q13, récurrence de Q15). Ils sont restitués par cohérence interne avec les questions suivantes (Q3, Q6, Q12, Q13, Q15d) — voir la revue. La figure de Q18 est décrite en texte, la courbe n'étant pas lisible dans la source.
+**Remarque sur l'énoncé** : l'intitulé de Q5 (« Étude du cas $a\neq-2$ ») contredit son texte, qui suppose $a\in\mathbb R\setminus\{2\}$. C'est cette seconde hypothèse, la seule cohérente avec la question, qui est retenue (voir Q5). Le tracé demandé en Q18 est donné par un tableau de valeurs et un schéma en texte.
 
 On étudie dans l'exercice 1 la matrice :
 
@@ -66,21 +67,27 @@ $$\boxed{E_{-2}=\operatorname{Vect}\begin{pmatrix}1\\-2\\4\end{pmatrix}}$$
 
 ### Q3
 #### Solution
-a)
+a) On note $X$ l'indéterminée ($\lambda$ désigne déjà la valeur propre $-2$) et $\chi_{M_a}(X)=\det(XI_3-M_a)$. En développant par rapport à la première colonne :
 
-$$\chi_{M_a}(\lambda)=\det(\lambda I_3-M_a)$$
+$$\chi_{M_a}(X)=\begin{vmatrix}X&-1&0\\0&X&-1\\2a^2&a^2+4a&X+2a+2\end{vmatrix}$$
 
-$$\chi_{M_a}(\lambda)=\lambda^3+(2a+2)\lambda^2+(a^2+4a)\lambda+2a^2$$
+$$\chi_{M_a}(X)=X\begin{vmatrix}X&-1\\a^2+4a&X+2a+2\end{vmatrix}+2a^2\begin{vmatrix}-1&0\\X&-1\end{vmatrix}$$
 
-b) En développant le produit :
+$$\chi_{M_a}(X)=X\bigl(X^2+(2a+2)X+a^2+4a\bigr)+2a^2$$
 
-$$\chi_{M_a}(\lambda)=(\lambda+2)(\lambda+a)^2$$
+$$\boxed{\chi_{M_a}(X)=X^3+(2a+2)X^2+(a^2+4a)X+2a^2}$$
 
-La valeur propre $-a$ est donc de multiplicité 2 :
+b) Sachant que $-2$ est racine (Q2), on vérifie en développant :
+
+$$\begin{aligned}(X+2)(X+a)^2&=(X+2)(X^2+2aX+a^2)\\&=X^3+(2a+2)X^2+(a^2+4a)X+2a^2\end{aligned}$$
+
+$$\chi_{M_a}(X)=(X+2)(X+a)^2$$
+
+Ainsi $-a$ est racine de $\chi_{M_a}$ de multiplicité au moins 2 (exactement 2 si $a\neq2$, 3 si $a=2$) :
 
 $$\boxed{-a\text{ est une valeur propre multiple de }M_a}$$
 
-c) Une matrice est diagonalisable si et seulement si, pour chaque valeur propre, la dimension du sous-espace propre égale sa multiplicité algébrique. D'après Q2, $\dim E_{-2}=1$.
+c) Le polynôme $\chi_{M_a}$ étant scindé sur $\mathbb R$, $M_a$ est diagonalisable si et seulement si, pour chaque valeur propre, la dimension du sous-espace propre égale sa multiplicité algébrique. D'après Q2, $\dim E_{-2}=1$.
 
 - Si $a=2$ : $-a=-2=\lambda$, unique valeur propre $-2$, de multiplicité 3, et $\dim E_{-2}=1<3$.
 - Si $a\neq 2$ : les valeurs propres sont $-2$ (simple) et $-a$ (double). Pour $a\neq 0$, les deux premières lignes de $M_a+aI$ sont indépendantes et la troisième est combinaison linéaire des deux premières, donc $\operatorname{rg}(M_a+aI)=2$ et $\dim E_{-a}=1<2$. Pour $a=0$, $E_0=\ker M_0=\operatorname{Vect}(e_1)$ est de dimension 1, inférieure à la multiplicité 2.
@@ -115,13 +122,15 @@ $$\boxed{\begin{pmatrix}-2&1&0\\0&-2&1\\0&0&-2\end{pmatrix}=T}$$
 
 ### Q5
 #### Solution
-a) D'après Q3, $\chi_{M_a}=(\lambda+2)(\lambda+a)^2$ : les valeurs propres réelles de $M_a$ sont $-2$ et $-a$. Comme $a\neq 2$, on a $-a\neq-2=\lambda$ : ce sont exactement deux valeurs propres distinctes, $\lambda=-2$ et $-a$.
+*Remarque sur l'énoncé* : l'intitulé « Étude du cas $a\neq-2$ » est une coquille. L'hypothèse utile est celle du texte, $a\in\mathbb R\setminus\{2\}$ : c'est elle qui garantit $-a\neq-2$ et $\det P\neq0$.
+
+a) D'après Q3, $\chi_{M_a}=(X+2)(X+a)^2$ : les valeurs propres réelles de $M_a$ sont $-2$ et $-a$. Comme $a\neq 2$, on a $-a\neq-2=\lambda$ : ce sont exactement deux valeurs propres distinctes, $\lambda=-2$ et $-a$.
 
 b) Posons $V=(1,y,z)^T$. La condition $(M_a+aI)V=0$ donne $a+y=0$ et $ay+z=0$, soit $y=-a$ et $z=a^2$ (la troisième équation est alors satisfaite). Donc :
 
 $$\boxed{V=\begin{pmatrix}1\\-a\\a^2\end{pmatrix}}$$
 
-c) On cherche $W=(x,y,z)^T$ tel que $(M_a+aI)W=V$, c'est-à-dire $M_aW=V-aW$. Cela donne $ax+y=1$ et $ay+z=-a$, la troisième équation étant conséquence des deux premières. En prenant $x=0$ :
+c) On cherche $W=(x,y,z)^T$ tel que $(M_a+aI)W=V$, c'est-à-dire $M_aW=V-aW$. Cela donne $ax+y=1$ et $ay+z=-a$, la troisième équation étant conséquence des deux premières. Avec $x=0$, comme l'impose l'énoncé :
 
 $$\boxed{W=\begin{pmatrix}0\\1\\-2a\end{pmatrix}}$$
 
@@ -161,7 +170,7 @@ avec $\det P=(-3-2)^2=25\neq 0$, et :
 
 $$\boxed{A=PTP^{-1}}$$
 
-c) Posons $D=\begin{pmatrix}-2&0&0\\0&3&0\\0&0&3\end{pmatrix}$ et $N=\begin{pmatrix}0&0&0\\0&0&1\\0&0&0\end{pmatrix}$, de sorte que $T=D+N$. On a $N^2=0$ et $DN=ND$, donc, par la formule du binôme de Newton :
+c) Posons $D=\begin{pmatrix}-2&0&0\\0&3&0\\0&0&3\end{pmatrix}$ et $N=\begin{pmatrix}0&0&0\\0&0&1\\0&0&0\end{pmatrix}$, de sorte que $T=D+N$. On a $N^2=0$ et $DN=ND=3N$, car les coefficients diagonaux de $D$ en positions 2 et 3 sont égaux. Par la formule du binôme de Newton :
 
 $$T^n=D^n+nD^{n-1}N$$
 
@@ -181,9 +190,11 @@ Rappel du cadre : $N$ élèves $E_1,\dots,E_N$ ; à chaque question, un élève 
 
 ### Q7
 #### Solution
-Après deux questions, on a interrogé 1 ou 2 élèves distincts :
+Après deux questions, on a interrogé 1 ou 2 élèves distincts. Si $N\geq2$, les deux valeurs sont atteintes (même élève deux fois, ou deux élèves différents) :
 
-$$\boxed{X_2(\Omega)=\{1,2\}}$$
+$$\boxed{X_2(\Omega)=\{1,2\}\text{ si }N\geq2}$$
+
+Si $N=1$, on a $X_2(\Omega)=\{1\}$ ; les formules de Q8 restent valables, avec $P(X_2=2)=0$.
 
 ### Q8
 #### Solution
@@ -207,7 +218,7 @@ $$\boxed{E(X_2)=2-\frac1N}$$
 
 ### Q10
 #### Solution
-a) On ne peut pas interroger plus d'élèves distincts que de questions posées, ni plus que $N$ :
+a) On ne peut pas interroger plus d'élèves distincts que de questions posées, ni plus que $N$. Inversement, chaque entier $k\in[\![1,\min(n,N)]\!]$ est atteint : interroger $E_1,\dots,E_k$, puis $E_k$ pour les questions restantes.
 
 $$\boxed{X_n(\Omega)=[\![1,\min(n,N)]\!]}$$
 
@@ -221,7 +232,7 @@ $$P(X_n=1)=N\times\left(\frac1N\right)^n$$
 
 $$\boxed{P(X_n=1)=\frac{1}{N^{\,n-1}}}$$
 
-d) Soit $i\in[\![2,N]\!]$. L'événement $\{X_n=i\}$ se décompose suivant la valeur de $X_{n-1}$ :
+d) Soit $i\in[\![2,N]\!]$. Une question ajoute au plus un nouvel élève, donc $X_n-X_{n-1}\in\{0,1\}$, et l'événement $\{X_n=i\}$ se décompose suivant la valeur de $X_{n-1}$ :
 
 $$\{X_n=i\}=\bigl(\{X_n=i\}\cap\{X_{n-1}=i\}\bigr)\cup\bigl(\{X_n=i\}\cap\{X_{n-1}=i-1\}\bigr)$$
 
@@ -253,11 +264,27 @@ $$\boxed{U_n=A_5U_{n-1}}$$
 
 ### Q13
 #### Solution
-Montrons d'abord que, pour tout $k\in[\![1,5]\!]$, $V_k$ est vecteur propre de $A_5$ pour la valeur propre $k/5$ :
+Montrons d'abord que, pour tout $k\in[\![1,5]\!]$, $V_k$ est vecteur propre de $A_5$ pour la valeur propre $k/5$.
+
+Pour $Y=(y_1,\dots,y_5)^T$, la $i$-ème composante de $5A_5Y$ vaut $(6-i)\,y_{i-1}+i\,y_i$, avec $y_0=0$. D'où :
+
+| $k$ | composantes de $5A_5V_k$ | conclusion |
+|---|---|---|
+| 1 | $(1,\ 4-8,\ -12+18,\ 12-16,\ -4+5)=(1,-4,6,-4,1)$ | $A_5V_1=\frac15V_1$ |
+| 2 | $(0,\ 2,\ 3-9,\ -6+12,\ 3-5)=(0,2,-6,6,-2)$ | $A_5V_2=\frac25V_2$ |
+| 3 | $(0,\ 0,\ 3,\ 2-8,\ -2+5)=(0,0,3,-6,3)$ | $A_5V_3=\frac35V_3$ |
+| 4 | $(0,\ 0,\ 0,\ 4,\ 1-5)=(0,0,0,4,-4)$ | $A_5V_4=\frac45V_4$ |
+| 5 | $(0,0,0,0,5)$ | $A_5V_5=V_5$ |
+
+Ainsi, pour tout $k$ :
 
 $$A_5V_k=\frac{k}{5}V_k$$
 
-**Initialisation** ($n=1$) : $U_1=(1,0,0,0,0)^T$ (on a toujours $X_1=1$), et l'on vérifie composante par composante :
+**Initialisation** ($n=1$) : $U_1=(1,0,0,0,0)^T$ (on a toujours $X_1=1$). Composante par composante :
+
+$$V_1+4V_2+6V_3+4V_4+V_5=\begin{pmatrix}1\\-4+4\\6-12+6\\-4+12-12+4\\1-4+6-4+1\end{pmatrix}$$
+
+Toutes les composantes sont nulles sauf la première, égale à 1, donc :
 
 $$U_1=V_1+4V_2+6V_3+4V_4+V_5$$
 
@@ -317,7 +344,7 @@ e) Puisque $\left|\frac45\right|<1$ :
 
 $$\boxed{\lim_{n\to+\infty}E(X_n)=5}$$
 
-**Interprétation** : à long terme, les 5 élèves ont tous été interrogés en moyenne (et même presque sûrement, $X_n\to 5$ quand $n\to+\infty$).
+**Interprétation** : le nombre moyen d'élèves distincts interrogés tend vers l'effectif $N=5$ de la classe. Après un grand nombre de questions, on s'attend à ce que tous les élèves aient été interrogés ; d'ailleurs $P(X_n=5)\to1$ d'après Q14.
 
 ## Exercice 3 — Séries de Gregory (Q16–Q25)
 
@@ -380,14 +407,13 @@ $f$ est $2\pi$-périodique, impaire, égale à 1 sur $]0,\pi[$, nulle en $0$ et 
 | $f(x)$ | $1$ | $-1$ | $1$ | $-1$ | $0$ |
 
 ```text
- 1 ━━━━━┓         ┏━━━━━━━┓         ┏━━━━━
-       ┃         ┃       ┃         ┃
- 0 ────●─────────●───────●─────────●─────●──→ x
-      -2π       -π       0         π    2π
--1 ━━━━┛         ┗━━━━━━━┛         ┗━━━━━┛
+ 1   ○━━━━━━━━━○         ○━━━━━━━━━○
+ 0 ──●─────────●─────────●─────────●─────────●──→ x
+    -2π       -π         0         π        2π
+-1             ○━━━━━━━━━○         ○━━━━━━━━━○
 ```
 
-C'est la fonction « créneau » impaire ; en chaque multiple de $\pi$, la valeur est 0 (point non rempli sur le graphe, extrémités exclues sur chaque plateau).
+C'est la fonction « créneau » impaire : les plateaux à $\pm1$ ont leurs extrémités exclues (○), et $f$ vaut 0 en chaque multiple de $\pi$ (points pleins ●, sur l'axe).
 
 ### Q19
 #### Solution
@@ -410,6 +436,8 @@ $$\boxed{\sum_{n=1}^{+\infty}b_n\sin(nx)=\frac{4}{\pi}\sum_{p=0}^{+\infty}\frac{
 $f$ est $2\pi$-périodique et $C^1$ par morceaux. Par le théorème de Dirichlet, sa série de Fourier converge en tout $x$ vers $\frac{f(x^+)+f(x^-)}{2}$. Aux points de continuité de $f$, cette valeur est $f(x)$ ; en $x=k\pi$, elle vaut $\frac{1+(-1)}{2}=0=f(k\pi)$. Donc :
 
 $$\boxed{\text{La série de Fourier de }f\text{ converge vers }f(x)\text{ en tout }x\in\mathbb R}$$
+
+La convergence n'est pas uniforme sur $\mathbb R$ : les sommes partielles sont continues, et une limite uniforme de fonctions continues serait continue, ce que $f$ n'est pas.
 
 ### Q21
 #### Solution
@@ -471,7 +499,7 @@ $$\boxed{G(\alpha)=\frac{\arctan\sqrt\alpha}{\sqrt\alpha}}$$
 
 ## Bilan
 
-- **Exercice 1 (réduction)** : pour une matrice compagnon de dernière ligne $(c_0,c_1,c_2)$, $\det=c_0$ et $\chi(\lambda)=\lambda^3-c_2\lambda^2-c_1\lambda-c_0$. Ici $\chi_{M_a}=(\lambda+2)(\lambda+a)^2$ : $U=(1,-2,4)^T$ vecteur propre pour $\lambda=-2$, $E_{-2}$ droite ; $-a$ valeur propre double avec $\dim E_{-a}=1$, donc $M_a$ jamais diagonalisable. Pour $a=2$, la chaîne $\varepsilon_2,\varepsilon_3$ donne la base de Jordan $T$ ; pour $a\neq 2$, $P=(U\mid V\mid W)$ avec $V=(1,-a,a^2)^T$, $W=(0,1,-2a)^T$ ($\det P=(a-2)^2$) donne $M_a=PT_aP^{-1}$. Application : la suite $u_{n+3}=-18u_n+3u_{n+1}+4u_{n+2}$ a pour matrice $A=M_{-3}$, et $T^n$ se calcule en écrivant $T=D+N$ avec $DN=ND$, $N^2=0$ : bloc de Jordan $\begin{pmatrix}3^n&n3^{n-1}\\0&3^n\end{pmatrix}$.
+- **Exercice 1 (réduction)** : pour une matrice compagnon de dernière ligne $(c_0,c_1,c_2)$, $\det=c_0$ et $\chi(X)=X^3-c_2X^2-c_1X-c_0$. Ici $\chi_{M_a}=(X+2)(X+a)^2$ : $U=(1,-2,4)^T$ vecteur propre pour $\lambda=-2$, $E_{-2}$ droite ; $-a$ valeur propre double avec $\dim E_{-a}=1$, donc $M_a$ jamais diagonalisable. Pour $a=2$, la chaîne $\varepsilon_2,\varepsilon_3$ donne la base de Jordan $T$ ; pour $a\neq 2$, $P=(U\mid V\mid W)$ avec $V=(1,-a,a^2)^T$, $W=(0,1,-2a)^T$ ($\det P=(a-2)^2$) donne $M_a=PT_aP^{-1}$. Application : la suite $u_{n+3}=-18u_n+3u_{n+1}+4u_{n+2}$ a pour matrice $A=M_{-3}$, et $T^n$ se calcule en écrivant $T=D+N$ avec $DN=ND$, $N^2=0$ : bloc de Jordan $\begin{pmatrix}3^n&n3^{n-1}\\0&3^n\end{pmatrix}$.
 - **Exercice 2 (probabilités)** : loi de $X_2$ ($P(X_2=1)=1/N$, $E(X_2)=2-1/N$) ; récurrence $P(X_n=i)=\frac{i}{N}P(X_{n-1}=i)+\frac{N-i+1}{N}P(X_{n-1}=i-1)$ obtenue en conditionnant sur les $n-1$ premières questions ; matrice bidiagonale $A_N$ ($a_{ii}=i/N$, $a_{i,i-1}=(N-i+1)/N$) ; pour $N=5$, les $V_k$ sont vecteurs propres de $A_5$ pour $k/5$ et $U_1=V_1+4V_2+6V_3+4V_4+V_5$, d'où la loi explicite de $X_n$ ; espérance via la récurrence arithmético-géométrique $u_{n+1}=\frac45u_n+1$, point fixe $\lambda=5$, $u_n=5-4(\frac45)^{n-1}$, limite 5 (tous les élèves finissent par être interrogés).
 - **Exercice 3 (analyse)** : $G_1$ semi-convergente (suites adjacentes $u_n=S_{2n}$ décroissante, $v_n=S_{2n+1}$ croissante, $u_n-v_n\to0$) ; la série de Fourier du créneau impaire ne contient que les sinus impairs, $b_{2p+1}=\frac{4}{(2p+1)\pi}$, et converge vers $f$ partout (Dirichlet, valeurs 0 en $k\pi$) ; en $\pi/2$ on retrouve Leibniz $\sum\frac{(-1)^n}{2n+1}=\frac{\pi}{4}$ ; pour $\alpha<1$, convergence absolue par domination par la géométrique $\alpha^n$ ; DSE $\frac{1}{1+x^2}=\sum(-1)^nx^{2n}$ ($R=1$), primitive $\arctan x=\sum\frac{(-1)^n}{2n+1}x^{2n+1}$, d'où $G(\alpha)=\frac{\arctan\sqrt\alpha}{\sqrt\alpha}$.
-- **Limites** : extraction texte du sujet avec exposants perdus en quelques endroits (matrice $M_a$, Q13, Q15), restitués par cohérence interne et signalés dans la revue ; graphe de Q18 décrit en texte faute de figure lisible.
+- **Énoncé** : l'intitulé de Q5 annonce $a\neq-2$ alors que l'hypothèse utile, donnée dans le texte, est $a\neq2$ ; la coquille est signalée en Q5. Le graphe de Q18 est donné en tableau et en schéma texte.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tpc_maths_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -18,7 +19,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 25 questions, soit environ 9–10 minutes par question en moyenne. Les questions à ne pas manquer car elles rapportent vite : Q1, Q2, Q7–Q9, Q10c–d, Q11, Q16, Q22–Q25. Les questions plus techniques sont Q3c (diagonalisabilité, il faut distinguer les cas), Q4, Q5, Q13 (récurrence + vecteurs propres) et Q17 (suites adjacentes, bien justifier chaque monotonie). La Q18 demande un graphe : le décrire proprement (paliers, discontinuités, valeurs aux points de saut).
 
-**Limite de la source** : extraction en texte brut du sujet ; quelques exposants ont été perdus (dernière ligne de $M_a$, coefficients de Q13, récurrence de Q15) et sont restitués par cohérence interne — voir la revue. La figure de Q18 est décrite en texte.
+**Remarque sur l'énoncé** : l'intitulé de Q5 (« Étude du cas $a\neq-2$ ») contredit son texte, qui suppose $a\in\mathbb R\setminus\{2\}$. C'est cette seconde hypothèse, la seule cohérente avec la question, qui est retenue (voir Q5). Le tracé demandé en Q18 est donné par un tableau de valeurs et un schéma en texte.
 
 On étudie dans l'exercice 1 la matrice :
 
@@ -26,7 +27,7 @@ $$M_a=\begin{pmatrix}0&1&0\\0&0&1\\-2a^2&-(a^2+4a)&-(2a+2)\end{pmatrix}$$
 
 ## Exercice 1 — Réduction de $M_a$ et suite récurrente (Q1–Q6)
 
-Cette partie enchaîne l'étude spectrale de $M_a$ (Q1–Q3), la construction de bases de Jordan (Q4–Q5), puis une application à une suite récurrente (Q6). **Rappel de cours** : pour une matrice compagnon de dernière ligne $(c_0,c_1,c_2)$, le déterminant vaut $c_0$ et le polynôme caractéristique est $\chi(\lambda)=\lambda^3-c_2\lambda^2-c_1\lambda-c_0$ ; une matrice est diagonalisable si et seulement si chaque valeur propre a une dimension de sous-espace propre égale à sa multiplicité algébrique ; deux matrices $A$ et $B$ sont semblables ($A=PBP^{-1}$) si et seulement si elles représentent le même endomorphisme dans des bases différentes.
+Cette partie enchaîne l'étude spectrale de $M_a$ (Q1–Q3), la construction de bases de Jordan (Q4–Q5), puis une application à une suite récurrente (Q6). **Rappel de cours** : pour une matrice compagnon de dernière ligne $(c_0,c_1,c_2)$, le déterminant vaut $c_0$ et le polynôme caractéristique est $\chi(X)=X^3-c_2X^2-c_1X-c_0$ ; une matrice est diagonalisable si et seulement si chaque valeur propre a une dimension de sous-espace propre égale à sa multiplicité algébrique ; deux matrices $A$ et $B$ sont semblables ($A=PBP^{-1}$) si et seulement si elles représentent le même endomorphisme dans des bases différentes.
 
 ### Q1
 > [!INDICATION]
@@ -88,7 +89,7 @@ $$\boxed{E_{-2}=\operatorname{Vect}\begin{pmatrix}1\\-2\\4\end{pmatrix}}$$
 
 ### Q3
 > [!INDICATION]
-> Le polynôme caractéristique se calcule par $\det(\lambda I_3-M_a)$ ; pour ce type de matrice, développer par rapport à la première colonne.
+> Le polynôme caractéristique se calcule par $\det(XI_3-M_a)$ (éviter la lettre $\lambda$, déjà prise par la valeur propre $-2$) ; pour ce type de matrice, développer par rapport à la première colonne.
 
 > [!INDICATION]
 > Pour montrer que $-a$ est racine multiple : factoriser le polynôme caractéristique (chercher une racine évidente, par exemple en évaluant en $-a$ ou en reconnaissant un produit).
@@ -97,17 +98,23 @@ $$\boxed{E_{-2}=\operatorname{Vect}\begin{pmatrix}1\\-2\\4\end{pmatrix}}$$
 > Pour la diagonalisabilité : comparer la dimension de chaque sous-espace propre à la multiplicité de la valeur propre ; distinguer $a=2$ (les deux valeurs propres coïncident) et $a\neq 2$. Pour $a\neq 2$, calculer le rang de $M_a+aI$.
 
 #### Solution
-a)
+a) Avec $\chi_{M_a}(X)=\det(XI_3-M_a)$, en développant par rapport à la première colonne :
 
-$$\chi_{M_a}(\lambda)=\det(\lambda I_3-M_a)$$
+$$\chi_{M_a}(X)=\begin{vmatrix}X&-1&0\\0&X&-1\\2a^2&a^2+4a&X+2a+2\end{vmatrix}$$
 
-$$\chi_{M_a}(\lambda)=\lambda^3+(2a+2)\lambda^2+(a^2+4a)\lambda+2a^2$$
+$$\chi_{M_a}(X)=X\begin{vmatrix}X&-1\\a^2+4a&X+2a+2\end{vmatrix}+2a^2\begin{vmatrix}-1&0\\X&-1\end{vmatrix}$$
 
-b) En développant :
+$$\chi_{M_a}(X)=X\bigl(X^2+(2a+2)X+a^2+4a\bigr)+2a^2$$
 
-$$\chi_{M_a}(\lambda)=(\lambda+2)(\lambda+a)^2$$
+$$\boxed{\chi_{M_a}(X)=X^3+(2a+2)X^2+(a^2+4a)X+2a^2}$$
 
-La valeur propre $-a$ est donc de multiplicité 2 :
+b) Sachant que $-2$ est racine (Q2), on vérifie en développant :
+
+$$\begin{aligned}(X+2)(X+a)^2&=(X+2)(X^2+2aX+a^2)\\&=X^3+(2a+2)X^2+(a^2+4a)X+2a^2\end{aligned}$$
+
+$$\chi_{M_a}(X)=(X+2)(X+a)^2$$
+
+Ainsi $-a$ est racine de $\chi_{M_a}$ de multiplicité au moins 2 (exactement 2 si $a\neq2$, 3 si $a=2$) :
 
 $$\boxed{-a\text{ est une valeur propre multiple de }M_a}$$
 
@@ -154,7 +161,7 @@ de déterminant $1\neq 0$ : $B$ est une base de $\mathbb R^3$. Comme $f(\varepsi
 $$\boxed{\begin{pmatrix}-2&1&0\\0&-2&1\\0&0&-2\end{pmatrix}=T}$$
 
 > [!METHODE]
-> Construire une base de Jordan : partir d'un vecteur propre, puis « remonter la chaîne » en résolvant $(A-\lambda I)\varepsilon_{k+1}=\varepsilon_k$ (système compatible précisément parce que la matrice n'est pas diagonalisable).
+> Construire une base de Jordan : partir d'un vecteur propre, puis « remonter la chaîne » en résolvant $(A-\lambda I)\varepsilon_{k+1}=\varepsilon_k$. La compatibilité du système se vérifie à chaque étape (ici, la dernière équation découle des deux premières) ; une telle chaîne n'existe jamais pour une matrice diagonalisable.
 
 ### Q5
 > [!INDICATION]
@@ -164,19 +171,21 @@ $$\boxed{\begin{pmatrix}-2&1&0\\0&-2&1\\0&0&-2\end{pmatrix}=T}$$
 > Q5b : chercher $V$ de première composante 1 sous la forme $(1,y,z)^T$ et écrire $(M_a+aI)V=0$.
 
 > [!INDICATION]
-> Q5c : chercher $W$ tel que $(M_a+aI)W=V$ (la première composante de $W$ est libre : en prendre une qui simplifie).
+> Q5c : chercher $W$ tel que $(M_a+aI)W=V$, avec la première composante nulle imposée par l'énoncé.
 
 > [!INDICATION]
 > Q5d : poser $P=(U\mid V\mid W)$, calculer son déterminant, et lire les colonnes de $M_aP$ grâce à Q2, Q5b, Q5c.
 
 #### Solution
-a) $\chi_{M_a}=(\lambda+2)(\lambda+a)^2$ : les valeurs propres réelles sont $-2$ et $-a$. Comme $a\neq 2$, $-a\neq-2=\lambda$ : ce sont exactement deux valeurs propres distinctes.
+*Remarque sur l'énoncé* : l'intitulé « Étude du cas $a\neq-2$ » est une coquille. L'hypothèse utile est celle du texte, $a\in\mathbb R\setminus\{2\}$ : c'est elle qui garantit $-a\neq-2$ et $\det P\neq0$.
+
+a) $\chi_{M_a}=(X+2)(X+a)^2$ : les valeurs propres réelles sont $-2$ et $-a$. Comme $a\neq 2$, $-a\neq-2=\lambda$ : ce sont exactement deux valeurs propres distinctes.
 
 b) Avec $V=(1,y,z)^T$, $(M_a+aI)V=0$ donne $a+y=0$ et $ay+z=0$, soit $y=-a$, $z=a^2$ :
 
 $$\boxed{V=\begin{pmatrix}1\\-a\\a^2\end{pmatrix}}$$
 
-c) La condition $(M_a+aI)W=V$ donne $ax+y=1$ et $ay+z=-a$ ; en prenant $x=0$ :
+c) La condition $(M_a+aI)W=V$ donne $ax+y=1$ et $ay+z=-a$ ; avec $x=0$, comme l'impose l'énoncé :
 
 $$\boxed{W=\begin{pmatrix}0\\1\\-2a\end{pmatrix}}$$
 
@@ -217,7 +226,7 @@ $$X_{n+1}=\begin{pmatrix}u_{n+1}\\u_{n+2}\\u_{n+3}\end{pmatrix}$$
 
 $$X_{n+1}=\begin{pmatrix}0&1&0\\0&0&1\\-18&3&4\end{pmatrix}X_n$$
 
-Donc $A=\begin{pmatrix}0&1&0\\0&0&1\\-18&3&4\end{pmatrix}=M_{-3}$ :
+Donc $A=\begin{pmatrix}0&1&0\\0&0&1\\-18&3&4\end{pmatrix}$. Par identification de la dernière ligne, $-(2a+2)=4$ impose $a=-3$, et l'on vérifie $-2a^2=-18$ et $-(a^2+4a)=3$ :
 
 $$\boxed{A=M_{-3}}$$
 
@@ -231,7 +240,7 @@ avec $\det P=25\neq 0$, et :
 
 $$\boxed{A=PTP^{-1}}$$
 
-c) Posons $D=\mathrm{diag}(-2,3,3)$ et $N=E_{2,3}$ (matrice avec un 1 en position (2,3)), de sorte que $T=D+N$. On a $N^2=0$ et $DN=ND$, donc par le binôme de Newton :
+c) Posons $D=\mathrm{diag}(-2,3,3)$ et $N=E_{2,3}$ (matrice avec un 1 en position (2,3)), de sorte que $T=D+N$. On a $N^2=0$ et $DN=ND=3N$, car les coefficients diagonaux de $D$ en positions 2 et 3 sont égaux. Par le binôme de Newton :
 
 $$T^n=D^n+nD^{n-1}N$$
 
@@ -248,13 +257,14 @@ $$\boxed{X_n=PT^nP^{-1}X_0}$$
 
 #### Compléments de cours — Exercice 1 (réduction et suites récurrentes)
 
-**Matrice compagnon et spectre.** Pour $A=\begin{pmatrix}0&1&0\\0&0&1\\c_0&c_1&c_2\end{pmatrix}$, on a $\det A=c_0$ et $\chi_A(\lambda)=\lambda^3-c_2\lambda^2-c_1\lambda-c_0$ (Q1, Q3a). Les valeurs propres sont les racines de $\chi_A$ (Q3b).
+**Matrice compagnon et spectre.** Pour $A=\begin{pmatrix}0&1&0\\0&0&1\\c_0&c_1&c_2\end{pmatrix}$, on a $\det A=c_0$ et $\chi_A(X)=X^3-c_2X^2-c_1X-c_0$ (Q1, Q3a). Les valeurs propres sont les racines de $\chi_A$ (Q3b).
 
 **Diagonalisabilité.** $A$ diagonalisable $\iff$ $\chi_A$ scindé et pour chaque racine $\mu$ de multiplicité $m$, $\dim\ker(A-\mu I)=m$, c'est-à-dire $\operatorname{rg}(A-\mu I)=n-m$ (Q3c).
 
-**Bases de Jordan.** Quand $A$ n'est pas diagonalisable, on construit une chaîne de Jordan : $\varepsilon_1$ vecteur propre pour $\lambda$, puis $\varepsilon_2$ tel que $(A-\lambda I)\varepsilon_2=\varepsilon_1$, puis $\varepsilon_3$ tel que $(A-\lambda I)\varepsilon_3=\varepsilon_2$ (Q4) ; dans la base $(\varepsilon_1,\varepsilon_2,\varepsilon_3)$, la matrice de l'endomorphisme est $\begin{pmatrix}\lambda&1&0\\0&\lambda&1\\0&0&\lambda\end{pmatrix}$. Pour $a\neq 2$, la matrice de Q5d a la même forme par blocs (Q5).
+**Bases de Jordan.** La réduction de Jordan n'est pas au programme : l'énoncé guide ici la construction pas à pas. On construit une chaîne : $\varepsilon_1$ vecteur propre pour $\lambda$, puis $\varepsilon_2$ tel que $(A-\lambda I)\varepsilon_2=\varepsilon_1$, puis $\varepsilon_3$ tel que $(A-\lambda I)\varepsilon_3=\varepsilon_2$ (Q4) ; dans la base $(\varepsilon_1,\varepsilon_2,\varepsilon_3)$, la matrice de l'endomorphisme est $\begin{pmatrix}\lambda&1&0\\0&\lambda&1\\0&0&\lambda\end{pmatrix}$. Pour $a\neq 2$, la matrice de Q5d a la même forme par blocs (Q5).
 
-**Puissance d'un bloc de Jordan.** $T=\mu I+N$ avec $N$ nilpotente d'indice 2 commute avec $D=\mathrm{diag}(\lambda,\mu,\mu)$ ; alors $T^n=D^n+nD^{n-1}N$ (Q6c), ce qui donne le bloc $\begin{pmatrix}\mu^n&n\mu^{n-1}\\0&\mu^n\end{pmatrix}$.
+**Puissance d'un bloc de Jordan.** On écrit $T=D+N$ avec $D=\mathrm{diag}(\lambda,\mu,\mu)$ et $N=E_{2,3}$, nilpotente ($N^2=0$).
+Les deux derniers coefficients diagonaux de $D$ étant égaux, $DN=ND=\mu N$ : le binôme donne $T^n=D^n+nD^{n-1}N$ (Q6c), d'où le bloc $\begin{pmatrix}\mu^n&n\mu^{n-1}\\0&\mu^n\end{pmatrix}$.
 
 **Suites récurrentes linéaires.** La récurrence $u_{n+3}=-18u_n+3u_{n+1}+4u_{n+2}$ se vectorise en $X_{n+1}=AX_n$ avec $A$ compagnon (Q6a) ; on a $X_n=A^nX_0=PT^nP^{-1}X_0$ (Q6d).
 
@@ -269,20 +279,24 @@ $$\boxed{X_n=PT^nP^{-1}X_0}$$
 > Quelles valeurs peut prendre le nombre d'élèves distincts après exactement deux questions ?
 
 #### Solution
-Après deux questions, on a interrogé 1 ou 2 élèves distincts :
+Après deux questions, on a interrogé 1 ou 2 élèves distincts. Si $N\geq2$, les deux valeurs sont atteintes (même élève deux fois, ou deux élèves différents) :
 
-$$\boxed{X_2(\Omega)=\{1,2\}}$$
+$$\boxed{X_2(\Omega)=\{1,2\}\text{ si }N\geq2}$$
+
+Si $N=1$, on a $X_2(\Omega)=\{1\}$ ; les formules de Q8 restent valables, avec $P(X_2=2)=0$.
 
 ### Q8
 > [!INDICATION]
 > $X_2=1$ signifie que le même élève a été désigné deux fois : compter les tirages favorables sur $N^2$ tirages équiprobables.
 
 #### Solution
+L'événement $\{X_2=1\}$ est la réunion disjointe des $Q_{i,1}\cap Q_{i,2}$, chacun de probabilité $\frac{1}{N^2}$ par indépendance :
+
 $$P(X_2=1)=N\times\frac{1}{N^2}$$
 
-$$P(X_2=1)=\frac1N$$
-
 $$\boxed{P(X_2=1)=\frac1N}$$
+
+Comme $X_2$ ne prend que les valeurs 1 et 2, $P(X_2=2)=1-P(X_2=1)$ :
 
 $$\boxed{P(X_2=2)=\frac{N-1}{N}}$$
 
@@ -307,7 +321,7 @@ $$\boxed{E(X_2)=2-\frac1N}$$
 > Q10d : conditionner par la valeur de $X_{n-1}$ ; si $X_{n-1}=i$, la $n$-ième question garde $X_n=i$ avec probabilité $i/N$ (indépendance) ; si $X_{n-1}=i-1$, elle passe à $i$ avec probabilité $(N-i+1)/N$.
 
 #### Solution
-a)
+a) On a $1\leq X_n\leq\min(n,N)$, et chaque entier $k\in[\![1,\min(n,N)]\!]$ est atteint : interroger $E_1,\dots,E_k$, puis $E_k$ pour les questions restantes.
 
 $$\boxed{X_n(\Omega)=[\![1,\min(n,N)]\!]}$$
 
@@ -323,7 +337,12 @@ $$P(X_n=1)=\frac{1}{N^{\,n-1}}$$
 
 $$\boxed{P(X_n=1)=\frac{1}{N^{\,n-1}}}$$
 
-d) L'événement $\{X_n=i\}$ se partitionne selon $X_{n-1}$ ; par la formule des probabilités totales et l'indépendance de la $n$-ième désignation :
+d) Une question ajoute au plus un nouvel élève : $X_n-X_{n-1}\in\{0,1\}$. On décompose donc $\{X_n=i\}$ selon que $X_{n-1}=i$ ou $X_{n-1}=i-1$ :
+
+- sachant $X_{n-1}=i$, on a $X_n=i$ si la $n$-ième question désigne l'un des $i$ élèves déjà interrogés : probabilité $\frac iN$, cette désignation étant indépendante des précédentes ;
+- sachant $X_{n-1}=i-1$, on a $X_n=i$ si elle désigne l'un des $N-i+1$ élèves jamais interrogés : probabilité $\frac{N-i+1}{N}$.
+
+La formule des probabilités totales donne :
 
 $$\boxed{P(X_n=i)=\frac{i}{N}P(X_{n-1}=i)+\frac{N-i+1}{N}P(X_{n-1}=i-1)}$$
 
@@ -367,11 +386,27 @@ $$\boxed{U_n=A_5U_{n-1}}$$
 > Pour l'hérédité : appliquer $A_5$ à la formule au rang $n$ et utiliser $A_5V_k=\frac{k}{5}V_k$.
 
 #### Solution
-On vérifie d'abord, par le calcul direct, que pour tout $k\in[\![1,5]\!]$ :
+On vérifie d'abord, par le calcul direct, que chaque $V_k$ est vecteur propre de $A_5$ pour la valeur propre $k/5$.
+
+Pour $Y=(y_1,\dots,y_5)^T$, la $i$-ème composante de $5A_5Y$ vaut $(6-i)\,y_{i-1}+i\,y_i$, avec $y_0=0$. D'où :
+
+| $k$ | composantes de $5A_5V_k$ | conclusion |
+|---|---|---|
+| 1 | $(1,\ 4-8,\ -12+18,\ 12-16,\ -4+5)=(1,-4,6,-4,1)$ | $A_5V_1=\frac15V_1$ |
+| 2 | $(0,\ 2,\ 3-9,\ -6+12,\ 3-5)=(0,2,-6,6,-2)$ | $A_5V_2=\frac25V_2$ |
+| 3 | $(0,\ 0,\ 3,\ 2-8,\ -2+5)=(0,0,3,-6,3)$ | $A_5V_3=\frac35V_3$ |
+| 4 | $(0,\ 0,\ 0,\ 4,\ 1-5)=(0,0,0,4,-4)$ | $A_5V_4=\frac45V_4$ |
+| 5 | $(0,0,0,0,5)$ | $A_5V_5=V_5$ |
+
+Ainsi, pour tout $k\in[\![1,5]\!]$ :
 
 $$A_5V_k=\frac{k}{5}V_k$$
 
-**Initialisation** ($n=1$) : $U_1=(1,0,0,0,0)^T$ car $X_1=1$ toujours ; composante par composante :
+**Initialisation** ($n=1$) : $U_1=(1,0,0,0,0)^T$ car $X_1=1$ toujours. Composante par composante :
+
+$$V_1+4V_2+6V_3+4V_4+V_5=\begin{pmatrix}1\\-4+4\\6-12+6\\-4+12-12+4\\1-4+6-4+1\end{pmatrix}$$
+
+Toutes les composantes sont nulles sauf la première, égale à 1, donc :
 
 $$U_1=V_1+4V_2+6V_3+4V_4+V_5$$
 
@@ -448,20 +483,26 @@ e)
 
 $$\boxed{\lim_{n\to+\infty}E(X_n)=5}$$
 
-**Interprétation** : à long terme, les 5 élèves ont tous été interrogés en moyenne (et presque sûrement $X_n\to 5$).
+**Interprétation** : le nombre moyen d'élèves distincts interrogés tend vers l'effectif $N=5$ de la classe. Après un grand nombre de questions, on s'attend à ce que tous les élèves aient été interrogés ; d'ailleurs $P(X_n=5)\to1$ d'après Q14.
 
 > [!METHODE]
 > Suite arithmético-géométrique $u_{n+1}=qu_n+r$ ($q\neq1$) : chercher le point fixe $\lambda=r/(1-q)$, poser $v_n=u_n-\lambda$, alors $(v_n)$ est géométrique de raison $q$.
 
 #### Compléments de cours — Exercice 2 (probabilités discrètes)
 
-**Loi et espérance discrètes.** Sur un univers fini ou dénombrable, $X$ admet une espérance si $\sum_i |i|P(X=i)<+\infty$ ; en particulier toute variable bornée (à valeurs dans un fini) admet une espérance (Q15a).
+**Loi et espérance discrètes.** Une variable aléatoire discrète $X$ admet une espérance si $\sum_i |i|P(X=i)<+\infty$ ; en particulier toute variable à valeurs dans un ensemble fini en admet une (Q15a). Ici l'univers $\Omega=E^{\mathbb N^*}$ n'est pas dénombrable, mais chaque $X_n$ ne prend qu'un nombre fini de valeurs.
 
 **Indépendance et conditionnement.** Les désignations des élèves sont indépendantes et uniformes ; conditionnellement aux $n-1$ premières questions, la $n$-ième désigne un élève déjà vu avec probabilité $X_{n-1}/N$ et un élève nouveau avec probabilité $1-X_{n-1}/N$ (Q10d).
 
 **Matrice de transition.** La récurrence sur la loi $U_n=A_NU_{n-1}$ définit une matrice bidiagonale inférieure $A_N$ (Q11) ; dans le cas $N=5$, ses valeurs propres sont les $k/5$ (diagonale), et les $V_k$ de l'énoncé en sont les vecteurs propres (Q13) : $A_5$ est diagonalisable car 5 valeurs propres distinctes.
 
-**Espérance du collecteur de coupons.** $E(X_{n+1}\mid X_n)=X_n+\frac{N-X_n}{N}=\frac{N-1}{N}X_n+1$, d'où en passant à l'espérance $u_{n+1}=\frac45u_n+1$ pour $N=5$ ; point fixe $\lambda=N=5$, d'où $u_n=N-(N-1)(\frac{N-1}{N})^{n-1}$ et $\lim u_n=N$ (Q15).
+**Espérance du collecteur de coupons.** La récurrence admise en Q15 se déduit des relations de Q10c et Q10d (au rang $n+1$) : on multiplie par $i$, on somme, puis on regroupe les termes en $P(X_n=j)$, ce qui donne
+
+$$E(X_{n+1})=\sum_{j=1}^{N}\Bigl(\frac{N-1}{N}\,j+1\Bigr)P(X_n=j)$$
+
+$$E(X_{n+1})=\frac{N-1}{N}E(X_n)+1$$
+
+soit $u_{n+1}=\frac45u_n+1$ pour $N=5$. Le point fixe vaut $N$, d'où $u_n=N-(N-1)\bigl(\frac{N-1}{N}\bigr)^{n-1}$ et $\lim u_n=N$ (Q15).
 
 ## Exercice 3 — Séries de Gregory (Q16–Q25)
 
@@ -474,7 +515,11 @@ $$\boxed{\lim_{n\to+\infty}E(X_n)=5}$$
 > Étudier la série des valeurs absolues $\sum\frac{1}{2k+1}$ et la comparer à la série harmonique (équivalent).
 
 #### Solution
-$$\frac{1}{2k+1}\sim\frac{1}{2k}$$ au voisinage de $+\infty$, et $\sum\frac{1}{k}$ diverge, donc $\sum\frac{1}{2k+1}$ diverge :
+Au voisinage de $+\infty$ :
+
+$$\frac{1}{2k+1}\sim\frac{1}{2k}$$
+
+Or $\sum\frac{1}{k}$ diverge, donc, par comparaison de séries à termes positifs, $\sum\frac{1}{2k+1}$ diverge :
 
 $$\boxed{G_1\text{ n'est pas absolument convergente}}$$
 
@@ -537,14 +582,13 @@ Sur $[-2\pi,2\pi]$ :
 | $f(x)$ | $1$ | $-1$ | $1$ | $-1$ | $0$ |
 
 ```text
- 1 ━━━━━┓         ┏━━━━━━━┓         ┏━━━━━
-       ┃         ┃       ┃         ┃
- 0 ────●─────────●───────●─────────●─────●──→ x
-      -2π       -π       0         π    2π
--1 ━━━━┛         ┗━━━━━━━┛         ┗━━━━━┛
+ 1   ○━━━━━━━━━○         ○━━━━━━━━━○
+ 0 ──●─────────●─────────●─────────●─────────●──→ x
+    -2π       -π         0         π        2π
+-1             ○━━━━━━━━━○         ○━━━━━━━━━○
 ```
 
-Fonction « créneau » impaire : plateaux à $\pm1$, valeur 0 en chaque multiple de $\pi$.
+Fonction « créneau » impaire : plateaux à $\pm1$ aux extrémités exclues (○), valeur 0 en chaque multiple de $\pi$ (points pleins ●, sur l'axe).
 
 ### Q19
 > [!INDICATION]
@@ -566,9 +610,13 @@ $$\boxed{\sum_{n=1}^{+\infty}b_n\sin(nx)=\frac{4}{\pi}\sum_{p=0}^{+\infty}\frac{
 > Appliquer le théorème de Dirichlet ($f$ est $2\pi$-périodique, $C^1$ par morceaux) ; discuter séparément les points de continuité et les points de discontinuité $x=k\pi$, où il faut comparer la limite à $f(k\pi)=0$.
 
 #### Solution
-En tout $x$, la série de Fourier converge vers $\frac{f(x^+)+f(x^-)}{2}$. Aux points de continuité, c'est $f(x)$ ; en $x=k\pi$, c'est $\frac{1+(-1)}{2}=0=f(k\pi)$. Donc :
+$f$ est $2\pi$-périodique et $C^1$ par morceaux. Par le théorème de Dirichlet, en tout $x$, la série de Fourier converge vers $\frac{f(x^+)+f(x^-)}{2}$.
+
+Aux points de continuité, c'est $f(x)$ ; en $x=k\pi$, c'est $\frac{1+(-1)}{2}=0=f(k\pi)$. Donc :
 
 $$\boxed{\text{La série de Fourier de }f\text{ converge vers }f(x)\text{ en tout }x\in\mathbb R}$$
+
+La convergence n'est pas uniforme sur $\mathbb R$ : les sommes partielles sont continues, et une limite uniforme de fonctions continues serait continue, ce que $f$ n'est pas.
 
 ### Q21
 > [!INDICATION]
@@ -652,4 +700,4 @@ $$\boxed{G(\alpha)=\frac{\arctan\sqrt\alpha}{\sqrt\alpha}}$$
 
 **Questions classiques transposables** : Q1–Q3 (étude paramétrée d'une matrice compagnon), Q4–Q5 (base de Jordan), Q6 (suite récurrente d'ordre 3), Q8–Q11 (collecteur de coupons, matrice de transition), Q13–Q15 (diagonalisation $N=5$, espérance), Q17 (suites adjacentes), Q19–Q21 (série de Fourier du créneau, Leibniz), Q23–Q25 (DSE et arctan).
 
-**Limites** : extraction texte du sujet avec exposants perdus en quelques points (matrice $M_a$, Q13, Q15), restitués par cohérence interne et détaillés dans la revue ; graphe de Q18 décrit en texte, la figure n'étant pas lisible dans la source.
+**Énoncé** : l'intitulé de Q5 annonce $a\neq-2$ alors que l'hypothèse utile, donnée dans le texte, est $a\neq2$ ; la coquille est signalée en Q5. Le graphe de Q18 est donné en tableau et en schéma texte.
