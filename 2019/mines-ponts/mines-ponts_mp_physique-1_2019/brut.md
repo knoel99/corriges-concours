@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/mines-ponts/mines-ponts_mp_physique-1_2019/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c52245ef4d18da9cd5f6b619cbb2866429566a10#diff-f8e0ff4c06e5d5aebfaa47742f4fe4b0dd344b5333064bfd48ac9e40540fc3c6) |
 
 ## Présentation du sujet
 
