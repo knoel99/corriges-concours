@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_mp_sciences-industrielles_2019/guide.md) |
 
 ## Présentation du sujet
 
-Épreuve spécifique de Sciences industrielles du concours CCINP, filière MP, session 2019 (jeudi 2 mai, 14 h – 18 h, **durée 4 h**, calculatrices autorisées). Le sujet (16 pages + 1 page d'annexe, 4 pages de documents réponse) étudie la **réplique terrestre du système InSIGHT** (mission CNES d'étude de la structure interne de Mars) : le sous-système **SEIS** (sismomètre) est déposé par un **bras de déploiement DPL** à deux segments actionnés par moto-réducteurs pas à pas, puis mis à niveau par trois **vérins électriques** asservis en position ; une carte Arduino génère les consignes et une base de données stocke les mesures.
+Épreuve spécifique de Sciences industrielles du concours CCINP, filière MP, session 2019 (jeudi 2 mai, 14 h – 18 h, **durée 4 h**, calculatrices autorisées). Le sujet (16 pages, annexes en page 16, 4 pages de documents réponse) étudie la **réplique terrestre du système InSIGHT** (mission CNES d'étude de la structure interne de Mars) : le sous-système **SEIS** (sismomètre) est déposé par un **bras de déploiement DPL** à deux segments actionnés par moto-réducteurs pas à pas, puis mis à niveau par trois **vérins électriques** asservis en position ; une carte Arduino génère les consignes et une base de données stocke les mesures.
 
 **Découpage et notions mobilisées** — sept parties indépendantes, **35 questions** :
 
@@ -23,7 +24,7 @@
 
 **Difficulté et gestion du temps** : 4 h pour 35 questions, soit environ 6–7 minutes par question en moyenne. Questions sûres et rapides : Q1–Q7 (géométrie et statique guidées), Q13–Q14 (formules courtes), Q19–Q20, Q26–Q34 (code et SQL courts), Q35 (tableau). La partie V (asservissement, Q15–Q25) est la plus longue : la mener méthodiquement (schéma-blocs → FT → Bode → marges → correcteur) sans s'y attarder au détriment des parties VI–VII.
 
-**Limite de la source** : extraction texte sans OCR ; les figures et DR graphiques (diagrammes SysML, schémas cinématiques, DR1–DR3, courbes de la figure 13, DR5) sont des images. Pour ces questions, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (voir la revue).
+**Lectures graphiques** : les valeurs tirées du DR2 (Q18) et des courbes de la figure 13 (Q25) sont lues sur le sujet, à la précision d'une lecture de graduations ; les tracés à faire sur les documents réponse (DR1, DR3, DR5) sont décrits en texte et en tableaux.
 
 ## Partie I — Validation des capacités de positionnement du système de déploiement
 
@@ -82,7 +83,7 @@ $$
 \boxed{\theta_1 = \arctan\frac{Y_P}{X_P} - \frac{\theta_2}{2}}
 $$
 
-(arctan à 2π près). **Conclusion** : la position de P est entièrement commandée par les deux variables angulaires (θ1, θ2) : **l'exigence 002 est validée**.
+(arctan n'est défini qu'à π près : on choisit la détermination selon le signe de $X_P$, comme avec atan2). **Conclusion** : la position de P est entièrement commandée par les deux variables angulaires (θ1, θ2) : **l'exigence 002 est validée**.
 
 > [!PIEGE]
 > Ne pas oublier la condition $X_P^2+Y_P^2 \le 4L^2$ (disque atteignable de rayon 2L) et le choix de signe de θ2 : le modèle inverse a deux solutions.
@@ -248,7 +249,7 @@ $$
 
 ## Partie V — Validation du positionnement du module SEIS
 
-Cette partie étudie un des trois vérins électriques des pieds : chaîne réducteur (r = 0,01, ηr = 0,95) + vis-écrou (pas pvis = 12 mm, ηv = 0,96) + MCC (R = 1 Ω, L = 20 µH, J = 4×10⁻⁵ kg·m², f = 0,002 N·m·s/rad, Kc = Ke = 0,35), hacheur (KH = 1,163), capteur (Kcapt = 588 imp/m), masse M = 1 kg. **Rappel de cours** : bilan de puissance d'une chaîne avec rendements (Cr·ωm = F·V/(ηvηr)) ; équations de la MCC (u = e + Ri + L di/dt, e = Keω, Cm = Kc i) ; en Laplace avec CI nulles, chaque équation devient un bloc (somme, 1/(R+Lp), gains) ; FTBO = produit chaîne directe × retour ; classe = nombre d'intégrateurs purs de la FTBO (erreur statique nulle en position si classe ≥ 1) ; Bode : pente −20 dB/déc par intégrateur, cassure à 1/τ, marge de phase lue à ωc (0 dB).
+Cette partie étudie un des trois vérins électriques des pieds : chaîne réducteur (r = 0,01, ηr = 0,95) + vis-écrou (pas pvis = 12 mm, ηv = 0,96) + MCC (R = 1 Ω, L = 20 µH, J = 4×10⁻⁵ kg·m², f = 0,002 N·m·s/rad, Kc = Ke = 0,35), hacheur (KH = 1,163), capteur (Kcapt = 588 imp/m), masse M = 1 kg. **Rappel de cours** : bilan de puissance d'une chaîne avec rendements (Cr·ωm = F·V/(ηvηr)) ; équations de la MCC (u = e + Ri + L di/dt, e = Keω, Cm = Kc i) ; en Laplace avec CI nulles, chaque équation devient un bloc (somme, 1/(R+Lp), gains) ; FTBO = produit chaîne directe × retour ; l'adaptateur de consigne, hors boucle, a le même gain que le capteur ; classe = nombre d'intégrateurs purs de la FTBO (erreur statique nulle en position si classe ≥ 1) ; Bode : pente −20 dB/déc par intégrateur, cassure à 1/τ, marge de phase lue à ωc (0 dB).
 
 ### Q13
 > [!INDICATION]
@@ -283,7 +284,7 @@ $$
 #### Solution
 $\varepsilon(p) = U(p) - E(p)$ ; $I(p) = \dfrac{\varepsilon(p)}{R+Lp}$ ; $E(p) = K_e\Omega(p)$ ; $C_m(p) = K_c I(p)$. Schéma (DR1) :
 
-```
+```text
           E(p) = Ke·Ω(p)
             |  (entrée -)
             v
@@ -299,7 +300,7 @@ $$
 (Jp+f)\,\Omega(p) = C_m(p) - C_r(p)
 $$
 
-```
+```text
 Cm(p) --> (S) --> [1/(Jp+f)] --> Ω(p)
             ^  (entrée -)
           Cr(p)
@@ -334,31 +335,29 @@ avec $\omega_0 \approx 1{,}25\times10^4$ rad/s et $\xi \approx 2$.
 
 ### Q18
 > [!INDICATION]
-> Sur le DR2 (échelon 12 V) : lire la valeur finale (5 rad/s) → F0 = valeur finale/12 ; le repère 0,6 ms est le temps de montée 10 %–90 %, et pour un 1er ordre t_m = 2,2 T0. Justifier l'ordre 1 par la forme exponentielle de la courbe, et l'hypothèse simplificatrice par la séparation des constantes de temps (L/R = 20 µs ≪ T0).
+> Sur le DR2 (échelon 12 V), les repères cotés « 5 rad/s » et « 0,6 ms » donnent la valeur d'une division verticale et d'une division horizontale. Compter les divisions pour la valeur finale de ω, puis F0 = valeur finale/12 ; T0 est l'instant où ω atteint 63 % de sa valeur finale. Justifier l'ordre 1 par l'allure de la courbe (tangente à l'origine non nulle, pas de dépassement), et l'hypothèse simplificatrice par la séparation des constantes de temps (L/R = 20 µs, très inférieure à la constante de temps mécanique).
 
 #### Solution
-Courbe sans dépassement avec asymptote : **1er ordre**. Lectures :
+Tangente à l'origine non nulle, pas de dépassement, asymptote horizontale : **1er ordre**. Échelles : une division vaut 5 rad/s verticalement et 0,6 ms horizontalement. La vitesse monte d'environ 6,5 divisions, soit $\omega_\infty \approx 32$ rad/s :
 
 $$
-F_0 = \frac{5}{12} \approx 0{,}417\ (\text{rad/s})/\text{V}
+F_0 = \frac{\omega_\infty}{12} \approx \frac{32}{12} \approx 2{,}7\ (\text{rad/s})/\text{V}
 $$
 
-$$
-T_0 = \frac{0{,}6\ \text{ms}}{2{,}2} \approx 2{,}8\times10^{-4}\ \text{s}
-$$
+Le point à 63 % (environ 20 rad/s) est atteint moins d'une demi-division après l'échelon : $T_0$ vaut au plus 0,3 ms environ. L'énoncé retient $T_0 = 0{,}28$ ms dans la FTBO donnée après Q20 :
 
 $$
-\boxed{F_{m2}(p) = \frac{F_0}{1+T_0p} = \frac{0{,}417}{1+2{,}8\times10^{-4}p}}
+\boxed{F_{m2}(p) = \frac{F_0}{1+T_0p} \approx \frac{2{,}7}{1+2{,}8\times10^{-4}p}}
 $$
 
-**Hypothèse simplificatrice** : $L\frac{di}{dt}\approx 0$ (inductance négligeable : $\tau_e = L/R = 20$ µs ≪ $T_0 \approx 280$ µs, pôle rapide négligeable devant le pôle mécanique).
+**Hypothèse simplificatrice** : $L\frac{di}{dt}\approx 0$ (inductance négligeable : $\tau_e = L/R = 20$ µs, très inférieure à la constante de temps mécanique ; le pôle électrique, rapide, est négligeable devant le pôle mécanique). Avec $L = 0$, $F_{m1}$ devient un 1er ordre de gain $\frac{K_c}{Rf+K_eK_c} \approx 2{,}81$ (rad/s)/V et de constante de temps $\frac{RJ}{Rf+K_eK_c} \approx 0{,}32$ ms, du même ordre que les valeurs relevées.
 
 > [!PIEGE]
-> Ne pas confondre temps de montée 10–90 % (2,2 T0), temps de réponse à 5 % (3 T0) et constante de temps (63 %). Ici le repère 0,6 ms du DR2 est le temps de montée, d'où T0 ≈ 0,28 ms — cohérent avec le 0,00028 de la GBO de Q20.
+> Les repères cotés « 5 rad/s » et « 0,6 ms » du DR2 sont des échelles (une division), pas la valeur finale ni un temps caractéristique de la réponse. Ne pas confondre non plus la constante de temps (63 %), le temps de réponse à 5 % (3 T0) et le temps de montée 10–90 % (2,2 T0).
 
 ### Q19
 > [!INDICATION]
-> M(p) relie V (m/s) à D (m) : c'est une intégration. Kred relie Ω (rad/s) à V (m/s) via le pas de vis et le rapport r : Kred = r·pvis/(2π). Pour Kadapt : rendre unitaire le produit Kadapt·KH·F0 (chaîne « électronique » de gain 1) ; vérifier que l'on retrouve la GBO numérique donnée en Q20.
+> M(p) relie V (m/s) à D (m) : c'est une intégration. Kred relie Ω (rad/s) à V (m/s) via le pas de vis et le rapport r : Kred = r·pvis/(2π). Kadapt est hors de la boucle : écrire l'écart ε = Kadapt·Dc − Kcapt·D et exiger qu'il soit nul quand D = Dc.
 
 #### Solution
 $$
@@ -369,30 +368,38 @@ $$
 K_{red} = \frac{r\,p_{vis}}{2\pi} \approx 1{,}91\times10^{-5}\ \text{m/rad}
 $$
 
+L'écart vaut $\varepsilon(p) = K_{adapt}D_c(p) - K_{capt}D(p)$ ; il doit être nul quand la position atteint la consigne ($D = D_c$) :
+
 $$
-\boxed{K_{adapt} = \frac{1}{K_HF_0} \approx \frac{1}{1{,}163\times 0{,}417} \approx 2{,}06}
+\boxed{K_{adapt} = K_{capt} = 588\ \text{impulsions/m}}
 $$
 
-Vérification : $GBO = K_{adapt}K_HF_0\frac{1}{1+T_0p}K_{red}\frac{1}{p}K_{capt} = \frac{K_{red}K_{capt}}{p(1+T_0p)} \approx \frac{0{,}0112}{p(0{,}00028p+1)}$ (cohérent avec la GBO numérique donnée en Q20).
+Alors $\varepsilon(p) = K_{capt}\,[D_c(p) - D(p)]$ est l'image de l'erreur de position.
 
 ### Q20
 > [!INDICATION]
-> Mettre GBO sous la forme K/(p(1+τp)) et compter les intégrateurs purs (les p en facteur de la variable au dénominateur). La classe donne la précision : erreur statique de position nulle si classe ≥ 1.
+> Écrire GBO comme le produit des blocs de la boucle, de ε à la sortie du capteur (Kadapt n'en fait pas partie), la mettre sous la forme K/(p(1+τp)) et compter les intégrateurs purs (les p en facteur au dénominateur). La classe donne la précision : erreur statique de position nulle si classe ≥ 1.
 
 #### Solution
 $$
-GBO(p) = \frac{0{,}0112}{p(1+2{,}8\times10^{-4}p)} = \frac{K}{p(1+\tau p)}
+GBO(p) = K_H\,\frac{F_0}{1+T_0p}\,K_{red}\,\frac{1}{p}\,K_{capt}
 $$
 
-avec $K = 0{,}0112$ et $\tau = 2{,}8\times10^{-4}$ s.
+$$
+\boxed{GBO(p) = \frac{K_{BO}}{p(1+T_0p)}}
+$$
 
-**Classe 1** → **erreur statique nulle en position** (exigence 005 satisfaite).
+avec $K_{BO} = K_HF_0K_{red}K_{capt}$ (en $\text{s}^{-1}$). L'énoncé donne ensuite $K_{BO} = 0{,}0112\ \text{s}^{-1}$ et $T_0 = 2{,}8\times10^{-4}$ s. Comme $K_{red}K_{capt} \approx 0{,}0112$, cela revient à $K_HF_0 \approx 1$ ; avec $F_0 \approx 2{,}7$ lu au DR2, on trouverait environ $0{,}035\ \text{s}^{-1}$. On garde la valeur de l'énoncé pour la suite.
+
+**Classe 1** (et $K_{adapt} = K_{capt}$) → **erreur statique nulle en position** (exigence 005 satisfaite).
 
 ### Q21
 > [!INDICATION]
 > Tracer le Bode de GBO sur le DR3 : gain 20log10(0,0112/ω) en −20 dB/déc, cassure à 1/τ ≈ 3571 rad/s, phase de −90° vers −180°. Lire ωc à 0 dB (ωc ≪ 1/τ donc ωc ≈ 0,0112 rad/s), puis la phase à ωc pour la marge. Comparer à 70° (exigence 006).
 
 #### Solution
+Tracé : asymptote de pente −20 dB/déc passant par −39 dB à 1 rad/s ($20\log_{10}0{,}0112$), puis pente −40 dB/déc après la cassure à 3571 rad/s, où le gain asymptotique vaut environ −110 dB ; la courbe réelle y passe 3 dB sous les asymptotes et la phase, qui va de −90° à −180°, y vaut −135°.
+
 $$
 \omega_c \approx 0{,}0112\ \text{rad/s}
 $$
@@ -411,7 +418,7 @@ Exigence 006 validée.
 
 ### Q22
 > [!INDICATION]
-> GBF = GBO/(1+GBO). Mettre sous forme canonique du 2nd ordre, identifier ω0 et ξ, puis appliquer la formule tr5% ≈ 6ξ/ω0 valable pour ξ > 1/2. Conclure sur l'exigence 004 (tr5% < 5 s).
+> GBF = GBO/(1+GBO), car Kadapt = Kcapt (retour unitaire équivalent). Mettre sous forme canonique du 2nd ordre, identifier ω0 et ξ, puis appliquer la formule tr5% ≈ 6ξ/ω0 valable pour ξ > 1/√2. Conclure sur l'exigence 004 (tr5% < 5 s).
 
 #### Solution
 $$
@@ -445,11 +452,11 @@ $$
 \boxed{K_{D1} = \frac{\omega_c\sqrt{1+(0{,}00028\omega_c)^2}}{0{,}0112} \approx 1{,}2\times10^{5}}
 $$
 
-(la figure 13 retient 220 000, lecture graphique sur le DR3). **Peu réaliste** : gain ~10⁵ → saturation du hacheur, dépassements, sensibilité au bruit.
+Une marge supérieure à 70° impose donc $K_D \le 1{,}2\times10^5$ ; la figure 13 utilise $K_{D1} = 220\,000$, valeur plus forte (voir Q25). **Peu réaliste** : gain ~10⁵ → saturation du hacheur, dépassements, sensibilité au bruit.
 
 ### Q24
 > [!INDICATION]
-> À partir de GBF = 1/((0,025/KD)p² + (89/KD)p + 1), exprimer ω0 et ξ en fonction de KD, puis tr5% ≈ 6ξ/ω0 (ξ > 1/2) en fonction de KD seulement. Imposer tr5% = 5 s. Vérifier la condition ξ > 1.
+> À partir de GBF = 1/((0,025/KD)p² + (89/KD)p + 1), exprimer ω0 et ξ en fonction de KD, puis tr5% ≈ 6ξ/ω0 (ξ > 1/√2) en fonction de KD seulement. Imposer tr5% = 5 s. Vérifier la condition ξ > 1.
 
 #### Solution
 $\omega_0 = \sqrt{40K_D}$, $\xi = 281/\sqrt{K_D}$ (ξ > 1 tant que $K_D < 79\,200$), d'où :
@@ -466,11 +473,11 @@ $$
 
 ### Q25
 > [!INDICATION]
-> Comparer les deux courbes de la figure 13 (échelon de 10 cm) : vitesse (tr5%), dépassement, et réalisme du gain. Retenir le correcteur qui respecte 004 (tr5% < 5 s) et 006 (marge > 70°) avec un gain réaliste.
+> Comparer les deux courbes de la figure 13 (échelon de 10 cm) : vitesse (tr5%), dépassement, et réalisme du gain. Retenir le correcteur qui respecte 004 (tr5% < 5 s) et 006 (pas de dépassement, marge > 70°) avec un gain réaliste.
 
 #### Solution
-- $K_{D1} = 220\,000$ : réponse très rapide (tr5% de quelques ms, exigence 004 satisfaite) mais gain énorme peu réaliste (saturation, marge de phase réduite, risque de dépassement) ;
-- $K_{D2} = 53$ : réponse lente (tr5% ≈ 5 s, exigence 004 à la limite) sans dépassement (ξ > 1), marge de phase ≈ 90° (exigence 006 satisfaite).
+- $K_{D1} = 220\,000$ : réponse très rapide (tr5% de l'ordre de 2 ms, exigence 004 satisfaite), sans erreur statique, mais **dépassement d'environ 10 %** bien visible (maximum proche de 0,11 m) : exigence 006 non respectée. Ce gain dépasse la valeur de Q23 : il ne laisse qu'environ 59° de marge de phase (ξ ≈ 0,6). Il est en outre irréaliste (saturation du hacheur) ;
+- $K_{D2} = 53$ : réponse lente et apériodique, sans dépassement (ξ > 1), 95 % de la consigne atteints vers 5 s (exigence 004 à la limite), marge de phase ≈ 90° (exigence 006 satisfaite).
 
 **Correcteur retenu : $K_{D2} = 53$** — gain réaliste, stabilité et précision assurées (classe 1 → erreur statique nulle, exigence 005), rapidité conforme à l'imposé.
 
@@ -484,7 +491,7 @@ $$
 
 **Stabilité (marges).** Sur le Bode de la FTBO : marge de phase $\Delta\varphi = 180° + \arg FTBO(j\omega_c)$ où $\omega_c$ est la pulsation de coupure à 0 dB ; marge de gain à la pulsation où la phase vaut −180°. Exigence 006 : $\Delta\varphi > 70°$.
 
-**Temps de réponse à 5 %.** Pour un 2nd ordre : si $\xi < \frac12$, $t_{r5\%} \approx \frac{3}{\xi\omega_0}$ ; si $\xi > \frac12$, $t_{r5\%} \approx \frac{6\xi}{\omega_0}$ (formules (4) de l'énoncé). Avec un correcteur proportionnel $K_D$ (Q24), la FTBF vaut $\frac{1}{\frac{0{,}025}{K_D}p^2+\frac{89}{K_D}p+1}$, d'où $\omega_0 = \sqrt{40K_D}$, $\xi = 281/\sqrt{K_D}$ et $t_{r5\%} \approx 267/K_D$ : augmenter $K_D$ accélère mais diminue ξ (risque de dépassement).
+**Temps de réponse à 5 %.** Pour un 2nd ordre : si $\xi < \frac{1}{\sqrt{2}}$, $t_{r5\%} \approx \frac{3}{\xi\omega_0}$ ; si $\xi > \frac{1}{\sqrt{2}}$, $t_{r5\%} \approx \frac{6\xi}{\omega_0}$ (formules (4) de l'énoncé). Avec un correcteur proportionnel $K_D$ (Q24), la FTBF vaut $\frac{1}{\frac{0{,}025}{K_D}p^2+\frac{89}{K_D}p+1}$, d'où $\omega_0 = \sqrt{40K_D}$, $\xi = 281/\sqrt{K_D}$ et $t_{r5\%} \approx 267/K_D$ : augmenter $K_D$ accélère mais diminue ξ (risque de dépassement).
 
 ## Partie VI — Analyse de la loi de commande (informatique pour tous)
 
@@ -643,7 +650,7 @@ Parties III–IV : dimensionnement en couple des actionneurs (condition de faisa
 - Statique : isoler le système entier pour éliminer les couples internes, moment statique en O (Partie III ; Q6–Q7, $C_{01\max}\approx 15{,}2$ N·m, $C_{m1\min}\approx 0{,}186$ N·m) ;
 - Dynamique : plans de symétrie ⇒ matrice d'inertie diagonale, Huygens, TMC sur axe fixe (Partie IV ; Q8–Q12) ;
 - Chaîne d'énergie et MCC : bilan de puissance avec rendements, équations de la MCC, schémas-blocs, FT du 1er/2nd ordre (Partie V ; Q13–Q18) ;
-- Asservissement : FTBO/FTBF, classe et précision, Bode et marges, tr5 %, correcteur proportionnel (Partie V ; Q19–Q25 : $GBO=\frac{0{,}0112}{p(0{,}00028p+1)}$, marge ≈ 90°, $K_{D2}\approx 53$) ;
+- Asservissement : FTBO/FTBF, classe et précision, Bode et marges, tr5 %, correcteur proportionnel (Partie V ; Q19–Q25 : $K_{adapt}=K_{capt}$, $GBO=\frac{0{,}0112}{p(0{,}00028p+1)}$, marge ≈ 90°, $K_{D2}\approx 53$) ;
 - Arduino/ultrasons : pinMode/digitalWrite/digitalRead, time.sleep/time.time, mesure par fronts, ×17150 (Partie VI ; Q26–Q30) ;
 - SQL : clés primaires, SELECT/WHERE/ORDER BY, jointure sur Date (Partie VII ; Q31–Q34).
 
@@ -651,4 +658,4 @@ Parties III–IV : dimensionnement en couple des actionneurs (condition de faisa
 
 **Questions classiques transposables** : Q1–Q3 (modèle inverse d'un bras 2 axes), Q6–Q7 (couple statique d'un bras, réducteur), Q8–Q12 (inerties et TMC), Q13–Q14 (vis-écrou et rendement), Q15–Q18 (MCC, schémas-blocs, identification), Q19–Q25 (asservissement classe 1, Bode, correcteur P), Q26–Q30 (capteur ultrasons Arduino), Q31–Q34 (SQL de base).
 
-**Limites** : les questions appuyées sur des figures/DR images non OCRisés (DR1–DR3, figure 13, DR5, diagrammes SysML des figures 2–6 et schémas 7–16) ont été traitées par la méthode et les valeurs déduites du texte (repères 12 V, 5 rad/s, 0,6 ms du DR2 ; forme de la GBO donnée en Q20 ; tableau des mesures en clair) ou calculées analytiquement ; les lectures graphiques (ωc, KD1 sur DR3, courbes de la figure 13) sont données à titre indicatif et la revue détaille ces limites.
+**Lectures graphiques** : F0 et T0 (Q18) sont lus sur le DR2 (une division vaut 5 rad/s verticalement et 0,6 ms horizontalement) ; ωc et KD1 (Q21, Q23) sont calculés puis reportés sur le DR3 ; le commentaire de Q25 s'appuie sur les courbes de la figure 13.
