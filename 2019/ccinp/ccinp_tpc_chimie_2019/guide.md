@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tpc_chimie_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -83,9 +84,9 @@ $$[\alpha] = +66{,}3° \neq 0$$
 > Appliquer les règles de priorité de Cahn–Ingold–Prelog à chacun de ces deux carbones pour obtenir le descripteur (R ou S).
 
 #### Solution
-Les deux carbones liés au groupe peroxo sont **C3** (carbone quaternaire) et **C12** (carbone acétalique portant H, O–CH–O) : tous deux **stéréogènes**. Par les règles CIP appliquées à la configuration absolue de l'artémisinine naturelle :
+Les deux carbones liés au groupe peroxo sont les **deux carbones quaternaires** portant chacun un oxygène du pont : **C3** (méthyle + oxygène du pont 3,12-époxy) et **C12a** (jonction de cycles) ; tous deux **stéréogènes**. Le carbone acétalique C12 (O–CH–O, proton à 5,86 ppm) n'est pas lié au peroxyde (ses deux oxygènes sont ceux de la lactone et du pont 3,12-époxy). Par les règles CIP appliquées à la configuration absolue de l'artémisinine naturelle (3R,5aS,6R,8aS,9R,12S,12aR) :
 
-$$\boxed{C3 : R \qquad C12 : S}$$
+$$\boxed{C3 : R \qquad C12a : R}$$
 
 (Structure en image non OCRisée : descripteurs de la configuration absolue connue ; méthode CIP explicitée — limite signalée dans la revue.)
 
@@ -154,7 +155,7 @@ $$\boxed{\sigma(\mathrm{O-O}) \approx 860\ \mathrm{cm}^{-1}}$$
 
 #### Solution
 - **δ = 5,86 (s, 1H)** : proton du carbone acétalique C12, lié à deux O (O–CH–O), fortement déblindé ; singulet (pas d'H vicinal) ;
-- **δ = 3,40 (dq, J = 7,3 et 5,4 Hz, 1H)** : CH couplé à un CH₃ (doublet, 7,3 Hz) et à un autre H (quadruplet, 5,4 Hz) ;
+- **δ = 3,40 (dq, J = 7,3 et 5,4 Hz, 1H)** : CH couplé à un CH₃ (→ quadruplet, 7,3 Hz, en accord avec le doublet du CH₃ à 1,21 ppm) et à un unique H vicinal (→ doublet, 5,4 Hz) ;
 - **δ = 1,45 (s, 3H)** : CH₃ sur carbone quaternaire → singulet ;
 - **δ = 1,21 (d, 7,3 Hz, 3H)** et **δ = 1,00 (d, 6,0 Hz, 3H)** : deux CH₃ couplés chacun à un seul H (CH₃–CH).
 
@@ -280,7 +281,7 @@ $$\mathrm{2\,Fe_3O_4(s) + H_2O_2(aq) + 2\,H_2O(l) \rightarrow 6\,\gamma\text{-}F
 Bilan : $\mathrm{2\,H_2O_2 \rightarrow 2\,H_2O + O_2}$ ; $\gamma$-FeOOH, régénéré, est un **catalyseur**.
 
 > [!METHODE]
-> Un catalyseur redox s identified par un cycle de deux équations : il est consommé dans l'une, régénéré dans l'autre, et la somme redonne la réaction globale.
+> Un catalyseur redox s'identifie par un cycle de deux équations : il est consommé dans l'une, régénéré dans l'autre, et la somme redonne la réaction globale.
 
 ### Q18
 > [!INDICATION]
@@ -460,7 +461,7 @@ Le **ruthénium est oxydé** (n.o. +II) ; les **deux H sont réduits** : $\mathr
 Donation $\sigma(\mathrm{H_2}) \rightarrow$ orbitale vide du métal, et **rétrodonation** orbitale $d$ occupée du métal $\rightarrow \sigma^*(\mathrm{H_2})$. C'est la rétrodonation $d \rightarrow \sigma^*$ qui affaiblit puis rompt la liaison H–H.
 
 > [!METHODE]
-> Addition oxydante de $\mathrm{H_2}$ sur un métal riche : le métal est oxydé de +II, $\mathrm{H_2}$ est clivé grâce à la synergy donation/rétrodonation (peuplement de $\sigma^*$).
+> Addition oxydante de $\mathrm{H_2}$ sur un métal riche : le métal est oxydé de +II, $\mathrm{H_2}$ est clivé grâce à la synergie donation/rétrodonation (peuplement de $\sigma^*$).
 
 ### Q33
 > [!INDICATION]

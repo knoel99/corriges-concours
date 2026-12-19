@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tpc_chimie_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -49,9 +50,9 @@ $$[\alpha] = +66{,}3° \neq 0$$
 
 ### Q4
 #### Solution
-Les deux atomes de carbone liés au groupe peroxo –O–O– sont **C3** (carbone quaternaire) et **C12** (carbone acétalique portant H, de type O–CH–O). Tous deux portent quatre substituants différents : ce sont des **atomes stéréogènes**. Par les règles de priorité de Cahn–Ingold–Prelog appliquées à la configuration absolue de l'artémisinine naturelle :
+Les deux atomes de carbone liés au groupe peroxo –O–O– sont les **deux carbones quaternaires** qui portent chacun un des oxygènes du pont : **C3** (porte un méthyle et l'oxygène du pont 3,12-époxy) et **C12a** (carbone de jonction de cycles). Tous deux portent quatre substituants différents : ce sont des **atomes stéréogènes**. Le carbone acétalique C12 (O–CH–O, proton à 5,86 ppm) n'est, lui, pas lié au peroxyde : ses deux oxygènes sont celui de la lactone et celui du pont 3,12-époxy. Par les règles de priorité de Cahn–Ingold–Prelog appliquées à la configuration absolue de l'artémisinine naturelle (3R,5aS,6R,8aS,9R,12S,12aR) :
 
-$$\boxed{C3 : R \qquad C12 : S}$$
+$$\boxed{C3 : R \qquad C12a : R}$$
 
 (La structure étant une image non OCRisée, les descripteurs sont ceux de la configuration absolue connue de la molécule ; la justification attendue est l'application des règles CIP — limite signalée dans la revue.)
 
@@ -88,7 +89,7 @@ $$\boxed{\sigma(\mathrm{O-O}) \approx 860\ \mathrm{cm}^{-1}}$$
 Les signaux caractéristiques du spectre RMN $^1$H (document 2 ; les signaux soulignés ne sont pas identifiables un à un sur l'extraction texte) s'interprètent ainsi :
 
 - **δ = 5,86 (s, 1H)** : proton porté par le carbone acétalique C12, lié à deux oxygènes (O–CH–O), donc fortement déblindé ; **singulet** car aucun hydrogène vicinal (voisins : un CH₃ et un carbone quaternaire) ;
-- **δ = 3,40 (dq, J = 7,3 Hz et 5,4 Hz, 1H)** : proton CH couplé à un groupe CH₃ (doublet, J = 7,3 Hz) et à un autre hydrogène (quadruplet, J = 5,4 Hz) ;
+- **δ = 3,40 (dq, J = 7,3 Hz et 5,4 Hz, 1H)** : proton CH couplé à un groupe CH₃ (→ quadruplet, J = 7,3 Hz, en accord avec le doublet du CH₃ à 1,21 ppm) et à un unique H vicinal (→ doublet, J = 5,4 Hz) ;
 - **δ = 1,45 (s, 3H)** : CH₃ porté par un carbone quaternaire (aucun H voisin) → singulet ;
 - **δ = 1,21 (d, J = 7,3 Hz, 3H)** et **δ = 1,00 (d, J = 6,0 Hz, 3H)** : deux CH₃ couplés chacun à un seul H (fragments CH₃–CH), cohérents avec le dq à 3,40 ppm et les multiplets de la zone 1,0–2,1 ppm.
 
@@ -312,7 +313,7 @@ Le schéma du document 7b ne représente que les **réactifs, les conditions et 
 
 ## Bilan
 
-- **Partie I (étude structurale)** : $[\alpha] = \alpha/(l\cdot c)$ avec c en g·100 mL⁻¹, unité ${}^{\circ}\!\cdot\!100\,\mathrm{mL}\cdot\mathrm{g}^{-1}\cdot\mathrm{dm}^{-1}$ ; chiralité (7 centres stéréogènes) → $[\alpha] \neq 0$ et $2^7 = 128$ stéréoisomères de configuration, descripteurs C3 = R et C12 = S ; $\mathrm{C_{15}}$ = 3 unités isoprène → sesquiterpène (n = 3, document 1) ; IR : $\nu(\mathrm{O-O}) \approx 860$ cm⁻¹ par le modèle de l'oscillateur harmonique, mais bande faible car $\Delta\mu \approx 0$ (les bandes fortes de la zone sont $\nu(\mathrm{C-O})$) ; RMN $^1$H : acétal O–CH–O à 5,86 ppm (s, 1H), CH₃–CH (d + dq), CH₃ sur C quaternaire (s, 3H) ; confirmation de structure par diffraction des rayons X.
+- **Partie I (étude structurale)** : $[\alpha] = \alpha/(l\cdot c)$ avec c en g·100 mL⁻¹, unité ${}^{\circ}\!\cdot\!100\,\mathrm{mL}\cdot\mathrm{g}^{-1}\cdot\mathrm{dm}^{-1}$ ; chiralité (7 centres stéréogènes) → $[\alpha] \neq 0$ et $2^7 = 128$ stéréoisomères de configuration, descripteurs C3 = R et C12a = R (les deux carbones quaternaires du pont peroxo) ; $\mathrm{C_{15}}$ = 3 unités isoprène → sesquiterpène (n = 3, document 1) ; IR : $\nu(\mathrm{O-O}) \approx 860$ cm⁻¹ par le modèle de l'oscillateur harmonique, mais bande faible car $\Delta\mu \approx 0$ (les bandes fortes de la zone sont $\nu(\mathrm{C-O})$) ; RMN $^1$H : acétal O–CH–O à 5,86 ppm (s, 1H), CH₃–CH (d + dq), CH₃ sur C quaternaire (s, 3H) ; confirmation de structure par diffraction des rayons X.
 - **Partie II (électrochimie du peroxyde)** : n.o.(O) = −I dans –O–O–, groupe à la fois oxydant et réducteur, liaison O–O fragile ; couples (1) $\mathrm{H_2O_2 + 2H^+ + 2e^- = 2H_2O}$ ($E^{\circ}_1 = 1{,}78$ V) et (2) $\mathrm{O_2 + 2H^+ + 2e^- = H_2O_2}$ ($E^{\circ}_2 = 0{,}695$ V), pente −59 mV/pH ; courbe (1) au-dessus de (2) → $\mathrm{H_2O_2}$ instable, $\Delta E^{\circ} = 1{,}085$ V, dismutation $\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$ ; catalyse par $\gamma$-FeOOH via $\mathrm{Fe_3O_4}$ (couple (3) intermédiaire, deux équations couplées) ; montage à 3 électrodes + potentiostat (travail / référence SCE / contre-électrode) ; courbes de Tafel, potentiel d'abandon = croisement des branches (potentiel mixte, ≈ −0,10 V/SCE à pH 10,6), blocage cinétique de la dismutation ; ordre 1 en $\mathrm{H_2O_2}$, $j_{\text{dism}} = F\,k_s\,[\mathrm{H_2O_2}]$, $t_{1/2} = \ln 2/k$ ; l'environnement organique du peroxo affaiblit la liaison O–O (document 5) → décomposition facilitée par rapport à $\mathrm{H_2O_2}$.
 - **Partie III (hémisynthèse)** : hémisynthèse (4 étapes depuis l'acide artémisinique obtenu par fermentation du glucose) bien plus avantageuse qu'une synthèse totale (rendement, coût, déchets) ; purification acido-basique de l'acide artémisinique (pKa ≈ 4–5 : forme acide en phase organique, carboxylate en phase aqueuse) ; hydrogénation chimio- et stéréosélective par Ru/(R)-dtbm-Segphos (addition oxydante de $\mathrm{H_2}$ : Ru oxydé, H réduit ; rupture de H–H par rétrodonation $d \rightarrow \sigma^*$ ; sélectivité expliquée par les écarts d'énergie des OM, document 8 : alcène à $\pi^*$ abaissée, conjugué au C=O) ; anhydride mixte formé avec le chloroformiate d'éthyle et $\mathrm{K_2CO_3}$ (base faible, piège HCl), hydrolysable en acide + éthanol + $\mathrm{CO_2}$ ; photooxydation par $^1\mathrm{O_2}$ (TPP) : réaction ene de la C=C (nucléophile) sur $^1\mathrm{O_2}$ (électrophile) → hydroperoxyde ; réarrangement de Hock catalysé par $\mathrm{H^+}$ (oxocarbénium, migration 1,2, lactonisation) ; le schéma du document 7b est un bilan, pas un mécanisme.
 - **Limites** : les questions appuyées sur des figures non OCRisées (structure de l'artémisinine, spectres IR/RMN, diagramme E–pH, courbes de Tafel 4b–4g, schémas des documents 6–8) ont été traitées par la méthode, avec les réponses déductibles du texte ; les limites sont détaillées dans la revue.
