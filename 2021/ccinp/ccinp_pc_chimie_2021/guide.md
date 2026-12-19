@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_pc_chimie_2021/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f23b9c5e0c7b95381489f6f8356af780848a9978#diff-a6959ad0e4bec1a6f1d8f705904ff4050d76866e521210d27d83af5bef5ed4bd) |
 
 ## Présentation du sujet
 
