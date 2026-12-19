@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2019/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2744b4ecd4bb0535a4a97ebe8ee9f6b47f5af613#diff-f59a48cd4af2f4ea85341ad5b47904bf39b4466c4c887b8088b6d37259e590e8) |
 
 ## Présentation du sujet
 
