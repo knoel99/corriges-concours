@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_pc_modelisation-de-systemes-physiques-ou-chimiques_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -13,8 +14,6 @@
 - **Partie I — Résolution analytique et détermination des paramètres (Q1–Q20)** : oscillateur harmonique libre (Q1–Q7), amorti (Q8–Q15, avec détermination de $k$, $\zeta$ et $\gamma$ à partir d'un relevé expérimental, Q15), puis soumis à une excitation harmonique (Q16–Q20, amplitude, résonance) ;
 - **Partie II — Modélisation : codage (Q21–Q35)** : résolution numérique en Python (numpy) par discrétisation en temps, algorithmes d'Euler et de Leapfrog, fonctions `integration`, `force`, `force_exc`, `ema` ;
 - **Partie III — Analyse des résultats d'un cas simple (Q36–Q43)** : ordre des deux algorithmes (tableau 2), dérive d'énergie d'Euler, réversibilité en temps, comportement en longue durée (figure 5).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR des figures. La figure 2 fournit néanmoins ses deux points de mesure en clair dans le texte (utilisés en Q15) ; la figure 5 (courbes d'erreur $|e_x|$) est une image sans texte : la question Q42 y est traitée qualitativement, avec la limite signalée.
 
 ## Partie I — Résolution analytique et détermination des paramètres pour la modélisation
 
@@ -60,15 +59,20 @@ $$\tan\varphi_0 = \frac{\dot{x}_0}{\omega_0\,x_0} \quad (\cos\varphi_0 = x_0/R_0
 #### Solution
 Allure qualitative : sinusoïde de pulsation $\omega_0$, d'amplitude $R_0$, passant par $x_0$ à $t = 0$ (avec la pente $\dot{x}_0$) ; la période $T_0 = 2\pi/\omega_0$ se reporte sur l'axe des temps.
 
+Tracé pour $0 < x_0 < R_0$ et $\dot{x}_0 > 0$ :
+
 ```text
-x
-R0 ..........................•────•..............................
-      ....•         •....        │    ....•         •....
-x0 •..............................│................•..............•...
-      ..............•         •....│....•         •..................
-- R0 ..........................•──┼──•..............................
-      └──┬──┘└──┬──┘└──┬──┘      └──┬──┘
-        0     T0=2π/ω0              t
+      ^ x
+   R0 |      * * *                                           * * *
+      |  * *       * *                                   * *       * *
+   x0 |o               *                               *               *
+      |                  *                           *                   *
+    0 +--------------------*-----------------------*-----------------------*--> t
+      |                      *                   *
+      |                        *               *
+      |                          * *       * *
+  -R0 |                              * * *
+       |<---------------- T0 = 2π/ω0 ----------------->|
 ```
 
 ### Q6
@@ -88,11 +92,14 @@ $$\boxed{E(t) = K(t) + U(t) = \frac{1}{2}k\,R_0^2}$$
 Allure qualitative : $E(t)$ est une **constante** égale à $\frac{1}{2}kR_0^2$ ; $K(t)$ et $U(t)$ oscillent en fonction du temps à la pulsation $2\omega_0$ (période $T_0/2$), entre $0$ et $E$, **en opposition de phase** : quand $K$ est maximale ($x = 0$), $U = 0$, et réciproquement.
 
 ```text
-E ──────────────── cste = ½kR0²
-K,U  ....•....        ....•....
-    •....   ....•  •....   ....•
-    0    E=½kR0²      0         t
-    (K max quand U=0, et inversement ; K et U de période T0/2)
+      ^ énergie
+    E |======U=U=U=======K=K=K=======U=U=U=======K=K=K==  E = ½kR0²
+      |K   U       U   K       K   U       U   K       K
+  E/2 |  #           #           #           #
+      |U   K       K   U       U   K       K   U       U
+    0 +------K-K-K-------U-U-U-------K-K-K-------U-U-U----> t
+               |<------- T0/2 -------->|
+  K : énergie cinétique, U : énergie potentielle, # : K = U = E/2
 ```
 
 ### Q8
@@ -129,13 +136,18 @@ $$\tan\varphi_d = \frac{B_d}{A_d} = \frac{\dot{x}_0 + \zeta\omega_0 x_0}{\omega_
 Allure qualitative : oscillation de pseudo-pulsation $\omega_d$ (pseudo-période $\tau_d = 2\pi/\omega_d$) confinée entre les deux enveloppes exponentielles $\pm R_d e^{-\zeta\omega_0 t}$ ; à $t=0$, $x = x_0 = R_d\cos\varphi_d$.
 
 ```text
-x
-+Rd ............................•.................................
-  ....•  e^{-ζω0t}  •....           │      ....•...............
- x0•...............................│........•.....................
-  ..........•.........•....•.......│.....•.........•....•........
--Rd ............................•──┼──•...........................
-              τd=2π/ωd            t0    t
+      ^ x
+   Rd |. . . * * * . . . . .
+      |  * *       * *       . . . . . . . . . . . . . . . . * * * . . . . .
+   x0 |o               *                                 * *       * *
+      |                  *                           * *               * *
+    0 +--------------------*-----------------------*-----------------------*--> t
+      |                      *                   *
+      |                        * *           * *
+      |                      . . . * * * * * . . . . . . . . . . . . . . . .
+  -Rd |. . . . . . . . . . .
+               |<---------------- τd = 2π/ωd ----------------->|
+  * : x(t)    . : enveloppes ±Rd·exp(-ζω0·t)    o : x0 à t = 0
 ```
 
 ### Q12
@@ -144,7 +156,17 @@ L'énergie totale est, à chaque instant :
 
 $$E(t) = \frac{1}{2}m\dot{x}(t)^2 + \frac{1}{2}k\,x(t)^2$$
 
-avec $x(t)$ donnée par l'équation (7). **Cas $\zeta = 0$** : on retrouve $E = \frac{1}{2}kR_0^2$ constante (régime conservatif de I.1). **Cas $\zeta = 1$** : régime critique (apériodique) ; le système retourne à l'équilibre sans osciller et $E(t)$ décroît jusqu'à 0 : toute l'énergie est dissipée par l'amortisseur.
+Avec l'équation (7), on pose $\theta = \omega_d t - \varphi_d$ et on utilise $\omega_d = \omega_0\sqrt{1-\zeta^2}$ :
+
+$$\dot{x}(t) = -R_d\,\omega_0\,e^{-\zeta\omega_0 t}\left(\zeta\cos\theta + \sqrt{1-\zeta^2}\,\sin\theta\right)$$
+
+d'où, avec $m\omega_0^2 = k$ :
+
+$$\boxed{E(t) = \frac{1}{2}k\,R_d^2\,e^{-2\zeta\omega_0 t}\left[\cos^2\theta + \left(\zeta\cos\theta + \sqrt{1-\zeta^2}\,\sin\theta\right)^2\right]}$$
+
+En développant, le crochet vaut $1 + \zeta^2\cos 2\theta + \zeta\sqrt{1-\zeta^2}\,\sin 2\theta$. L'énergie décroît donc en moyenne comme $e^{-2\zeta\omega_0 t}$, avec une modulation d'amplitude relative $\zeta$ à la pulsation $2\omega_d$.
+
+**Cas $\zeta = 0$** : $\omega_d = \omega_0$ et $R_d = R_0$. On retrouve $E = \frac{1}{2}kR_0^2$ constante, comme en I.1 (Q6) : régime conservatif. **Cas $\zeta = 1$** : $\omega_d = 0$, il n'y a plus d'oscillation : c'est le régime critique. La forme (7) n'est alors plus utilisable telle quelle, car $B_d$ et $R_d$ deviennent infinis ; à la limite, $x(t) = \left[x_0 + (\dot{x}_0 + \omega_0 x_0)\,t\right]e^{-\omega_0 t}$. $E(t)$ décroît vers 0 sans osciller : l'amortisseur dissipe toute l'énergie, avec le retour à l'équilibre le plus rapide possible sans oscillation.
 
 ### Q13
 #### Solution
@@ -218,9 +240,11 @@ $$\boxed{M = \frac{\omega_0^2}{\sqrt{(\omega_0^2-\omega^2)^2 + (2\zeta\omega_0\o
 
 ### Q19
 #### Solution
-$M$ est maximale quand $(1-r^2)^2 + 4\zeta^2 r^2$ est minimal. En posant $u = r^2$, $\frac{d}{du}\left[(1-u)^2 + 4\zeta^2 u\right] = -2(1-u) + 4\zeta^2 = 0$, soit $u = 1 - 2\zeta^2$. La résonance n'existe que si $1 - 2\zeta^2 > 0$ :
+$M$ est maximale quand $(1-r^2)^2 + 4\zeta^2 r^2$ est minimal. En posant $u = r^2$, $\frac{d}{du}\left[(1-u)^2 + 4\zeta^2 u\right] = -2(1-u) + 4\zeta^2 = 0$, soit $u = 1 - 2\zeta^2$. La résonance n'existe que si $1 - 2\zeta^2 > 0$, soit $\zeta < 1/\sqrt{2} \approx 0{,}707$. $M$ est alors maximale pour :
 
-$$\boxed{\zeta < \frac{1}{\sqrt{2}} \approx 0{,}707 \quad\Rightarrow\quad r_{res} = \sqrt{1-2\zeta^2}, \quad \omega_{res} = \omega_0\sqrt{1-2\zeta^2}}$$
+$$\boxed{r_{res} = \sqrt{1-2\zeta^2}}$$
+
+$$\boxed{\omega_{res} = \omega_0\sqrt{1-2\zeta^2}}$$
 
 avec $M_{max} = \dfrac{1}{2\zeta\sqrt{1-\zeta^2}}$. (Si $\zeta \geq 1/\sqrt{2}$, $M$ est maximale pour $r = 0$.)
 
@@ -263,7 +287,7 @@ $$v_{n+1} = v_n + \frac{F_n - \gamma v_n - k x_n}{m}\,\Delta t$$
 
 ### Q24
 #### Solution
-En introduisant la variable intermédiaire `a` (accélération au point $i$) :
+En introduisant la variable intermédiaire `a` (accélération au point $i$), et en supposant définis `gamma` (constante $\gamma = 2\zeta m\omega_0$), `x0` et `v0` :
 
 ```python
 x = np.zeros(N); v = np.zeros(N); E = np.zeros(N)
@@ -278,7 +302,7 @@ for i in range(N-1):
 
 ### Q25
 #### Solution
-Pour Leapfrog, $v_{n+1/2} - v_{n-1/2} = a_n\Delta t$ avec $a_n = (F_n - kx_n - \gamma v_n)/m$, et on approche $v_n \approx (v_{n+1/2} + v_{n-1/2})/2$. Comme $\gamma/(2m) = \zeta\omega_0$ :
+On écrit des développements de Taylor centrés, où les termes d'ordre 2 se compensent. Autour de $t_{n+1/2}$ : $x_{n+1} - x_n = v_{n+1/2}\,\Delta t + O(\Delta t^3)$. Autour de $t_n$ : $v_{n+1/2} - v_{n-1/2} = a_n\,\Delta t + O(\Delta t^3)$. Le PFD à $t_n$ donne $a_n = (F_n - kx_n - \gamma v_n)/m$. La vitesse $v_n$ n'étant pas calculée aux instants entiers, on l'approche par $v_n \approx (v_{n+1/2} + v_{n-1/2})/2$. Comme $\gamma/(2m) = \zeta\omega_0$ et $k/m = \omega_0^2$ :
 
 $$v_{n+1/2}\left(1 + \zeta\omega_0\Delta t\right) = \left(1 - \zeta\omega_0\Delta t\right)v_{n-1/2} - \omega_0^2\Delta t\,x_n + \frac{F_n}{m}\Delta t$$
 
@@ -288,16 +312,19 @@ $$\boxed{x_{n+1} = x_n + v_{n+1/2}\,\Delta t}$$
 
 ### Q26
 #### Solution
-Dans l'algorithme de Leapfrog, $x[i+1]$ est évalué à l'instant $(i+1)\Delta t$ mais $v[i+1]$ à l'instant $(i+1/2)\Delta t$ : les deux ne sont pas au même instant, donc $E[i+1] = \frac{1}{2}mv[i+1]^2 + \frac{1}{2}kx[i+1]^2$ mélangerait deux instants différents. **On préfèrera évaluer $E[i]$** à partir du couple $(x[i], v[i])$.
+Dans l'algorithme de Leapfrog, l'itération $i$ calcule d'abord $v[i+1]$, vitesse à l'instant $(i+1/2)\Delta t$. Elle calcule ensuite $x[i+1]$, position à l'instant $(i+1)\Delta t$. L'énergie à l'instant $(i+1)\Delta t$ demande la vitesse à cet instant, encadrée par $v[i+1]$ et $v[i+2]$. Or $v[i+2]$ n'est calculé qu'à l'itération suivante, et $v[N]$ n'existe pas. Écrire $E[i+1] = \frac{1}{2}mv[i+1]^2 + \frac{1}{2}kx[i+1]^2$ mélangerait deux instants décalés d'un demi-pas : l'erreur sur l'énergie deviendrait d'ordre 1, et l'ordre 2 du schéma serait perdu. **On évalue donc plutôt $E[i]$** : les deux vitesses qui encadrent $t_i$ sont alors connues à l'itération $i$.
 
 ### Q27
 #### Solution
+Pour Leapfrog, $x[i]$ est la position à l'instant $i\Delta t$. En revanche, $v[i]$ est la vitesse à l'instant $(i-1/2)\Delta t$. La vitesse à l'instant $i\Delta t$ s'obtient par la moyenne des deux vitesses qui l'encadrent, $v[i]$ et $v[i+1]$, avec une erreur d'ordre 2 comme le schéma :
 
-$$E_i = \frac{1}{2}m\,v_i^2 + \frac{1}{2}k\,x_i^2$$
+$$E_i = \frac{1}{2}m\left(\frac{v_{i-1/2} + v_{i+1/2}}{2}\right)^2 + \frac{1}{2}k\,x_i^2$$
 
 ```python
-E[i] = 0.5*m*v[i]**2 + 0.5*k*x[i]**2
+E[i] = 0.5*m*((v[i] + v[i+1])/2)**2 + 0.5*k*x[i]**2
 ```
+
+Pour Euler, au contraire, `x[i]` et `v[i]` sont pris au même instant : `E[i] = 0.5*m*v[i]**2 + 0.5*k*x[i]**2`.
 
 ### Q28
 #### Solution
@@ -313,11 +340,16 @@ for i in range(N-1):
 
 ### Q29
 #### Solution
-On ajoute dans la boucle le calcul de l'énergie (avec la réserve de Q26 pour Leapfrog) :
+Dans la boucle de Q28, après le calcul de `v[i+1]` (nécessaire à la moyenne de Q27), on ajoute l'énergie à l'instant $t_i$ :
 
 ```python
-    E[i+1] = 0.5*m*v[i+1]**2 + 0.5*k*x[i+1]**2
+for i in range(N-1):
+    v[i+1] = fac2*(-om0**2*dt*x[i] + fac1*v[i] + F[i]*dt/m)
+    x[i+1] = x[i] + v[i+1]*dt
+    E[i] = 0.5*m*((v[i] + v[i+1])/2)**2 + 0.5*k*x[i]**2
 ```
+
+`E[N-1]` n'est pas calculé, car il faudrait `v[N]` (voir Q35).
 
 ### Q30
 #### Solution
@@ -340,11 +372,11 @@ def integration(F):
         for i in range(N-1):
             v[i+1] = fac2*(-om0**2*dt*x[i] + fac1*v[i] + F[i]*dt/m)
             x[i+1] = x[i] + v[i+1]*dt
-            E[i+1] = 0.5*m*v[i+1]**2 + 0.5*k*x[i+1]**2
+            E[i] = 0.5*m*((v[i] + v[i+1])/2)**2 + 0.5*k*x[i]**2
     return x, v, E
 ```
 
-(on a utilisé $\gamma = 2\zeta m\omega_0$ dans la version Euler.)
+On a utilisé $\gamma = 2\zeta m\omega_0$ dans la version Euler. Pour Leapfrog, `v[0] = v0` tient lieu de $v_{-1/2}$ (figure 4) ; `E[0]` est recalculé dans la boucle, et `E[N-1]` reste non calculé (Q35).
 
 ### Q31
 #### Solution
@@ -396,25 +428,32 @@ def ema(d, dref):
 
 ### Q35
 #### Solution
-Pour Leapfrog, l'énergie $E[i]$ n'est évaluée dans la boucle que pour $i = 0, \dots, N-2$ (le couple $(x[i], v[i])$ n'est pas disponible au-delà) : **l'indice maximal à considérer est $N-2$**. On réécrit `ema` pour qu'elle tolère des tableaux de longueurs différentes (Euler : $N$ valeurs, Leapfrog : $N-1$) :
+Avec Leapfrog, $E[i]$ n'est calculé que pour $i = 0, \dots, N-2$, car $E[N-1]$ demanderait une vitesse `v[N]` qui n'existe pas (Q26, Q29). **L'indice maximal à considérer est donc $N-2$.** Pour Euler, $E[N-1]$ existe, mais on compare les deux algorithmes sur les mêmes indices. Les tableaux gardent leur dimension $N$ : `ema` doit seulement ignorer le dernier élément.
 
 ```python
 def ema(d, dref):
-    n = min(len(d), len(dref))
-    return np.max(np.abs(np.asarray(d[:n]) - np.asarray(dref[:n])))
+    n = len(d)
+    emax = 0.0
+    for i in range(n-1):          # indices 0 à n-2 : E[n-1] n'est pas calculé par Leapfrog
+        e = abs(d[i] - dref[i])
+        if e > emax:
+            emax = e
+    return emax
 ```
+
+(ou, avec la sélection des premiers éléments de l'aide-mémoire : `return np.max(np.abs(d[:n-1] - dref[:n-1]))`.)
 
 ## Partie III — Modélisation : analyse des résultats d'un cas simple
 
 ### Q36
 #### Solution
-La période propre vaut $T_0 = 2\pi/\omega_0 \approx 2\pi/1{,}571 \approx 4{,}0$ s. Les pas du tableau 2, $\Delta t = 0{,}050$ à $0{,}001$ s, correspondent à $T_0/80$ jusqu'à $T_0/4000$ : on assure ainsi **au moins ~80 points par période** (et l'on reste très en dessous de la limite de stabilité de l'algorithme d'Euler explicite, $\Delta t < 2/\omega_0 \approx 1{,}3$ s), ce qui permet de résoudre correctement l'oscillation et d'étudier la convergence lorsque $\Delta t \to 0$.
+La période propre vaut $T_0 = 2\pi/\omega_0 \approx 2\pi/1{,}571 \approx 4{,}0$ s : c'est le temps caractéristique du mouvement. Les pas du tableau 2, de 0,050 à 0,001 s, correspondent à $T_0/80$ jusqu'à $T_0/4000$ : on assure ainsi **au moins ~80 points par période**. Les développements de Taylor tronqués suivent alors correctement l'oscillation, et l'on peut étudier la convergence lorsque $\Delta t \to 0$. Pour Euler, $\Delta t \ll T_0$ ne suffit pas : sans amortissement, le schéma est instable quel que soit $\Delta t$, car l'énergie est multipliée par $1 + \omega_0^2\Delta t^2$ à chaque pas (Q38). Sa dérive sur 10 s ne reste faible que si $\omega_0^2\,t_{max}\,\Delta t \ll 1$, soit $\Delta t \ll 0{,}04$ s : d'où des pas descendant jusqu'à $10^{-3}$ s. (Leapfrog, lui, est stable dès que $\Delta t < 2/\omega_0 \approx 1{,}3$ s.)
 
 $$T_0 = \frac{2\pi}{\omega_0} \approx 4{,}0\ \text{s}$$
 
 ### Q37
 #### Solution
-**Euler** : EMA $= 128{,}02 \to 15{,}14 \to 7{,}12 \to 1{,}36$ J quand $\Delta t$ passe de $0{,}050$ à $0{,}010$, $0{,}005$, $0{,}001$ s. Les rapports d'erreur valent $\approx 2{,}1$ quand $\Delta t$ est divisé par 2, et $\approx 5{,}2$ quand $\Delta t$ est divisé par 5 : l'erreur globale est **proportionnelle à $\Delta t$**, l'algorithme d'Euler est d'**ordre 1**.
+**Euler** : EMA $= 128{,}02 \to 15{,}14 \to 7{,}12 \to 1{,}36$ J quand $\Delta t$ passe de $0{,}050$ à $0{,}010$, $0{,}005$, $0{,}001$ s. Les rapports d'erreur valent $\approx 2{,}1$ quand $\Delta t$ est divisé par 2, et $\approx 5{,}2$ quand $\Delta t$ est divisé par 5 : l'erreur globale est **proportionnelle à $\Delta t$**, l'algorithme d'Euler est d'**ordre 1**. Le premier rapport, $128/15{,}1 \approx 8{,}5$ pour un pas divisé par 5, s'écarte de cette loi. Au plus grand pas, l'erreur dépasse deux fois l'énergie initiale $E_0 \approx 54$ J et n'est plus proportionnelle à $\Delta t$ (Q38).
 
 **Leapfrog** : EMA $= 0{,}0837 \to 0{,}00335 \to 0{,}000837 \to 0{,}0000335$ J. Les rapports valent $25$ quand $\Delta t$ est divisé par 5, et $4$ quand $\Delta t$ est divisé par 2, soit exactement le carré du rapport sur $\Delta t$ : l'erreur globale est **proportionnelle à $\Delta t^2$**, l'algorithme de Leapfrog est d'**ordre 2**.
 
@@ -422,13 +461,19 @@ $$T_0 = \frac{2\pi}{\omega_0} \approx 4{,}0\ \text{s}$$
 #### Solution
 En Euler, sans amortissement ni excitation ($a_n = -\omega_0^2 x_n$), avec $x_{n+1} = x_n + v_n\Delta t$ et $v_{n+1} = v_n + a_n\Delta t$ :
 
-$$E_{n+1} - E_n = \frac{1}{2}m(v_{n+1}^2 - v_n^2) + \frac{1}{2}k(x_{n+1}^2 - x_n^2) = \frac{1}{2}\left(m\,a_n^2 + k\,v_n^2\right)\Delta t^2$$
+$$\begin{aligned} E_{n+1} - E_n &= \frac{1}{2}m\left(v_{n+1}^2 - v_n^2\right) + \frac{1}{2}k\left(x_{n+1}^2 - x_n^2\right) \\ &= \left(m\,v_n a_n + k\,x_n v_n\right)\Delta t + \frac{1}{2}\left(m\,a_n^2 + k\,v_n^2\right)\Delta t^2 \\ &= \frac{1}{2}\left(m\,a_n^2 + k\,v_n^2\right)\Delta t^2 \end{aligned}$$
 
-(les termes en $m v_n a_n + k x_n v_n$ se compensent car $m a_n = -k x_n$). Donc :
+car les termes en $\Delta t$ se compensent ($m a_n = -k x_n$). Comme $m\,a_n^2 = \omega_0^2\,k\,x_n^2$ et $k\,v_n^2 = \omega_0^2\,m\,v_n^2$, ce gain vaut $\omega_0^2\Delta t^2 E_n$ :
 
-$$\boxed{\Delta E = E_{n+1} - E_n = \frac{1}{2}\left(m\,a_n^2 + k\,v_n^2\right)\Delta t^2 \geq 0}$$
+$$\boxed{E_{n+1} = \left(1 + \omega_0^2\Delta t^2\right)E_n}$$
 
-**$E$ augmente à chaque pas** : l'algorithme d'Euler injecte artificiellement de l'énergie. Sur $N \approx t_{max}/\Delta t$ pas, l'erreur accumulée vaut $\sim \Delta t^2 \times t_{max}/\Delta t = O(\Delta t)$, ce qui relie le résultat au tableau 2 (EMA $\propto \Delta t$ pour Euler, Q37) et à la croissance de l'erreur avec le temps (Q42).
+**$E$ augmente à chaque pas, d'un même facteur $1 + \omega_0^2\Delta t^2 > 1$** : l'algorithme d'Euler injecte artificiellement de l'énergie, et $E$ croît géométriquement. Après $n = t_n/\Delta t$ pas :
+
+$$E_n = E_0\left(1 + \omega_0^2\Delta t^2\right)^{t_n/\Delta t}$$
+
+soit, pour $\omega_0\Delta t \ll 1$, $E_n \approx E_0\,e^{\omega_0^2\Delta t\,t_n}$.
+
+**Lien avec le tableau 2.** L'écart maximal est atteint en fin de simulation : $\text{EMA} \approx E_0\left(e^{\omega_0^2\Delta t\,t_{max}} - 1\right)$, avec $E_0 = \frac{1}{2}kx_0^2 \approx 54$ J et $\omega_0^2 t_{max} \approx 24{,}7\ \text{s}^{-1}$. Pour $\Delta t$ petit, $\text{EMA} \approx E_0\,\omega_0^2 t_{max}\,\Delta t$ est proportionnelle à $\Delta t$ : c'est l'ordre 1 de Q37. Pour $\Delta t = 0{,}001$ s, on obtient ainsi environ 1,36 J, la valeur du tableau. Pour $\Delta t = 0{,}050$ s, l'exposant vaut environ 1,23 et $\text{EMA} \approx 2{,}4\,E_0 \approx 1{,}3\times10^2$ J, contre 128 J dans le tableau. La croissance n'y est plus linéaire en $\Delta t$, d'où le premier rapport de 8,5 relevé en Q37. Cette dérive cumulative explique aussi la croissance de l'erreur avec le temps (Q42).
 
 ### Q39
 #### Solution
@@ -444,7 +489,7 @@ $$\boxed{\text{Euler : } \bar{x}_n = x_n\left(1 + \omega_0^2\Delta t^2\right) \n
 
 $$\boxed{\text{Leapfrog : } \bar{x}_n = x_{n+1} - v_{n+1/2}\Delta t = x_n}$$
 
-On peut déjà conclure : **Euler n'est pas réversible en temps** ($\bar{x}_n \neq x_n$), tandis que **Leapfrog l'est sur la position**.
+On peut déjà conclure pour Euler : **il n'est pas réversible en temps** ($\bar{x}_n \neq x_n$). Pour Leapfrog, $\bar{x}_n = x_n$ est nécessaire mais ne suffit pas : il faut encore examiner la vitesse (Q41).
 
 ### Q41
 #### Solution
@@ -460,7 +505,12 @@ $$\boxed{\text{Leapfrog : } \bar{v}_{n-1/2} = v_{n-1/2}}$$
 
 ### Q42
 #### Solution
-Sur la figure 5 (image non OCRisée ; lecture qualitative), à $\Delta t = 0{,}001$ s et pour $t_{max} = 60$ s : l'erreur absolue $|e_x|$ d'**Euler croît continûment avec le temps** (dérive séculaire, de l'ordre de $1{,}5\times10^{-3}$ m à 60 s), tandis que celle de **Leapfrog reste bornée** (elle oscille, sans croissance systématique avec $t$, sous environ $5\times10^{-4}$ m). On met ainsi en évidence la **croissance séculaire de l'erreur d'Euler** et le **caractère borné, non cumulatif, de l'erreur de Leapfrog** sur longue durée.
+Sur la figure 5 ($\Delta t = 0{,}001$ s, $t_{max} = 60$ s) :
+
+- l'erreur $|e_x|$ d'**Euler** oscille et s'annule environ deux fois par période $T_0$, sous une **enveloppe qui croît linéairement** avec $t$. Elle atteint environ $1{,}5\times10^{-3}$ m à 60 s, soit 7 à 8 % de $x_0 = 0{,}02$ m ;
+- celle de **Leapfrog** reste **bornée**, indiscernable de zéro à cette échelle (très inférieure à $10^{-4}$ m), sans croissance visible.
+
+On met ainsi en évidence la **dérive séculaire d'Euler**. Son énergie croît comme $e^{\omega_0^2\Delta t\,t}$ (Q38), donc son amplitude comme $e^{\omega_0^2\Delta t\,t/2}$. L'écart vaut alors environ $x_0\,\omega_0^2\Delta t\,t/2 \approx 1{,}5\times10^{-3}$ m à 60 s, conforme à la figure. L'erreur de Leapfrog, elle, ne s'accumule pas : le schéma est réversible (Q41).
 
 ### Q43
 #### Solution
@@ -471,7 +521,6 @@ Sur la figure 5 (image non OCRisée ; lecture qualitative), à $\Delta t = 0{,}0
 
 ## Bilan
 
-- **Partie I (analytique)** : oscillateur harmonique — $\omega_0 = \sqrt{k/m}$, $E = \frac{1}{2}kR_0^2$ conservée ; amortissement $\zeta = \gamma/(2\sqrt{km})$, régime pseudo-périodique pour $\zeta<1$ avec $\ln(x_1/x_2) = 2\pi\zeta/\sqrt{1-\zeta^2} \approx 2\pi\zeta$ et $dE/dt = -\gamma\dot{x}^2$ ; forçage harmonique : $M = 1/\sqrt{(1-r^2)^2+(2\zeta r)^2}$, résonance à $r = \sqrt{1-2\zeta^2}$ si $\zeta < 1/\sqrt{2}$. Données de Q15 : $\zeta = 0{,}050$, $\omega_0 \approx 1{,}571$ rad/s, $k \approx 2{,}72\times10^5$ N/m, $\gamma \approx 1{,}73\times10^4$ N·s/m ; Q20 : $r \approx 0{,}5$, $M \approx 1{,}33$, pas de résonance (période de vague 8 s ≫ période propre ~4 s en fréquence relative).
-- **Partie II (numérique, Python/numpy)** : $N = int(tmax/dt)+1$, `t = np.linspace(0, tmax, N)` ; Euler : $x_{n+1} = x_n + v_n\Delta t$, $v_{n+1} = v_n + a_n\Delta t$ avec $a_n = (F_n - \gamma v_n - kx_n)/m$ ; Leapfrog : schéma décalé en vitesse avec `fac1 = 1 - zeta*om0*dt`, `fac2 = 1/(1 + zeta*om0*dt)` ; fonctions `integration(F)`, `force(F0,t,w)`, `force_exc()`, `ema(d,dref)` réécrite avec `n = min(len(d), len(dref))` (indice max $N-2$ pour Leapfrog sur $E$).
-- **Partie III (analyse)** : tableau 2 → Euler d'ordre 1, Leapfrog d'ordre 2 (rapports d'EMA = 2, 5 vs 4, 25 selon le rapport sur $\Delta t$) ; Euler : $\Delta E = \frac{1}{2}(ma_n^2 + kv_n^2)\Delta t^2 > 0$ à chaque pas, non réversible ($\bar{x}_n = x_n(1+\omega_0^2\Delta t^2)$), erreur séculaire en longue durée ; Leapfrog : réversible ($\bar{x}_n = x_n$, $\bar{v}_{n-1/2} = v_{n-1/2}$), erreur bornée → **Leapfrog retenu pour les simulations de plusieurs heures**.
-- **Limites** : la figure 5 étant une image non OCRisée, Q42 est traitée qualitativement (croissance séculaire d'Euler vs erreur bornée de Leapfrog) ; les points de la figure 2 étant donnés dans le texte, Q15 est entièrement numérique.
+- **Partie I (analytique)** : oscillateur harmonique — $\omega_0 = \sqrt{k/m}$, $E = \frac{1}{2}kR_0^2$ conservée ; amortissement $\zeta = \gamma/(2\sqrt{km})$, régime pseudo-périodique pour $\zeta<1$ avec $\ln(x_1/x_2) = 2\pi\zeta/\sqrt{1-\zeta^2} \approx 2\pi\zeta$ et $dE/dt = -\gamma\dot{x}^2$ ; forçage harmonique : $M = 1/\sqrt{(1-r^2)^2+(2\zeta r)^2}$, résonance à $r = \sqrt{1-2\zeta^2}$ si $\zeta < 1/\sqrt{2}$. Données de Q15 : $\zeta = 0{,}050$, $\omega_0 \approx 1{,}571$ rad/s, $k \approx 2{,}72\times10^5$ N/m, $\gamma \approx 1{,}73\times10^4$ N·s/m ; Q20 : $r \approx 0{,}5$, $M \approx 1{,}33$, pas de résonance (période des vagues 8 s, double de la période propre ≈ 4 s).
+- **Partie II (numérique, Python/numpy)** : $N = int(tmax/dt)+1$, `t = np.linspace(0, tmax, N)` ; Euler : $x_{n+1} = x_n + v_n\Delta t$, $v_{n+1} = v_n + a_n\Delta t$ avec $a_n = (F_n - \gamma v_n - kx_n)/m$ ; Leapfrog : schéma décalé en vitesse avec `fac1 = 1 - zeta*om0*dt`, `fac2 = 1/(1 + zeta*om0*dt)`, énergie `E[i]` calculée avec la vitesse moyenne `(v[i] + v[i+1])/2` ; fonctions `integration(F)`, `force(F0,t,w)`, `force_exc()`, `ema(d,dref)` réécrite sur les indices 0 à $N-2$ (`E[N-1]` non calculé par Leapfrog).
+- **Partie III (analyse)** : tableau 2 → Euler d'ordre 1, Leapfrog d'ordre 2 (rapports d'EMA = 2, 5 vs 4, 25 selon le rapport sur $\Delta t$) ; Euler : $E_{n+1} = (1+\omega_0^2\Delta t^2)E_n$ à chaque pas, non réversible ($\bar{x}_n = x_n(1+\omega_0^2\Delta t^2)$), erreur séculaire en longue durée ; Leapfrog : réversible ($\bar{x}_n = x_n$, $\bar{v}_{n-1/2} = v_{n-1/2}$), erreur bornée → **Leapfrog retenu pour les simulations de plusieurs heures**.
