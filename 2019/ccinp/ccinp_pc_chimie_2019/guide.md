@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_pc_chimie_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -12,7 +13,7 @@
 
 **Découpage et notions mobilisées** :
 
-- **Problème 1 — La serricornine** (Q1–Q25), phéromone du scarabée du tabac : partie I, étude de la molécule (nomenclature IUPAC, équilibre céto-alcool/forme cyclique hémiacétalique, descripteur stéréochimique CIP, mécanismes en catalyse acide, acétylation, RMN ¹H et IR) ; partie II, synthèse de Pilli et Murta (1988) à partir de la 2-méthyl-2-triméthylsilyloxypentan-3-one (énolate de LDA, aldolisation, déshydratation, ozonolyse, réaction de Horner–Wadsworth–Emmons du document 1, transestérification, lactonisation) ; partie III, synthèse de Mori (1982) à partir de la cellulose (dithioacétals et umpolung de Corey–Seebach du document 2, tosylation, époxyde, organomagnésien, protection THP par l'éther vinylique).
+- **Problème 1 — La serricornine** (Q1–Q25), phéromone du scarabée du tabac : partie I, étude de la molécule (nomenclature IUPAC, équilibre céto-alcool/forme cyclique hémiacétalique, descripteur stéréochimique CIP, mécanismes en catalyse acide, acétylation, RMN ¹H et IR) ; partie II, synthèse de Pilli et Murta (1988) à partir de la 2-méthyl-2-triméthylsilyloxypentan-3-one (énolate de LDA, aldolisation, réduction $\mathrm{NaBH_4}$, coupure de diol-1,2, réaction de Horner–Wadsworth–Emmons du document 1, hydrogénation, transestérification, lactonisation) ; partie III, synthèse de Mori (1982) à partir de la cellulose (dithioacétals et umpolung de Corey–Seebach du document 2, tosylation, époxyde, organomagnésien, protection en acétal mixte par l'éther vinylique).
 - **Problème 2 — Le rhodium** (Q26–Q48) : partie I, extraction (configuration électronique, règle de Klechkowski et ses exceptions, stabilité de Rh(III), stéréoisomérie des complexes octaédriques, équilibres de complexation successifs, extraction liquide-liquide) ; partie II, catalyse et cinétique (cycle catalytique de l'hydroformylation, économie atomique, loi de vitesse $v = k[\mathrm{NO}]^p[\mathrm{O_2}]^q$, ordre partiel, AEQ, bilan en réacteur agité) ; partie III, alliages et industrie (maille CFC, rayon métallique, règles de Hume-Rothery, diagramme binaire à fuseau et variance, courbe d'analyse thermique, affinité chimique, van't Hoff, bilan thermique du four Ostwald).
 
 **Difficulté et gestion du temps** : 4 h pour 48 questions, deux problèmes indépendants — on peut les traiter dans l'ordre (ou commencer par celui où l'on est le plus à l'aise). Questions rapides à ne pas manquer : Q1–Q3, Q6–Q7 (spectroscopies), Q12 (document 1 en texte), Q14, Q17, Q26–Q31, Q38, Q42–Q44, Q47–Q48 (calculs guidés). Les mécanismes (Q4, Q5, Q9, Q10, Q12, Q19, Q21) demandent du soin mais suivent des schémas classiques.
@@ -37,7 +38,7 @@ $$\mathrm{CH_3CH_2COCH(CH_3)CH_2CH(CH_3)CH(OH)CH_2CH_3}$$
 
 La chaîne la plus longue compte 9 carbones, le carbonyle est en position 3 (indice minimal), les méthyles en 4 et 6, l'hydroxyle en 7 :
 
-$$\boxed{\text{4,6-diméthyl-7-hydroxynonan-3-one}}$$
+$$\boxed{\text{7-hydroxy-4,6-diméthylnonan-3-one}}$$
 
 ### Q2
 > [!INDICATION]
@@ -123,7 +124,7 @@ Le signal $\delta = 4{,}64$ ppm (dt, $^{3}J = 7{,}9$ Hz et $4{,}9$ Hz, 1 H) est 
 
 ## Problème 1 — La serricornine · Partie II (Synthèse de Pilli et Murta, 1988)
 
-**Rappel de cours** : la LDA est une base forte, encombrée et non nucléophile, qui forme l'énolate cinétique d'une cétone (proton α arraché). Un énolate réagit avec un composé carbonylé par **aldolisation** (attaque du C énolique sur C=O, puis protonation) → β-hydroxycétone ; celle-ci se déshydrate (E1cb) en énone conjuguée. L'ozonolyse (O₃ puis Zn/H₂O ou Me₂S) coupe une double liaison en deux carbonyles. Le document 1 décrit la réaction de Horner–Wadsworth–Emmons : phosphonate (obtenu par Michaelis–Arbuzov à partir du phosphite et d'un dérivé bromé) + base → carbanion stabilisé, qui avec un aldéhyde donne un ester α,β-insaturé majoritairement (E), avec libération d'un phosphate hydrosoluble.
+**Rappel de cours** : la LDA est une base forte, encombrée et non nucléophile, qui forme l'énolate cinétique d'une cétone (proton α arraché). Un énolate réagit avec un composé carbonylé par **aldolisation** (attaque du C énolique sur C=O, puis protonation) → β-hydroxycétone. Une cétone est réduite en alcool par $\mathrm{NaBH_4}$ (addition d'hydrure) ; un **diol-1,2** est coupé par l'acide périodique $\mathrm{HIO_4}$ (ou $\mathrm{Pb(OAc)_4}$) en deux composés carbonylés. Une double liaison C=C est réduite par hydrogénation catalytique ($\mathrm{H_2}$, $\mathrm{PtO_2}$). Le document 1 décrit la réaction de Horner–Wadsworth–Emmons : phosphonate (obtenu par Michaelis–Arbuzov à partir du phosphite et d'un dérivé bromé) + base → carbanion stabilisé, qui avec un aldéhyde donne un ester α,β-insaturé majoritairement (E), avec libération d'un phosphate hydrosoluble.
 
 Le substrat de départ, nommé dans l'énoncé, est la cétone α-silyloxée $\mathrm{(CH_3)_2C(OSi(CH_3)_3)COCH_2CH_3}$ (schéma 2, image non OCRisée : les structures des intermédiaires se lisent sur le schéma ; mécanismes et conclusions forcées par l'énoncé donnés ci-dessous).
 
@@ -156,30 +157,30 @@ avec la forme carbanion résonante $\mathrm{CH_3CH^-{-}C({=}O)C(CH_3)_2OSiMe_3}$
 
 ### Q10
 > [!INDICATION]
-> Une β-hydroxycétone chauffée en milieu acide/base se déshydrate : quelle double liaison se forme (conjuguée avec C=O) ?
+> Quel réactif transforme 4 en 5 (schéma 2) ? $\mathrm{NaBH_4}$ : quelle fonction réduit-il, et en quoi ?
 
 > [!INDICATION]
-> Mécanisme E1cb : carbanion α stabilisé par conjugaison, puis départ du OH β. Combien de configurations (E)/(Z) pour la double liaison ?
+> La réduction du carbonyle crée un nouveau carbone asymétrique : combien de stéréoisomères obtient-on, et quelle relation les lie (épimères) ?
 
 #### Solution
-La déshydratation de 3 (mécanisme **E1cb** : arrachement d'un H α donnant un carbanion conjugué, puis départ du groupe $\mathrm{OH}$ β) conduit à l'**énone 5**, $\mathrm{C{=}C{-}C{=}O}$. La double liaison existe sous deux configurations **(E) et (Z)** : le composé 5 présente **2 stéréoisomères, diastéréoisomères** (isomères géométriques). (Structure exacte de 5 : schéma 2, image.)
+Le composé **5** est obtenu à partir de **4** par **réduction de la cétone** par le tétrahydruroborate de sodium $\mathrm{NaBH_4}$ (schéma 2). Mécanisme : **addition nucléophile d'un ion hydrure** $\mathrm{H^-}$ sur le carbone du carbonyle, puis protonation de l'alcoolate (EtOH) → **alcool secondaire**. La réduction crée un **nouveau carbone asymétrique** (le carbinol), les autres centres étant fixés dans 4 : on obtient **2 stéréoisomères**, **épimères** en ce carbone, donc **diastéréoisomères** (la réduction n'est pas stéréosélective). (Structure exacte de 5 : schéma 2, image.)
 
 > [!PIEGE]
-> Ne pas confondre stéréoisomères E/Z (diastéréoisomères, isomérie de la double liaison) et énantiomères (configurations R/S de carbones asymétriques).
+> Ne pas confondre diastéréoisomères (ici épimères : une seule configuration diffère) et énantiomères (toutes les configurations sont inversées).
 
 ### Q11
 > [!INDICATION]
-> Quelle réaction coupe une double liaison C=C en deux carbonyles ? Quels réactifs (oxydant puis traitement réducteur) ?
+> Après la réduction (Q10), 5 porte deux $\mathrm{OH}$ sur des carbones voisins : quel type de motif est-ce ? Quelle réaction coupe un tel motif ?
 
 > [!INDICATION]
-> Le sous-produit en C₃H₆O issu d'une ozonolyse est une cétone : laquelle ?
+> La coupure oxydante d'un diol-1,2 (acide périodique) donne deux composés carbonylés : lequel, en $\mathrm{C_3H_6O}$, accompagne l'aldéhyde 7 ?
 
 #### Solution
-Le réactif 6 est l'**ozone** $\mathrm{O_3}$, suivie de Zn/H₂O (ou $\mathrm{Me_2S}$) : ozonolyse de la double liaison de 5 → **aldéhyde 7** + cétone. Le sous-produit $\mathrm{C_3H_6O}$ est la **propanone** :
+Le composé **5** est un **diol-1,2** (α-glycol) : la réduction de Q10 a formé un alcool secondaire **voisin** de l'alcool tertiaire $\mathrm{{-}C(CH_3)_2OH}$ (motif $\mathrm{{-}CH(OH){-}C(CH_3)_2OH}$). Le réactif **6** est l'**acide périodique** $\mathrm{HIO_4}$ (ou $\mathrm{Pb(OAc)_4}$), qui réalise la **coupure oxydante du diol-1,2** : la liaison C–C entre les deux carbinols est rompue → **aldéhyde 7** + cétone. Le sous-produit $\mathrm{C_3H_6O}$ est la **propanone** :
 
 $$\boxed{\mathrm{(CH_3)_2C{=}O}}$$
 
-ce qui impose un groupe $\mathrm{=C(CH_3)_2}$ dans 5 (cohérent avec le schéma 2, image).
+(la coupure de $\mathrm{{-}CH(OH){-}C(CH_3)_2OH}$ libère l'acétone ; cohérent avec le schéma 2).
 
 ### Q12
 > [!INDICATION]
@@ -192,23 +193,23 @@ ce qui impose un groupe $\mathrm{=C(CH_3)_2}$ dans 5 (cohérent avec le schéma 
 > Mécanismes : Arbuzov (SN2 du phosphite sur C–Br, puis déalkylation par Br⁻) ; HWE (carbanion sur C=O, oxaphosphetane, cycloréversion). Pourquoi sélectivité (E) et purification facile ?
 
 #### Solution
-Le réactif 8 est le **diéthylphosphonoacétate d'éthyle** :
+L'ester α,β-insaturé **9** porte un **méthyle en α** du $\mathrm{CO_2Et}$ (schéma 2, motif $\mathrm{{-}CH{=}C(CH_3){-}CO_2Et}$) : le réactif 8 est donc le **2-(diéthoxyphosphoryl)propanoate d'éthyle** :
 
-$$\boxed{\mathrm{(EtO)_2P(O)CH_2CO_2Et}}$$
+$$\boxed{\mathrm{(EtO)_2P(O)CH(CH_3)CO_2Et}}$$
 
-**Séquence en deux étapes** : (1) Michaelis–Arbuzov $\mathrm{P(OEt)_3 + BrCH_2CO_2Et \xrightarrow{\Delta} (EtO)_2P(O)CH_2CO_2Et + EtBr}$ ; (2) HWE : déprotonation par une base (Et₃N, MeONa, NaH…) puis réaction avec l'aldéhyde 7 → **ester α,β-insaturé 9 (E)**, avec libération de phosphate $(\mathrm{EtO})_2\mathrm{P(O)O^-}$, hydrosoluble (séparation facile). La sélectivité (E) élevée vient de la géométrie de l'oxaphosphetane (stérique).
+**Séquence en deux étapes** : (1) Michaelis–Arbuzov $\mathrm{P(OEt)_3 + BrCH(CH_3)CO_2Et \xrightarrow{\Delta} (EtO)_2P(O)CH(CH_3)CO_2Et + EtBr}$ (2-bromopropanoate d'éthyle) ; (2) HWE : déprotonation par une base (Et₃N, MeONa, NaH…) puis réaction avec l'aldéhyde 7 → **ester α,β-insaturé 9 (E)**, avec libération de phosphate $(\mathrm{EtO})_2\mathrm{P(O)O^-}$, hydrosoluble (séparation facile). La sélectivité (E) élevée vient de la géométrie de l'oxaphosphetane (stérique).
 
 > [!METHODE]
 > HWE = alternative à Wittig quand on veut la sélectivité (E) et un sous-produit hydrosoluble : phosphonate + base + aldéhyde.
 
 ### Q13
 > [!INDICATION]
-> Quelle fonction du composé 10 la question Q15 fait-elle réagir avec MeONa (libération d'acétate de méthyle) ?
+> Que fait $\mathrm{H_2}$ sur un catalyseur $\mathrm{PtO_2}$ (schéma 2, 9 → 10) à l'ester α,β-insaturé 9 ? Le groupe acétoxy, lui, est conservé.
 
 #### Solution
-Le composé 10 (schéma 2, image) est le **β-acétoxy ester** obtenu à partir de l'ester α,β-insaturé 9 (acétoxylation de la double liaison, par exemple via l'époxyde puis ouverture par l'acétate) :
+Le composé **10** est obtenu par **hydrogénation catalytique** de l'ester α,β-insaturé 9 ($\mathrm{H_2}$, $\mathrm{PtO_2}$ cat. — catalyseur d'Adams ; schéma 2) : la double liaison $\mathrm{C{=}C}$ est réduite, le groupe acétoxy déjà présent (depuis 4) étant conservé. On obtient l'**ester saturé** :
 
-$$\mathrm{CH_3COO{-}CH(R){-}CH_2{-}CO_2R'}$$
+$$\mathrm{CH_3CH_2{-}CH(OAc){-}CH(CH_3){-}CH_2{-}CH(CH_3){-}CO_2Et}$$
 
 ### Q14
 > [!INDICATION]
@@ -254,7 +255,7 @@ $$\mathrm{EtBr + Mg^0 \xrightarrow{Et_2O\ (ou\ THF)\ anhydre} EtMgBr}$$
 
 #### Compléments de cours — Partie II (synthèse organique)
 
-**Énolates et aldolisation.** Base forte encombrée (LDA) → énolate cinétique. L'énolate attaque un aldéhyde/une cétone (aldolisation) → β-hydroxycétone ; celle-ci se déshydrate (E1cb) en énone conjuguée (stéréoisomères E/Z). Ozonolyse (O₃ puis Zn/H₂O ou Me₂S) : clivage oxydant d'une C=C en deux carbonyles.
+**Énolates et aldolisation.** Base forte encombrée (LDA) → énolate cinétique. L'énolate attaque un aldéhyde/une cétone (aldolisation) → β-hydroxycétone. Réduction d'une cétone en alcool par $\mathrm{NaBH_4}$ (un nouveau carbinol asymétrique → diastéréoisomères). Coupure oxydante d'un **diol-1,2** par l'acide périodique $\mathrm{HIO_4}$ (ou $\mathrm{Pb(OAc)_4}$) en deux carbonylés. Réduction d'une C=C par hydrogénation catalytique ($\mathrm{H_2/PtO_2}$).
 
 **Horner–Wadsworth–Emmons (document 1).** Phosphonate (Michaelis–Arbuzov : phosphite + R–X, sous-produit volatil) + base → carbanion stabilisé ; avec un carbonylé → alcène (E majoritaire) + phosphate hydrosoluble. Avantages sur Wittig : bases variées, séparation facile, sélectivité (E).
 
@@ -288,13 +289,13 @@ Le réactif 14 est le **1,3-propanedithiol** $\mathrm{HS{-}(CH_2)_3{-}SH}$, en p
 
 ### Q20
 > [!INDICATION]
-> TsCl/pyridine sert à tosyler quelle fonction de 15 (schéma 3) ? Pourquoi un seul équivalent (sélectivité) ?
+> Le composé 15 porte deux alcools (schéma 3) : une primaire et une secondaire. Avec un seul TsCl, lequel réagit (encombrement) ?
 
 > [!INDICATION]
-> À quoi servira le groupe OTs à l'étape suivante (Q21) ?
+> À quoi servira le groupe OTs à l'étape suivante (Q21), et quel alcool doit rester libre pour cela ?
 
 #### Solution
-16 (schéma 3, image) est le **tosylate de l'alcool** de 15 : $\mathrm{R{-}OH + TsCl \xrightarrow{pyridine} R{-}OTs + HCl}$. Un seul équivalent assure la **monotosylation sélective** de l'alcool (le H acide en C2 du dithiane n'est pas touché par TsCl/pyridine ; un excès donnerait des produits poly-tosylés). **Intérêt** : $\mathrm{OTs}$ est un excellent groupe partant, qui permettra la cyclisation en époxyde (Q21).
+Le composé 15 porte **deux alcools voisins**, une **primaire** ($\mathrm{HOCH_2{-}}$) et une **secondaire** ($\mathrm{{-}CH(OH){-}}$). Avec **un seul équivalent** de TsCl (pyridine, 0 °C), seul l'**alcool primaire** (moins encombré, plus réactif) est tosylé : $\mathrm{R{-}CH_2OH + TsCl \xrightarrow{pyridine} R{-}CH_2OTs + HCl}$. C'est la **sélectivité** (l'alcool secondaire, plus encombré, reste libre ; un excès tosylerait les deux). Le produit **16** est le **tosylate primaire**. **Intérêt** : $\mathrm{OTs}$ est un excellent groupe partant ; l'alcoolate secondaire voisin pourra alors fermer l'**époxyde 18** (Q21).
 
 ### Q21
 > [!INDICATION]
@@ -321,24 +322,24 @@ Le réactif 14 est le **1,3-propanedithiol** $\mathrm{HS{-}(CH_2)_3{-}SH}$, en p
 > Contrôle cinétique + état de transition tardif (postulat de Hammond) : lequel des deux carbocations conduit majoritairement au produit 23 ? Quel rôle joue 23 (protection) ?
 
 #### Solution
-Deux carbocations : $\mathrm{EtO{-}CH^+{-}CH_3}$ (protonation du $\mathrm{CH_2}$ terminal) et $\mathrm{EtO{-}CH_2{-}CH_2^+}$ (protonation du CH interne, primaire). Le plus stable est $\mathrm{EtO{-}CH^+{-}CH_3}$, stabilisé par mésomérie donneur de O (forme oxonium $\mathrm{EtO^+{=}CHCH_3}$). Avec un ET tardif ressemblant au carbocation (Hammond), le plus stable se forme le plus vite : **oui, la formation majoritaire de 23 était prévisible a priori**. Utilité : 23 = **éther de tétrahydropyranyle (THP)** = alcool **protégé** (stable en milieu basique, clivé en hydrolyse acide).
+Deux carbocations : $\mathrm{EtO{-}CH^+{-}CH_3}$ (protonation du $\mathrm{CH_2}$ terminal) et $\mathrm{EtO{-}CH_2{-}CH_2^+}$ (protonation du CH interne, primaire). Le plus stable est $\mathrm{EtO{-}CH^+{-}CH_3}$, stabilisé par mésomérie donneur de O (forme oxonium $\mathrm{EtO^+{=}CHCH_3}$). Avec un ET tardif ressemblant au carbocation (Hammond), le plus stable se forme le plus vite : **oui, la formation majoritaire de 23 était prévisible a priori**. Utilité : l'addition de l'alcool de 21 sur ce carbocation donne un **acétal mixte** (éther de **1-éthoxyéthyle**) = alcool **protégé** (stable en milieu basique, clivé en hydrolyse acide).
 
 > [!PIEGE]
 > Ne pas oublier le rôle de l'oxygène : un carbocation voisin d'un O est fortement stabilisé par mésomérie (+M), ce qui gouverne la régiosélectivité de protonation des éthers vinyliques.
 
 ### Q24
 > [!INDICATION]
-> Document 2 : avec quel réactif transforme-t-on un carbonyle en dithioacétal cyclique (1,3-dithiane) ?
+> Le dithiane est déjà dans 23. Document 2 (umpolung de Corey–Seebach) : que fait $n$BuLi sur le H en C2 du dithiane, puis l'iodoéthane sur le carbanion formé ?
 
 #### Solution
-24 (schéma 3, image) est le **dithioacétal cyclique (1,3-dithiane)** du carbonyle de la synthèse (alcool protégé THP), formé avec le 1,3-propanedithiol en catalyse acide avec élimination d'eau (document 2).
+Le 1,3-dithiane est **déjà présent** dans 23 (depuis 15) ; son **proton en C2 est acide** (umpolung de Corey–Seebach, document 2). Le passage 23 → 24 est une **alkylation** : le *n*-butyllithium déprotone le C2 du dithiane → **carbanion nucléophile**, qui réagit avec l'**iodoéthane** (SN2) en y fixant un groupe **éthyle**. Le composé **24** est donc le dérivé de 23 dont le C2 du dithiane porte désormais un **éthyle** (l'alcool restant protégé en acétal mixte) ; cet éthyle deviendra le groupe éthyle de la cétone de la serricornine après hydrolyse du dithiane (Q25).
 
 ### Q25
 > [!INDICATION]
-> Deux groupes protecteurs à ôter : le dithiane (document 2 : réactif mercurique) et l'éther de THP (hydrolyse acide). Dans quel ordre, et quels réactifs ?
+> Deux groupes protecteurs à ôter : le dithiane (document 2 : réactif mercurique) et l'acétal mixte (hydrolyse acide). Dans quel ordre, et quels réactifs ?
 
 #### Solution
-Deux étapes : (1) **déprotection du dithioacétal** par un réactif mercurique (Hg²⁺, ex. $\mathrm{Hg(ClO_4)_2}$, NCS/Ag⁺ — forte affinité Hg²⁺/S, document 2) → régénération de la cétone ; (2) **hydrolyse acide** ($\mathrm{H_3O^+}$) de l'éther de THP → régénération de l'alcool. On obtient la serricornine (équilibre forme linéaire/cyclique).
+Deux étapes : (1) **déprotection du dithioacétal** par un réactif mercurique (Hg²⁺, ex. $\mathrm{Hg(ClO_4)_2}$, NCS/Ag⁺ — forte affinité Hg²⁺/S, document 2) → régénération de la **cétone** (portant l'éthyle introduit en Q24) ; (2) **hydrolyse acide** ($\mathrm{H_3O^+}$) de l'**acétal mixte** → régénération de l'alcool. On obtient la serricornine (équilibre forme linéaire/cyclique).
 
 #### Compléments de cours — Partie III (protection de fonctions, umpolung)
 
@@ -346,7 +347,7 @@ Deux étapes : (1) **déprotection du dithioacétal** par un réactif mercurique
 
 **VSEPR au soufre.** S dans un thioéther/dithiane : AX₂E₂, molécule coudée, angle < 109,5° (répulsion des doublets non liants).
 
-**Époxydes.** Formation : halohydrine/tosylate + base (Williamson intramoléculaire, SN2). Ouverture par organomagnésien/cuprate : attaque sur le carbone le moins encombré → alcool. **Protection THP** : éther vinylique + H⁺ → carbocation stabilisé par O (oxonium) → acétal mixte (THP), clivé par hydrolyse acide.
+**Époxydes.** Formation : halohydrine/tosylate + base (Williamson intramoléculaire, SN2). Ouverture par organomagnésien/cuprate : attaque sur le carbone le moins encombré → alcool. **Protection en acétal mixte** : éther vinylique + H⁺ → carbocation stabilisé par O (oxonium) → acétal mixte (éther de 1-éthoxyéthyle), clivé par hydrolyse acide.
 
 ## Problème 2 — Le rhodium · Partie I (Extraction du rhodium)
 
@@ -437,17 +438,17 @@ Estimation graphique (document 3, image ; limite signalée) : en chaque point, $
 
 ### Q33
 > [!INDICATION]
-> Document 4 : à quelle concentration C en AlCl₃ l'extraction de Rh vaut-elle ~90 % ? Convertir en $[\mathrm{Cl^-}] = 3C$.
+> Document 4 : à quelle concentration C en AlCl₃ l'extraction de Rh vaut-elle ~90 % ? Reste-t-elle modérée (C ≤ 2 mol·L⁻¹) ? Convertir en $[\mathrm{Cl^-}] = 3C$.
 
 > [!INDICATION]
-> Reporter sur le document 3 : à forte $[\mathrm{Cl^-}]$, quel complexe (A–G) prédomine ?
+> Reporter $\log[\mathrm{Cl^-}]$ sur le document 3 : quel complexe prédomine à cette abscisse ? (Attention : ce n'est pas forcément le plus chloruré.)
 
 #### Solution
-Méthode : lecture de $C_{90}$ sur le graphique du document 4 (image), conversion $[\mathrm{Cl^-}] = 3C$, report sur le document 3. À forte concentration en chlorures, le complexe prédominant est le plus chloruré :
+Méthode : lire $C_{90}$ sur le document 4, le convertir en $[\mathrm{Cl^-}] = 3C$, reporter sur le document 3. $C_{90}$ restant **modéré** ($\lesssim 2\ \mathrm{mol\cdot L^{-1}}$, borne du document 4), $[\mathrm{Cl^-}] \lesssim 6\ \mathrm{mol\cdot L^{-1}}$ ($\log[\mathrm{Cl^-}] \lesssim 0{,}8$) : le complexe majoritaire à cette abscisse est un **chlorocomplexe intermédiaire**, $\mathrm{B = [RhCl(H_2O)_5]^{2+}}$ ou $\mathrm{F = [RhCl_5(H_2O)]^{2-}}$ selon la position exacte de $C_{90}$.
 
-$$\boxed{\mathrm{G = [RhCl_6]^{3-}}}$$
+Le complexe $\mathrm{G = [RhCl_6]^{3-}}$ n'est **pas** la réponse : d'après le document 3, G ne devient majoritaire qu'aux très fortes $[\mathrm{Cl^-}]$ ($\log[\mathrm{Cl^-}]$ bien au-delà de 1), hors de la plage d'extraction du document 4.
 
-(limite : graphiques en images non OCRisées.)
+(limite : documents 3 et 4 en images ; la lecture précise de $C_{90}$ départage B et F.)
 
 ### Q34
 > [!INDICATION]
@@ -475,22 +476,33 @@ $$\boxed{\mathrm{G = [RhCl_6]^{3-}}}$$
 
 ### Q35
 > [!INDICATION]
-> Le catalyseur est $\mathrm{RhH(CO)(PPh_3)_2}$ : reconnaître les étapes classiques du cycle (coordination de l'alcène, insertion dans Rh–H, insertion du CO, addition de H₂, élimination de l'aldéhyde). Quelles espèces sont T, U, V, W ?
+> Sur le schéma 4, les complexes sont M, N, P, Q, R, S. T, U, V, W sont sur les flèches : ce sont les petites molécules qui **entrent ou sortent** du cycle. Lesquelles (alcène, CO, H₂, aldéhyde) ?
 
 > [!INDICATION]
 > Équation-bilan : alcène + CO + H₂ → aldéhyde (le butanal est le produit principal, donc l'alcène est le propène).
 
 #### Solution
-Cycle standard (schéma 4, image) : M = $\mathrm{RhH(CO)(PPh_3)_2}$ (Rh(I), 16 e) ; **T** = complexe π de l'alcène ; **U** = complexe alkyle (insertion de l'alcène dans Rh–H) ; **V** = complexe acyle (insertion du CO) ; **W** = complexe hydrure-acyle Rh(III) (addition oxydante de H₂), qui par élimination réductrice redonne butanal + M. Bilan :
+Les **complexes** du Rh sont M, N, P, Q, R, S (M = $\mathrm{RhH(CO)(PPh_3)_2}$, Rh(I), 16 e). **T, U, V, W sont les espèces entrant/sortant** sur les flèches :
+
+- **T** = l'**alcène** (propène $\mathrm{CH_2{=}CHCH_3}$), qui se coordine à M (M → N) ;
+- **U** = le **monoxyde de carbone** $\mathrm{CO}$ (P → Q) ;
+- **V** = le **dihydrogène** $\mathrm{H_2}$, addition oxydante (R → S) ;
+- **W** = le **butanal** $\mathrm{CH_3CH_2CH_2CHO}$ (produit), libéré par élimination réductrice (S → M).
+
+Bilan :
 
 $$\boxed{\mathrm{CH_2{=}CHCH_3 + CO + H_2 \rightarrow CH_3CH_2CH_2CHO}}$$
 
 ### Q36
 > [!INDICATION]
-> Quelles étapes changent le NO du métal ? (addition oxydante de H₂ : +2 ; élimination réductrice : −2). Nommez les insertions (alcène dans Rh–H, puis CO dans Rh–C).
+> Quelles étapes changent le NO du métal ? L'addition oxydante de H₂ (+2) et l'élimination réductrice (−2). Repérez-les parmi Q → R, R → S, S → M, et nommez chacune.
 
 #### Solution
-Variation de NO : **addition oxydante de H₂** (Rh(I) → Rh(III), $\Delta\mathrm{NO} = +2$) et **élimination réductrice** de l'aldéhyde (Rh(III) → Rh(I), $\Delta\mathrm{NO} = -2$). Noms : Q → R = **insertion migratoire de l'alcène** dans Rh–H (hydrométallation) ; R → S = **insertion migratoire du CO** dans Rh–C ; S → M = **addition oxydante de H₂ puis élimination réductrice** (repères selon le schéma 4, image).
+Variation de NO : **addition oxydante de $\mathrm{H_2}$** (R → S : Rh(I) → Rh(III), $\Delta\mathrm{NO} = +2$) et **élimination réductrice** du butanal (S → M : Rh(III) → Rh(I), $\Delta\mathrm{NO} = -2$). Noms des étapes demandées :
+
+- **Q → R** = **insertion migratoire du CO** dans la liaison Rh–alkyle (formation du complexe acyle) ;
+- **R → S** = **addition oxydante** du dihydrogène $\mathrm{H_2}$ ;
+- **S → M** = **élimination réductrice** du butanal (régénère M).
 
 ### Q37
 > [!INDICATION]
@@ -656,10 +668,10 @@ soit $6{,}7\times10^{-5}\ \mathrm{mol\cdot L^{-1}\cdot s^{-1}}$.
 
 **Méthodes à retenir** :
 
-- Chimie organique : nomenclature et fonctions (cétone/alcool/hémiacétal) ; mécanismes d'acétalisation et d'acétylation (addition-élimination, catalyse acide, rôle d'une base comme Et₃N) ; spectroscopies (RMN : δ et multiplicité dt ; IR : bandes C=O selon la fonction) ; énolate de LDA → aldolisation → β-hydroxycétone → déshydratation E1cb (énone, E/Z) → ozonolyse (aldéhyde + cétone) ; HWE (Arbuzov + carbanion de phosphonate, sélectivité E, phosphate hydrosoluble) ; transestérification (MeONa) et lactonisation (chaises, substituant équatorial) ; Grignard (anhydre, inerte, ajout progressif) ; dithioacétals (protection, umpolung, déprotection Hg²⁺) ; époxydes (Williamson intramoléculaire, ouverture au carbone le moins encombré) ; protection THP (carbocation oxonium, contrôle cinétique).
+- Chimie organique : nomenclature et fonctions (cétone/alcool/hémiacétal) ; mécanismes d'acétalisation et d'acétylation (addition-élimination, catalyse acide, rôle d'une base comme Et₃N) ; spectroscopies (RMN : δ et multiplicité dt ; IR : bandes C=O selon la fonction) ; énolate de LDA → aldolisation → β-hydroxycétone ; réduction $\mathrm{NaBH_4}$ (nouveau carbinol, diastéréoisomères) → coupure oxydante d'un diol-1,2 par $\mathrm{HIO_4}$ (aldéhyde + acétone) ; HWE (Arbuzov + carbanion de phosphonate α-méthylé, sélectivité E, phosphate hydrosoluble) ; hydrogénation catalytique ($\mathrm{H_2/PtO_2}$) ; transestérification (MeONa) et lactonisation (chaises, substituant équatorial) ; Grignard (anhydre, inerte, ajout progressif) ; dithioacétals (protection, umpolung, alkylation puis déprotection Hg²⁺) ; époxydes (Williamson intramoléculaire, ouverture au carbone le moins encombré) ; protection en acétal mixte (carbocation oxonium, contrôle cinétique).
 - Chimie générale : configurations électroniques (exceptions de la période 5 ; Rh³⁺ $4d^6$, stabilité $t_{2g}^6$) ; complexes octaédriques (cis/trans) ; équilibres de complexation successifs ; maille CFC, rayons, Hume-Rothery ; diagramme à fuseau, variance réduite, analyse thermique ; affinité, van't Hoff, $Q \propto P^{\Delta\nu}$ ; cinétique (pseudo-ordres, test ln p vs 1/p, AEQ, bilan en réacteur agité $v_1 = D\Delta P/(2RTV) \approx 6{,}7\times10^{-2}\ \mathrm{mol\cdot m^{-3}\cdot s^{-1}}$).
 
-**Pré-requis à revoir** : nomenclature IUPAC et règles CIP ; mécanismes réactionnels de la chimie organique (addition-élimination, E1cb, SN2, Williamson) ; spectroscopies RMN/IR ; VSEPR et champ cristallin ; cristallographie des métaux et diagrammes binaires ; thermodynamique chimique (affinité, van't Hoff, enthalpies de formation) ; cinétique chimique (lois de vitesse, AEQ, réacteurs).
+**Pré-requis à revoir** : nomenclature IUPAC et règles CIP ; mécanismes réactionnels de la chimie organique (addition-élimination, addition nucléophile, SN2, Williamson intramoléculaire) ; spectroscopies RMN/IR ; VSEPR et champ cristallin ; cristallographie des métaux et diagrammes binaires ; thermodynamique chimique (affinité, van't Hoff, enthalpies de formation) ; cinétique chimique (lois de vitesse, AEQ, réacteurs).
 
 **Questions classiques transposables** : Q3 (CIP), Q6 (multiplicité RMN), Q12 (HWE/Arbuzov), Q16 (conformations chaise), Q17 (Grignard), Q26–Q28 (configurations électroniques), Q30 (stéréoisomérie octaédrique), Q39–Q41 (alliages, diagramme binaire, analyse thermique), Q42–Q43 (affinité et température), Q45–Q46 (ordre 2, AEQ), Q47–Q48 (bilan en réacteur).
 
