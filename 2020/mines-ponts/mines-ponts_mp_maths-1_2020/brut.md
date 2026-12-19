@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/mines-ponts/mines-ponts_mp_maths-1_2020/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d4a1c76fa61ee0fd41e9e58eded8f8ca04e2c91#diff-7eb82655a7a5667e28317429c12a0fc80949dbe65b223532deb7f444cb0957c6) |
 
 ## Présentation du sujet
 
