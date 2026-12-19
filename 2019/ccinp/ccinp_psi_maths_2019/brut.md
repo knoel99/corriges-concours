@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_psi_maths_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -17,17 +18,17 @@
 
 **Gestion du temps** : 4 h pour 44 questions, soit environ 5 à 6 minutes par question en moyenne ; enchaîner sans s'arrêter les questions courtes et directes (Q2–Q3, Q9–Q10, Q20–Q24, Q33–Q35, Q37–Q38, Q43) et réserver du temps aux raisonnements plus longs (Q4–Q8, Q17–Q19, Q25–Q27, Q36, Q42–Q44).
 
-**Source** : extraction texte de l'énoncé ; quelques formules mal extraites (borne de Q7, formule de Q14, second facteur du produit de Q33, entrées de $D$ en Q42) ont été restituées à partir du contexte mathématique, sans ambiguïté sur la méthode ni sur la réponse (voir la revue) ; l'énoncé ne comporte aucune figure.
+**Source** : énoncé officiel en PDF (8 pages), formules vérifiées sur le PDF ; l'énoncé ne comporte aucune figure.
 
 ## Problème 1, partie I — Deux exemples de fonctions indéfiniment dérivables
 
-On considère $f:\mathbb R\to\mathbb C$ définie par $f(x)=\int_0^{+\infty}\frac{e^{-t}}{1-itx}\,dt$, et pour $p\in\mathbb N$, $\Gamma_p=\int_0^{+\infty}t^p e^{-t}\,dt$.
+On considère $f:\mathbb R\to\mathbb C$ définie par $f(x)=\int_0^{+\infty}e^{-t(1-itx)}\,dt$, et pour $p\in\mathbb N$, $\Gamma_p=\int_0^{+\infty}t^p e^{-t}\,dt$.
 
 ### Q1
 #### Solution
-Pour $x\in\mathbb R$ fixé, $t\mapsto \frac{e^{-t}}{1-itx}$ est continue sur $[0,+\infty[$. De plus $|1-itx|^2=1+t^2x^2\ge 1$, donc
+Pour $x\in\mathbb R$ fixé, $t\mapsto e^{-t(1-itx)}=e^{-t}\,e^{it^2x}$ est continue sur $[0,+\infty[$. Comme $t^2x$ est réel, $|e^{it^2x}|=1$, donc
 
-$$\left|\frac{e^{-t}}{1-itx}\right|\le e^{-t}$$
+$$\left|e^{-t(1-itx)}\right|=e^{-t}$$
 
 et $t\mapsto e^{-t}$ est intégrable sur $[0,+\infty[$. Par comparaison, l'intégrale converge absolument : **$f$ est bien définie sur $\mathbb R$**.
 
@@ -47,63 +48,73 @@ $$\boxed{\Gamma_p=p!}$$
 
 ### Q4
 #### Solution
-Pour tout $p\in\mathbb N$, la dérivée $p$-ième en $x$ de l'intégrande est
+Posons $h(x,t)=e^{-t(1-itx)}=e^{-t}e^{it^2x}$ pour $x\in\mathbb R$ et $t\in[0,+\infty[$. Pour tout $p\in\mathbb N$, la dérivée partielle $p$-ième de $h$ par rapport à $x$ existe et vaut
 
-$$\frac{\partial^p}{\partial x^p}\left(\frac{e^{-t}}{1-itx}\right)=\frac{i^p\,p!\,t^p e^{-t}}{(1-itx)^{p+1}}$$
+$$\frac{\partial^p h}{\partial x^p}(x,t)=(it^2)^p\,e^{-t(1-itx)}$$
 
-Pour $x$ parcourant un compact de $\mathbb R$, on a $|1-itx|\ge 1$, donc
+Elle est continue par rapport à $x$ et par rapport à $t$, et pour tout $x\in\mathbb R$ :
 
-$$\left|\frac{\partial^p}{\partial x^p}\left(\frac{e^{-t}}{1-itx}\right)\right|\le p!\,t^p e^{-t}$$
+$$\left|\frac{\partial^p h}{\partial x^p}(x,t)\right|=t^{2p}e^{-t}$$
 
-fonction intégrable sur $[0,+\infty[$ indépendante de $x$. Par le théorème de dérivation sous le signe intégral (appliqué à chaque ordre), $f$ est indéfiniment dérivable sur $\mathbb R$ et :
+fonction intégrable sur $[0,+\infty[$ (Q2) et indépendante de $x$. L'hypothèse de domination est donc vérifiée sur $\mathbb R$ tout entier à tout ordre : par le théorème de dérivation sous le signe intégral (classe $C^k$ pour tout $k$), $f$ est indéfiniment dérivable sur $\mathbb R$ et :
 
-$$\boxed{f^{(p)}(x)=i^p p!\int_0^{+\infty}\frac{t^p e^{-t}}{(1-itx)^{p+1}}\,dt}$$
+$$\boxed{f^{(p)}(x)=i^p\int_0^{+\infty}t^{2p}\,e^{-t(1-itx)}\,dt}$$
 
 ### Q5
 #### Solution
-En $x=0$ : $f^{(p)}(0)=i^p p!\,\Gamma_p$, donc
+En $x=0$ : $f^{(p)}(0)=i^p\int_0^{+\infty}t^{2p}e^{-t}\,dt=i^p\,\Gamma_{2p}$, donc par Q3
 
-$$\boxed{f^{(p)}(0)=i^p(p!)^2}$$
+$$\boxed{f^{(p)}(0)=i^p\,(2p)!}$$
 
-La série entière $\sum_{p\ge 0}\frac{f^{(p)}(0)}{p!}x^p=\sum_{p\ge 0}i^p p!\,x^p$ a pour coefficient $a_p=i^p p!$, et $(p!)^{1/p}\xrightarrow[p\to\infty]{}+\infty$ (formule de Stirling). Son rayon de convergence est donc :
+La série entière $\sum_{p\ge 0}\frac{f^{(p)}(0)}{p!}x^p=\sum_{p\ge 0}i^p\frac{(2p)!}{p!}x^p$ a tous ses coefficients non nuls. Pour $x\ne 0$ fixé, posons $v_p=\frac{(2p)!}{p!}|x|^p>0$, module du terme général :
+
+$$\frac{v_{p+1}}{v_p}=\frac{(2p+2)(2p+1)}{p+1}\,|x|=2(2p+1)\,|x|\xrightarrow[p\to\infty]{}+\infty$$
+
+Par la règle de d'Alembert, $v_p\to+\infty$ : le terme général ne tend pas vers 0 et la série diverge pour tout $x\ne 0$. Son rayon de convergence est donc :
 
 $$\boxed{R=0}$$
 
-Pour tout $x\ne 0$, le terme général $i^p p!\,x^p$ ne tend pas vers 0 : la série diverge. **$f$ n'est pas développable en série entière au voisinage de 0**, bien que $f$ soit $C^\infty$ sur $\mathbb R$.
+Si $f$ était développable en série entière au voisinage de 0, il existerait $r>0$ et une suite $(c_p)$ tels que $f(x)=\sum_{p\ge 0}c_px^p$ pour $|x|<r$ ; la somme d'une série entière étant $C^\infty$ sur son intervalle ouvert de convergence avec $c_p=\frac{f^{(p)}(0)}{p!}$, la série ci-dessus aurait un rayon au moins égal à $r>0$, ce qui contredit $R=0$. **$f$ n'est pas développable en série entière au voisinage de 0**, bien que $f$ soit $C^\infty$ sur $\mathbb R$.
 
-On considère maintenant $g:\mathbb R\to\mathbb C$ définie par $g(x)=\sum_{k=0}^{+\infty}\frac{e^{-k}}{1-ikx}$.
+On considère maintenant $g:\mathbb R\to\mathbb C$ définie par $g(x)=\sum_{k=0}^{+\infty}e^{-k(1-ikx)}$.
 
 ### Q6
 #### Solution
-Pour $x\in\mathbb R$, $|1-ikx|\ge 1$, donc $\left|\frac{e^{-k}}{1-ikx}\right|\le e^{-k}$ : la série converge normalement sur $\mathbb R$, $g$ est bien définie et continue. La dérivée $p$-ième du terme général vaut $\frac{e^{-k}(ik)^p p!}{(1-ikx)^{p+1}}$, majorée en module par $p!\,k^p e^{-k}$, et $\sum_k k^p e^{-k}$ converge. Chaque série dérivée converge donc normalement sur $\mathbb R$ : $g$ est $C^\infty$ sur $\mathbb R$ et
+Posons $g_k(x)=e^{-k(1-ikx)}=e^{-k}e^{ik^2x}$. Chaque $g_k$ est $C^\infty$ sur $\mathbb R$ et, pour tout $p\in\mathbb N$ (avec la convention $0^0=1$) :
 
-$$\boxed{g^{(p)}(x)=p!\sum_{k=0}^{+\infty}\frac{e^{-k}(ik)^p}{(1-ikx)^{p+1}}}$$
+$$g_k^{(p)}(x)=(ik^2)^p\,e^{-k(1-ikx)}$$
+
+donc $\sup_{x\in\mathbb R}\left|g_k^{(p)}(x)\right|=k^{2p}e^{-k}$. Par croissances comparées, $k^{2p}e^{-k}=o\left(\frac{1}{k^2}\right)$, donc $\sum_k k^{2p}e^{-k}$ converge : pour tout $p\in\mathbb N$, la série $\sum_k g_k^{(p)}$ converge normalement sur $\mathbb R$ (pour $p=0$, $g$ est donc bien définie). Par le théorème de dérivation terme à terme (classe $C^\infty$), $g$ est indéfiniment dérivable sur $\mathbb R$ et
+
+$$\boxed{g^{(p)}(x)=i^p\sum_{k=0}^{+\infty}k^{2p}\,e^{-k(1-ikx)}}$$
 
 ### Q7
 #### Solution
-En $x=0$, pour $p\ge 1$ (le terme $k=0$ est nul) :
+En $x=0$, d'après Q6 :
 
-$$g^{(p)}(0)=p!\,i^p\sum_{k=1}^{+\infty}k^p e^{-k}$$
+$$g^{(p)}(0)=i^p\sum_{k=0}^{+\infty}k^{2p}e^{-k}$$
 
-En minorant la somme par son terme d'indice $k=p$ :
+Comme $|i^p|=1$ et que les termes de la somme sont positifs, $|g^{(p)}(0)|=\sum_{k=0}^{+\infty}k^{2p}e^{-k}$ est minoré par son terme d'indice $k=p$ :
 
-$$\boxed{|g^{(p)}(0)|\ge p!\,p^p e^{-p}}$$
+$$\boxed{|g^{(p)}(0)|\ge p^{2p}e^{-p}}$$
 
-et en particulier :
-
-$$\left|\frac{g^{(p)}(0)}{p!}\right|\ge p^p e^{-p}$$
+(pour $p=0$, avec $0^0=1$, l'inégalité se lit $g(0)\ge 1$).
 
 ### Q8
 #### Solution
-Posons $a_p=\frac{g^{(p)}(0)}{p!}$. D'après Q7, $|a_p|\ge p^p e^{-p}$, donc pour tout $x\ne 0$ :
+Posons $a_p=\frac{g^{(p)}(0)}{p!}$. Pour $p\ge 1$, $p!\le p^p$ (produit de $p$ facteurs majorés par $p$), donc d'après Q7 :
+
+$$|a_p|\ge\frac{p^{2p}e^{-p}}{p!}\ge p^pe^{-p}$$
+
+Pour tout $x\ne 0$ :
 
 $$|a_p x^p|\ge\left(\frac{p|x|}{e}\right)^p\xrightarrow[p\to\infty]{}+\infty$$
 
-Le terme général de la série $\sum_{p\ge 0}a_p x^p$ ne tend pas vers 0 : elle diverge pour tout $x\ne 0$. Son rayon de convergence est donc
+car $\frac{p|x|}{e}\ge 2$ pour $p$ assez grand. Le terme général de la série $\sum_{p\ge 0}a_p x^p$ ne tend pas vers 0 : elle diverge pour tout $x\ne 0$. Son rayon de convergence est donc
 
 $$\boxed{R=0}$$
 
-et **$g$ n'est pas développable en série entière au voisinage de 0** (ce qui est cohérent avec les pôles $x=-i/k$ des termes de la série, qui s'accumulent en 0).
+et, comme en Q5 (un développement en série entière en 0 aurait pour coefficients les $\frac{g^{(p)}(0)}{p!}$), **$g$ n'est pas développable en série entière au voisinage de 0**.
 
 ## Problème 1, partie II — Le théorème de Borel
 
@@ -178,15 +189,15 @@ On a $1+n!a_n^2x^2=1+\alpha_n^2x^2$, donc $u_n(x)=a_n x^n\phi_{\alpha_n}(x)$. Pa
 
 $$u_n^{(p)}(x)=a_n\sum_{k=0}^{p}\binom{p}{k}\,(x^n)^{(k)}(x)\,\phi_{\alpha_n}^{(p-k)}(x)$$
 
-avec $(x^n)^{(k)}(x)=\frac{n!}{(n-k)!}x^{n-k}$ pour $k\le n$ (et $0$ si $k>n$), d'où :
+Comme $n\ge p$, tout $k\in[\![0,p]\!]$ vérifie $k\le n$, donc $(x^n)^{(k)}(x)=\frac{n!}{(n-k)!}x^{n-k}$, d'où :
 
-$$\boxed{u_n^{(p)}(x)=a_n\sum_{k=0}^{\min(p,n)}\frac{p!}{k!(p-k)!}\,\frac{n!}{(n-k)!}\,x^{n-k}\,\phi_{\alpha_n}^{(p-k)}(x)}$$
+$$\boxed{u_n^{(p)}(x)=a_n\sum_{k=0}^{p}\binom{p}{k}\,\frac{n!}{(n-k)!}\,x^{n-k}\,\phi_{\alpha_n}^{(p-k)}(x)}$$
 
 ### Q15
 #### Solution
 En $x=0$, $(x^n)^{(k)}(0)=0$ sauf si $k=n$, auquel cas $(x^n)^{(n)}(0)=n!$. Pour $p\in[\![0,n-1]\!]$, tous les $k\le p$ vérifient $k<n$, donc tous les termes de la somme de Q14 sont nuls :
 
-$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])}$$$
+$$\boxed{u_n^{(p)}(0)=0\qquad(p\in[\![0,n-1]\!])}$$
 
 Pour $p=n$, il ne reste que le terme $k=n$, et $\phi_{\alpha_n}(0)=1$ :
 
@@ -194,7 +205,7 @@ $$\boxed{u_n^{(n)}(0)=a_n\,n!}$$
 
 ### Q16
 #### Solution
-Soit $n\ge 1$ et $p\in[\![0,n-1]!]$. Si $x=0$, c'est Q15 ($u_n^{(p)}(0)=0$). Si $x\ne 0$, appliquons Q13 à $\phi_{\alpha_n}$ à l'ordre $p-k$ :
+Soit $n\ge 1$ et $p\in[\![0,n-1]\!]$. Si $x=0$, c'est Q15 ($u_n^{(p)}(0)=0$). Si $x\ne 0$, appliquons Q13 à $\phi_{\alpha_n}$ à l'ordre $p-k$ :
 
 $$\left|\phi_{\alpha_n}^{(p-k)}(x)\right|\le\frac{(p-k)!}{|\alpha_n|\,|x|^{p-k+1}}$$
 
@@ -238,7 +249,7 @@ ce qui est légitime car chaque $u_n$ de la somme ($n\le p-1$) ne dépend que de
 
 ### Q20
 #### Solution
-L'égalité $Ax=\lambda x$ se lit ligne par ligne : pour tout $i\in[\![1,n]!]$ :
+L'égalité $Ax=\lambda x$ se lit ligne par ligne : pour tout $i\in[\![1,n]\!]$ :
 
 $$\boxed{\lambda x_i=\sum_{j=1}^{n}a_{i,j}x_j}$$
 
@@ -250,11 +261,11 @@ $$|\lambda|\,|x_{i_0}|=\left|\sum_{j=1}^{n}a_{i_0,j}x_j\right|\le\sum_{j=1}^{n}|
 
 En simplifiant par $|x_{i_0}|$ et en majorant sur $i_0$ :
 
-$$\boxed{|\lambda|\le\max_{i\in[\![1,n]!]}\sum_{j=1}^{n}|a_{i,j}|}$$
+$$\boxed{|\lambda|\le\max_{i\in[\![1,n]\!]}\sum_{j=1}^{n}|a_{i,j}|}$$
 
 ### Q22
 #### Solution
-$A_n(\alpha,\beta)$ est à coefficients réels et symétrique ($a_{i,j}=a_{j,i}$ : diagonale $\alpha$, sur- et sous-diagonale $\beta$). Elle est donc hermitienne. Si $\lambda$ est valeur propre et $x$ vecteur propre associé, $\lambda\langle x,x\rangle=\langle Ax,x\rangle\in\mathbb R$ et $\langle x,x\rangle>0$, donc $\lambda=\overline{\lambda}$ : **les valeurs propres de $A_n(\alpha,\beta)$ sont réelles**.
+$A_n(\alpha,\beta)$ est à coefficients réels et symétrique ($a_{i,j}=a_{j,i}$ : diagonale $\alpha$, sur- et sous-diagonale $\beta$). D'après le théorème spectral, il existe $\Omega\in O_n(\mathbb R)$ et une matrice diagonale réelle $\Delta$ telles que $A_n(\alpha,\beta)=\Omega\Delta\Omega^{\top}$. Les deux matrices sont semblables, donc $\chi_{A_n(\alpha,\beta)}=\chi_\Delta$ est scindé sur $\mathbb R$ : **les valeurs propres complexes de $A_n(\alpha,\beta)$ sont réelles**.
 
 ### Q23
 #### Solution
@@ -272,7 +283,7 @@ $$\boxed{\lambda=2\cos\theta}$$
 
 ### Q25
 #### Solution
-Notons $\chi_n=\chi_{A_n(0,1)}$. Le déterminant de $XI_n-A_n(0,1)$ (diagonale $X$, sur- et sous-diagonale $-1$) se développe le long de la dernière ligne, ce qui donne pour $n\ge 3$ (et $n=2$ avec la convention $\chi_0=1$) :
+Notons $\chi_n=\chi_{A_n(0,1)}$. Développons le déterminant de $XI_n-A_n(0,1)$ (diagonale $X$, sur- et sous-diagonale $-1$) le long de sa dernière ligne, dont les seuls coefficients non nuls sont $-1$ en colonne $n-1$ et $X$ en colonne $n$. Le second terme vaut $X\chi_{n-1}(X)$. Le premier vaut $(-1)^{2n-1}\cdot(-1)\cdot\Delta=\Delta$, où $\Delta$ est le mineur obtenu en supprimant la ligne $n$ et la colonne $n-1$ ; la dernière colonne de ce mineur n'a qu'un coefficient non nul, $-1$, en dernière position, donc $\Delta=-\chi_{n-2}(X)$. D'où, pour $n\ge 3$ (et $n=2$ avec la convention $\chi_0=1$) :
 
 $$\chi_n(X)=X\chi_{n-1}(X)-\chi_{n-2}(X)$$
 
@@ -294,18 +305,18 @@ $$\boxed{U_n(\cos\theta)=\frac{\sin((n+1)\theta)}{\sin\theta}\qquad(\theta\in\,]
 
 ### Q27
 #### Solution
-$\chi_n(\lambda)=0$ équivaut à $U_n(\lambda/2)=0$. Avec $\lambda=2\cos\theta$, $\theta\in\,]0,\pi[$ : $U_n(\cos\theta)=0$ équivaut à $\sin((n+1)\theta)=0$, soit $(n+1)\theta=j\pi$ avec $j\in[\![1,n]!]$. D'où :
+Pour $j\in[\![1,n]\!]$, $\theta_j=\frac{j\pi}{n+1}\in\,]0,\pi[$ et, d'après Q26, $\chi_n(2\cos\theta_j)=U_n(\cos\theta_j)=\frac{\sin(j\pi)}{\sin\theta_j}=0$. Les $n$ réels $2\cos\theta_j$ sont donc racines de $\chi_n$, et ils sont deux à deux distincts car $\cos$ est strictement décroissante sur $[0,\pi]$. Comme $\chi_n$ est unitaire de degré $n$, il n'a pas d'autre racine : $\chi_n=\prod_{j=1}^{n}(X-2\cos\theta_j)$. D'où :
 
-$$\boxed{\mathrm{Sp}(A_n(0,1))=\left\{2\cos\frac{j\pi}{n+1}\ ;\ j\in[\![1,n]!]\right\}}$$
+$$\boxed{\mathrm{Sp}(A_n(0,1))=\left\{2\cos\frac{j\pi}{n+1}\ ;\ j\in[\![1,n]\!]\right\}}$$
 
-Les $n$ valeurs propres sont distinctes : chacune est de multiplicité (algébrique) 1, et chaque espace propre associé est de dimension 1.
+Chaque valeur propre est racine simple de $\chi_n$ : elle est de multiplicité 1. La dimension d'un espace propre étant comprise entre 1 et la multiplicité, chaque espace propre est de dimension 1.
 
 ### Q28
 #### Solution
 Soit $x$ vecteur propre associé à $\lambda_j=2\cos\theta_j$. Les lignes de $A_n(0,1)x=\lambda_j x$ donnent :
 
 - $-2\cos\theta_j\,x_1+x_2=0$
-- $x_{k-1}-2\cos\theta_j\,x_k+x_{k+1}=0$ pour tout $k\in[\![2,n-1]!]$
+- $x_{k-1}-2\cos\theta_j\,x_k+x_{k+1}=0$ pour tout $k\in[\![2,n-1]\!]$
 - $x_{n-1}-2\cos\theta_j\,x_n=0$
 
 ### Q29
@@ -334,7 +345,7 @@ Chaque espace propre est de dimension 1.
 #### Solution
 On a $A_n(\alpha,\beta)=\alpha I_n+\beta A_n(0,1)$. **Si $\beta\ne 0$** : les valeurs propres sont translatées et mises à l'échelle :
 
-$$\boxed{\mathrm{Sp}(A_n(\alpha,\beta))=\left\{\alpha+2\beta\cos\frac{j\pi}{n+1}\ ;\ j\in[\![1,n]!]\right\}}$$
+$$\boxed{\mathrm{Sp}(A_n(\alpha,\beta))=\left\{\alpha+2\beta\cos\frac{j\pi}{n+1}\ ;\ j\in[\![1,n]\!]\right\}}$$
 
 chacune simple, avec les mêmes espaces propres qu'en Q31. **Si $\beta=0$** : $A_n(\alpha,0)=\alpha I_n$, unique valeur propre $\alpha$ (multiplicité $n$), espace propre $\mathbb R^n$ tout entier.
 
@@ -380,7 +391,7 @@ $$\boxed{\det\begin{pmatrix}A&B\\C&D\end{pmatrix}=\det(AD-BC)}$$
 
 ### Q37
 #### Solution
-On a $N^2=\begin{pmatrix}M&0_n\\0_n&M\end{pmatrix}$. Si $\mu\in\mathrm{Sp}(N)$ et $v=(x,y)\ne 0$ vérifie $Nv=\mu v$, alors $N^2v=\mu^2v$, donc $Mx=\mu^2x$ et $My=\mu^2y$ ; comme $v\ne 0$, $\mu^2\in\mathrm{Sp}(M)$. Réciproquement, si $\lambda\in\mathrm{Sp}(M)$, choisissons $\mu$ tel que $\mu^2=\lambda$ et $x\ne 0$ tel que $Mx=\lambda x$ ; alors $N\begin{pmatrix}x\\\mu x\end{pmatrix}=\mu\begin{pmatrix}x\\\mu x\end{pmatrix}$, donc $\mu\in\mathrm{Sp}(N)$. D'où :
+On a $N^2=\begin{pmatrix}M&0_n\\0_n&M\end{pmatrix}$. Si $\mu\in\mathrm{Sp}(N)$ et $v=(x,y)\ne 0$ vérifie $Nv=\mu v$, alors $N^2v=\mu^2v$, donc $Mx=\mu^2x$ et $My=\mu^2y$ ; comme $v\ne 0$, $\mu^2\in\mathrm{Sp}(M)$. Réciproquement, soit $\mu\in\mathbb C$ tel que $\lambda=\mu^2\in\mathrm{Sp}(M)$, et $x\ne 0$ tel que $Mx=\lambda x$ ; alors $N\begin{pmatrix}x\\\mu x\end{pmatrix}=\begin{pmatrix}\mu x\\Mx\end{pmatrix}=\mu\begin{pmatrix}x\\\mu x\end{pmatrix}$ avec $\begin{pmatrix}x\\\mu x\end{pmatrix}\ne 0$, donc $\mu\in\mathrm{Sp}(N)$. D'où :
 
 $$\boxed{\mathrm{Sp}(N)=\{\mu\in\mathbb C\ ;\ \mu^2\in\mathrm{Sp}(M)\}}$$
 
@@ -390,7 +401,7 @@ Par définition de $N$ et avec $Mx=\mu^2x$ :
 
 $$N\begin{pmatrix}x\\\mu x\end{pmatrix}=\begin{pmatrix}\mu x\\Mx\end{pmatrix}=\begin{pmatrix}\mu x\\\mu^2x\end{pmatrix}=\mu\begin{pmatrix}x\\\mu x\end{pmatrix}$$
 
-Le vecteur $\begin{pmatrix}x\\\mu x\end{pmatrix}$ est donc vecteur propre de $N$ associé à $\mu$.
+Le vecteur $\begin{pmatrix}x\\\mu x\end{pmatrix}$, non nul car $x\ne 0$, est donc vecteur propre de $N$ associé à $\mu$.
 
 ### Q39
 #### Solution
@@ -454,7 +465,7 @@ Vérification des conditions initiales : $x_1(0)=1$, $x_2(0)=0$, $x_1'(0)=x_2'(0
 
 ## Bilan
 
-- **Problème 1** : pour dériver sous une intégrale/série dépendant d'un paramètre, majorer la dérivée $p$-ième par une fonction intégrable/sommable indépendante de $x$ ($|1-itx|\ge 1$, $|1-ikx|\ge 1$) ; rayon de convergence de $\sum \frac{f^{(p)}(0)}{p!}x^p$ via $(p!)^{1/p}\to+\infty$ ou minoration du terme général ($|a_px^p|\ge(p|x|/e)^p$) : $R=0$, fonctions $C^\infty$ non analytiques en 0. Théorème de Borel : Leibniz (Q14), dérivées en 0 nulles jusqu'au rang $n-1$ (Q15), borne de dérivation (Q16), convergence normale des séries de dérivées (Q17), puis construction récursive des $a_p$ (Q19). Formules utiles : $\phi_1^{(p)}$ par décomposition en éléments simples (Q9–Q11) et inégalité de Q12–Q13.
+- **Problème 1** : pour dériver sous une intégrale/série dépendant d'un paramètre, majorer la dérivée $p$-ième par une fonction intégrable/sommable indépendante de $x$ ($|e^{i\theta}|=1$ pour $\theta$ réel, d'où les dominations $t^{2p}e^{-t}$ et $k^{2p}e^{-k}$) ; rayon de convergence de $\sum \frac{f^{(p)}(0)}{p!}x^p$ par la règle de d'Alembert ($f^{(p)}(0)=i^p(2p)!$) ou par minoration du terme général ($|a_px^p|\ge(p|x|/e)^p$) : $R=0$, fonctions $C^\infty$ non développables en série entière en 0. Théorème de Borel : Leibniz (Q14), dérivées en 0 nulles jusqu'au rang $n-1$ (Q15), borne de dérivation (Q16), convergence normale des séries de dérivées (Q17), puis construction récursive des $a_p$ (Q19). Formules utiles : $\phi_1^{(p)}$ par décomposition en éléments simples (Q9–Q11) et inégalité de Q12–Q13.
 - **Problème 2** : localisation des valeurs propres par la norme ligne (Q21, type Gershgorin) ; matrice tridiagonale $A_n(0,1)$ : récurrence sur le polynôme caractéristique (Q25), polynômes de Tchebychev de seconde espèce $U_n(\cos\theta)=\frac{\sin((n+1)\theta)}{\sin\theta}$ (Q26), spectre $\{2\cos\frac{j\pi}{n+1}\}$ simple (Q27), vecteurs propres $(\sin(k\theta_j))_k$ via les suites récurrentes linéaires d'ordre 2 (Q28–Q31) ; $A_n(\alpha,\beta)=\alpha I_n+\beta A_n(0,1)$ (Q32). Matrices par blocs : astuce $\begin{pmatrix}A&B\\C&D\end{pmatrix}\begin{pmatrix}D&0\\-C&I\end{pmatrix}$ (Q33), régularisation $D+\frac1p I$ (Q35–Q36), $N^2=\mathrm{diag}(M,M)$ et $\mathrm{Sp}(N)=\{\mu:\mu^2\in\mathrm{Sp}(M)\}$ (Q37), vecteurs propres $\binom{x}{\mu x}$ (Q38–Q39). Application : système du second ordre mis sous la forme $X'=BX$ (Q40), diagonalisation (Q41–Q42), résolution (Q43–Q44).
 - **Pré-requis à revoir** : théorèmes de dérivation (intégrales à paramètre, séries de fonctions), séries entières et rayon de convergence, formules de Leibniz et de dérivation composée, récurrences linéaires d'ordre 2, réduction des matrices (symétriques réelles, diagonalisabilité), déterminants par blocs, théorème de Cauchy linéaire.
-- **Limites de la source** : extraction texte sans OCR de quelques formules (Q7, Q14, Q33, Q42) restituées par le contexte mathématique ; aucune figure dans l'énoncé ; voir la revue pour le détail.
+- **Limites de la source** : pas de rapport du jury dans le dossier ; l'énoncé, lu sur le PDF officiel, ne comporte aucune figure.
