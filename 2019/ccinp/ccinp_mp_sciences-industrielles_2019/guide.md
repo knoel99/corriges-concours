@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_mp_sciences-industrielles_2019/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/33977f5e6e4be3cab0e7f4a6383cb1490a53f0ac#diff-a93f2958434ed96cacaedb9096872507d0204240b47c3739f3d81e34f3598dd7) |
 
 ## Présentation du sujet
 
