@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tsi_maths_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -14,13 +15,13 @@
 - **Problème 2 (questions 14 à 23)** : algèbre linéaire. Un endomorphisme $f$ vérifie la relation $f^2 = \frac{1}{2}(f + \mathrm{Id})$ ; on en déduit son inverse, une décomposition de $E$ en somme directe de noyaux, puis une formule explicite des puissances $f^n = a_n f + b_n\mathrm{Id}$ et les limites de $(a_n)$, $(b_n)$.
 - **Problème 3 (questions 24 à 42)** : intégration et équations différentielles. Convergence et calcul des intégrales gaussiennes $I_n = \int_{-\infty}^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ ; étude d'une fonction de deux variables $F(x,y) = \frac{1}{\sqrt{\pi}}\int_{-\infty}^{+\infty}(t-x)^2(t-y)^2 e^{-t^2}\,\mathrm{d}t$ (points critiques, extremum local) ; puis dérivation sous le signe somme de $S(x) = \int_0^{+\infty}\sin(xt)e^{-t^2}\,\mathrm{d}t$, équation différentielle et solution explicite.
 
-Notions du programme mobilisées : produit scalaire, projection orthogonale, séries de Fourier et théorème de Dirichlet, réduction des endomorphismes (polynôme annulateur scindé), noyaux/images et théorème du rang, intégration par parties, comparaisons et croissance comparée, formule de Taylor avec reste intégral, théorème de dérivation sous le signe somme, équation différentielle linéaire du premier ordre et méthode du facteur intégrant.
+Notions du programme mobilisées : produit scalaire, projection orthogonale, séries de Fourier et théorème de Dirichlet, réduction des endomorphismes (valeurs propres, base de vecteurs propres), noyaux/images et théorème du rang, intégration par parties, comparaisons et croissance comparée, formule de Taylor avec reste intégral, dérivabilité d'une intégrale à paramètre établie à la main (le théorème général n'est pas au programme de TSI), équation différentielle linéaire du premier ordre et méthode du facteur intégrant.
 
-Questions abordables à ne pas laisser passer : Q1, Q2, Q5, Q6, Q7, Q9, Q10, Q14, Q16, Q17, Q24, Q25, Q29, Q35, Q36. Questions plus techniques : Q11 (signe), Q12 (périodicité $\frac{\pi}{2}$), Q18-Q19 (Bézout), Q22 (récurrence d'ordre 2), Q32 (système de deux équations), Q38 (Taylor + reste), Q42 (facteur intégrant). Gestion du temps : compter environ 1 h 20 par problème.
+Questions abordables à ne pas laisser passer : Q1, Q2, Q5, Q6, Q7, Q9, Q10, Q14, Q16, Q17, Q24, Q25, Q29, Q35, Q36. Questions plus techniques : Q11 (signe), Q12 (périodicité $\frac{\pi}{2}$), Q18-Q19 (décomposition explicite, théorème du rang), Q22 (récurrence d'ordre 2), Q32 (système de deux équations), Q38 (Taylor + reste), Q42 (facteur intégrant). Gestion du temps : compter environ 1 h 20 par problème.
 
 ## Problème 1 — Produit scalaire et série de Fourier de $|\sin(2x)|$
 
-Rappel de cours : si $(e_1, \dots, e_p)$ est une base orthonormée d'un sous-espace $F$ d'un espace euclidien, la projection orthogonale de $x$ sur $F$ est $p_F(x) = \sum_{i=1}^{p} \phi(x, e_i)\,e_i$. Pour une droite $F = \operatorname{Vect}(u)$ avec $u \neq 0$, on peut aussi écrire $p_F(x) = \frac{\phi(x,u)}{\phi(u,u)}\,u$.
+Rappel de cours : si $(e_1, \dots, e_p)$ est une base orthonormée d'un sous-espace $F$ de dimension finie d'un espace préhilbertien, la projection orthogonale de $x$ sur $F$ est $p_F(x) = \sum_{i=1}^{p} \phi(x, e_i)\,e_i$. Pour une droite $F = \operatorname{Vect}(u)$ avec $u \neq 0$, on peut aussi écrire $p_F(x) = \frac{\phi(x,u)}{\phi(u,u)}\,u$.
 
 ### Q1
 
@@ -103,13 +104,17 @@ Pour $k = 0$ : $p_{C_0}(f) = \phi(f, 1)\cdot 1 = \frac{1}{2\pi}\int_0^{2\pi} f(t
 ### Q5
 
 > [!INDICATION]
-> Comparer la définition de $\phi(f, f_k)$ avec la définition du coefficient de Fourier $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$.
+> Comparer la définition de $\phi(f, f_k)$ avec celle du coefficient de Fourier $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$ ($k \geq 1$). Traiter à part $k = 0$ : le programme définit $a_0(f)$ comme la valeur moyenne de $f$ sur une période.
 
 #### Solution
 
+Pour $k \geq 1$ :
+
 $$\phi(f, f_k) = \frac{1}{2\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t = \frac{a_k(f)}{2},$$
 
-où $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$ est le coefficient de Fourier en cosinus de $f$ (pour tout $k \in \mathbb{N}$, y compris $k = 0$).
+où $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$ est le coefficient de Fourier en cosinus de $f$.
+
+Pour $k = 0$, $a_0(f)$ est la valeur moyenne de $f$ sur une période, donc $\phi(f, f_0) = \frac{1}{2\pi}\int_0^{2\pi} f(t)\,\mathrm{d}t = a_0(f)$.
 
 ### Q6
 
@@ -122,7 +127,7 @@ D'après Q4 et Q5, pour $k \geq 1$ :
 
 $$p_{C_k}(f) = 2\phi(f, f_k)\,f_k = a_k(f)\cos(kx) = a_k(f)\,f_k.$$
 
-La projection de $f$ sur $C_k$ est donc exactement le $k$-ième harmonique en cosinus de la série de Fourier de $f$. Pour $k = 0$, $p_{C_0}(f) = \frac{a_0(f)}{2}$, terme constant de la série de Fourier de $f$.
+La projection de $f$ sur $C_k$ est donc exactement le $k$-ième harmonique en cosinus de la série de Fourier de $f$. Pour $k = 0$, $p_{C_0}(f) = \phi(f, f_0)\,f_0 = a_0(f)$ (fonction constante), terme constant de la série de Fourier de $f$.
 
 > [!METHODE]
 > Lien fondamental à retenir : dans la base orthonormée des cosinus/sinus, la projection sur chaque droite « harmonique » redonne le coefficient de Fourier correspondant.
@@ -141,23 +146,26 @@ $f\left(x + \frac{\pi}{2}\right) = |\sin(2x + \pi)| = |-\sin(2x)| = |\sin(2x)| =
 ### Q8
 
 > [!INDICATION]
-> Le domaine le plus restreint est $[0, \frac{\pi}{2}]$ : la parité ramène $[-\frac{\pi}{2}, 0]$ sur $[0, \frac{\pi}{2}]$, et la périodicité $\frac{\pi}{2}$ ramène tout $\mathbb{R}$ sur cet intervalle. Sur $[0, \frac{\pi}{2}]$, le signe de $\sin(2x)$ est constant, donc la valeur absolue disparaît.
+> Combiner les deux propriétés de Q7 : une fonction paire et $T$-périodique est connue dès qu'on la connaît sur une demi-période $[0, \frac{T}{2}]$. Sur cet intervalle, le signe de $\sin(2x)$ est constant, donc la valeur absolue disparaît.
 
 > [!INDICATION]
 > Pour le graphe sur $[-\pi, 2\pi]$ : placer les zéros (multiples de $\frac{\pi}{2}$) et les sommets (valeur $1$ en $\frac{\pi}{4} + k\frac{\pi}{2}$), puis raccorder par des arches.
 
 #### Solution
 
-Par parité et $\frac{\pi}{2}$-périodicité, il suffit d'étudier $f$ sur $[0, \frac{\pi}{2}]$. Sur cet intervalle, $\sin(2x) \geq 0$, donc $f(x) = \sin(2x)$ : $f$ croît de $0$ à $1$ sur $[0, \frac{\pi}{4}]$ et décroît de $1$ à $0$ sur $[\frac{\pi}{4}, \frac{\pi}{2}]$. Tableau de variation : $f(0) = 0$, $f(\frac{\pi}{4}) = 1$, $f(\frac{\pi}{2}) = 0$.
+$f$ est paire et $\frac{\pi}{2}$-périodique : il suffit de l'étudier sur la demi-période $[0, \frac{\pi}{4}]$. La parité donne ensuite $f$ sur $[-\frac{\pi}{4}, \frac{\pi}{4}]$, intervalle de longueur une période, puis la périodicité donne $f$ sur $\mathbb{R}$. Comme $f(\frac{\pi}{2} - x) = f(-x) = f(x)$, la courbe est symétrique par rapport à la droite $x = \frac{\pi}{4}$.
 
-Sur $[-\pi, 2\pi]$, le graphe est une succession de six arches situées au-dessus de l'axe des abscisses : $f$ s'annule aux points $k\frac{\pi}{2}$ pour $k \in \{-2,-1,0,1,2,3,4\}$ et vaut $1$ aux points $\frac{\pi}{4} + k\frac{\pi}{2}$. La représentation graphique demandée n'étant pas reproductible en texte dans ce format, on en donne ci-dessous l'allure et les valeurs caractéristiques.
+Sur $[0, \frac{\pi}{4}]$, on a $2x \in [0, \frac{\pi}{2}]$, donc $f(x) = \sin(2x)$. La dérivée $f'(x) = 2\cos(2x)$ y est positive : $f$ croît de $0$ à $1$. La tangente est horizontale en $\frac{\pi}{4}$, et la demi-tangente à droite en $0$ a pour pente $2$. Par parité, la demi-tangente à gauche en $0$ a pour pente $-2$ : la courbe a un point anguleux en chaque $k\frac{\pi}{2}$.
+
+Sur $[-\pi, 2\pi]$, le graphe est une succession de six arches situées au-dessus de l'axe des abscisses : $f$ s'annule aux points $k\frac{\pi}{2}$ pour $k \in \{-2,-1,0,1,2,3,4\}$ et vaut $1$ aux points $\frac{\pi}{4} + k\frac{\pi}{2}$. Allure du graphe :
 
 ```text
-  1 |   /\      /\      /\      /\      /\      /\
-    |  /  \    /  \    /  \    /  \    /  \    /  \
-  0 |-/----\--/----\--/----\--/----\--/----\--/----\----> x
-      -π   -π/2    0    π/2    π   3π/2   2π
-      sommets 1 en -3π/4, -π/4, π/4, 3π/4, 5π/4, 7π/4
+  1      .-.     .-.     .-.     .-.     .-.     .-.
+        /   \   /   \   /   \   /   \   /   \   /   \
+       /     \ /     \ /     \ /     \ /     \ /     \
+  0 --+-------+-------+-------+-------+-------+-------+--> x
+     -π     -π/2      0      π/2      π     3π/2     2π
+     sommets (valeur 1) en -3π/4, -π/4, π/4, 3π/4, 5π/4, 7π/4
 ```
 
 > [!PIEGE]
@@ -180,7 +188,7 @@ $$
 \end{aligned}
 $$
 
-C'est aussi le terme constant $\frac{a_0}{2}$ de la série de Fourier de $f$.
+C'est aussi le coefficient $a_0(f)$, que le programme définit comme la valeur moyenne sur une période : il resservira en Q12.
 
 ### Q10
 
@@ -217,38 +225,49 @@ $$
 $$\boxed{\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x = \frac{-1}{4n^2-1}.}$$
 
 > [!PIEGE]
-> Le signe est négatif : $\frac{1}{2n+1} < \frac{1}{2n-1}$. C'est ce signe qui produira le $(-1)^n$ de Q13 via $\cos(n\pi)$.
+> Le signe est négatif : $\frac{1}{2n+1} < \frac{1}{2n-1}$. Il donne le signe « $-$ » devant la série de Fourier (Q12) ; le $(-1)^n$ de Q13 vient, lui, de $\cos(n\pi)$.
 
 ### Q12
 
 > [!INDICATION]
-> $f$ paire tue les $b_k$. Pour les $a_k$, utiliser la $\frac{\pi}{2}$-périodicité de $f$ : découper $[0,2\pi]$ en quatre et faire apparaître une somme géométrique de raison $i^k$. Seuls les $k$ multiples de $4$ subsistent, et on les calcule avec Q11.
+> Travailler avec la plus petite période $T = \frac{\pi}{2}$ trouvée en Q7, donc avec la pulsation $\omega = \frac{2\pi}{T}$. La parité règle le sort des $b_n$.
+
+> [!INDICATION]
+> Le coefficient $a_0$ est la valeur moyenne (Q9) ; pour $n \geq 1$, reconnaître dans $a_n(f)$ l'intégrale calculée en Q11.
 
 #### Solution
 
-$f$ est paire, donc $b_k(f) = 0$ pour tout $k \geq 1$.
+D'après Q7, $f$ est $T$-périodique avec $T = \frac{\pi}{2}$, de pulsation $\omega = \frac{2\pi}{T} = 4$ ; elle est continue.
 
-Comme $f$ est $\frac{\pi}{2}$-périodique, $a_k(f) = 0$ dès que $k$ n'est pas multiple de $4$ : en découpant $[0,2\pi]$ en quatre intervalles de longueur $\frac{\pi}{2}$ et en posant $x = u + j\frac{\pi}{2}$ dans chaque intégrale, il apparaît le facteur $\sum_{j=0}^{3} e^{ikj\pi/2} = \sum_{j=0}^{3} i^{kj}$, qui vaut $0$ si $4 \nmid k$ et $4$ si $4 \mid k$.
+$f$ est paire : pour $n \geq 1$, $b_n(f) = \frac{2}{T}\int_{-T/2}^{T/2} f(x)\sin(4nx)\,\mathrm{d}x = 0$, car l'intégrande est impaire.
 
-Pour $k = 4n$ avec $n \geq 1$ :
+Le coefficient $a_0(f)$ est la valeur moyenne de $f$ sur une période : $a_0(f) = \frac{2}{\pi}$ (Q9).
 
-$$a_{4n}(f) = \frac{1}{\pi}\cdot 4\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x = \frac{4}{\pi}\cdot\frac{-1}{4n^2-1} = -\frac{4}{\pi(4n^2-1)} \quad \mathrm{(Q11)}.$$
+Pour $n \geq 1$, d'après Q11 :
 
-De plus $a_0(f) = \frac{1}{\pi}\int_0^{2\pi} f = \frac{4}{\pi}\int_0^{\pi/2}\sin(2x)\,\mathrm{d}x = \frac{4}{\pi}$.
+$$
+\begin{aligned}
+a_n(f) &= \frac{2}{T}\int_0^{T} f(x)\cos(4nx)\,\mathrm{d}x \\
+&= \frac{4}{\pi}\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x \\
+&= \frac{4}{\pi}\cdot\frac{-1}{4n^2-1} = -\frac{4}{\pi(4n^2-1)}.
+\end{aligned}
+$$
 
-Coefficients de Fourier de $f$ :
+Coefficients de Fourier de $f$ (période $\frac{\pi}{2}$) :
 
-- $a_0(f) = \frac{4}{\pi}$ ;
-- pour $n \geq 1$, $a_{4n}(f) = -\frac{4}{\pi(4n^2-1)}$ ;
-- $a_k(f) = 0$ si $k$ n'est pas multiple de $4$ ;
-- $b_k(f) = 0$ pour tout $k \geq 1$.
+- $a_0(f) = \frac{2}{\pi}$ ;
+- pour $n \geq 1$, $a_n(f) = -\frac{4}{\pi(4n^2-1)}$ ;
+- $b_n(f) = 0$ pour tout $n \geq 1$.
 
 La série de Fourier de $f$ est donc :
 
-$$f(x) = \frac{a_0}{2} + \sum_{k=1}^{+\infty} a_k\cos(kx) = \frac{2}{\pi} - \frac{4}{\pi}\sum_{n=1}^{+\infty}\frac{\cos(4nx)}{4n^2-1}.$$
+$$a_0(f) + \sum_{n=1}^{+\infty} a_n(f)\cos(4nx) = \frac{2}{\pi} - \frac{4}{\pi}\sum_{n=1}^{+\infty}\frac{\cos(4nx)}{4n^2-1}.$$
 
 > [!METHODE]
-> Raccourci : $f(x) = g(2x)$ avec $g(u) = |\sin u|$, $g$ paire et $\pi$-périodique ; seuls les harmoniques pairs de $g$ subsistent, donc seuls les $\cos(4nx)$ dans $f$.
+> Prendre la plus petite période : avec $T = \frac{\pi}{2}$, les harmoniques sont directement les $\cos(4nx)$. Vue comme $2\pi$-périodique, $f$ a la même série : seuls ses coefficients d'indice multiple de $4$ sont non nuls, ce que confirme l'écriture $f(x) = g(2x)$ avec $g(u) = |\sin u|$ paire et $\pi$-périodique.
+
+> [!PIEGE]
+> En TSI, le coefficient $a_0(f)$ est la valeur moyenne de $f$, et la série de Fourier commence par $a_0$. Ici $a_0 = \frac{2}{\pi}$, et non $\frac{4}{\pi}$ comme avec la convention « $\frac{a_0}{2}$ » de certains ouvrages.
 
 ### Q13
 
@@ -270,7 +289,7 @@ $$\boxed{\sum_{n=1}^{+\infty}\frac{(-1)^n}{4n^2-1} = \frac{2-\pi}{4}.}$$
 
 ## Problème 2 — Endomorphisme vérifiant $f^2 = \frac{1}{2}(f + \mathrm{Id})$
 
-Rappel de cours : si un polynôme annulateur de $f$ est scindé à racines simples, $f$ est diagonalisable et $E$ est la somme directe des sous-espaces propres. L'identité de Bézout entre polynômes premiers entre eux fournit la décomposition de l'identité.
+Rappel de cours : les valeurs propres d'un endomorphisme sont parmi les racines de tout polynôme annulateur. Un endomorphisme est diagonalisable si et seulement si la somme de ses sous-espaces propres est égale à $E$ ; en dimension $n$, il suffit qu'il ait $n$ valeurs propres distinctes.
 
 ### Q14
 
@@ -297,17 +316,24 @@ donc $f^2 = \frac{1}{2}(f + \mathrm{Id}_{\mathbb{R}^2})$.
 ### Q15
 
 > [!INDICATION]
-> Chercher un polynôme annulateur de $f$ à partir de la relation de Q14, le factoriser, et conclure avec le critère de diagonalisabilité. Les sous-espaces propres se lisent en résolvant $f(x,y) = \lambda(x,y)$.
+> Calculer le polynôme caractéristique de la matrice de Q14 et compter ses racines ; la relation de Q14 permet de contrôler le résultat. Les sous-espaces propres se lisent en résolvant $f(x,y) = \lambda(x,y)$.
 
 #### Solution
 
-D'après Q14, le polynôme $P(X) = X^2 - \frac{1}{2}X - \frac{1}{2} = (X-1)\left(X + \frac{1}{2}\right)$ annule $f$. Il est scindé à racines simples ($1$ et $-\frac{1}{2}$), donc $f$ est diagonalisable.
+Le polynôme caractéristique de $A$ est
+
+$$\chi_A(X) = \left(X - \frac{1}{4}\right)^2 - \frac{9}{16} = (X-1)\left(X + \frac{1}{2}\right).$$
+
+$f$ admet deux valeurs propres distinctes, $1$ et $-\frac{1}{2}$, en dimension $2$ : $f$ est diagonalisable. Ce sont bien des racines du polynôme annulateur $X^2 - \frac{1}{2}X - \frac{1}{2}$ fourni par Q14.
 
 $f(x,y) = (x,y)$ équivaut à $\frac{x+3y}{4} = x$ et $\frac{3x+y}{4} = y$, soit $x = y$ : $E_1 = \ker(f - \mathrm{Id}) = \operatorname{Vect}((1,1))$.
 
 $f(x,y) = -\frac{1}{2}(x,y)$ équivaut à $x + 3y = -2x$, soit $y = -x$ : $E_{-1/2} = \ker\left(f + \frac{1}{2}\mathrm{Id}\right) = \operatorname{Vect}((1,-1))$.
 
 Une base de vecteurs propres de $f$ est $((1,1), (1,-1))$.
+
+> [!METHODE]
+> En TSI, on établit la diagonalisabilité par $n$ valeurs propres distinctes en dimension $n$, ou en exhibant une base de vecteurs propres. Le critère « polynôme annulateur scindé à racines simples » n'est pas au programme.
 
 ### Q16
 
@@ -323,21 +349,21 @@ Donc $f$ est inversible et
 $$\boxed{f^{-1} = 2f - \mathrm{Id}_E.}$$
 
 > [!METHODE]
-> Pour un endomorphisme vérifiant une relation polynomiale, l'inverse s'obtient toujours en factorisant : c'est la même idée que l'inverse d'une matrice via son polynôme minimal.
+> Si une relation polynomiale vérifiée par $f$ a un terme constant non nul, on isole ce terme puis on factorise par $f$ : on obtient $f \circ g = g \circ f = \mathrm{Id}_E$, donc $f^{-1} = g$. C'est la méthode du polynôme annulateur vue en première année pour inverser une matrice.
 
 ### Q17
 
 > [!INDICATION]
-> Un noyau d'application linéaire est toujours un sous-espace vectoriel ; vérifier que $f \pm \frac{1}{2}\mathrm{Id}$ sont bien des endomorphismes de $E$.
+> Un noyau d'application linéaire est toujours un sous-espace vectoriel ; vérifier que $f - \mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont bien des endomorphismes de $E$.
 
 #### Solution
 
-$f - \frac{1}{2}\mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomorphismes de $E$ (combinaisons linéaires de l'endomorphisme $f$ et de l'identité, qui commutent avec tout endomorphisme). Leurs noyaux sont donc des sous-espaces vectoriels de $E$.
+$f - \mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomorphismes de $E$, comme combinaisons linéaires des endomorphismes $f$ et $\mathrm{Id}_E$ ($\mathcal{L}(E)$ est un espace vectoriel). Leurs noyaux sont donc des sous-espaces vectoriels de $E$.
 
 ### Q18
 
 > [!INDICATION]
-> Vérifier d'abord que $(f-\mathrm{Id})\circ(f+\frac{1}{2}\mathrm{Id}) = 0$ grâce à la relation. Pour écrire tout vecteur comme somme de deux vecteurs des noyaux, utiliser une identité de Bézout entre $X-1$ et $X+\frac{1}{2}$.
+> Vérifier d'abord que $(f-\mathrm{Id})\circ(f+\frac{1}{2}\mathrm{Id}) = 0$ grâce à la relation. Pour écrire tout vecteur $x$ comme somme $y + z$ de deux vecteurs des noyaux, raisonner par analyse-synthèse : appliquer $f$ à $x = y + z$ et résoudre en $y$ et $z$.
 
 > [!INDICATION]
 > Pour la directe, prendre un vecteur dans l'intersection des deux noyaux et comparer les deux expressions de $f(x)$.
@@ -346,7 +372,9 @@ $f - \frac{1}{2}\mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomo
 
 On a $(f - \mathrm{Id}_E)\circ\left(f + \frac{1}{2}\mathrm{Id}_E\right) = f^2 - \frac{1}{2}f - \frac{1}{2}\mathrm{Id}_E = 0$, et de même $\left(f + \frac{1}{2}\mathrm{Id}_E\right)\circ(f - \mathrm{Id}_E) = 0$.
 
-Les polynômes $X-1$ et $X+\frac{1}{2}$ sont premiers entre eux, et $\left(X+\frac{1}{2}\right) - (X-1) = \frac{3}{2}$, d'où l'identité de Bézout $-\frac{2}{3}(X-1) + \frac{2}{3}\left(X + \frac{1}{2}\right) = 1$. En évaluant en $f$, pour tout $x \in E$ :
+Analyse : supposons $x = y + z$ avec $f(y) = y$ et $f(z) = -\frac{z}{2}$. Alors $f(x) = y - \frac{z}{2}$. En combinant avec $x = y + z$, on obtient $y = \frac{2}{3}\left(f(x) + \frac{x}{2}\right)$ et $z = \frac{2}{3}\left(x - f(x)\right)$.
+
+Synthèse : pour tout $x \in E$, les termes en $f(x)$ se compensent et :
 
 $$x = \frac{2}{3}\left(f + \frac{1}{2}\mathrm{Id}_E\right)(x) - \frac{2}{3}(f - \mathrm{Id}_E)(x),$$
 
@@ -357,15 +385,12 @@ Si $x$ appartient aux deux noyaux, $f(x) = x$ et $f(x) = -\frac{x}{2}$, donc $\f
 $$\boxed{E = \ker\left(f - \mathrm{Id}_E\right) \oplus \ker\left(f + \frac{1}{2}\mathrm{Id}_E\right).}$$
 
 > [!METHODE]
-> C'est le schéma général : polynôme annulateur scindé à racines simples $\lambda_i$ + Bézout ⇒ $E = \bigoplus_i \ker(f - \lambda_i\mathrm{Id})$.
+> Pour décomposer un vecteur sur deux sous-espaces propres, raisonner par analyse-synthèse : appliquer $f$ à $x = y + z$ donne un système en $(y, z)$, qu'on résout ; on vérifie ensuite que les vecteurs obtenus conviennent.
 
 ### Q19
 
 > [!INDICATION]
 > Calculer le composé faisant intervenir $f - \mathrm{Id}$ et $f + \frac{1}{2}\mathrm{Id}$ : il s'annule par la relation. Conclure par l'inclusion d'image dans le noyau, puis le théorème du rang et la dimension des noyaux (Q18).
-
-> [!PIEGE]
-> Attention à la lecture de l'énoncé : avec $\frac{1}{2}$ sur les deux facteurs, le composé $(f+\frac{1}{2}\mathrm{Id})\circ(f-\frac{1}{2}\mathrm{Id}) = f^2 - \frac{1}{4}\mathrm{Id} = \frac{1}{2}(f + \frac{1}{2}\mathrm{Id}) \neq 0$, et l'égalité $\ker(f+\frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f-\frac{1}{2}\mathrm{Id})$ serait fausse (car $f-\frac{1}{2}\mathrm{Id}$ est inversible). L'égalité correcte est $\ker(f+\frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f-\mathrm{Id})$.
 
 #### Solution
 
@@ -381,7 +406,8 @@ d'où l'égalité
 
 $$\boxed{\ker\left(f + \frac{1}{2}\mathrm{Id}_E\right) = \operatorname{Im}(f - \mathrm{Id}_E).}$$
 
-(Remarque : lu avec $\frac{1}{2}$ sur les deux facteurs du composé, l'énoncé suggérerait $\ker(f + \frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f - \frac{1}{2}\mathrm{Id})$, ce qui est faux car $f - \frac{1}{2}\mathrm{Id}_E$ est inversible — il vaut $\frac{1}{2}\mathrm{Id}$ sur $\ker(f - \mathrm{Id})$ et $-\mathrm{Id}$ sur $\ker(f + \frac{1}{2}\mathrm{Id})$ ; on retient l'égalité démontrée ci-dessus.)
+> [!PIEGE]
+> L'inclusion $\operatorname{Im}(f - \mathrm{Id}_E) \subset \ker\left(f + \frac{1}{2}\mathrm{Id}_E\right)$ ne suffit pas : l'égalité demande aussi l'égalité des dimensions, que donnent le théorème du rang et Q18.
 
 ### Q20
 
@@ -410,7 +436,16 @@ Hérédité : si $f^n = a_n f + b_n\mathrm{Id}_E$, alors
 
 $$f^{n+1} = f \circ f^n = a_n f^2 + b_n f = a_n\left(\frac{1}{2}f + \frac{1}{2}\mathrm{Id}\right) + b_n f = \left(\frac{a_n}{2} + b_n\right)f + \frac{a_n}{2}\mathrm{Id}.$$
 
-Par unicité de l'écriture (ou par identification, $f$ et $\mathrm{Id}$ étant non colinéaires dès que $\dim E \geq 1$ et $f$ non scalaire — ce qui est le cas ici puisque $f$ admet deux valeurs propres distinctes), on obtient $a_{n+1} = \frac{a_n}{2} + b_n$ et $b_{n+1} = \frac{a_n}{2}$.
+Le couple $\left(\frac{a_n}{2} + b_n, \frac{a_n}{2}\right)$ convient au rang $n+1$, ce qui achève la récurrence. On retient les suites ainsi construites, définies par $a_0 = 0$, $b_0 = 1$ et, pour tout $n \in \mathbb{N}$ :
+
+$$
+\begin{aligned}
+a_{n+1} &= \frac{a_n}{2} + b_n, \\
+b_{n+1} &= \frac{a_n}{2}.
+\end{aligned}
+$$
+
+Ce couple n'est pas toujours le seul possible : $f = \mathrm{Id}_E$ et $f = -\frac{1}{2}\mathrm{Id}_E$ vérifient aussi la relation, et pour eux $f$ et $\mathrm{Id}_E$ sont colinéaires. On travaille donc avec les suites construites par la récurrence.
 
 ### Q22
 
@@ -457,27 +492,29 @@ Rappel de cours : croissance comparée — pour tout $n \in \mathbb{N}$ et tout 
 ### Q24
 
 > [!INDICATION]
-> Former le quotient $t^n e^{-t^2} / e^{-t^2/2} = t^n e^{-t^2/2}$ et conclure par croissance comparée.
+> Revenir à la définition : il s'agit de montrer que $t^2 \cdot t^n e^{-t^2}$ tend vers $0$ en $+\infty$, par croissance comparée.
 
 #### Solution
 
-$$\frac{t^n e^{-t^2}}{e^{-t^2/2}} = t^n e^{-t^2/2} = \exp\left(n\ln t - \frac{t^2}{2}\right) \xrightarrow[t\to+\infty]{} 0,$$
+Pour $t > 0$ :
 
-car $n\ln t - \frac{t^2}{2} \to -\infty$ (croissance comparée, $\ln t = o(t^2)$). Donc
+$$t^2 \cdot t^n e^{-t^2} = t^{n+2}e^{-t^2} = \exp\left((n+2)\ln t - t^2\right) \xrightarrow[t\to+\infty]{} 0,$$
 
-$$t^n e^{-t^2} = o\!\left(e^{-t^2/2}\right) \quad (t \to +\infty).$$
+car $(n+2)\ln t - t^2 \to -\infty$ (croissance comparée, $\ln t = o(t^2)$). Donc
+
+$$t^n e^{-t^2} = o\!\left(\frac{1}{t^2}\right) \quad (t \to +\infty).$$
 
 ### Q25
 
 > [!INDICATION]
-> Séparer le voisinage de $0$ (fonction continue) et celui de $+\infty$ (comparaison). Au voisinage de $+\infty$, comparer $t^n e^{-t^2}$ à $e^{-t}$, dont l'intégrale converge.
+> Séparer le segment $[0,1]$ (fonction continue) et le voisinage de $+\infty$, où Q24 permet une comparaison avec une intégrale de Riemann.
 
 #### Solution
 
-Sur $[0,1]$, la fonction $t \mapsto t^n e^{-t^2}$ est continue, donc intégrable. Au voisinage de $+\infty$, $t^n e^{-t^2} = o(e^{-t})$ car $t^n e^{-t^2 + t} \to 0$ par croissance comparée, et $\int_1^{+\infty} e^{-t}\,\mathrm{d}t$ converge. Par comparaison de fonctions positives, $\int_0^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ converge.
+Sur $[0,1]$, la fonction $t \mapsto t^n e^{-t^2}$ est continue, donc intégrable. Au voisinage de $+\infty$, $t^n e^{-t^2} = o\left(\frac{1}{t^2}\right)$ d'après Q24, et $\int_1^{+\infty}\frac{\mathrm{d}t}{t^2}$ converge (intégrale de Riemann, exposant $2 > 1$). Par comparaison de fonctions positives, $\int_0^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ converge.
 
 > [!METHODE]
-> Pour les intégrales avec une gaussienne, le réflexe est que $e^{-t^2}$ « l'emporte » sur toute puissance de $t$ : comparer à $e^{-t}$ ou à $e^{-t^2/2}$.
+> En $+\infty$, montrer que l'intégrande est un $o\left(\frac{1}{t^2}\right)$ puis comparer à l'intégrale de Riemann $\int_1^{+\infty}\frac{\mathrm{d}t}{t^2}$ : c'est le rôle de Q24.
 
 ### Q26
 
@@ -495,11 +532,11 @@ qui converge d'après Q25. L'intégrale sur $\mathbb{R}$ tout entier converge do
 ### Q27
 
 > [!INDICATION]
-> Majorer $|P(t)|e^{-t^2}$ par $C e^{-t^2/2}$ au voisinage de $\pm\infty$ (croissance comparée) ; $e^{-t^2/2}$ est intégrable sur $\mathbb{R}$.
+> « En déduire » : écrire $P$ comme combinaison linéaire de monômes, puis utiliser Q26 et la linéarité de l'intégrale.
 
 #### Solution
 
-Soit $P \in \mathbb{R}[X]$. Au voisinage de $\pm\infty$, $|P(t)|e^{-t^2/2} \to 0$ par croissance comparée, donc il existe $A > 0$ tel que $|P(t)|e^{-t^2} \leq e^{-t^2/2}$ pour $|t| \geq A$. Or $e^{-t^2/2}$ est intégrable sur $\mathbb{R}$ (gaussienne) et $P(t)e^{-t^2}$ est continue sur le segment $[-A, A]$ : par comparaison, $\int_{-\infty}^{+\infty} P(t)e^{-t^2}\,\mathrm{d}t$ converge (absolument).
+Soit $P = \sum_{k=0}^{d} c_k X^k \in \mathbb{R}[X]$. Pour tout réel $t$, $P(t)e^{-t^2} = \sum_{k=0}^{d} c_k\,t^k e^{-t^2}$. Chaque intégrale $\int_{-\infty}^{+\infty} t^k e^{-t^2}\,\mathrm{d}t$ converge (Q26). Par linéarité des intégrales convergentes, $\int_{-\infty}^{+\infty} P(t)e^{-t^2}\,\mathrm{d}t$ converge.
 
 ### Q28
 
@@ -622,7 +659,7 @@ $$f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}(x-a)^k + \int_a^x \frac{(x-t)^n}{n
 ### Q37
 
 > [!INDICATION]
-> Appliquer Q36 à $\sin$ à l'ordre $1$ entre $a$ et $a+\lambda$. Majorer le reste intégral par $\sup|\sin| = 1$ fois $\int_a^{a+\lambda}(a+\lambda-t)\,\mathrm{d}t$.
+> Appliquer Q36 à $\sin$ à l'ordre $1$ entre $a$ et $a+\lambda$. Majorer le reste intégral en utilisant $|\sin| \leq 1$ ; pour traiter d'un coup les deux signes de $\lambda$, poser $t = a + \lambda u$.
 
 #### Solution
 
@@ -630,7 +667,7 @@ Appliquée à $\sin$ (de classe $C^\infty$) à l'ordre $1$, entre $a$ et $a + \l
 
 $$\sin(a+\lambda) = \sin a + \lambda\cos a + \int_a^{a+\lambda} (a+\lambda-t)(-\sin t)\,\mathrm{d}t.$$
 
-Le reste est majoré en module par $\int_a^{a+\lambda}(a+\lambda-t)\,\mathrm{d}t = \frac{\lambda^2}{2}$ pour $\lambda \geq 0$ (et $\frac{|\lambda|^2}{2}$ si $\lambda < 0$, par symétrie), d'où
+Par le changement de variable affine $t = a + \lambda u$ (valable quel que soit le signe de $\lambda$), ce reste vaut $-\lambda^2\int_0^1 (1-u)\sin(a+\lambda u)\,\mathrm{d}u$. Comme $|\sin| \leq 1$, son module est au plus $\lambda^2\int_0^1 (1-u)\,\mathrm{d}u = \frac{\lambda^2}{2}$, d'où
 
 $$\left|\sin(a+\lambda) - \sin a - \lambda\cos a\right| \leq \frac{\lambda^2}{2}.$$
 
@@ -656,7 +693,7 @@ $$\left|\frac{S(x+h) - S(x)}{h} - C(x)\right| \leq \frac{|h|}{2}\int_0^{+\infty}
 car $\int_0^{+\infty} t^2 e^{-t^2}\,\mathrm{d}t$ converge (Q25).
 
 > [!METHODE]
-> C'est le théorème de dérivation sous le signe somme : on majore le taux d'accroissement, on ne « dérive sous l'intégrale » pas sans justification.
+> Le théorème de dérivation sous le signe intégrale n'est pas au programme de TSI : on le remplace par une majoration directe de l'écart entre le taux d'accroissement et la dérivée attendue, par $|h|$ fois une intégrale convergente.
 
 ### Q39
 
@@ -723,9 +760,9 @@ $$\boxed{S(x) = \frac{1}{2}e^{-x^2/4}\int_0^x e^{t^2/4}\,\mathrm{d}t.}$$
 ## Bilan
 
 - **Problème 1** : $\phi$ est un produit scalaire sur $E$ ; la base orthonormée de $C_k$ est $\sqrt{2}\cos(kx)$ ($k \geq 1$), et la projection sur $C_k$ redonne l'harmonique de Fourier $a_k\cos(kx)$. Pour $f(x) = |\sin(2x)|$, $\frac{\pi}{2}$-périodique et paire : $f(x) = \frac{2}{\pi} - \frac{4}{\pi}\sum_{n\geq1} \frac{\cos(4nx)}{4n^2-1}$, d'où $\sum_{n\geq1} \frac{(-1)^n}{4n^2-1} = \frac{2-\pi}{4}$ (théorème de Dirichlet en $x = \frac{\pi}{4}$).
-- **Problème 2** : de $f^2 = \frac{1}{2}(f+\mathrm{Id})$ on déduit $f^{-1} = 2f - \mathrm{Id}$, $E = \ker(f-\mathrm{Id}) \oplus \ker(f+\frac{1}{2}\mathrm{Id})$ (Bézout), $\ker(f+\frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f-\mathrm{Id})$ (théorème du rang), puis $f^n = a_n f + b_n\mathrm{Id}$ avec $a_n = \frac{2}{3}(1-(-\frac{1}{2})^n) \to \frac{2}{3}$ et $b_n \to \frac{1}{3}$.
+- **Problème 2** : de $f^2 = \frac{1}{2}(f+\mathrm{Id})$ on déduit $f^{-1} = 2f - \mathrm{Id}$, $E = \ker(f-\mathrm{Id}) \oplus \ker(f+\frac{1}{2}\mathrm{Id})$ (décomposition explicite par analyse-synthèse), $\ker(f+\frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f-\mathrm{Id})$ (théorème du rang), puis $f^n = a_n f + b_n\mathrm{Id}$ avec $a_n = \frac{2}{3}(1-(-\frac{1}{2})^n) \to \frac{2}{3}$ et $b_n \to \frac{1}{3}$.
 - **Problème 3** : moments gaussiens $I_{2p} = \frac{(2p)!}{2^{2p}p!}\sqrt{\pi}$ et $I_{2p+1} = 0$ (IPP avec $t e^{-t^2}$, parité) ; $F(x,y) = \frac{3}{4} + \frac{1}{2}(x^2+4xy+y^2) + x^2y^2$ a trois points critiques et $(0,0)$ n'est pas un extremum local (test le long de $y = \pm x$) ; $S'(x) = C(x) = \frac{1}{2} - \frac{x}{2}S(x)$ (Taylor avec reste intégral), donc $S(x) = \frac{1}{2}e^{-x^2/4}\int_0^x e^{t^2/4}\,\mathrm{d}t$ (facteur intégrant).
 
-Méthodes à retenir : linéariser un produit trigonométrique avant d'intégrer ; utiliser parité et périodicité pour annuler des coefficients de Fourier ; Bézout + rang pour les décompositions en noyaux ; récurrence linéaire d'ordre 2 (équation caractéristique) pour les puissances d'un endomorphisme ; IPP avec la dérivée de $e^{-t^2}$ ; croissance comparée pour les gaussiennes ; Taylor avec reste intégral pour dériver sous le signe somme ; facteur intégrant pour une équation linéaire du premier ordre.
+Méthodes à retenir : linéariser un produit trigonométrique avant d'intégrer ; utiliser parité et périodicité pour annuler des coefficients de Fourier ; analyse-synthèse + rang pour les décompositions en noyaux ; récurrence linéaire d'ordre 2 (équation caractéristique) pour les puissances d'un endomorphisme ; IPP avec la dérivée de $e^{-t^2}$ ; croissance comparée pour les gaussiennes ; Taylor avec reste intégral pour dériver sous le signe somme ; facteur intégrant pour une équation linéaire du premier ordre.
 
-Prérequis à revoir si besoin : théorème de Dirichlet et coefficients de Fourier ; critère de diagonalisabilité par polynôme annulateur scindé ; théorème du rang ; formule de Taylor avec reste intégral ; intégration par parties ; équations différentielles linéaires du premier ordre.
+Prérequis à revoir si besoin : théorème de Dirichlet et coefficients de Fourier ; critères de diagonalisabilité ($n$ valeurs propres distinctes, base de vecteurs propres) ; théorème du rang ; formule de Taylor avec reste intégral ; intégration par parties ; équations différentielles linéaires du premier ordre.
