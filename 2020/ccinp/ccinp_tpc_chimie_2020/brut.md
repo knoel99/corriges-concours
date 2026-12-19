@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tpc_chimie_2020/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3dcd6912b4a98ba690f299c8d4dbc05e2e26408a#diff-17001bdd7df95ba282ac6ccbf10fc0c4d89306573df7a6a30081d8cb67748ed4) |
 
 ## Présentation du sujet
 
