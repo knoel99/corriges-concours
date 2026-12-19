@@ -1,0 +1,26 @@
+{
+  "slug": "x-ens_pc_physique-b_2020",
+  "epreuve": {
+    "concours": "X-ENS",
+    "filiere": "PC",
+    "matiere": "Physique B",
+    "annee": 2020
+  },
+  "questions": 42,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-opus-5-5",
+      "provider": "claude-code",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "claude-code",
+    "model": "claude-opus-5-5"
+  }
+}
