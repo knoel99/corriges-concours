@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tsi_maths_2019/brut.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/577e7641e90fc337ef17f9bd89cc8c5562913c93#diff-cee764eb5c2ab4f293b2a243c320d4a54dbddacbbaa9bab5c4482f6c98d4b29b) |
 
 ## Présentation du sujet
 
