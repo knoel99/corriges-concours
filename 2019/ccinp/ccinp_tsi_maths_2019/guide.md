@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/577e7641e90fc337ef17f9bd89cc8c5562913c93#diff-d7feccca541327be9a0e2f894e33c6443ff4eaafc6e558ecc28e73f014db5001) |
 
 ## Présentation du sujet
 
@@ -162,7 +163,7 @@ donc $M + \lambda M' \in E$ : $E$ est un sous-espace vectoriel de $\mathrm{M}_2(
 
 La famille
 
-$$\left( \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix} \right)$$
+$$(e_1, e_2, e_3) = \left( \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}, \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix} \right)$$
 
 est libre (si $a e_1 + b e_2 + c e_3 = 0$, alors $a = b = c = 0$) et génératrice de $E$ (car $\begin{pmatrix} a & b \\ b & c \end{pmatrix} = a e_1 + b e_2 + c e_3$) : c'est une base de $E$, donc
 
@@ -190,7 +191,7 @@ $$\boxed{\phi \text{ est un produit scalaire sur } E.}$$
 ### Q8
 
 > [!INDICATION]
-> Écrire les trois matrices de $B$ avec leurs coefficients $(a, b, c)$, puis calculer les six $\phi(M_i, M_j)$ : les normes valent 1 et les produits scalaires croisés valent 0.
+> Écrire les trois matrices de $\mathcal{B}$ avec leurs coefficients $(a, b, c)$, puis calculer les six $\phi(M_i, M_j)$ : les normes valent 1 et les produits scalaires croisés valent 0.
 
 > [!INDICATION]
 > Conclure avec Q6 : une famille orthonormée de 3 vecteurs dans un espace de dimension 3 est une base.
@@ -209,9 +210,9 @@ et
 
 $$\phi(M_1, M_2) = 0, \qquad \phi(M_1, M_3) = 0, \qquad \phi(M_2, M_3) = 0.$$
 
-La famille $B = (M_1, M_2, M_3)$ est donc orthonormée. Comme elle comporte 3 vecteurs et que $\dim E = 3$ (Q6), c'est une base orthonormée de $E$ pour $\phi$.
+La famille $\mathcal{B} = (M_1, M_2, M_3)$ est donc orthonormée. Comme elle comporte 3 vecteurs et que $\dim E = 3$ (Q6), c'est une base orthonormée de $E$ pour $\phi$.
 
-$$\boxed{B \text{ est une base orthonormée de } (E, \phi).}$$
+$$\boxed{\mathcal{B} \text{ est une base orthonormée de } (E, \phi).}$$
 
 **Partie III — Application linéaire sur $E$.**
 
@@ -241,11 +242,11 @@ $$\boxed{f \text{ est un endomorphisme de } E.}$$
 > Pour décomposer, identifier coefficient par coefficient : $\begin{pmatrix} \alpha & \beta/\sqrt{2} \\ \beta/\sqrt{2} & \gamma \end{pmatrix} = \alpha M_1 + \beta M_2 + \gamma M_3$.
 
 > [!INDICATION]
-> Reconnaître la matrice $A$ de la partie I (au facteur $\frac{1}{2}$ près) : ce lien sera utilisé en Q11.
+> Reconnaître exactement la matrice $A$ de la partie I (mettre $\frac{1}{2}$ en facteur, avec $\frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$) : ce lien sera utilisé en Q11.
 
 #### Solution
 
-On exprime les images des vecteurs de $B$ dans $B$ (Q8) :
+On exprime les images des vecteurs de $\mathcal{B}$ dans $\mathcal{B}$ (Q8) :
 
 $$f(M_1) = \begin{pmatrix} \frac{1}{2} & \frac{1}{2} \\ \frac{1}{2} & \frac{1}{2} \end{pmatrix} = \frac{1}{2}M_1 + \frac{1}{\sqrt{2}}M_2 + \frac{1}{2}M_3,$$
 
@@ -255,15 +256,15 @@ $$f(M_3) = \begin{pmatrix} \frac{1}{2} & -\frac{1}{2} \\ -\frac{1}{2} & \frac{1}
 
 Donc
 
-$$\boxed{\mathrm{Mat}_{B}(f) = \begin{pmatrix} \frac{1}{2} & -\frac{1}{\sqrt{2}} & \frac{1}{2} \\ \frac{1}{\sqrt{2}} & 0 & -\frac{1}{\sqrt{2}} \\ \frac{1}{2} & \frac{1}{\sqrt{2}} & \frac{1}{2} \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 1 & -\sqrt{2} & 1 \\ \sqrt{2} & 0 & -\sqrt{2} \\ 1 & \sqrt{2} & 1 \end{pmatrix} = A.}$$
+$$\boxed{\mathrm{Mat}_{\mathcal{B}}(f) = \begin{pmatrix} \frac{1}{2} & -\frac{1}{\sqrt{2}} & \frac{1}{2} \\ \frac{1}{\sqrt{2}} & 0 & -\frac{1}{\sqrt{2}} \\ \frac{1}{2} & \frac{1}{\sqrt{2}} & \frac{1}{2} \end{pmatrix} = \frac{1}{2}\begin{pmatrix} 1 & -\sqrt{2} & 1 \\ \sqrt{2} & 0 & -\sqrt{2} \\ 1 & \sqrt{2} & 1 \end{pmatrix} = A.}$$
 
 > [!METHODE]
-> $\mathrm{Mat}_B(f) = A$ : c'est le pont entre la partie I et la partie III, à exploiter tel quel en Q11.
+> $\mathrm{Mat}_{\mathcal{B}}(f) = A$ : c'est le pont entre la partie I et la partie III, à exploiter tel quel en Q11.
 
 ### Q11
 
 > [!INDICATION]
-> Puisque $\mathrm{Mat}_B(f) = A$ et que $A$ est la rotation d'axe $u$ et d'angle $+\frac{\pi}{2}$, chercher une base orthonormée de $E$ dont le premier vecteur est le vecteur propre de $f$ pour la valeur propre 1.
+> Puisque $\mathrm{Mat}_{\mathcal{B}}(f) = A$ et que $A$ est la rotation d'axe $u$ et d'angle $+\frac{\pi}{2}$, chercher une base orthonormée de $E$ dont le premier vecteur est le vecteur propre de $f$ pour la valeur propre 1.
 
 > [!INDICATION]
 > Le vecteur propre de $A$ pour 1 est $u = (1,0,1)^{\mathsf T}$ (Q3) : la matrice de $E$ correspondante est $M_1 + M_3$, à normaliser. Poser ensuite $U_2 = M_2$ et $U_3 = f(U_2)$.
@@ -273,9 +274,9 @@ $$\boxed{\mathrm{Mat}_{B}(f) = \begin{pmatrix} \frac{1}{2} & -\frac{1}{\sqrt{2}}
 
 #### Solution
 
-D'après Q10, $\mathrm{Mat}_{B}(f) = A$, et d'après la partie I, $A$ est la matrice de la rotation d'axe dirigé par $u = (1,0,1)^{\mathsf T}$ et d'angle $+\frac{\pi}{2}$.
+D'après Q10, $\mathrm{Mat}_{\mathcal{B}}(f) = A$, et d'après la partie I, $A$ est la matrice de la rotation d'axe dirigé par $u = (1,0,1)^{\mathsf T}$ et d'angle $+\frac{\pi}{2}$.
 
-Dans $E$, le vecteur propre associé à la valeur propre 1 est la matrice de coordonnées $u$ dans $B$, normalisée :
+Dans $E$, le vecteur propre associé à la valeur propre 1 est la matrice de coordonnées $u$ dans $\mathcal{B}$, normalisée :
 
 $$U_1 = \frac{1}{\sqrt{2}}(M_1 + M_3) = \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}.$$
 
@@ -283,13 +284,13 @@ Prenons $U_2 = M_2$ (coordonnées $j = (0,1,0)^{\mathsf T}$) et $U_3 = f(U_2)$ (
 
 $$U_3 = \frac{1}{\sqrt{2}}\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}.$$
 
-Comme $(u/\sqrt{2}, j, Aj)$ est une base orthonormée directe de $\mathbb{R}^3$ ($\det(j, Aj, u) = \sqrt{2} > 0$, Q4), la famille $B' = (U_1, U_2, U_3)$ est une base orthonormée de $(E, \phi)$. Dans cette base :
+Les vecteurs $\frac{u}{\sqrt{2}} = \frac{1}{\sqrt{2}}(1,0,1)^{\mathsf T}$, $j$ et $Aj = \frac{1}{\sqrt{2}}(-1,0,1)^{\mathsf T}$ sont unitaires et deux à deux orthogonaux, et $\det(j, Aj, u) = \sqrt{2} > 0$ (Q4) : $(u/\sqrt{2}, j, Aj)$ est une base orthonormée directe de $\mathbb{R}^3$. Comme $\mathcal{B}$ est orthonormée pour $\phi$, $\phi$ se calcule sur les coordonnées dans $\mathcal{B}$ comme le produit scalaire canonique de $\mathbb{R}^3$ : la famille $\mathcal{B}' = (U_1, U_2, U_3)$ est une base orthonormée de $(E, \phi)$. Dans cette base :
 
 $$f(U_1) = U_1, \qquad f(U_2) = U_3, \qquad f(U_3) = f^2(U_2) = -U_2,$$
 
 la dernière égalité venant de $A^2 j = -j$ (rotation d'angle $\pi$ dans le plan orthogonal à l'axe, puisque $j \perp u$). Ainsi
 
-$$\boxed{\mathrm{Mat}_{B'}(f) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{pmatrix} = B, \quad \text{avec } B' = \left( \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix} \right).}$$
+$$\boxed{\mathrm{Mat}_{\mathcal{B}'}(f) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{pmatrix} = B, \quad \text{avec } \mathcal{B}' = \left( \frac{1}{\sqrt{2}}\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix} \right).}$$
 
 ### Q12
 
@@ -392,16 +393,16 @@ La suite $(v_n)$ est constante, égale à $v_0 = 1 \cdot u_1 u_0 = 2\pi$.
 $$\boxed{v_n = (n+1)u_{n+1}u_n = 2\pi \text{ pour tout } n \in \mathbb{N}.}$$
 
 > [!METHODE]
-> Le produit $u_{n+1}u_n$ « linéarise » la récurrence multiplicative de Q15 : c'est l'astuce centrale de ce problème.
+> Le produit $(n+1)u_{n+1}u_n$ transforme la récurrence de Q15 en un invariant (suite constante) : c'est l'astuce centrale de ce problème.
 
 ### Q17
 
 > [!INDICATION]
-> Partir de $2\pi = (n+1)u_{n+1}u_n$ (Q16) et encadrer $u_{n+1}u_n$ par $u_{n+1}^2$ et $u_n^2$ grâce à la monotonie de $(u_n)$.
+> Partir de $2\pi = (n+1)u_{n+1}u_n$ (Q16) et encadrer $u_{n+1}u_n$ par $u_{n+1}^2$ et $u_n^2$ grâce à la monotonie et à la positivité de $(u_n)$ (Q14).
 
 #### Solution
 
-La suite $(u_n)$ est décroissante (Q14), donc $u_{n+1} \leq u_n$. En multipliant l'égalité $2\pi = (n+1)u_{n+1}u_n$ (Q16) par $u_{n+1} \leq u_n$, membre à membre :
+La suite $(u_n)$ est positive et décroissante (Q14) : $0 \leq u_{n+1} \leq u_n$. En multipliant l'inégalité $u_{n+1} \leq u_n$ par $(n+1)u_{n+1} \geq 0$, puis par $(n+1)u_n \geq 0$, et avec $(n+1)u_{n+1}u_n = 2\pi$ (Q16) :
 
 $$(n+1)u_{n+1}^2 \leq (n+1)u_{n+1}u_n = 2\pi \leq (n+1)u_n^2.$$
 
@@ -457,7 +458,7 @@ $$\boxed{\sum_{n \geq 1} u_n \text{ diverge.}}$$
 
 #### Solution
 
-De $u_n \sim \sqrt{2\pi/n}$ (Q19) on déduit $\frac{u_{n+1}}{u_n} \to 1$. Par la règle de d'Alembert, le rayon de convergence est
+Les $u_n$ sont strictement positifs ($u_n \geq \sqrt{\frac{2\pi}{n+1}}$, Q17-Q18), et de $u_n \sim \sqrt{2\pi/n}$ (Q19) on déduit $\frac{u_{n+1}}{u_n} \sim \sqrt{\frac{n}{n+1}} \to 1$. Par la règle de d'Alembert, le rayon de convergence est
 
 $$\boxed{R = \frac{1}{\lim \frac{u_{n+1}}{u_n}} = 1.}$$
 
@@ -479,7 +480,11 @@ Par linéarité de l'intégrale (somme finie) :
 
 $$\sum_{k=0}^{n-1} u_k x^k = \sum_{k=0}^{n-1} x^k \int_{-\pi/2}^{\pi/2} \cos^k(t)\,\mathrm{d}t = \int_{-\pi/2}^{\pi/2} \sum_{k=0}^{n-1}(x\cos t)^k\,\mathrm{d}t.$$
 
-$$\boxed{\sum_{k=0}^{n-1} u_k x^k = \int_{-\pi/2}^{\pi/2} \frac{1 - x^n\cos^n(t)}{1 - x\cos t}\,\mathrm{d}t.}$$
+$$\sum_{k=0}^{n-1} u_k x^k = \int_{-\pi/2}^{\pi/2} \frac{1 - x^n\cos^n(t)}{1 - x\cos t}\,\mathrm{d}t,$$
+
+puis, en séparant l'intégrale par linéarité (les deux intégrandes sont continues sur le segment) :
+
+$$\boxed{\sum_{k=0}^{n-1} u_k x^k = \int_{-\pi/2}^{\pi/2} \frac{\mathrm{d}t}{1 - x\cos t} - x^n\int_{-\pi/2}^{\pi/2} \frac{\cos^n(t)\,\mathrm{d}t}{1 - x\cos t}.}$$
 
 ### Q23
 
@@ -506,7 +511,7 @@ $$\boxed{\sum_{k=0}^{+\infty} u_k x^k = \int_{-\pi/2}^{\pi/2} \frac{1}{1 - x\cos
 
 #### Solution
 
-Posons $u = \tan\frac{t}{2}$. Alors $\cos t = \frac{1-u^2}{1+u^2}$, $\mathrm{d}t = \frac{2\,\mathrm{d}u}{1+u^2}$, et $t \in [-\frac{\pi}{2}, \frac{\pi}{2}]$ correspond à $u \in [-1, 1]$. De plus
+Posons $u = \tan\frac{t}{2}$, soit $t = 2\arctan u$ : la fonction $u \mapsto 2\arctan u$ est de classe $\mathcal{C}^1$ et strictement croissante de $[-1, 1]$ sur $[-\frac{\pi}{2}, \frac{\pi}{2}]$, ce qui légitime le changement de variable. Alors $\cos t = \frac{1-u^2}{1+u^2}$, $\mathrm{d}t = \frac{2\,\mathrm{d}u}{1+u^2}$, et $t \in [-\frac{\pi}{2}, \frac{\pi}{2}]$ correspond à $u \in [-1, 1]$. De plus
 
 $$1 - x\cos t = 1 - x\frac{1-u^2}{1+u^2} = \frac{(1-x) + (1+x)u^2}{1+u^2},$$
 
@@ -614,7 +619,7 @@ $$\boxed{\mathbb{E}(X) = s - 1 + \frac{1}{p}, \qquad \mathbb{V}(X) = \frac{1-p}{
 
 #### Solution
 
-On a $|X - d| = (d - X)\mathbf{1}_{\{X \leq d\}} + (X - d)\mathbf{1}_{\{X > d\}}$. Par définition de l'espérance (la série converge absolument car $X$ admet une espérance, Q29) :
+On a $|X - d| = (d - X)\mathbf{1}_{\{X \leq d\}} + (X - d)\mathbf{1}_{\{X > d\}}$. Par le théorème de transfert (la série converge absolument car $|n - d| \leq n + d$ et $X$ admet une espérance, Q29) :
 
 $$D_s = \mathbb{E}(|X-d|) = \sum_{n \geq s} |n-d|\,\mathbb{P}(X = n) = \sum_{n=s}^{d} (d-n)\,\mathbb{P}(X = n) + \sum_{n=d+1}^{+\infty} (n-d)\,\mathbb{P}(X = n).$$
 
@@ -681,21 +686,25 @@ $$\boxed{S_1 = d - s - 9 + 9\left(\frac{9}{10}\right)^{d-s}.}$$
 > Écrire $\mathbb{E}(X - d) = \sum (n-d)\mathbb{P}(X=n)$ en coupant en $n \leq d$ et $n > d$ : on reconnaît $-S_1 + S_2$.
 
 > [!INDICATION]
-> En déduire $S_2 = S_1 + \mathbb{E}(X) - d$ avec $\mathbb{E}(X) = s - 1 + 10$ (Q29), puis $D_s = S_1 + S_2 = 2S_1 + s + 9 - d$.
+> En déduire $S_2 = S_1 + \mathbb{E}(X) - d$ avec $\mathbb{E}(X) = s - 1 + 10$ (Q29), puis simplifier avec Q33 : il ne reste qu'un multiple de $\left(\frac{9}{10}\right)^{d-s}$. Enfin $D_s = S_1 + S_2$.
 
 #### Solution
 
-Par définition de l'espérance :
+Par le théorème de transfert ($X - d$ admet une espérance, Q29) :
 
 $$\mathbb{E}(X - d) = \sum_{n \geq s}(n-d)\mathbb{P}(X = n) = \sum_{n=s}^{d}(n-d)\mathbb{P}(X=n) + \sum_{n=d+1}^{+\infty}(n-d)\mathbb{P}(X=n) = -S_1 + S_2.$$
 
 Donc $S_2 - S_1 = \mathbb{E}(X - d) = \mathbb{E}(X) - d = \left(s - 1 + \frac{1}{p}\right) - d = s - 1 + 10 - d = s + 9 - d$ (Q29 avec $p = \frac{1}{10}$).
 
-Ainsi $S_2 = S_1 + s + 9 - d$ et, d'après Q33 :
+Ainsi, d'après Q33 :
 
-$$D_s = S_1 + S_2 = 2S_1 + s + 9 - d = 2\left[ d - s - 9 + 9\left(\frac{9}{10}\right)^{d-s} \right] + s + 9 - d.$$
+$$S_2 = S_1 + s + 9 - d = \left[ d - s - 9 + 9\left(\frac{9}{10}\right)^{d-s} \right] + s + 9 - d = 9\left(\frac{9}{10}\right)^{d-s},$$
 
-$$\boxed{S_2 = S_1 + s + 9 - d, \qquad D_s = d - s - 9 + 18\left(\frac{9}{10}\right)^{d-s}.}$$
+puis
+
+$$D_s = S_1 + S_2 = d - s - 9 + 9\left(\frac{9}{10}\right)^{d-s} + 9\left(\frac{9}{10}\right)^{d-s}.$$
+
+$$\boxed{S_2 = 9\left(\frac{9}{10}\right)^{d-s}, \qquad D_s = d - s - 9 + 18\left(\frac{9}{10}\right)^{d-s}.}$$
 
 > [!PIEGE]
 > Ne pas confondre $S_2 - S_1$ avec $S_2 + S_1$ : le signe de $(n - d)$ change en $n = d$, c'est exactement ce qui fait apparaître $\mathbb{E}(X - d)$.
@@ -791,10 +800,10 @@ def distance(s, d, p):
 
 ## Bilan
 
-- **Problème 1** : $A = \frac{1}{2}\begin{pmatrix} 1 & -\sqrt{2} & 1 \\ \sqrt{2} & 0 & -\sqrt{2} \\ 1 & \sqrt{2} & 1 \end{pmatrix}$ est orthogonale (colonnes orthonormées), de déterminant 1 ; c'est la rotation d'axe $\operatorname{Vect}((1,0,1)^{\mathsf T})$ et d'angle $+\frac{\pi}{2}$ (signe lu sur $\det(j, Aj, u) = \sqrt{2} > 0$, avec $\operatorname{tr}A = 1 + 2\cos\theta$). Sur $E$ muni de $\phi(M,M') = aa' + 2bb' + cc'$, $B = (\begin{pmatrix}1&0\\0&0\end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix}0&1\\1&0\end{pmatrix}, \begin{pmatrix}0&0\\0&1\end{pmatrix})$ est orthonormée, $\mathrm{Mat}_B(f) = A$, et $B' = (\frac{1}{\sqrt{2}}I_2, \frac{1}{\sqrt{2}}\begin{pmatrix}0&1\\1&0\end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix}-1&0\\0&1\end{pmatrix})$ donne $\mathrm{Mat}_{B'}(f) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{pmatrix}$. Enfin $f$ conserve trace ($a+c$) et déterminant ($ac - b^2$).
+- **Problème 1** : $A = \frac{1}{2}\begin{pmatrix} 1 & -\sqrt{2} & 1 \\ \sqrt{2} & 0 & -\sqrt{2} \\ 1 & \sqrt{2} & 1 \end{pmatrix}$ est orthogonale (colonnes orthonormées), de déterminant 1 ; c'est la rotation d'axe $\operatorname{Vect}((1,0,1)^{\mathsf T})$ et d'angle $+\frac{\pi}{2}$ (signe lu sur $\det(j, Aj, u) = \sqrt{2} > 0$, avec $\operatorname{tr}A = 1 + 2\cos\theta$). Sur $E$ muni de $\phi(M,M') = aa' + 2bb' + cc'$, $\mathcal{B} = (\begin{pmatrix}1&0\\0&0\end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix}0&1\\1&0\end{pmatrix}, \begin{pmatrix}0&0\\0&1\end{pmatrix})$ est orthonormée, $\mathrm{Mat}_{\mathcal{B}}(f) = A$, et $\mathcal{B}' = (\frac{1}{\sqrt{2}}I_2, \frac{1}{\sqrt{2}}\begin{pmatrix}0&1\\1&0\end{pmatrix}, \frac{1}{\sqrt{2}}\begin{pmatrix}-1&0\\0&1\end{pmatrix})$ donne $\mathrm{Mat}_{\mathcal{B}'}(f) = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 0 & -1 \\ 0 & 1 & 0 \end{pmatrix}$. Enfin $f$ conserve trace ($a+c$) et déterminant ($ac - b^2$).
 - **Problème 2** : $u_0 = \pi$, $u_1 = 2$, $u_2 = \frac{\pi}{2}$ ; $(u_n)$ décroissante, $(n+1)u_{n+1} = nu_{n-1}$ (IPP), $v_n = (n+1)u_{n+1}u_n = 2\pi$ (suite auxiliaire constante), d'où $\sqrt{\frac{2\pi}{n+1}} \leq u_n \leq \sqrt{\frac{2\pi}{n}}$ et $u_n \sim \sqrt{2\pi/n}$. La série $\sum u_n$ diverge (Riemann $\alpha = \frac{1}{2}$), le rayon vaut $R = 1$ (d'Alembert), et pour $|x| < 1$ : $S(x) = \sum u_n x^n = \int_{-\pi/2}^{\pi/2}\frac{\mathrm{d}t}{1 - x\cos t} = \int_{-1}^{1}\frac{2\,\mathrm{d}u}{(1-x) + (1+x)u^2} = \frac{2(\pi - \arccos x)}{\sqrt{1-x^2}}$ (vérifié en $x = 0$ : $S(0) = \pi$).
-- **Problème 3** : $\mathbb{P}(X = n) = p(1-p)^{n-s}$ pour $n \geq s$ ; $Y = X - s + 1 \sim \mathcal{G}(p)$ sur $\mathbb{N}^*$, $\mathbb{E}(X) = s - 1 + \frac{1}{p}$, $\mathbb{V}(X) = \frac{1-p}{p^2}$ ; pour $p = \frac{1}{10}$ : $S_1 = d - s - 9 + 9(\frac{9}{10})^{d-s}$ et $D_s = d - s - 9 + 18(\frac{9}{10})^{d-s}$. En général $D_{s+1} - D_s = 2(1-p)^{d-s} - 1$, et $D_s$ est minimale au plus petit entier $s$ strictement supérieur à $\alpha = d + \frac{\ln 2}{\ln(1-p)}$ ; pour $p = \frac{1}{10}$, comme $\alpha \in ]d-7, d-6[$, ce seuil vaut $s = d - 6$ (commencer à chercher 6 places avant l'arrivée).
+- **Problème 3** : $\mathbb{P}(X = n) = p(1-p)^{n-s}$ pour $n \geq s$ ; $Y = X - s + 1 \sim \mathcal{G}(p)$ sur $\mathbb{N}^*$, $\mathbb{E}(X) = s - 1 + \frac{1}{p}$, $\mathbb{V}(X) = \frac{1-p}{p^2}$ ; pour $p = \frac{1}{10}$ : $S_1 = d - s - 9 + 9(\frac{9}{10})^{d-s}$, $S_2 = 9(\frac{9}{10})^{d-s}$ et $D_s = d - s - 9 + 18(\frac{9}{10})^{d-s}$. En général $D_{s+1} - D_s = 2(1-p)^{d-s} - 1$, et $D_s$ est minimale au plus petit entier $s$ strictement supérieur à $\alpha = d + \frac{\ln 2}{\ln(1-p)}$ ; pour $p = \frac{1}{10}$, comme $\alpha \in ]d-7, d-6[$, ce seuil vaut $s = d - 6$ (commencer à chercher 6 places avant l'arrivée).
 
-Méthodes à retenir : colonnes orthonormées pour $A^{\mathsf T}A = I_3$ ; $\operatorname{tr}A = 1 + 2\cos\theta$ et $\det(v, Av, u)$ pour caractériser une rotation ; IPP avec $\cos t\,\mathrm{d}t$ pour les intégrales de Wallis, puis produit $u_{n+1}u_n$ pour linéariser la récurrence ; encadrement par monotonie pour obtenir un équivalent ; somme géométrique finie puis passage à la limite pour sommer une série entière ; $u = \tan(t/2)$ pour les intégrales rationnelles en $\cos t$ ; loi géométrique décalée et différence finie $D_{s+1} - D_s$ pour optimiser un seuil entier.
+Méthodes à retenir : colonnes orthonormées pour $A^{\mathsf T}A = I_3$ ; $\operatorname{tr}A = 1 + 2\cos\theta$ et $\det(v, Av, u)$ pour caractériser une rotation ; IPP avec $\cos t\,\mathrm{d}t$ pour les intégrales de Wallis, puis produit $(n+1)u_{n+1}u_n$, invariant tiré de la récurrence ; encadrement par monotonie pour obtenir un équivalent ; somme géométrique finie puis passage à la limite pour sommer une série entière ; $u = \tan(t/2)$ pour les intégrales rationnelles en $\cos t$ ; loi géométrique décalée et différence finie $D_{s+1} - D_s$ pour optimiser un seuil entier.
 
 Prérequis à revoir si besoin : classification des isométries de $\mathbb{R}^3$ ; produit scalaire et base orthonormée ; intégration par parties ; règle de d'Alembert et séries de Riemann ; changement de variable $u = \tan(t/2)$ ; loi géométrique, espérance et variance ; étude de signe d'une différence finie.

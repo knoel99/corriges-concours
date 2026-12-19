@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/33977f5e6e4be3cab0e7f4a6383cb1490a53f0ac#diff-05d4f0479eee95016503919dc6e1577fec2d84fd000e008ee8eba27e025d3c0a) |
 
 ## Présentation du sujet
 
-Épreuve spécifique de Sciences industrielles du concours CCINP, filière MP, session 2019 (jeudi 2 mai, 14 h – 18 h, durée 4 h, calculatrices autorisées). Le sujet (16 pages + 1 page d'annexe, 4 pages de documents réponse) porte sur la **réplique terrestre du système InSIGHT** (mission CNES d'exploration de la structure interne de Mars) et plus précisément sur le sous-système **SEIS** (sismomètre) et son **système de déploiement DPL** : un bras articulé à deux segments (bras 1, avant-bras 2) actionné par deux moto-réducteurs pas à pas déploie la sphère SEIS, dont les trois pieds sont réglés en position par des vérins électriques asservis.
+Épreuve spécifique de Sciences industrielles du concours CCINP, filière MP, session 2019 (jeudi 2 mai, 14 h – 18 h, durée 4 h, calculatrices autorisées). Le sujet (16 pages, annexes en page 16, 4 pages de documents réponse) porte sur la **réplique terrestre du système InSIGHT** (mission CNES d'exploration de la structure interne de Mars) et plus précisément sur le sous-système **SEIS** (sismomètre) et son **système de déploiement DPL** : un bras articulé à deux segments (bras 1, avant-bras 2) actionné par deux moto-réducteurs pas à pas déploie la sphère SEIS, dont les trois pieds sont réglés en position par des vérins électriques asservis.
 
 Le sujet comporte **sept parties indépendantes et 35 questions** :
 
@@ -21,7 +22,7 @@ Le sujet comporte **sept parties indépendantes et 35 questions** :
 - **Partie VII — Base de données (Q31–Q34, informatique pour tous)** : clés primaires et requêtes SQL sur les tables Sismique, LargeBande, CourteBande ;
 - **Synthèse globale (Q35)** : tableau de validation des exigences 002 à 008.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures et documents réponse graphiques (diagrammes SysML, schémas cinématiques, DR1–DR3, courbes de la figure 13, DR5) sont des images. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
+**Lectures graphiques** : les valeurs tirées du DR2 (Q18) et des courbes de la figure 13 (Q25) sont lues sur le sujet, à la précision d'une lecture de graduations ; les tracés à faire sur les documents réponse (DR1, DR3, DR5) sont décrits en texte et en tableaux.
 
 ## Partie I — Validation des capacités de positionnement du système de déploiement
 
@@ -91,7 +92,7 @@ $$
 \boxed{\theta_1 = \arctan\frac{Y_P}{X_P} - \frac{\theta_2}{2}}
 $$
 
-(arctan lu à 2π près selon les quadrants). **Conclusion** : la position $(X_P, Y_P)$ de la pince est entièrement déterminée par les deux variables angulaires $(\theta_1, \theta_2)$ : **l'exigence 002 est validée**.
+(arctan n'est défini qu'à π près : on retient la détermination compatible avec le signe de $X_P$, comme le fait atan2). **Conclusion** : la position $(X_P, Y_P)$ de la pince est entièrement déterminée par les deux variables angulaires $(\theta_1, \theta_2)$ : **l'exigence 002 est validée**.
 
 ## Partie II — Validation du non-dépassement de la vitesse de la sphère SEIS
 
@@ -127,7 +128,7 @@ $$
 #### Solution
 **Système isolé** : $\Sigma = \{1, 2, S\}$. **Théorème utilisé** : théorème du moment statique en O autour de l'axe $(O,\vec{z_0})$ (somme des moments en O des actions extérieures nulle).
 
-Actions extérieures à Σ : poids de 1 en $G_1$ ($\overrightarrow{OG_1} = \frac{L}{2}\vec{x_1}$), poids de 2 en $G_2$ ($\overrightarrow{OG_2} = L\vec{x_1} + \frac{L}{2}\vec{x_2}$), poids de S en $G_S$ ($\overrightarrow{OG_S} = L\vec{x_1} + L\vec{x_2} - R\vec{y_0}$), couple $C_{01}\vec{z_0}$ du moto-réducteur M01. Le couple de M02 est intérieur à Σ (1 et 2 appartiennent à Σ) ; la liaison pivot en O ne transmet pas de moment en O. Avec $\vec{g} = -g\vec{y_0}$, on a $\vec{x_1}\wedge\vec{y_0} = \cos\theta_1\,\vec{z_0}$ et $\vec{x_2}\wedge\vec{y_0} = \cos(\theta_1+\theta_2)\,\vec{z_0}$ (le terme en $-R\vec{y_0}$ ne contribue pas au moment). D'où :
+Actions extérieures à Σ : poids de 1 en $G_1$ ($\overrightarrow{OG_1} = \frac{L}{2}\vec{x_1}$), poids de 2 en $G_2$ ($\overrightarrow{OG_2} = L\vec{x_1} + \frac{L}{2}\vec{x_2}$), poids de S en $G_S$ ($\overrightarrow{OG_S} = L\vec{x_1} + L\vec{x_2} - R\vec{y_0}$), couple $C_{01}\vec{z_0}$ du moto-réducteur M01. Le couple de M02 est intérieur à Σ (1 et 2 appartiennent à Σ) ; la liaison pivot parfaite d'axe $(O,\vec{z_0})$ n'exerce aucun moment selon $\vec{z_0}$. Avec $\vec{g} = -g\vec{y_0}$, on a $\vec{x_1}\wedge\vec{y_0} = \cos\theta_1\,\vec{z_0}$ et $\vec{x_2}\wedge\vec{y_0} = \cos(\theta_1+\theta_2)\,\vec{z_0}$ (le terme en $-R\vec{y_0}$ ne contribue pas au moment). D'où :
 
 $$
 C_{01} = gL\left[\left(\frac{m_1}{2}+m_2+m_S\right)\cos\theta_1 + \left(\frac{m_2}{2}+m_S\right)\cos(\theta_1+\theta_2)\right]
@@ -209,7 +210,7 @@ Données : $M = 1$ kg ; $r = 0{,}01$ ; $\eta_r = 0{,}95$ ; $p_{vis} = 12$ mm ; $
 
 ### Q13
 #### Solution
-**Système isolé** : l'écrou. **Principe utilisé** : principe fondamental de la statique (résultante des forces nulle). Forces appliquées à l'écrou : son poids $\vec{P} = -Mg\,\vec{u}$ (vertical descendant) et l'effort $\vec{F}$ développé par le vérin (résultante de l'action de la vis sur l'écrou, selon la tige) :
+**Système isolé** : l'écrou. **Principe utilisé** : principe fondamental de la statique (résultante des forces nulle). Forces appliquées à l'écrou (la masse du système vis-écrou est négligeable) : le poids $\vec{P} = -Mg\,\vec{y_0}$ de la masse M à déplacer, qui s'applique sur l'écrou, et l'effort $\vec{F} = F\,\vec{y_0}$ développé par le vérin (action de la vis sur l'écrou, selon l'axe de la tige) :
 
 $$
 \vec{F} + \vec{P} = \vec{0}
@@ -246,7 +247,7 @@ En Laplace (conditions d'Heaviside), à partir de $u = e + Ri + L\frac{di}{dt}$,
 
 Schéma-bloc (DR1) :
 
-```
+```text
           E(p) = Ke·Ω(p)
             |
             v (entrée -)
@@ -255,7 +256,7 @@ U(p) --> (S) --> ε(p) --> [1/(R+Lp)] --> I(p) --> [Kc] --> Cm(p)
 
 ### Q16
 #### Solution
-**Principe utilisé** : théorème de la résultante dynamique appliqué au rotor, projeté sur l'axe de rotation : $J\frac{d\omega}{dt} = C_m - C_r - f\omega$. En Laplace :
+**Théorème utilisé** : théorème du moment dynamique appliqué à l'ensemble en rotation ramené à l'arbre moteur (inertie équivalente $J$), en projection sur l'axe de rotation : $J\frac{d\omega}{dt} = C_m - C_r - f\omega$. En Laplace :
 
 $$
 (Jp + f)\,\Omega(p) = C_m(p) - C_r(p)
@@ -263,7 +264,7 @@ $$
 
 Schéma-bloc (DR1, suite) : $C_m(p) \to$ comparateur $(\,-C_r(p)\,) \to \dfrac{1}{Jp+f} \to \Omega(p)$ :
 
-```
+```text
 Cm(p) --> (S) --> [1/(Jp+f)] --> Ω(p)
             ^
             | (entrée -)
@@ -272,7 +273,7 @@ Cm(p) --> (S) --> [1/(Jp+f)] --> Ω(p)
 
 ### Q17
 #### Solution
-Avec $C_r = 0$, la chaîne directe vaut $\dfrac{K_c}{(R+Lp)(Jp+f)}$ avec retour unitaire $K_eK_c$ (produit des blocs $K_e$ et $K_c$) :
+Avec $C_r = 0$, la chaîne directe vaut $\dfrac{K_c}{(R+Lp)(Jp+f)}$ et la chaîne de retour (f.c.e.m.) vaut $K_e$ ; la formule de Black donne :
 
 $$
 F_{m1}(p) = \frac{K_c}{(R+Lp)(Jp+f) + K_eK_c}
@@ -306,21 +307,27 @@ avec $\omega_0 \approx 1{,}25\times10^{4}$ rad/s et $\xi \approx 2{,}0$.
 
 ### Q18
 #### Solution
-Sur le DR2, la réponse à un échelon de 12 V est une courbe sans dépassement qui admet une asymptote horizontale : comportement de **système du 1er ordre**. Lecture graphique : valeur finale $5$ rad/s, temps de montée 10 %–90 % de $0{,}6$ ms, d'où :
+Sur le DR2, la réponse à l'échelon de 12 V part avec une tangente à l'origine non nulle, sans dépassement ni oscillation, et tend vers une asymptote horizontale : c'est l'allure d'un **système du 1er ordre**.
+
+Échelles du DR2 : une division verticale vaut 5 rad/s et une division horizontale vaut 0,6 ms (ce sont les deux repères cotés, pas des valeurs de la réponse). La vitesse monte d'environ 6,5 divisions, soit $\omega_\infty \approx 32$ rad/s pour un échelon $U_0 = 12$ V :
 
 $$
-\boxed{F_0 = \frac{5}{12} \approx 0{,}417\ (\text{rad/s})/\text{V}}
+\boxed{F_0 = \frac{\omega_\infty}{U_0} \approx \frac{32}{12} \approx 2{,}7\ (\text{rad/s})/\text{V}}
 $$
 
-$$
-T_0 = \frac{0{,}6\ \text{ms}}{2{,}2} \approx 0{,}28\ \text{ms} = 2{,}8\times10^{-4}\ \text{s}
-$$
+$T_0$ est l'instant où $\omega$ atteint 63 % de $\omega_\infty$ (environ 20 rad/s, 4 divisions au-dessus du niveau initial). Ce point est atteint moins d'une demi-division après l'échelon : $T_0$ vaut au plus 0,3 ms environ. L'énoncé retient ensuite $T_0 = 0{,}28$ ms dans la FTBO donnée après Q20 ; on adopte cette valeur :
 
 $$
-\boxed{F_{m2}(p) = \frac{F_0}{1 + T_0 p} = \frac{0{,}417}{1 + 2{,}8\times10^{-4}p}}
+\boxed{F_{m2}(p) = \frac{F_0}{1 + T_0 p} \approx \frac{2{,}7}{1 + 2{,}8\times10^{-4}p}}
 $$
 
-**Hypothèse simplificatrice** : l'inductance de l'induit est négligeable devant R, c'est-à-dire $L\frac{di}{dt} \approx 0$ (constante de temps électrique $\tau_e = L/R = 20$ µs très inférieure à la constante de temps mécanique $T_0 \approx 280$ µs ; le pôle rapide est négligeable devant le pôle dominant, ce qui réduit Fm1 du 2nd ordre à un 1er ordre).
+**Hypothèse simplificatrice** : l'inductance de l'induit est négligeable, $L\frac{di}{dt} \approx 0$. La constante de temps électrique $\tau_e = L/R = 20$ µs est très inférieure à la constante de temps mécanique : le pôle électrique, rapide, est négligeable devant le pôle dominant. Avec $L = 0$, $F_{m1}$ devient un 1er ordre :
+
+$$
+F_{m1}(p) \approx \frac{K_c}{R(Jp+f) + K_eK_c} = \frac{\dfrac{K_c}{Rf+K_eK_c}}{1 + \dfrac{RJ}{Rf+K_eK_c}\,p}
+$$
+
+de gain statique $\approx 2{,}81$ (rad/s)/V et de constante de temps $RJ/(Rf+K_eK_c) \approx 0{,}32$ ms, du même ordre que les valeurs relevées sur le DR2.
 
 ### Q19
 #### Solution
@@ -330,25 +337,35 @@ $$
 \boxed{M(p) = \frac{1}{p}}
 $$
 
-Le gain de l'ensemble réducteur + vis-écrou vaut $K_{red} = \dfrac{r\,p_{vis}}{2\pi} = \dfrac{0{,}01 \times 0{,}012}{2\pi} \approx 1{,}91\times10^{-5}$ m/rad. Pour garantir un bon asservissement, on rend unitaire le gain de la chaîne adaptateur + hacheur + MCC, soit $K_{adapt}K_HF_0 = 1$ :
+Le gain de l'ensemble réducteur + vis-écrou vaut $K_{red} = \dfrac{r\,p_{vis}}{2\pi} = \dfrac{0{,}01 \times 0{,}012}{2\pi} \approx 1{,}91\times10^{-5}$ m/rad.
+
+Le bloc $K_{adapt}$ est hors de la boucle : il convertit la consigne $d_c$ (en m) en une grandeur comparable à la mesure $K_{capt}\,d$ (en impulsions). L'écart vaut $\varepsilon(p) = K_{adapt}D_c(p) - K_{capt}D(p)$. Pour un bon asservissement, cet écart doit être nul exactement quand la position atteint la consigne ($D = D_c$), d'où :
 
 $$
-\boxed{K_{adapt} = \frac{1}{K_H F_0} = \frac{1}{1{,}163 \times 0{,}417} \approx 2{,}06}
+\boxed{K_{adapt} = K_{capt} = 588\ \text{impulsions/m}}
 $$
 
-On retrouve bien la GBO numérique donnée ensuite : $GBO = K_{adapt}K_HF_0\dfrac{1}{1+T_0p}K_{red}\dfrac{1}{p}K_{capt} = \dfrac{K_{red}K_{capt}}{p(1+T_0p)} \approx \dfrac{0{,}0112}{p(0{,}00028p+1)}$.
+On a alors $\varepsilon(p) = K_{capt}\,[D_c(p) - D(p)]$ : l'écart est l'image de l'erreur de position.
 
 ### Q20
 #### Solution
+Avec $C_0(p) = 1$, la FTBO est le produit des blocs de la boucle, de $\varepsilon$ à la sortie du capteur ($K_{adapt}$, hors boucle, n'y figure pas) :
+
 $$
-GBO(p) = \frac{0{,}0112}{p\,(1 + 2{,}8\times10^{-4}p)} = \frac{K}{p(1+\tau p)}
+GBO(p) = K_H\,\frac{F_0}{1+T_0p}\,K_{red}\,\frac{1}{p}\,K_{capt}
 $$
 
-avec $K = 0{,}0112$ et $\tau = 2{,}8\times10^{-4}$ s. **Classe de la FTBO : 1** (un intégrateur pur). **Précision** : pour un asservissement de classe ≥ 1, l'erreur statique de position est nulle en réponse à un échelon de consigne : **le système est précis en position** (exigence 005 satisfaite).
+$$
+\boxed{GBO(p) = \frac{K_{BO}}{p\,(1+T_0p)}}
+$$
+
+avec $K_{BO} = K_H\,F_0\,K_{red}\,K_{capt}$ (en $\text{s}^{-1}$). **Classe de la FTBO : 1** (un intégrateur pur, venant de $M(p) = 1/p$). **Précision** : la FTBO étant de classe 1 et $K_{adapt} = K_{capt}$, l'erreur statique de position en réponse à un échelon de consigne est nulle : **le système est précis en position** (exigence 005 satisfaite).
+
+Valeurs numériques : l'énoncé donne ensuite $K_{BO} = 0{,}0112\ \text{s}^{-1}$ et $T_0 = 2{,}8\times10^{-4}$ s. Comme $K_{red}K_{capt} = 19{,}1\times10^{-6} \times 588 \approx 0{,}0112$, cette valeur correspond à $K_HF_0 \approx 1$. Avec $F_0 \approx 2{,}7$ lu au DR2, on trouverait $K_{BO} \approx 0{,}035\ \text{s}^{-1}$ : on signale cet écart et l'on utilise la valeur de l'énoncé pour la suite.
 
 ### Q21
 #### Solution
-Diagramme de Bode de $GBO(j\omega) = \dfrac{0{,}0112}{j\omega(1+j\tau\omega)}$ : gain $20\log_{10}\dfrac{0{,}0112}{\omega}$ à basse fréquence (pente −20 dB/décade), cassure à $\omega_1 = 1/\tau \approx 3571$ rad/s (pente −40 dB/décade au-delà) ; phase de −90° à basse fréquence tendant vers −180°. La pulsation de coupure à 0 dB vérifie $0{,}0112 = \omega_c\sqrt{1+(\tau\omega_c)^2}$, et comme $\omega_c \ll \omega_1$ :
+Diagramme de Bode de $GBO(j\omega) = \dfrac{0{,}0112}{j\omega(1+j\tau\omega)}$ : gain $20\log_{10}\dfrac{0{,}0112}{\omega}$ à basse fréquence (pente −20 dB/décade), cassure à $\omega_1 = 1/\tau \approx 3571$ rad/s (pente −40 dB/décade au-delà) ; phase de −90° à basse fréquence tendant vers −180°. Repères pour le tracé : le gain asymptotique vaut −39 dB à 1 rad/s ($20\log_{10}0{,}0112$) et environ −110 dB à la cassure ; la courbe réelle y passe 3 dB sous les asymptotes et la phase y vaut −135°. La pulsation de coupure à 0 dB vérifie $0{,}0112 = \omega_c\sqrt{1+(\tau\omega_c)^2}$, et comme $\omega_c \ll \omega_1$ :
 
 $$
 \omega_c \approx 0{,}0112\ \text{rad/s}
@@ -368,6 +385,8 @@ $$
 
 ### Q22
 #### Solution
+Comme $K_{adapt} = K_{capt}$, la boucle se ramène à un retour unitaire :
+
 $$
 GBF(p) = \frac{GBO(p)}{1+GBO(p)} = \frac{0{,}0112}{0{,}00028p^2 + p + 0{,}0112} = \frac{1}{1 + 89{,}3\,p + 0{,}025\,p^2}
 $$
@@ -386,7 +405,7 @@ $$
 \xi \approx 282
 $$
 
-Puisque $\xi > \frac{1}{2}$, le temps de réponse à 5 % vaut $t_{r5\%} \approx \dfrac{6\xi}{\omega_0}$ :
+Puisque $\xi > \frac{1}{\sqrt{2}}$, le temps de réponse à 5 % vaut $t_{r5\%} \approx \dfrac{6\xi}{\omega_0}$ :
 
 $$
 \boxed{t_{r5\%} \approx \frac{6 \times 282}{6{,}32} \approx 268\ \text{s}}
@@ -408,7 +427,7 @@ $$
 \boxed{K_{D1} = \frac{\omega_c\sqrt{1+(0{,}00028\,\omega_c)^2}}{0{,}0112} \approx \frac{1300 \times 1{,}064}{0{,}0112} \approx 1{,}2\times10^{5}}
 $$
 
-(lecture graphique sur le DR3 ; la figure 13 retient $K_{D1} = 220\,000$ pour le tracé). **Cette valeur n'est pas réaliste** : un gain de l'ordre de $10^5$ provoque la saturation du hacheur (tension bornée), des dépassements et une grande sensibilité au bruit.
+(sur le DR3 : on lit la pulsation où la phase vaut −110°, puis le gain qui y manque pour atteindre 0 dB). Une marge supérieure à 70° impose donc $K_D \le 1{,}2\times10^5$ ; la figure 13 utilise $K_{D1} = 220\,000$, valeur plus forte (voir Q25). **Cette valeur n'est pas réaliste** : un gain de l'ordre de $10^5$ provoque la saturation du hacheur (tension bornée), des dépassements et une grande sensibilité au bruit.
 
 ### Q24
 #### Solution
@@ -418,7 +437,7 @@ $$
 GBF(p) = \frac{1}{\dfrac{0{,}025}{K_D}p^2 + \dfrac{89}{K_D}p + 1}
 $$
 
-soit $\omega_0 = \sqrt{\dfrac{K_D}{0{,}025}} = \sqrt{40K_D}$ et $\dfrac{2\xi}{\omega_0} = \dfrac{89}{K_D}$, donc $\xi = \dfrac{281}{\sqrt{K_D}}$ (condition $\xi > 1$ vérifiée tant que $K_D < 79\,200$). Avec $\xi > \frac{1}{2}$, $t_{r5\%} \approx \dfrac{6\xi}{\omega_0}$ :
+soit $\omega_0 = \sqrt{\dfrac{K_D}{0{,}025}} = \sqrt{40K_D}$ et $\dfrac{2\xi}{\omega_0} = \dfrac{89}{K_D}$, donc $\xi = \dfrac{281}{\sqrt{K_D}}$ (condition $\xi > 1$ vérifiée tant que $K_D < 79\,200$). Avec $\xi > \frac{1}{\sqrt{2}}$, $t_{r5\%} \approx \dfrac{6\xi}{\omega_0}$ :
 
 $$
 t_{r5\%} \approx \frac{6 \times 281}{\sqrt{40}\,K_D} \approx \frac{267}{K_D}
@@ -434,7 +453,12 @@ $$
 
 ### Q25
 #### Solution
-Figure 13 (échelon de consigne de 10 cm) : à gauche ($K_{D1} = 220\,000$), la réponse est très rapide ($t_{r5\%}$ de l'ordre de quelques millisecondes, très inférieur à 5 s : exigence 004 satisfaite), mais le gain énorme ($\approx 10^5$) est peu réaliste — saturation du hacheur, marge de phase effective réduite, risque de dépassement. À droite ($K_{D2} = 53$), la réponse est lente ($t_{r5\%} \approx 5$ s, exigence 004 atteinte à la limite) mais sans dépassement ($\xi > 1$) avec une marge de phase confortable ($\approx 90°$ : exigence 006 satisfaite). **Le correcteur le plus pertinent est $K_{D2} = 53$** : gain réaliste, stabilité assurée (marge de phase > 70°), précision assurée (classe 1 → erreur statique nulle, exigence 005) et rapidité conforme à l'imposé ($t_{r5\%} = 5$ s).
+Figure 13 (échelon de consigne de 10 cm) :
+
+- à gauche ($K_{D1} = 220\,000$), la sortie atteint 0,1 m en 1 ms environ et s'y stabilise vers 2 ms : $t_{r5\%}$ de l'ordre de 2 ms, très inférieur à 5 s (exigence 004 satisfaite), sans erreur statique (005). Mais la courbe présente un **dépassement d'environ 10 %** (maximum proche de 0,11 m) : l'exigence 006 (« pas de dépassement ») **n'est pas respectée**. C'est cohérent avec le calcul : ce gain, supérieur à la valeur trouvée en Q23, ne laisse qu'environ 59° de marge de phase ($\xi \approx 281/\sqrt{220\,000} \approx 0{,}6$ en boucle fermée). Le gain est en outre irréaliste (saturation du hacheur, sensibilité au bruit) ;
+- à droite ($K_{D2} = 53$), la réponse est lente et apériodique, sans dépassement ($\xi > 1$), avec une marge de phase confortable ($\approx 90°$ : exigence 006 satisfaite) et sans erreur statique (005) ; elle atteint 95 % de la consigne (0,095 m) vers 5 s : exigence 004 atteinte à la limite.
+
+**Le correcteur le plus pertinent est $K_{D2} = 53$** : gain réaliste, stabilité assurée (marge de phase > 70°), précision assurée (classe 1 → erreur statique nulle, exigence 005) et rapidité conforme à l'imposé ($t_{r5\%} = 5$ s).
 
 ## Partie VI — Analyse de la loi de commande (informatique pour tous)
 
@@ -560,8 +584,8 @@ Les parties III et IV ne valident pas directement une exigence du diagramme 002�
 - **Partie II (vitesse)** : $\vec{V}(P,2/R_0) = L\dot\theta_1\vec{y_1}+L(\dot\theta_1+\dot\theta_2)\vec{y_2}$ ; translation circulaire $\Leftrightarrow \dot\theta_2=-\dot\theta_1$ ; vitesse de la pince $= L\lvert\Omega_{1/0}\rvert \le 20$ mm/s → $\lvert\Omega_{1/0}\rvert_{\max} = 0{,}04$ rad/s.
 - **Partie III (statique)** : TMS en O sur $\Sigma=\{1,2,S\}$ → $C_{01} = gL[(\frac{m_1}{2}+m_2+m_S)\cos\theta_1+(\frac{m_2}{2}+m_S)\cos(\theta_1+\theta_2)]$, maximale à $\theta_1=\theta_2=0$ (bras horizontal tendu) : $C_{01\max}\approx 15{,}2$ N·m ; $C_{m1\min} = C_{01\max}/\lambda \approx 0{,}186$ N·m.
 - **Partie IV (dynamique)** : plans de symétrie → matrice d'inertie diagonale ; Huygens $K_{O1} = K_1+m_1L^2/4$ ; $K_{O\Sigma} = K_{O1}+K_{O2}+K_{OS}$ ; TMC à $\theta_2=0$ : $C_{01} = K_{O\Sigma}\ddot\theta_1 + gL(\frac{m_1}{2}+\frac{3m_2}{2}+2m_S)\cos\theta_1$ ; si $K_{O\Sigma}$ négligeable, $C_{01}\approx 15{,}2$ N·m au voisinage de $\theta_1=0$.
-- **Partie V (vérin asservi)** : $F = Mg = 9{,}81$ N ; $C_r = \frac{Mg\,p_{vis}r}{2\pi\eta_v\eta_r}\approx 2{,}05\times10^{-4}$ N·m ; MCC : $F_{m1}$ du 2nd ordre ($G\approx 2{,}81$, $\omega_0\approx 1{,}25\times10^4$ rad/s, $\xi\approx 2$), modèle expérimental du 1er ordre $F_{m2}=\frac{0{,}417}{1+2{,}8\times10^{-4}p}$ (hypothèse $L$ négligeable, $\tau_e=20$ µs $\ll T_0$) ; $M(p)=1/p$, $K_{adapt}=1/(K_HF_0)\approx 2{,}06$ ; $GBO=\frac{0{,}0112}{p(0{,}00028p+1)}$ classe 1 → erreur statique nulle (005 validée), marge de phase $\approx 90°$ (006 validée), mais $t_{r5\%}\approx 268$ s avec $C_0=1$ (004 non validée) ; $K_{D1}\approx 1{,}2\times10^5$ pour 70° (peu réaliste) ; $t_{r5\%}\approx 267/K_D$ → $K_{D2}\approx 53$ pour $t_{r5\%}=5$ s avec $\xi>1$ ; on retient $K_{D2}$.
+- **Partie V (vérin asservi)** : $F = Mg = 9{,}81$ N ; $C_r = \frac{Mg\,p_{vis}r}{2\pi\eta_v\eta_r}\approx 2{,}05\times10^{-4}$ N·m ; MCC : $F_{m1}$ du 2nd ordre ($G\approx 2{,}81$, $\omega_0\approx 1{,}25\times10^4$ rad/s, $\xi\approx 2$), modèle expérimental du 1er ordre $F_{m2}\approx\frac{2{,}7}{1+2{,}8\times10^{-4}p}$ (DR2 : une division vaut 5 rad/s et 0,6 ms ; hypothèse $L$ négligeable, $\tau_e=20$ µs) ; $M(p)=1/p$, $K_{adapt}=K_{capt}$ ; $GBO=\frac{K_HF_0K_{red}K_{capt}}{p(1+T_0p)}$, donnée égale à $\frac{0{,}0112}{p(0{,}00028p+1)}$, classe 1 → erreur statique nulle (005 validée), marge de phase $\approx 90°$ (006 validée), mais $t_{r5\%}\approx 268$ s avec $C_0=1$ (004 non validée) ; $K_{D1}\approx 1{,}2\times10^5$ pour 70° (peu réaliste ; avec 220 000, dépassement d'environ 10 %, 006 non respectée) ; $t_{r5\%}\approx 267/K_D$ → $K_{D2}\approx 53$ pour $t_{r5\%}=5$ s avec $\xi>1$ ; on retient $K_{D2}$.
 - **Partie VI (commande Arduino)** : consigne rapide/lente (seuil 10 mm = 1 cm), `setup()` (broches 2 en OUTPUT, 4 en INPUT, Trig à LOW), `impulsion(S)` (20 µs), `calcul_distance(E)` (boucles front montant/descendant, $t_c\times 17150$, E = 4), `mesure()` renvoie un float en cm.
 - **Partie VII (SQL)** : clés primaires Mesure / Id_LB / Id_CB ; `ORDER BY MCBx`, `WHERE MCBz > 0.2 ORDER BY Date`, jointure LargeBande–Sismique sur Date avec `Température > -30`.
 - **Synthèse** : 002 (I), 003 (II), 004/005/006 (V), 007 (VI), 008 (VII) validées ; III–IV = dimensionnement des actionneurs.
-- **Limites** : questions appuyées sur des images non OCRisées (DR1–DR3, figure 13, DR5, diagrammes SysML) → méthodes données, valeurs déduites du texte (repères 12 V, 5 rad/s, 0,6 ms du DR2 ; axes du DR3) ou calculées analytiquement ; lectures graphiques signalées (voir la revue).
+- **Lectures graphiques** : $F_0$ et $T_0$ (Q18) sont lus sur le DR2 (une division vaut 5 rad/s verticalement et 0,6 ms horizontalement) ; $\omega_c$ et $K_{D1}$ (Q21, Q23) sont calculés puis reportés sur le DR3 ; le commentaire de Q25 s'appuie sur les courbes de la figure 13.

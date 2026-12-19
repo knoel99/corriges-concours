@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c52245ef4d18da9cd5f6b619cbb2866429566a10#diff-f8e0ff4c06e5d5aebfaa47742f4fe4b0dd344b5333064bfd48ac9e40540fc3c6) |
 
 ## Présentation du sujet
 
@@ -33,7 +34,7 @@ Théorème du moment cinétique selon $(\Delta)$ pour les petites oscillations a
 
 $$I\frac{d^2\theta}{dt^2} = -m B_h \sin\theta \approx -m B_h\,\theta$$
 
-Oscillateur harmonique de pseudo-période $\tau_{osc} = 2\pi\sqrt{I/(m B_h)}$, d'où :
+Oscillateur harmonique ; le frottement du pivot étant faible, la pseudo-période se confond avec la période propre $\tau_{osc} = 2\pi\sqrt{I/(m B_h)}$, d'où :
 
 $$\boxed{B_h = \frac{4\pi^2 I}{m\,\tau_{osc}^2}}$$
 
@@ -71,7 +72,7 @@ $$\tan D = \frac{B_r}{-B_\theta} = \frac{2C\cos\theta}{-C\sin\theta} = -2\cot\th
 
 $$\boxed{\tan D = -2\tan\lambda}$$
 
-Dans l'hémisphère nord ($\lambda > 0$) : **$D < 0$** (le champ plonge vers le sol). La courbe $D(\lambda) = -\arctan(2\tan\lambda)$ décroît de $+90°$ (pôle sud, $\lambda = -90°$) à $-90°$ (pôle nord, $\lambda = +90°$), en passant par $0$ à l'équateur.
+Dans l'hémisphère nord ($\lambda > 0$) : **$D < 0$** (le champ plonge vers le sol). La courbe $D(\lambda) = -\arctan(2\tan\lambda)$ décroît de $+90°$ (pôle sud, $\lambda = -90°$) à $-90°$ (pôle nord, $\lambda = +90°$), en passant par $0$ à l'équateur. Elle est impaire, de pente $dD/d\lambda = -2/(\cos^2\lambda + 4\sin^2\lambda)$. Cette pente vaut $-2$ à l'équateur et $-1/2$ aux pôles : la courbe est plus raide que la seconde bissectrice au centre, plus plate aux extrémités.
 
 Près des pôles, la composante horizontale $B_h = |\vec{B}|\cos D$ tend vers 0 : le couple de rappel $m B_h\sin\theta$ devient négligeable devant les frottements et les perturbations, l'aiguille n'est plus guidée — **les boussoles « s'affolent » à proximité des pôles**.
 
@@ -81,7 +82,7 @@ Hémisphère : avec la seule boussole à axe vertical décrite, **non** (la proj
 
 ### Q6
 #### Solution
-Par symétrie de révolution du dispositif autour de $(O,\vec{e_z})$, le champ créé par les N spires en un point P du disque (situé dans le plan des spires) est porté par l'axe :
+Le champ est dû pour l'essentiel aux N spires ($N \gg 1$). Leur plan, qui contient P, est un plan de symétrie de ces courants : le champ magnétique y est perpendiculaire. En P :
 
 $$\vec{B}(P) = B_z(r)\,\vec{e_z}$$
 
@@ -89,7 +90,7 @@ Avec le sens positif de $i$ cohérent avec le courant allant de A vers O dans le
 
 $$\boxed{M_a > M_b > 0}$$
 
-($M_a > M_b$ car l'intégrale s'étend de 0 à $a > b$ avec un intégrande de signe constant.)
+($M_a > M_b$ car l'intégrale s'étend de 0 à $a > b$ avec un intégrande de signe constant : à l'intérieur des spires, $B_z$ garde le signe du champ au centre. C'est ce signe de $M_b$ qui rend positives les constantes de Q9.)
 
 Le flux propre à travers les N spires vaut $\Phi = 2\pi N\displaystyle\int_0^a r\,(-B_z)\,dr = 2\pi N\, i\, M_a$, d'où l'inductance propre :
 
@@ -145,21 +146,25 @@ $H(\omega,i) = \dfrac{I}{2}\omega^2 + \dfrac{L}{2}i^2 - \dfrac{L\Gamma_0}{M_b}\l
 
 $$\boxed{\frac{dH}{dt} = 0}$$
 
-**$H$ est une intégrale première** du système : c'est la fonction « énergie » (hamiltonienne) de la dynamo, conservée au cours du mouvement.
+**$H$ est une intégrale première** du système : elle reste constante au cours du mouvement, et les trajectoires dans le plan $(i,\omega)$ sont ses lignes de niveau. Elle joue le rôle d'une énergie (elle contient $\frac12 I\omega^2$ et $\frac12 Li^2$), mais ce n'est pas l'énergie du système, qui varie (couple moteur, effet Joule).
 
-Points où $\nabla H = 0$ : $\partial H/\partial\omega = I\omega - IR/M_b = 0$ et $\partial H/\partial i = Li - L\Gamma_0/(M_b i) = 0$, soit (pour $i > 0$) :
+Points où $\nabla H = 0$ : $\partial H/\partial\omega = I\omega - IR/M_b = 0$ et $\partial H/\partial i = Li - L\Gamma_0/(M_b i) = 0$, soit deux points symétriques :
 
 $$\boxed{\omega^* = \frac{R}{M_b}}$$
 
-$$\boxed{i^* = \sqrt{\frac{\Gamma_0}{M_b}}}\quad (i > 0)$$
+$$\boxed{i^* = \pm\sqrt{\frac{\Gamma_0}{M_b}}}$$
 
-Ce sont exactement les points d'équilibre du système ($di/dt = d\omega/dt = 0$) : les **régimes permanents de la dynamo**, où le courant et la vitesse de rotation — donc le champ géomagnétique — sont constants.
+Ce sont exactement les points d'équilibre du système ($di/dt = d\omega/dt = 0$) : les **régimes permanents de la dynamo**, où le courant et la vitesse de rotation — donc le champ géomagnétique — sont constants. Le système et $H$ étant invariants par $i \to -i$, les deux équilibres ont même vitesse et des courants opposés : ce sont les **deux polarités possibles du champ géomagnétique** (normale et inversée).
 
 ### Q11
 #### Solution
-À un changement d'échelle près ($x \propto i$, $y \propto \omega - \omega^*$), $H$ a la même structure que $f(x,y) = \frac{x^2}{2} + \frac{y^2}{2} - \ln x - y$ de la figure 3. $f$ admet un unique point critique $(1,1)$, minimum strict (Hessienne $\mathrm{diag}(2,1) > 0$), avec $f(1,1) = 0$ ; les courbes de niveau tracées ($c = 0{,}0$ à $0{,}9$) sont des **ovales fermés** autour de ce minimum.
+Avec $x = i/i^*$ et $y = \omega/\omega^*$ (où $i^* > 0$) :
 
-L'équilibre $(i^*, \omega^*)$ est donc un **centre** : il est **stable** (au sens de Lyapunov, mais pas asymptotiquement stable), entouré de trajectoires fermées. Sur la portion de plan de phase représentée (figure 3, $i > 0$), $i$ et $\omega$ **oscillent périodiquement autour de leurs valeurs d'équilibre** : le modèle autodynamo rend ainsi compte de **fluctuations périodiques du champ géomagnétique** autour d'une valeur moyenne. Il n'y a pas d'inversion du champ dans ce modèle : $H \to +\infty$ quand $i \to 0^+$, les trajectoires ne peuvent pas atteindre l'axe $i = 0$.
+$$H = \frac{L\Gamma_0}{M_b}\left(\frac{x^2}{2} - \ln x\right) + \frac{IR^2}{M_b^2}\left(\frac{y^2}{2} - y\right) + \text{cste}$$
+
+À des facteurs d'échelle près sur chaque variable, c'est la structure de $f(x,y) = \frac{x^2}{2} + \frac{y^2}{2} - \ln x - y$ de la figure 3 (proportionnalité exacte si $L\Gamma_0 M_b = IR^2$). $f$ admet un unique point critique $(1,1)$, minimum strict (Hessienne $\mathrm{diag}(2,1) > 0$), avec $f(1,1) = 0$ ; les courbes de niveau tracées ($c = 0{,}01$ à $0{,}9$) sont des **ovales fermés** autour de ce minimum.
+
+L'équilibre $(i^*, \omega^*)$ est donc un **centre** : il est **stable** (au sens de Lyapunov, mais pas asymptotiquement stable), entouré de trajectoires fermées. Sur la portion de plan de phase représentée (figure 3, $i > 0$), $i$ et $\omega$ **oscillent périodiquement autour de leurs valeurs d'équilibre** : le modèle autodynamo rend ainsi compte de **fluctuations périodiques du champ géomagnétique** autour d'une valeur moyenne. L'équilibre symétrique $(-i^*, \omega^*)$, hors de la portion représentée, est de même nature par invariance $i \to -i$ : le champ de polarité inversée est lui aussi stable. Il n'y a pas d'inversion du champ dans ce modèle : $H \to +\infty$ quand $i \to 0^+$, les trajectoires ne peuvent pas atteindre l'axe $i = 0$.
 
 ## Partie II — La glace de la banquise
 
@@ -167,19 +172,22 @@ L'équilibre $(i^*, \omega^*)$ est donc un **centre** : il est **stable** (au se
 
 ### Q12
 #### Solution
-Considérons un élément de corde de masse nulle, entre deux points voisins. Le principe fondamental de la dynamique s'écrit $\sum\vec{F} = dm\,\vec{a} = \vec{0}$ : les deux tensions appliquées à ses extrémités (plus d'éventuelles actions de contact) sont opposées. La corde étant souple et tendue, ces tensions sont **colinéaires à la corde** (à sa tangente locale). La tension se transmet donc le long de la corde, **de même norme**, dirigée selon la corde.
+Considérons un élément de corde entre deux points voisins $P_1$ et $P_2$. Son poids est négligeable et il ne subit que les tensions $\vec{T}_1$ et $\vec{T}_2$ exercées par les parties voisines en $P_1$ et $P_2$. Sa masse étant nulle, sa quantité de mouvement et son moment cinétique le sont aussi :
+
+- principe fondamental de la dynamique : $\vec{T}_1 + \vec{T}_2 = \vec{0}$, les deux tensions sont opposées et **de même norme** : la tension se transmet le long de la corde ;
+- théorème du moment cinétique en $P_1$ : $\overrightarrow{P_1P_2}\wedge\vec{T}_2 = \vec{0}$, donc $\vec{T}_2$ (et $\vec{T}_1 = -\vec{T}_2$) est **colinéaire à $\overrightarrow{P_1P_2}$**, c'est-à-dire à la corde.
 
 ### Q13
 #### Solution
-Bilan sur le traîneau en projection sur la direction de la pente ascendante (réaction normale $N = Mg\cos\alpha$, frottement $\mu_d N$) :
+Bilan sur le traîneau en projection sur la direction de la pente ascendante (traction $F$ parallèle à la pente, réaction normale $N = Mg\cos\alpha$, frottement $\mu_d N$ vers le bas de la pente) :
 
-$$M\frac{dv}{dt} = F - Mg\sin\alpha - \mu_d Mg\cos\alpha = F - (\mu_d + \tan\alpha)\,Mg\cos\alpha$$
+$$M\frac{dv}{dt} = F - Mg\sin\alpha - \mu_d Mg\cos\alpha$$
 
-soit, avec $N = Mg\cos\alpha$ :
+À l'horizontale, l'équation est $M\,dv/dt = F - \mu_d Mg$. Les deux ont la même forme, $M\,dv/dt = F - \mu'_d Mg$, avec :
 
-$$\boxed{\mu'_d = \mu_d + \tan\alpha}$$
+$$\boxed{\mu'_d = \mu_d\cos\alpha + \sin\alpha}$$
 
-Le mouvement sur la pente se ramène au mouvement horizontal ($M\,dv/dt = F - \mu'_d N$) avec $\mu_d$ remplacé par $\mu'_d$.
+soit, pour une faible pente ($\cos\alpha \simeq 1$, $\sin\alpha \simeq \alpha$), $\mu'_d \simeq \mu_d + \alpha$. Rapporté à la réaction réelle $N = Mg\cos\alpha$, le frottement effectif s'écrit aussi $(\mu_d + \tan\alpha)N$, ce qui revient au même au premier ordre en $\alpha$.
 
 ### Q14
 #### Solution
@@ -231,15 +239,15 @@ Par analyse dimensionnelle (ou marche aléatoire), le temps de diffusion sur une
 
 $$\boxed{\Delta t \sim \frac{(\Delta z)^2}{D_g} = \frac{\rho_g c_g (\Delta z)^2}{\lambda_g}}$$
 
-Le profil dans la glace est quasi statique si le temps de diffusion à travers toute l'épaisseur, $\tau_d = z_g^2/D_g$, est très petit devant le temps caractéristique de croissance $z_g/v_g$ :
+Pour que $T_g$ ne dépende pratiquement plus du temps, il faut attendre quelques fois la durée de diffusion sur toute l'épaisseur de glace, $\tau_d = \rho_g c_g z_g^2/\lambda_g = z_g^2/D_g$ : le régime transitoire est alors éteint. Le profil reste ensuite quasi statique si l'épaisseur varie peu pendant $\tau_d$, c'est-à-dire si $\tau_d$ est très petit devant le temps caractéristique de croissance $z_g/v_g$ :
 
 $$\frac{z_g}{v_g} \gg \frac{z_g^2}{D_g} \iff v_g \ll \frac{D_g}{z_g}$$
 
-« Assez lentement » signifie donc : croissance telle que $v_g z_g/D_g \ll 1$ — la diffusion est quasi instantanée à l'échelle de la variation d'épaisseur.
+« Assez lentes » signifie donc : croissance telle que $v_g z_g/D_g \ll 1$ — la diffusion est quasi instantanée à l'échelle de la variation d'épaisseur.
 
 ### Q19
 #### Solution
-Résistance thermique d'une couche d'épaisseur $e$, de conductivité $\lambda$, pour une aire $S$ (loi de Fourier) :
+En régime stationnaire (ou quasi statique), le flux $\Phi$ qui traverse une couche est uniforme et le profil de température y est affine. On définit la résistance thermique, comme en électricité, par $R_{th} = \Delta T/\Phi$, où $\Delta T$ est l'écart de température entre les deux faces. Pour une couche d'épaisseur $\ell$ et de conductivité $\lambda$, la loi de Fourier donne $\Phi = \lambda S\,\Delta T/\ell$. D'où, pour l'aire $S$ :
 
 $$\boxed{R_g = \frac{z_g}{\lambda_g S}}$$
 
@@ -253,51 +261,83 @@ $$\boxed{R_i = \frac{1}{h S}}$$
 
 ### Q21
 #### Solution
-Quand l'épaisseur de glace croît de $dz_g$ pendant $dt$, la masse $dm = \rho_g S\,dz_g$ d'eau à $T_0 = 0°$C cristallise et libère la chaleur latente $dQ = l_f\,dm$. Le flux de chaleur à évacuer à travers la glace est donc :
+Analogie électrique (températures ↔ potentiels, flux thermiques ↔ courants) : en régime quasi permanent, chaque couche se comporte comme une résistance (Q19-Q20), traversée par un flux uniforme.
 
-$$\boxed{\Phi = \frac{dQ}{dt} = \rho_g l_f S\, v_g}$$
+- L'eau refroidie, entre $T_1$ (en profondeur) et $T_0$ (base de la glace), conduit vers le haut le flux $\Phi_e = (T_1 - T_0)/R_e$.
+- La glace puis l'interface air-glace, en série entre $T_0$ et $T_2$, évacuent vers l'air le flux $\Phi_g = (T_0 - T_2)/(R_g + R_i)$.
+- La base de la glace est le siège d'un changement d'état : sa température est imposée, égale à $T_0 = 0$ °C. C'est le rôle du dipôle D, qui fixe ce « potentiel » sans débiter de courant.
 
-$$\boxed{v_g = \frac{dz_g}{dt}}$$
+Pendant $dt$, l'épaisseur croît de $dz_g$. La masse $dm = \rho_g S\,dz_g$ d'eau à $T_0$ se solidifie alors et libère l'enthalpie $l_f\,dm$. L'interface, sans épaisseur, ne stocke pas d'énergie : le flux qui repart vers l'air à travers la glace est la somme du flux reçu de l'eau et de la puissance libérée par la solidification :
 
-C'est le « courant » $\Phi$ du générateur de courant du schéma électrique équivalent de la figure 6 (résistances $R_e$, $R_g$, $R_i$ entre les « potentiels » $T_1$, $T_0$, $T_s$, $T_2$ ; le dipôle D maintient le nœud de gel à $T_0$ sans appel de courant).
+$$\Phi_g = \Phi_e + \Phi$$
+
+C'est la loi des nœuds au nœud $T_0$ de la figure 6, où le générateur de courant injecte la puissance libérée par la solidification :
+
+$$\boxed{\Phi = \rho_g l_f S\,v_g}$$
+
+avec $v_g = dz_g/dt$ (soit $\Phi = \rho_g l_f v_g$ pour une surface $S$ unité).
 
 ### Q22
 #### Solution
-En régime quasi permanent, le flux latent est évacué de la base de la glace (à $T_0$) vers l'air (à $T_2$) à travers $R_g$ et $R_i$ en série ; sous l'hypothèse de l'énoncé ($\lambda_e/e$ très supérieur à $\lambda_g/z_g + h$), la couche d'eau, très conductrice, maintient la base de la glace à $T_0$ sans intervenir dans le bilan :
+La loi des nœuds de Q21, avec les résistances de Q19 et Q20, donne l'équation générale :
 
-$$\rho_g l_f S\,\frac{dz_g}{dt} = \frac{T_0 - T_2}{R_g + R_i} = \frac{S\,\lambda_g h\,(T_0-T_2)}{\lambda_g + h z_g}$$
+$$\rho_g l_f S\,\frac{dz_g}{dt} = \frac{T_0 - T_2}{R_g + R_i} - \frac{T_1 - T_0}{R_e}$$
+
+soit, en divisant par $S$ :
+
+$$\rho_g l_f\,\frac{dz_g}{dt} = \frac{T_0 - T_2}{\dfrac{z_g}{\lambda_g} + \dfrac{1}{h}} - \frac{\lambda_e\,(T_1 - T_0)}{e}$$
+
+L'hypothèse $e/\lambda_e \gg z_g/\lambda_g + 1/h$ s'écrit $R_e \gg R_g + R_i$ : la couche d'eau refroidie oppose une forte résistance thermique et ne transmet qu'un flux négligeable devant celui qu'évacuent la glace et l'interface. L'écart $T_1 - T_0 = 4$ K étant de plus dix fois plus petit que $T_0 - T_2 = 40$ K, on néglige le terme dû à l'eau :
 
 $$\boxed{\frac{dz_g}{dt} = \frac{\lambda_g h\,(T_0-T_2)}{\rho_g l_f\,(\lambda_g + h z_g)}}$$
 
-Intégration avec $z_g(0) = 0$ : $\lambda_g z_g + \dfrac{h}{2}z_g^2 = \dfrac{\lambda_g h (T_0-T_2)}{\rho_g l_f}\,t$, soit :
+Séparation des variables et intégration avec $z_g(0) = 0$ :
 
-$$\boxed{z_g^2 + \frac{2\lambda_g}{h}\,z_g = \frac{2\lambda_g (T_0-T_2)}{\rho_g l_f}\,t}$$
+$$\lambda_g z_g + \frac{h}{2}z_g^2 = \frac{\lambda_g h (T_0-T_2)}{\rho_g l_f}\,t$$
 
-sous la forme annoncée $z_g^2 + \tau_g\ell_g z_g = \ell_g^2 t$ avec $\ell_g^2 = \dfrac{2\lambda_g(T_0-T_2)}{\rho_g l_f}$ et $\tau_g\ell_g = \dfrac{2\lambda_g}{h}$ (soit $\tau_g = \dfrac{2\lambda_g}{h\,\ell_g}$).
+soit :
+
+$$z_g^2 + \frac{2\lambda_g}{h}\,z_g = \frac{2\lambda_g (T_0-T_2)}{\rho_g l_f}\,t$$
+
+La forme demandée, $\tau_g\left[\ell_g z_g + z_g^2\right] = \ell_g^2\,t$, s'écrit $z_g^2 + \ell_g z_g = (\ell_g^2/\tau_g)\,t$. Par identification :
+
+$$\boxed{\ell_g = \frac{2\lambda_g}{h}}$$
+
+$$\boxed{\tau_g = \frac{2\rho_g l_f\,\lambda_g}{h^2\,(T_0-T_2)}}$$
+
+$\ell_g$ est une longueur : l'épaisseur pour laquelle la résistance de conduction de la glace vaut deux fois celle de l'interface. $\tau_g$ est une durée, interprétée en Q23.
 
 ### Q23
 #### Solution
-Racine positive de l'équation du second degré :
+Racine positive de l'équation du second degré de Q22 :
 
 $$\boxed{z_g(t) = -\frac{\lambda_g}{h} + \sqrt{\left(\frac{\lambda_g}{h}\right)^2 + \frac{2\lambda_g(T_0-T_2)}{\rho_g l_f}\,t}}$$
 
-Deux régimes successifs, de raccordement à $t^* = \dfrac{\lambda_g\rho_g l_f}{2h^2(T_0-T_2)}$ (où $z_g = \lambda_g/h$) :
+soit, avec les grandeurs de Q22 :
 
-- **début** ($z_g \ll \lambda_g/h$, $t \ll t^*$) — croissance en **racine carrée** (loi de Stefan) : la conduction dans la glace ($R_g$) domine, la résistance d'interface est négligeable ; tangente verticale à l'origine :
+$$z_g(t) = \frac{\ell_g}{2}\left(\sqrt{1 + \frac{4t}{\tau_g}} - 1\right)$$
 
-$$\boxed{z_g \approx \sqrt{\frac{2\lambda_g(T_0-T_2)}{\rho_g l_f}\,t}}$$
+Deux régimes successifs, séparés par la durée $\tau_g$ :
 
-- **fin** ($z_g \gg \lambda_g/h$, $t \gg t^*$) — croissance **linéaire** en $t$ : c'est la résistance d'interface $R_i$ (loi de Newton) qui limite, la glace étant devenue très épaisse :
+- **début** ($t \ll \tau_g$, glace mince) — croissance **linéaire**. La glace, encore mince, oppose peu de résistance : $R_g \ll R_i$, c'est l'échange à l'interface air-glace (loi de Newton) qui limite. Le flux évacué, $h(T_0 - T_2)$ par unité de surface, est constant, donc la vitesse de croissance aussi :
 
-$$\boxed{z_g \approx \frac{h(T_0-T_2)}{\rho_g l_f}\,t - \frac{\lambda_g}{h}}$$
+$$\boxed{z_g \simeq \frac{h(T_0-T_2)}{\rho_g l_f}\,t}$$
 
-La courbe $z_g(t)$ est donc convexe, en racine à l'origine, et admet pour asymptote la droite de pente $\dfrac{h(T_0-T_2)}{\rho_g l_f}$.
+- **ensuite** ($t \gg \tau_g$, glace épaisse) — croissance **en racine carrée** du temps (loi de Stefan). La conduction dans la glace limite désormais : $R_g \gg R_i$. Plus la glace est épaisse, plus elle isole et plus sa croissance ralentit :
+
+$$\boxed{z_g \simeq \sqrt{\frac{2\lambda_g(T_0-T_2)}{\rho_g l_f}\,t}}$$
+
+Ces deux lois s'écrivent $z_g \simeq \ell_g t/\tau_g$ et $z_g \simeq \ell_g\sqrt{t/\tau_g}$ ; elles se coupent au point $(\tau_g, \ell_g)$.
+
+Allure : la courbe part de l'origine avec la pente finie $h(T_0-T_2)/(\rho_g l_f)$ ; la droite du premier régime est sa tangente à l'origine. Elle est concave (sa pente décroît), reste sous cette tangente et rejoint une branche en $\sqrt{t}$, sans asymptote oblique : la vitesse de croissance tend vers zéro.
+
+Remarque : la croissance sans fin vient de ce que l'on a négligé le flux venu de l'eau. Ce flux impose en réalité une épaisseur limite, pour laquelle la solidification cesse ($\Phi = 0$) et vers laquelle tend l'épaisseur. Elle vérifie $z_g/\lambda_g + 1/h = e(T_0 - T_2)/(\lambda_e(T_1 - T_0))$ et reste très supérieure aux épaisseurs étudiées ici, d'après l'hypothèse de Q22.
 
 ## Bilan
 
 - **Partie I.A (dipôle terrestre)** : la boussole mesure la composante horizontale $B_h = 4\pi^2 I/(m\tau_{osc}^2)$ ; champ dipolaire $\vec{B} = \frac{\mu_0 M_0}{4\pi R_T^3}(2\cos\theta\vec{e_r} + \sin\theta\vec{e_\theta})$ avec $M_0 \approx -7{,}9\times10^{22}$ A·m², champ double aux pôles ($6{,}0\times10^{-5}$ T, vertical, plongeant au nord) ; déclinaison $\tan D = -2\tan\lambda$, négative au nord.
-- **Partie I.B (autodynamo)** : $L = 2\pi N M_a$, couple de Laplace $\Gamma_L = -M_b i^2$, f.é.m. $e = M_b i\omega$ ; système $di/dt = i(\alpha\omega-\beta)$, $d\omega/dt = \gamma - \delta i^2$ avec $\alpha = M_b/L$, $\beta = R/L$, $\gamma = \Gamma_0/I$, $\delta = M_b/I$ ; $H$ intégrale première, équilibre $(i^*, \omega^*) = (\sqrt{\Gamma_0/M_b}, R/M_b)$, centre stable → fluctuations périodiques sans inversion.
-- **Partie II.A (traîneau)** : corde = transmission intégrale d'une tension colinéaire ; pente $\mu'_d = \mu_d + \tan\alpha$ ; démarrage $F_{0,\min} = \mu_s Mg \approx 3{,}9\times10^{2}$ N ; $\beta = M\ln20/t_1 = 3{,}0\times10^{2}$ kg·s⁻¹, $F_0 \approx 1{,}1\times10^{3}$ N ; virage : $\tan\theta = v_0^2/(\mu_d g R)$, $T = \sqrt{(\mu_d Mg)^2 + (Mv_0^2/R)^2}$.
-- **Partie II.B (glace)** : diffusion $\rho_g c_g\partial_t T_g = \lambda_g\partial_z^2 T_g$ ; quasi-statique si $v_g \ll D_g/z_g$ ; $R_g = z_g/(\lambda_g S)$, $R_e = e/(\lambda_e S)$, $R_i = 1/(hS)$ ; $\Phi = \rho_g l_f S v_g$ ; loi de croissance $z_g^2 + (2\lambda_g/h)z_g = \frac{2\lambda_g(T_0-T_2)}{\rho_g l_f}t$ — régime de Stefan en $\sqrt{t}$ puis régime linéaire.
+- **Partie I.B (autodynamo)** : $L = 2\pi N M_a$, couple de Laplace $\Gamma_L = -M_b i^2$, f.é.m. $e = M_b i\omega$ ; système $di/dt = i(\alpha\omega-\beta)$, $d\omega/dt = \gamma - \delta i^2$ avec $\alpha = M_b/L$, $\beta = R/L$, $\gamma = \Gamma_0/I$, $\delta = M_b/I$ ; $H$ intégrale première, équilibres $(\pm\sqrt{\Gamma_0/M_b}, R/M_b)$ (deux polarités du champ), centres stables → fluctuations périodiques sans inversion.
+- **Partie II.A (traîneau)** : corde = transmission intégrale d'une tension colinéaire ; pente $\mu'_d = \mu_d\cos\alpha + \sin\alpha \simeq \mu_d + \alpha$ ; démarrage $F_{0,\min} = \mu_s Mg \approx 3{,}9\times10^{2}$ N ; $\beta = M\ln20/t_1 = 3{,}0\times10^{2}$ kg·s⁻¹, $F_0 \approx 1{,}1\times10^{3}$ N ; virage : $\tan\theta = v_0^2/(\mu_d g R)$, $T = \sqrt{(\mu_d Mg)^2 + (Mv_0^2/R)^2}$.
+- **Partie II.B (glace)** : diffusion $\rho_g c_g\partial_t T_g = \lambda_g\partial_z^2 T_g$ ; quasi-statique si $v_g \ll D_g/z_g$ ; $R_g = z_g/(\lambda_g S)$, $R_e = e/(\lambda_e S)$, $R_i = 1/(hS)$ ; $\Phi = \rho_g l_f S v_g$ (loi des nœuds $\Phi_g = \Phi_e + \Phi$) ; flux de l'eau négligé ($R_e \gg R_g + R_i$), loi de croissance $\tau_g(\ell_g z_g + z_g^2) = \ell_g^2 t$ avec $\ell_g = 2\lambda_g/h$ et $\tau_g = 2\rho_g l_f\lambda_g/(h^2(T_0-T_2))$ — régime linéaire (interface limitante) puis régime de Stefan en $\sqrt{t}$ (conduction limitante).
 - **Méthodes à retenir** : énergie potentielle d'un dipôle pour la stabilité ; oscillateur harmonique pour la mesure d'un champ ; loi des mailles + théorème du moment cinétique pour le couplage électromécanique ; intégrale première et portrait de phase pour la stabilité ; analogie électro-thermique pour la croissance de la glace.
 - **Limites** : les figures (boussole, autodynamo, trajectoire, banquise, circuit équivalent, coordonnées) sont des schémas décrits par le texte ; toutes les réponses sont déduites du texte, rien n'a été inventé.

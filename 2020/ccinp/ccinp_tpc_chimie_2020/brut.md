@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3dcd6912b4a98ba690f299c8d4dbc05e2e26408a#diff-17001bdd7df95ba282ac6ccbf10fc0c4d89306573df7a6a30081d8cb67748ed4) |
 
 ## Présentation du sujet
 
@@ -43,7 +44,7 @@ La réaction est une **hémiacétalisation intramoléculaire** (cyclisation) : a
 
 ### Q5
 #### Solution
-L'α-D-ribopyranose et le β-D-ribopyranose sont des **anomères** : diastéréoisomères (épimères) qui ne diffèrent que par la configuration du carbone anomère C1. Conformation a priori la plus stable du β-D-ribopyranose : la **chaise $^{4}C_{1}$** dans laquelle tous les substituants — OH en C1, C2, C3 et $\mathrm{CH_2OH}$ en C5 — sont en position **équatoriale** (représentation en perspective : chaise vue de biais, liaisons axiales verticales alternées, liaisons équatoriales dans le plan moyen). Justification : cette conformation minimise les **interactions 1,3-diaxiales** (répulsions stériques entre substituants axiaux et atomes d'hydrogène axiaux) ; tous les groupes étant équatoriaux, la chaise est la plus stable.
+L'α-D-ribopyranose et le β-D-ribopyranose sont des **anomères** : diastéréoisomères (épimères) qui ne diffèrent que par la configuration du carbone anomère C1. Conformation a priori la plus stable du β-D-ribopyranose : dans le cycle à 6 atomes, C5 est un $\mathrm{CH_2}$ et les quatre groupes OH sont portés par C1, C2, C3 et C4. La **chaise $^{4}C_{1}$** est celle qui place le **maximum de OH en position équatoriale** — OH de C1, C2 et C4 équatoriaux, seul l'OH de C3 restant axial (représentation en perspective : chaise vue de biais, liaisons axiales verticales alternées, liaisons équatoriales dans le plan moyen). Justification : cette conformation minimise les **interactions 1,3-diaxiales** (un seul OH axial), ce qui la rend plus stable que l'autre chaise ($^{1}C_{4}$, trois OH axiaux) et que l'anomère α (deux OH axiaux) — d'où la prédominance du β-D-ribopyranose (58,5 %).
 
 ### Q6
 #### Solution

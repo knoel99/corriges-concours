@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/16f769ffe1cd1a37aae46035caceba1158131703#diff-3c3aace2231554baadd390703152aaf0004a0acb0ac00d2441f4be893a7cf8b3) |
 
 ## Présentation du sujet
 
@@ -15,11 +16,9 @@
 - **Partie I — conformations de l'éthane (Q1–Q4)** : stéréoisomérie (isomérie de conformation, conformères), représentations de Cram et de Newman, énergie potentielle de torsion $V(\theta)$ sinusoïdale et barrière $V_{max}$ (figure 2) ;
 - **Partie II — entropie de rotation interne $S_{ri}$ (Q5–Q30)** : distinction rotation libre / empêchée selon $V_{max}$ devant $RT$ (Q5) ; modèle de la rotation libre (Q6–Q7 : moment d'inertie d'un méthyle, entropie à 298,15 K) ; modèle de l'oscillateur harmonique quantique (Q8–Q10 : équation de Schrödinger réduite) résolu numériquement par la **méthode de Numerov** (Q11–Q15) et une **dichotomie** sur l'énergie, avec **programmation Python/numpy** (Q16–Q27) ; comparaison des trois modèles à l'aide du tableau 2 (Q28–Q30).
 
-**Difficulté et gestion du temps** : 4 h pour 30 questions, soit environ 8 minutes par question en moyenne. Les questions de cours ou de calcul direct (Q1, Q3, Q5, Q6, Q7, Q9, Q11, Q14, Q16, Q19, Q20, Q27) rapportent vite des points : les traiter en priorité. La chaîne Numerov (Q12–Q15) et le code (Q21–Q26) demandent du soin mais suivent un schéma imposé. Ne pas bloquer sur une figure illisible : la méthode suffit souvent.
+**Difficulté et gestion du temps** : 4 h pour 30 questions, soit environ 8 minutes par question en moyenne. Les questions de cours ou de calcul direct (Q1, Q3, Q5, Q6, Q7, Q9, Q11, Q14, Q16, Q19, Q20, Q27) rapportent vite des points : les traiter en priorité. La chaîne Numerov (Q12–Q15) et le code (Q21–Q26) demandent du soin mais suivent un schéma imposé.
 
 **Questions abordables à ne pas laisser passer** : Q1–Q5 (cours et comparaisons simples), Q6–Q7 (calculs numériques guidés), Q19–Q20, Q22 (code court), Q24 (recopie du listing), Q26 (boucle while), Q27 (lecture de tableau), Q28–Q30 (commentaires qualitatifs du tableau 2).
-
-**Limite de la source** : extraction texte sans OCR ; les figures 1 à 5 sont des images. Pour les questions qui s'y appuient (Q2, Q4, Q16–Q18), la méthode est donnée et la réponse déductible du texte ou du cours, avec la limite signalée (voir la revue).
 
 ## Partie I — Étude des conformations de la molécule d'éthane
 
@@ -46,23 +45,57 @@ Il s'agit d'**isomérie de conformation** (stéréoisomérie de conformation) : 
 > Dans l'une, les trois liaisons C–H d'un méthyle passent entre celles de l'autre groupe ; dans l'autre, elles sont alignées deux à deux. Laquelle est laquelle ?
 
 #### Solution
+Projections de Newman : on regarde la molécule dans l'axe C–C. Le carbone avant est le point central, d'où partent ses trois liaisons C–H ; le carbone arrière est le cercle, d'où partent les siennes. H désigne un hydrogène du carbone avant, H' un hydrogène du carbone arrière.
+
 ```text
-   Vue dans l'axe C-C : C = carbone avant, (C) = carbone arrière (cercle).
+  Conformation décalée
 
-   DÉCALÉE :                            ÉCLIPSÉE :
+            H
+            |
+    H'      |       H'
+      \     |     /
+        \   |   /
+          ( C )
+        /   |   \
+      /     |     \
+    H       |       H
+            H'
 
-        H (avant)                        H (avant)
-          \                                |
-     H —  C  — H                   H —  C  — H
-          /                                |
-        H (avant)                        H (avant)
-       (C)                              (C)
-       / | \                            | | |
-      H  H  H                          H  H  H
-   (décalés de 60°)                 (à l'aplomb des H avant)
+  Conformation éclipsée
+
+            H  H'
+            | /
+            |/
+          ( C )
+        //     \\
+      //         \\
+  H' H             H' H
 ```
 
-En projection de Cram (liaison C–C dans le plan, liaisons avant en trait plein, arrière en pointillés) : en conformation **décalée**, les H d'un méthyle se placent entre ceux de l'autre ; en conformation **éclipsée**, ils sont alignés deux à deux (à l'aplomb les uns des autres).
+En conformation éclipsée, les liaisons C–H' sont exactement derrière les liaisons C–H : on les dessine légèrement décalées pour qu'elles restent visibles.
+
+Projections de Cram : la liaison C–C est dans le plan de la feuille. Sur chaque carbone, une liaison C–H est dans ce plan (trait simple), une pointe vers l'avant (« av. », à dessiner en coin plein) et une vers l'arrière (« arr. », à dessiner en trait hachuré).
+
+```text
+  Conformation décalée
+
+          H                           H av.
+           \                         /
+  H arr. -- C --------------------- C -- H arr.
+           /                         \
+      H av.                           H
+
+  Conformation éclipsée
+
+          H                           H
+           \                         /
+  H arr. -- C --------------------- C -- H arr.
+           /                         \
+      H av.                           H av.
+```
+
+- conformation **décalée** : les trois liaisons C–H d'un groupe méthyle sont décalées de 60° par rapport à celles de l'autre groupe ;
+- conformation **éclipsée** : les liaisons C–H des deux groupes sont deux à deux dans le même plan (H éclipsant H).
 
 > [!PIEGE]
 > Ne pas inverser : c'est la conformation décalée qui minimise les répulsions H···H, pas l'éclipsée.
@@ -86,7 +119,13 @@ $$
 V_{max} = E_{max} - E_{min}
 $$
 
-Lecture sur la figure 2 : $\boxed{V_{max} \approx 12\ \mathrm{kJ\cdot mol^{-1}}}$. (La figure est une image non OCRisée dans l'extraction : la valeur retenue est la barrière de rotation usuelle de l'éthane, cohérente avec le tableau 2 — à 100 K les modèles empêché et oscillateur coïncident, ce qui n'est possible que si $RT < V_{max}$. Limite signalée dans la revue.)
+Sur la figure 2, les minima sont à 0 et les maxima sur la droite en pointillés graduée à 11,2 kJ·mol⁻¹ :
+
+$$
+\boxed{V_{max} = 11{,}2\ \mathrm{kJ\cdot mol^{-1}}}
+$$
+
+Cette barrière est franchie trois fois par tour (maxima en 60°, 180° et 300°).
 
 > [!METHODE]
 > Sur un graphe d'énergie potentielle de torsion, toujours lire la barrière comme max − min consécutifs, et compter combien de fois elle est franchie par tour complet (ici 3, à cause de la symétrie d'ordre 3 du méthyle).
@@ -108,7 +147,7 @@ $$
 RT(2\,000\ \mathrm{K}) \approx 16{,}6\ \mathrm{kJ\cdot mol^{-1}}
 $$
 
-Avec $V_{max} \approx 12\ \mathrm{kJ\cdot mol^{-1}}$ :
+Avec $V_{max} = 11{,}2\ \mathrm{kJ\cdot mol^{-1}}$ (Q4) :
 
 - à **100 K** : $RT < V_{max}$ → **rotation empêchée** ;
 - à **2 000 K** : $RT > V_{max}$ → **rotation libre**.
@@ -133,14 +172,14 @@ r = d_{CH}\,\sin(\widehat{CCH})
 $$
 
 $$
-r = 0{,}1094\times10^{-9}\ \mathrm{m} \times \sin(111{,}4°) \approx 1{,}018\times10^{-10}\ \mathrm{m}
+r = 0{,}1094\times10^{-9}\ \mathrm{m} \times \sin(111{,}4°) \approx 1{,}019\times10^{-10}\ \mathrm{m}
 $$
 
 $$
 I = \sum_i m_i r_i^{2} = 3\,m_H\,r^{2}
 $$
 
-$$\boxed{I = 3 \times 1{,}6737\times10^{-27} \times (1{,}018\times10^{-10})^{2} \approx 5{,}21\times10^{-47}\ \mathrm{kg\cdot m^{2}}}
+$$\boxed{I = 3 \times 1{,}6737\times10^{-27} \times (1{,}019\times10^{-10})^{2} \approx 5{,}21\times10^{-47}\ \mathrm{kg\cdot m^{2}}}
 $$
 
 > [!PIEGE]
@@ -165,7 +204,7 @@ $$
 $$\boxed{S_{ri}(298{,}15\ \mathrm{K}) = 8{,}314 \times \left(0{,}5 + \ln 2{,}59\right) \approx 12{,}1\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}}
 $$
 
-Le tableau 2 annonce 12,0 J·K⁻¹·mol⁻¹ pour la rotation libre à 298,15 K : le calcul est cohérent (écart d'arrondi).
+Le tableau 2 annonce 12,0 J·K⁻¹·mol⁻¹ pour la rotation libre à 298,15 K : le calcul est cohérent (écart inférieur à 1 %).
 
 > [!METHODE]
 > Toujours vérifier un résultat numérique de formule de cours contre une valeur du sujet (tableau, énoncé) : cela détecte une erreur d'unité ou de constante.
@@ -202,28 +241,66 @@ $$
 
 ### Q9
 > [!INDICATION]
-> $x = r\theta$ : quelle est la dimension de $r$ ? du radian ?
+> L'énoncé pose $x = \sqrt{m\omega/\hbar}\;r\theta$. Quelle est la dimension de $\hbar$, une énergie multipliée par un temps ? En déduire celle de $m\omega/\hbar$.
+
+> [!INDICATION]
+> Quelle est la dimension du produit $r\theta$, sachant que le radian est sans dimension ?
 
 #### Solution
+L'énoncé pose $x = \sqrt{m\omega/\hbar}\;r\theta$. Comme $\hbar$ est une énergie multipliée par un temps, sa dimension est $M\,L^{2}\,T^{-1}$, d'où :
+
 $$
-[x] = [r]\,[\theta] = L
+\left[\frac{m\omega}{\hbar}\right] = \frac{M\,T^{-1}}{M\,L^{2}\,T^{-1}} = L^{-2}
 $$
 
-**$x$ est une longueur** (arc de cercle de rayon $r$), en mètres : le radian est sans dimension.
+Le facteur $\sqrt{m\omega/\hbar}$ est donc l'inverse d'une longueur. Le produit $r\theta$ est une longueur, car l'angle $\theta$ (en radians) est sans dimension :
+
+$$
+[x] = L^{-1} \times L = 1
+$$
+
+**L'abscisse réduite $x$ est sans dimension.**
+
+> [!PIEGE]
+> Ne pas s'arrêter à $r\theta$, qui est une longueur (arc de cercle) : c'est le facteur $\sqrt{m\omega/\hbar}$ qui rend l'abscisse « réduite », c'est-à-dire sans dimension.
 
 ### Q10
 > [!INDICATION]
-> Avec $\omega = \sqrt{K/(mr^{2})}$, réécrire $V = \frac{1}{2}K\theta^{2}$ en fonction de $x$ et $\omega$, puis poser $\varepsilon = E/(\hbar\omega)$.
+> Exprimer la constante $K$ à l'aide de la pulsation $\omega$ définie par l'énoncé, puis réécrire $V(\theta) = \frac{1}{2}K\theta^{2}$ en fonction de l'abscisse réduite.
 
 > [!INDICATION]
-> Pour obtenir (6), rendre l'abscisse sans dimension ($x \to x\sqrt{m\omega/\hbar}$). Vérifier que $[\hbar\omega] = [E]$.
+> Poser $\alpha = \sqrt{m\omega/\hbar}$, de sorte que $x = \alpha r\theta$. Exprimer $\mathrm{d}^{2}\Psi/\mathrm{d}\theta^{2}$ en fonction de $\mathrm{d}^{2}\Psi/\mathrm{d}x^{2}$. Diviser ensuite l'équation de Q8 par le coefficient de la dérivée seconde, puis identifier avec (6).
 
 #### Solution
-$V = \frac{1}{2}K\theta^{2} = \frac{K}{2r^{2}}x^{2} = \frac{1}{2}m\omega^{2}x^{2}$. L'équation de Q8 s'écrit alors, avec l'abscisse sans dimension notée $x$ dans (6) :
+On pose $\alpha = \sqrt{m\omega/\hbar}$ : alors $x = \alpha r\theta$, soit $\theta = x/(\alpha r)$. La dérivée seconde devient :
 
 $$
-\frac{d^{2}\Psi}{dx^{2}} = -2\left(\varepsilon - \frac{x^{2}}{2}\right)\Psi
+\frac{\mathrm{d}^{2}\Psi}{\mathrm{d}\theta^{2}} = \alpha^{2}r^{2}\,\frac{\mathrm{d}^{2}\Psi}{\mathrm{d}x^{2}}
 $$
+
+et, comme $K = m r^{2}\omega^{2}$ :
+
+$$
+\begin{aligned}
+V(\theta) &= \frac{1}{2}K\theta^{2} \\
+&= \frac{m r^{2}\omega^{2}}{2}\times\frac{\hbar\,x^{2}}{m\omega r^{2}} \\
+&= \frac{1}{2}\hbar\omega\,x^{2}
+\end{aligned}
+$$
+
+Le facteur de la dérivée seconde dans l'équation de Q8 vaut $\frac{\hbar^{2}}{2mr^{2}}\,\alpha^{2}r^{2} = \frac{\hbar\omega}{2}$, et cette équation s'écrit :
+
+$$
+-\frac{\hbar\omega}{2}\,\frac{\mathrm{d}^{2}\Psi}{\mathrm{d}x^{2}} = \left(E - \frac{1}{2}\hbar\omega\,x^{2}\right)\Psi
+$$
+
+En divisant par $-\hbar\omega/2$ :
+
+$$
+\frac{\mathrm{d}^{2}\Psi}{\mathrm{d}x^{2}} = -2\left(\frac{E}{\hbar\omega} - \frac{1}{2}x^{2}\right)\Psi
+$$
+
+Par identification avec l'équation (6) :
 
 $$
 \boxed{\varepsilon = \frac{E}{\hbar\omega}}
@@ -244,12 +321,12 @@ y(x) = \Psi(x)
 $$
 
 $$
-g(x) = 2\varepsilon - \frac{1}{2}x^{2}
+g(x) = 2\left(\varepsilon - \frac{1}{2}x^{2}\right) = 2\varepsilon - x^{2}
 $$
 
 ### Q12
 > [!INDICATION]
-> Écrire le DL de $y_{i+1}$ et de $y_{i-1}$ à l'ordre 4 (les dérivées $y'$, $y'''$ sont utiles). Sommmer : que deviennent les termes impairs ?
+> Écrire le DL de $y_{i+1}$ et de $y_{i-1}$ à l'ordre 4 (les dérivées $y'$, $y'''$ sont utiles). Sommer : que deviennent les termes impairs ?
 
 #### Solution
 $$
@@ -269,6 +346,14 @@ $$
 > DL de $\lambda_{i+1}$ et $\lambda_{i-1}$ à l'ordre 2 ; sommer et faire apparaître $\lambda_i''$. Conclure avec $\lambda = y''$.
 
 #### Solution
+Développement limité à l'ordre 2 de $\lambda_{i\pm1}$ :
+
+$$
+\lambda_{i\pm1} = \lambda_i \pm \Delta x\,\lambda_i' + \frac{(\Delta x)^{2}}{2}\lambda_i'' + o\left((\Delta x)^{2}\right)
+$$
+
+En sommant les deux développements, les termes en $\lambda_i'$ se compensent :
+
 $$
 \lambda_{i+1} + \lambda_{i-1} - 2\lambda_i = (\Delta x)^{2}\lambda_i'' + o\left((\Delta x)^{2}\right)
 $$
@@ -298,9 +383,25 @@ $$
 > Vérifier que le coefficient de $y_i$ devient $12 - 10 f_i$ (car $(\Delta x)^{2}g_i = 12(f_i - 1)$).
 
 #### Solution
+En reportant Q13 et Q14 dans (8) :
+
 $$
 y_{i+1} + y_{i-1} = 2y_i - (\Delta x)^{2}g_i y_i - \frac{(\Delta x)^{2}}{12}\left(g_{i+1}y_{i+1} + g_{i-1}y_{i-1} - 2g_i y_i\right)
 $$
+
+En regroupant les termes en $y_{i+1}$, $y_i$ et $y_{i-1}$, on retrouve la forme (10) :
+
+$$
+y_{i+1}\left(1 + g_{i+1}\frac{(\Delta x)^{2}}{12}\right) = 2y_i\left(1 - 5g_i\frac{(\Delta x)^{2}}{12}\right) - y_{i-1}\left(1 + g_{i-1}\frac{(\Delta x)^{2}}{12}\right)
+$$
+
+Avec $f_i = 1 + g_i\frac{(\Delta x)^{2}}{12}$, les parenthèses des termes en $y_{i\pm1}$ valent $f_{i\pm1}$. Dans celle de $y_i$, on remplace $g_i\frac{(\Delta x)^{2}}{12}$ par $f_i - 1$ :
+
+$$
+2\left(1 - 5(f_i - 1)\right) = 12 - 10 f_i
+$$
+
+L'équation (10) s'écrit donc :
 
 $$
 f_{i+1}y_{i+1} = \left(12 - 10 f_i\right)y_i - f_{i-1}y_{i-1}
@@ -323,14 +424,14 @@ $$\boxed{\text{nombre de nœuds de } \Psi_n = n}
 $$
 
 > [!METHODE]
-> Propriété générale des Sturm-Liouville : le n-ième état propre (par énergie croissante) a exactement n nœuds — c'est ce qui fonde la méthode de tir (comptage des nœuds).
+> Propriété générale (théorie de Sturm-Liouville, hors programme : l'énoncé l'admet) : le n-ième état propre (par énergie croissante) a exactement n nœuds — c'est ce qui fonde la méthode de tir (comptage des nœuds).
 
 ### Q17
 > [!INDICATION]
-> Lire la parité de $\Psi_0$, $\Psi_1$, $\Psi_2$ sur la figure 4. Pourquoi la densité de probabilité permet-elle de se restreindre à $x \geq 0$ ?
+> Lire la symétrie des courbes $\Psi_0$ à $\Psi_5$ de la figure 4. Connaissant $\Psi_n$ pour $x \geq 0$, peut-on en déduire ses valeurs pour $x < 0$ ?
 
 #### Solution
-$\Psi_0$ et $\Psi_2$ sont paires, $\Psi_1$ impaire : le potentiel étant pair, les états propres ont une parité définie. $|\Psi_n(x)|^{2}$ étant paire, l'intégrale sur $\mathbb{R}$ vaut le double de celle sur $[0, +\infty[$ : **on restreint l'intégration à $x \geq 0$**.
+Sur la figure 4, les courbes de $\Psi_0, \Psi_2, \Psi_4$ sont symétriques par rapport à l'axe des ordonnées (fonctions paires) ; celles de $\Psi_1, \Psi_3, \Psi_5$ sont symétriques par rapport à l'origine (fonctions impaires), ce qu'on attend d'un potentiel pair. Les valeurs de $\Psi_n$ pour $x < 0$ se déduisent donc de celles calculées pour $x \geq 0$ : **il suffit d'intégrer numériquement l'équation (6) sur les valeurs positives de $x$**.
 
 $$
 \boxed{\Psi_n(-x) = (-1)^{n}\,\Psi_n(x)}
@@ -338,10 +439,10 @@ $$
 
 ### Q18
 > [!INDICATION]
-> Sur la figure 5, compter les nœuds de la courbe obtenue pour $\varepsilon > \varepsilon_2$ et comparer à $n = 2$.
+> Sur la figure 5, qui ne montre que $x \geq 0$, compter les nœuds de la courbe obtenue pour $\varepsilon > \varepsilon_2$ et les comparer à ceux de la courbe obtenue pour $\varepsilon = \varepsilon_2$.
 
 #### Solution
-Pour $\varepsilon > \varepsilon_2$, la fonction d'onde possède **un nœud de plus** (3 au lieu de 2) avant de diverger :
+Sur la figure 5, pour $\varepsilon = \varepsilon_2$, la fonction d'onde s'annule une seule fois sur $x > 0$ (vers $x \approx 0{,}7$), puis tend vers 0 par valeurs négatives. Pour $\varepsilon > \varepsilon_2$, elle recoupe l'axe une seconde fois, au-delà de $x \approx 5$, avant de diverger vers $+\infty$. Elle possède donc **un nœud de plus** sur $x > 0$, soit par parité quatre nœuds au lieu de deux sur tout l'axe. Pour $\varepsilon < \varepsilon_2$, elle diverge vers $-\infty$ sans nœud supplémentaire. On retient :
 
 $$\boxed{\varepsilon > \varepsilon_n \ \Rightarrow\ \text{nombre de nœuds} > n}
 $$
@@ -370,7 +471,7 @@ dx = (xmax - xmin)/(imax - 1)      # dx = 0.06
 
 ### Q20
 > [!INDICATION]
-> `np.linspace(xmin, xmax, imax)` crée directement le vecteur des abscisses. Le potentiel est $V_i = \frac{1}{2}x_i^{2}$.
+> Quelle fonction de l'annexe crée `imax` valeurs régulièrement réparties entre `xmin` et `xmax`, bornes comprises ? Le potentiel $V_i = \frac{1}{2}x_i^{2}$ se calcule ensuite d'un coup sur tout le vecteur.
 
 #### Solution
 ```python
@@ -383,6 +484,8 @@ vpot = 0.5*xmesh**2
 > Cas pair : utiliser la parité de Q17, $y_{-1} = y_1$, et la parité de $g$ donc $f_{-1} = f_1$. Appliquer la relation (11) en $i = 0$.
 
 #### Solution
+Cas pair : $\Psi$ est paire, donc $y_{-1} = y_1$. De même, $g$ est paire, donc $f_{-1} = f_1$. La relation (11) écrite en $i = 0$ donne :
+
 $$
 f_1 y_1 = (12 - 10 f_0)y_0 - f_{-1}y_{-1} = (12 - 10 f_0)y_0 - f_1 y_1
 $$
@@ -399,14 +502,14 @@ $$
 
 ### Q22
 > [!INDICATION]
-> $g_i = 2e - \frac{1}{2}x_i^{2}$ (Q11 avec $\varepsilon = e$) ; puis $f = 1 + (dx)^{2}g/12$ (Q15). Vectoriellement avec numpy.
+> $g_i = 2\left(e - \frac{1}{2}x_i^{2}\right)$ (Q11 avec $\varepsilon = e$) ; puis $f = 1 + (dx)^{2}g/12$ (Q15). Vectoriellement avec numpy.
 
 #### Solution
 ```python
 def calcul_f(e):
     "Calcul du vecteur f pour l'energie reduite e"
-    g = 2*e - 0.5*xmesh**2
-    f = 1 + (dx**2/12)*g
+    g = 2*(e - 0.5*xmesh**2)       # g_i = 2(e - x_i**2/2), Q11
+    f = 1 + (dx**2/12)*g           # f_i = 1 + g_i*dx**2/12, Q15
     return f
 ```
 
@@ -414,12 +517,17 @@ def calcul_f(e):
 > [!INDICATION]
 > Un nœud = un point où la fonction d'onde change de signe entre deux abscisses consécutives. Quel test simple sur les valeurs successives de $y$ ?
 
+> [!INDICATION]
+> La boucle ne parcourt que $x \geq 0$, alors que l'algorithme 1 compare à $n$ le nombre de nœuds sur tout l'axe : comment passer de l'un à l'autre (Q17) ?
+
 #### Solution
-On compte les changements de signe : dans la boucle, le test `y[i]*y[i-1] < 0` ajoute 1 au compteur à chaque nœud franchi (le produit de deux valeurs consécutives est négatif de part et d'autre d'un nœud).
+Méthode simple : un nœud correspond à un **changement de signe** de la fonction d'onde entre deux points consécutifs. Dans la boucle, on teste si $y_i\,y_{i-1} < 0$ (le produit de deux valeurs consécutives est négatif de part et d'autre d'un nœud) et on incrémente alors le compteur.
+
+L'intégration ne porte que sur $x \geq 0$ : la boucle ne détecte que les nœuds d'abscisse strictement positive. Pour que `ncross` soit le nombre total de nœuds de $\Psi_n$, celui que l'algorithme 1 compare à $n$, on utilise la parité (Q17). Chaque nœud en $x > 0$ a un symétrique en $-x$ et compte pour deux ; une fonction impaire possède en plus un nœud en $x = 0$.
 
 ### Q24
 > [!INDICATION]
-> Remplir chaque blanc du listing 1 avec les expressions établies en Q19–Q23 : `np.zeros(imax)`, test `nodes % 2 == 0`, initialisations, `ncross = 0`, boucle `for i in range(2, imax)`, récurrence (11) réindexée, test de signe, `return y, ncross`.
+> Reprendre les blancs du listing 1 dans l'ordre : vecteur nul de taille `imax` (annexe), test de parité de `nodes`, valeurs initiales données par l'énoncé (Q21), initialisation de `ncross` (Q23 : nœud en $x = 0$ d'une fonction impaire), indices qui restent à calculer, relation (11) réindexée pour obtenir `y[i]`, comptage de Q23.
 
 #### Solution
 ```python
@@ -440,36 +548,37 @@ def calcul_y_noeuds(nodes, f):
 
     # Intégration et comptage du nombre de nœuds
     # Initialisation de la valeur de ncross
-    ncross = 0
+    ncross = nodes % 2              # fonction impaire : un nœud en x = 0
     # Boucle de calcul des valeurs de y et du nombre de nœuds
     for i in range(2, imax):
         # Calcul la valeur de y[i]
         y[i] = ((12 - 10*f[i-1])*y[i-1] - f[i-2]*y[i-2])/f[i]
         # Calcul du nombre de nœuds
         if y[i]*y[i-1] < 0:
-            ncross = ncross + 1
+            ncross = ncross + 2     # nœud en x > 0 et son symétrique en -x
     # Arguments de sortie de la fonction calcul_y_noeuds
     return y, ncross
 ```
 
+Avec `ncross = 0` et un incrément de 1, `ncross` ne compterait que les nœuds de $x > 0$. Comparé à `nodes`, ce demi-compte ferait converger la dichotomie vers le niveau d'indice $2n$ ou $2n+1$ selon la parité de `nodes` : seul $n = 0$ redonnerait le tableau 1.
+
 > [!PIEGE]
-> La boucle commence à `i = 2` (on calcule y[2] à partir de y[0] et y[1]) et s'arrête à `imax - 1` exclus : `range(2, imax)`. Un `range(2, imax-1)` ferait perdre le dernier point.
+> La boucle commence à `i = 2` (on calcule y[2] à partir de y[0] et y[1]) et va jusqu'à `imax - 1` inclus : `range(2, imax)`. Un `range(2, imax-1)` ferait perdre le dernier point.
 
 ### Q25
 > [!INDICATION]
-> Dichotomie : $e$ au milieu de $[emin, emax]$ ; calculer $f$ puis compter les nœuds ; selon le test (Q18), réaffecter $emax$ ou $emin$.
+> Dichotomie : selon la comparaison de `ncross` à `nodes` (Q18), quelle borne de l'intervalle `[emin, emax]` faut-il remplacer par `e` ? Où prendre ensuite la nouvelle valeur de `e` ?
 
 #### Solution
-Algorithme de l'itération suivante :
+`ncross` étant connu pour la valeur courante `e` :
 
-1. $e = (emin + emax)/2$ ;
-2. $f = calcul\_f(e)$ ;
-3. $y,\ ncross = calcul\_y\_noeuds(nodes, f)$ ;
-4. si $ncross > nodes$ : $emax = e$ ; sinon $emin = e$.
+1. si `ncross > nodes`, la fonction d'onde a trop de nœuds : `e` est supérieure à $\varepsilon_n$ (Q18) et devient la borne haute, `emax = e` ;
+2. sinon, `e` est inférieure ou égale à $\varepsilon_n$ et devient la borne basse, `emin = e` ;
+3. la valeur de l'itération suivante est le milieu de l'intervalle mis à jour, `e = (emin + emax)/2`.
 
 ### Q26
 > [!INDICATION]
-> Boucle `while (emax - emin) > 1e-10` ; à l'intérieur, les trois appels de Q25. Initialiser `emin = 0` et `emax = np.max(vpot)`.
+> Boucle `while (emax - emin) > 1e-10` ; à chaque tour : milieu de l'intervalle, appels de `calcul_f(e)` puis de `calcul_y_noeuds(nodes, f)`, mise à jour des bornes (Q25). Initialiser `emin = 0` et `emax = np.max(vpot)`.
 
 #### Solution
 ```python
@@ -502,7 +611,7 @@ On retrouve le spectre analytique de l'oscillateur harmonique : $E_n = \hbar\ome
 
 #### Compléments de cours — Partie II.2 (oscillateur harmonique quantique et méthode de Numerov)
 
-**Équation de Schrödinger de l'oscillateur harmonique 1D.** Pour $V = \frac{1}{2}m\omega^{2}x^{2}$, l'équation sans dimension est $\Psi''(\xi) = -2(\varepsilon - \xi^{2}/2)\Psi$ avec $\xi = x\sqrt{m\omega/\hbar}$ et $\varepsilon = E/(\hbar\omega)$. Niveaux : $\varepsilon_n = n + \frac{1}{2}$, soit $E_n = \hbar\omega(n+\frac{1}{2})$ ; fonctions d'onde $\Psi_n$ de parité $(-1)^n$, avec exactement $n$ nœuds.
+**Équation de Schrödinger de l'oscillateur harmonique 1D.** Avec la longueur d'arc $s = r\theta$, le potentiel s'écrit $V = \frac{1}{2}m\omega^{2}s^{2}$. L'abscisse réduite $x = s\sqrt{m\omega/\hbar}$, sans dimension, et $\varepsilon = E/(\hbar\omega)$ donnent l'équation $\Psi''(x) = -2(\varepsilon - x^{2}/2)\Psi$. Niveaux : $\varepsilon_n = n + \frac{1}{2}$, soit $E_n = \hbar\omega(n+\frac{1}{2})$ ; fonctions d'onde $\Psi_n$ de parité $(-1)^n$, avec exactement $n$ nœuds.
 
 **Méthode de Numerov.** Pour une équation de la forme $y'' = -g(x)y$, la discrétisation à l'ordre 4 donne la récurrence :
 
@@ -510,11 +619,11 @@ $$
 y_{i+1} = \frac{(12 - 10 f_i)y_i - f_{i-1}y_{i-1}}{f_{i+1}}, \qquad f_i = 1 + \frac{(\Delta x)^{2}}{12}g_i
 $$
 
-Elle est bien plus précise qu'Euler (erreur en $(\Delta x)^{4}$ par pas) pour un coût de calcul identique.
+Elle est bien plus précise qu'un schéma d'Euler pour un coût comparable : son erreur locale est en $(\Delta x)^{6}$ par pas, son erreur globale en $(\Delta x)^{4}$.
 
 **Méthode de tir (shooting) et dichotomie.** Pour trouver la valeur propre $\varepsilon_n$ : on intègre la récurrence depuis $x = 0$ avec les conditions initiales de parité, on compte les nœuds de la solution obtenue, et on ajuste $\varepsilon$ par dichotomie : trop de nœuds → $\varepsilon$ trop grand. Critère d'arrêt : $|emax - emin| < 10^{-10}$.
 
-**numpy (annexe).** `np.zeros(n)` : vecteur nul de taille n ; `np.linspace(a, b, n)` : n points équirépartis entre a et b inclus ; `np.max(v)` : maximum d'un vecteur. Les opérations sur vecteurs (`xmesh**2`, `2*e - 0.5*xmesh**2`) sont vectorisées.
+**numpy (annexe).** `np.zeros(n)` : vecteur nul de taille n ; `np.linspace(a, b, n)` : n points équirépartis entre a et b inclus ; `np.max(v)` : maximum d'un vecteur. Les opérations sur vecteurs (`xmesh**2`, `2*(e - 0.5*xmesh**2)`) sont vectorisées.
 
 **II.3 — Comparaison des différents traitements de la rotation interne**
 
@@ -523,21 +632,25 @@ Elle est bien plus précise qu'Euler (erreur en $(\Delta x)^{4}$ par pas) pour u
 > Lire le tableau 2 colonne par colonne : comment évolue $S_{ri}$ avec T pour chaque modèle ?
 
 > [!INDICATION]
-> Justification statistique : que devient le peuplement des états de rotation quand $k_BT$ dépasse $V_{max}$ ?
+> Justification statistique : comment évolue le nombre d'états de rotation ou de torsion peuplés quand l'énergie thermique $RT$ augmente devant $V_{max}$ ?
 
 #### Solution
-Pour les trois modèles, $S_{ri}$ **croît avec la température**. Justification qualitative : quand $T$ augmente, $k_BT$ devient grand devant la barrière $V_{max}$ ; de plus en plus d'états de rotation sont peuplés et la distribution de l'angle $\theta$ s'élargit (le rotor explore tout $[0, 2\pi[$). Le désordre rotationnel augmente, donc l'entropie augmente. À haute température, les trois modèles convergent vers la rotation libre (à 1 000 K : 17,1 ; 15,6 ; 16,1 J·K⁻¹·mol⁻¹).
+Pour les trois modèles, $S_{ri}$ **croît avec la température**. Justification qualitative : quand $T$ augmente, l'énergie thermique $RT$ (par mole) croît devant la barrière $V_{max}$. De plus en plus de niveaux d'énergie de rotation ou de torsion sont peuplés et la distribution de l'angle $\theta$ s'élargit ; à très haute température, le rotor explore tout $[0, 2\pi[$. Le nombre d'états accessibles augmente, donc l'entropie augmente. Les écarts entre les trois modèles se réduisent quand $T$ croît (à 1 000 K : 17,1 ; 15,6 ; 16,1 J·K⁻¹·mol⁻¹).
 
 ### Q29
 > [!INDICATION]
 > Le modèle empêché est la référence. Quand $RT > V_{max}$ (haute T), quel modèle simple s'en rapproche ? Quand $RT \ll V_{max}$ (basse T) ?
 
 > [!INDICATION]
-> Vérifier sur le tableau 2 : à 100 K et 1 000 K, lequel des deux autres modèles est le plus proche de la valeur empêchée ?
+> Sur le tableau 2, calculer à chaque température l'écart relatif de chacun des deux modèles simples à la rotation empêchée : comment évolue-t-il avec $T$ ? À partir de quelle température a-t-on $RT > V_{max}$ ?
 
 #### Solution
-- **haute température** ($RT > V_{max}$, ex. 1 000 K) : le modèle de **rotation libre** suffit (17,1 contre 16,1 J·K⁻¹·mol⁻¹) ;
-- **basse température** ($RT \ll V_{max}$, ex. 100 K, 298 K, 500 K) : le modèle d'**oscillateur harmonique** suffit (0,7 ; 6,1 ; 10,0 contre 0,7 ; 6,8 ; 11,2 J·K⁻¹·mol⁻¹), car la rotation se fait par petits débattements autour des minima.
+Le modèle de la rotation empêchée étant pris comme référence :
+
+- à **basse température** ($RT \ll V_{max}$) : le modèle de l'**oscillateur harmonique** convient, car le groupe méthyle n'effectue que de petites oscillations autour d'un minimum du potentiel. Il coïncide avec la référence à 100 K (0,7 J·K⁻¹·mol⁻¹) et la sous-estime d'environ 10 % à 298,15 K et à 500 K (6,1 contre 6,8 ; 10,0 contre 11,2). La rotation libre y est inutilisable (7,5 contre 0,7 à 100 K) ;
+- à **haute température** ($RT > V_{max}$, soit $T > V_{max}/R \approx 1\,350$ K, par exemple à 2 000 K) : le modèle de la **rotation libre** convient. Son écart à la référence diminue quand $T$ augmente : + 76 % à 298,15 K, + 27 % à 500 K, + 6 % à 1 000 K (17,1 contre 16,1).
+
+À 1 000 K, $RT \approx 8{,}3\ \mathrm{kJ\cdot mol^{-1}}$ reste inférieur à $V_{max}$ : les deux modèles simples encadrent alors la référence à quelques pour cent près (15,6 et 17,1 contre 16,1).
 
 ### Q30
 > [!INDICATION]
@@ -558,15 +671,15 @@ $$
 
 #### Compléments de cours — Partie II.1 et II.3 (entropie de rotation interne)
 
-**Rotation libre d'un rotateur interne.** La contribution à l'entropie molaire s'écrit, avec le nombre de symétrie $\sigma = 3$ du groupe méthyle :
+**Rotation libre d'un rotateur interne.** Sous sa forme générale, la contribution à l'entropie molaire fait intervenir le moment d'inertie réduit $I_r$ de la rotation interne et le nombre de symétrie $\sigma$ :
 
 $$
-S_{ri} = R\left[\frac{1}{2} + \ln\left(\frac{\sqrt{8\pi^{3} I k_B T}}{\sigma h}\right)\right]
+S_{ri} = R\left[\frac{1}{2} + \ln\left(\frac{\sqrt{8\pi^{3} I_r k_B T}}{\sigma h}\right)\right]
 $$
 
-qui est la forme (1) du sujet (avec $\sigma = 3$ au dénominateur). Elle croît comme $\frac{1}{2}R\ln T$ : l'entropie de rotation libre augmente lentement avec la température. Le moment d'inertie d'un méthyle autour de l'axe C–C vaut $I = 3m_H(d_{CH}\sin\widehat{CCH})^{2}$ (le carbone est sur l'axe).
+Pour deux groupes méthyle identiques de moment d'inertie $I$, le moment réduit vaut $I_r = I/2$, d'où $8\pi^{3}I_r = 4\pi^{3}I$. Avec $\sigma = 3$ (trois positions équivalentes par tour), on retrouve la forme (1) du sujet. Elle croît comme $\frac{1}{2}R\ln T$ : l'entropie de rotation libre augmente lentement avec la température. Le moment d'inertie d'un méthyle autour de l'axe C–C vaut $I = 3m_H(d_{CH}\sin\widehat{CCH})^{2}$ (le carbone est sur l'axe).
 
-**Régimes de rotation.** Si $V_{max} < RT$ : rotation quasi libre (haute température). Si $V_{max} \gg RT$ : petits oscillations autour des minima, modélisées par un oscillateur harmonique (basse température) ; l'entropie y est faible car peu d'états sont peuplés. Entre les deux, la rotation empêchée (puits à 3 minima) doit être traitée quantiquement.
+**Régimes de rotation.** Si $V_{max} < RT$ : rotation quasi libre (haute température). Si $V_{max} \gg RT$ : petites oscillations autour des minima, modélisées par un oscillateur harmonique (basse température) ; l'entropie y est faible car peu d'états sont peuplés. Entre les deux, la rotation empêchée (puits à 3 minima) doit être traitée quantiquement.
 
 **Lecture d'un tableau de modèles.** Pour comparer des modèles, regarder à chaque température l'écart à la valeur de référence : le modèle valide est celui dont l'écart reste faible dans le régime où il s'applique.
 
@@ -574,16 +687,14 @@ qui est la forme (1) du sujet (avec $\sigma = 3$ au dénominateur). Elle croît 
 
 **Méthodes à retenir** :
 
-- Isomérie de conformation et conformères ; représentations de Cram/Newman ; barrière de torsion lue comme max − min sur le graphe de $V(\theta)$ (Q1–Q4).
+- Isomérie de conformation et conformères ; représentations de Cram/Newman ; barrière de torsion lue comme max − min sur le graphe de $V(\theta)$, ici $V_{max} = 11{,}2\ \mathrm{kJ\cdot mol^{-1}}$ (Q1–Q4).
 - Comparaison $V_{max}$ / $RT$ pour choisir le régime de rotation (Q5) — toujours dans la même unité.
 - Moment d'inertie d'un méthyle : $I = 3m_H(d_{CH}\sin\widehat{CCH})^{2} \approx 5{,}21\times10^{-47}\ \mathrm{kg\cdot m^{2}}$ ; entropie de rotation libre $S_{ri} = R[\frac{1}{2} + \ln(\sqrt{4\pi^{3}Ik_BT}/3h)] \approx 12{,}1\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$ à 298,15 K (Q6–Q7).
 - Oscillateur harmonique quantique : adimensionnement $\varepsilon = E/(\hbar\omega)$, $x$ sans dimension, équation $\Psi'' = -2(\varepsilon - x^{2}/2)\Psi$ (Q8–Q10) ; spectre $\varepsilon_n = n + \frac{1}{2}$ (Q27).
 - Méthode de Numerov : récurrence $y_{i+1} = [(12-10f_i)y_i - f_{i-1}y_{i-1}]/f_{i+1}$ avec $f_i = 1 + (\Delta x)^{2}g_i/12$ (Q12–Q15) ; nombre de nœuds de l'état $n$ égal à $n$, parité $(-1)^n$ (Q16–Q17) ; méthode de tir + dichotomie (Q18, Q25–Q26).
-- Python/numpy : `np.zeros`, `np.linspace`, `np.max`, opérations vectorisées, test de parité `nodes % 2 == 0`, comptage des nœuds `y[i]*y[i-1] < 0` (Q19–Q26).
+- Python/numpy : `np.zeros`, `np.linspace`, `np.max`, opérations vectorisées, test de parité `nodes % 2 == 0`, comptage des nœuds `y[i]*y[i-1] < 0`, étendu à tout l'axe par parité (Q19–Q26).
 - Comparaison de modèles : $S_{ri}$ croît avec T ; libre valable à haute T, oscillateur à basse T ; $S_{ri}(\text{libre}) \geq S_{ri}(\text{empêchée}) \geq S_{ri}(\text{oscillateur})$ (Q28–Q30).
 
 **Pré-requis à revoir** : stéréoisomérie (conformation/configuration), projections de Cram et Newman, physique statistique de la rotation interne, équation de Schrödinger et oscillateur harmonique 1D, développements limités et discrétisation, méthodes numériques (Numerov, dichotomie), bases de Python/numpy.
 
 **Questions classiques transposables à d'autres sujets** : Q6 (moment d'inertie d'un groupement méthyle), Q7 (formule d'entropie de rotation libre), Q12–Q15 (Numerov, à recopier), Q16–Q18 (nœuds et parité des états propres, méthode de tir), Q19–Q26 (schéma complet de résolution numérique en Python), Q28–Q30 (comparaison qualitative de modèles via un tableau de valeurs).
-
-**Limites** : les figures 1 à 5 sont des images non OCRisées ; seules la méthode et les réponses déductibles du texte ou du cours ont été données (notamment $V_{max} \approx 12\ \mathrm{kJ\cdot mol^{-1}}$ en Q4, valeur usuelle de la barrière de l'éthane). Voir la revue pour le détail.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5062c38c12950250d4fb604581be002aa181d06d#diff-fbdc900d788fb79b9fb989d18b496c9d87f9bf90bf6d15d8fcdfd313ef19f89d) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@
 - **Problème 2** : endomorphisme $f$ d'un espace vectoriel de dimension finie vérifiant $f^2 = \frac{1}{2}(f + \mathrm{Id})$ : inverse, décomposition $E = \ker(f - \mathrm{Id}) \oplus \ker(f + \frac{1}{2}\mathrm{Id})$, puissances $f^n = a_n f + b_n\,\mathrm{Id}$, limites de $(a_n)$ et $(b_n)$.
 - **Problème 3** : intégrales gaussiennes $I_n = \int_{-\infty}^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ ; étude de $F(x,y) = \frac{1}{\sqrt{\pi}}\int_{-\infty}^{+\infty}(t-x)^2(t-y)^2 e^{-t^2}\,\mathrm{d}t$ (points critiques, extremum local) ; dérivation sous le signe somme de $S(x) = \int_0^{+\infty}\sin(xt)e^{-t^2}\,\mathrm{d}t$ et équation différentielle.
 
-Notions mobilisées : produit scalaire et projection orthogonale, séries de Fourier (théorème de Dirichlet), réduction des endomorphismes, noyaux et images, intégration par parties, comparaisons de fonctions, formule de Taylor avec reste intégral, théorème de dérivation sous le signe somme, équation différentielle linéaire du premier ordre.
+Notions mobilisées : produit scalaire et projection orthogonale, séries de Fourier (théorème de Dirichlet), réduction des endomorphismes, noyaux et images, intégration par parties, comparaisons de fonctions, formule de Taylor avec reste intégral, dérivabilité d'une intégrale à paramètre établie à la main, équation différentielle linéaire du premier ordre.
 
 ## Problème 1 — Produit scalaire et série de Fourier de $|\sin(2x)|$
 
@@ -66,9 +67,13 @@ Pour $k = 0$ : $p_{C_0}(f) = \frac{1}{2\pi}\int_0^{2\pi} f(t)\,\mathrm{d}t$ (fon
 
 #### Solution
 
+Pour $k \geq 1$ :
+
 $$\phi(f, f_k) = \frac{1}{2\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t = \frac{a_k(f)}{2},$$
 
 où $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$ est le coefficient de Fourier en cosinus de $f$.
+
+Pour $k = 0$, le coefficient $a_0(f)$ est la valeur moyenne de $f$ sur une période, donc $\phi(f, f_0) = \frac{1}{2\pi}\int_0^{2\pi} f(t)\,\mathrm{d}t = a_0(f)$.
 
 ### Q6
 
@@ -76,7 +81,7 @@ où $a_k(f) = \frac{1}{\pi}\int_0^{2\pi} f(t)\cos(kt)\,\mathrm{d}t$ est le coeff
 
 D'après Q4, pour $k \geq 1$ : $p_{C_k}(f) = a_k(f)\cos(kx) = a_k(f)\,f_k$. La projection de $f$ sur $C_k$ est donc le $k$-ième harmonique en cosinus de la série de Fourier de $f$.
 
-Pour $k = 0$, $p_{C_0}(f) = \frac{a_0(f)}{2}$, terme constant de la série de Fourier de $f$.
+Pour $k = 0$, $p_{C_0}(f) = a_0(f)$ (fonction constante), terme constant de la série de Fourier de $f$.
 
 ### Q7
 
@@ -90,16 +95,19 @@ $f\left(x + \frac{\pi}{2}\right) = |\sin(2x + \pi)| = |-\sin(2x)| = f(x)$ : $f$ 
 
 #### Solution
 
-Par parité et $\frac{\pi}{2}$-périodicité, il suffit d'étudier $f$ sur $[0, \frac{\pi}{2}]$. Sur cet intervalle, $\sin(2x) \geq 0$, donc $f(x) = \sin(2x)$ : $f$ croît de $0$ à $1$ sur $[0, \frac{\pi}{4}]$ et décroît de $1$ à $0$ sur $[\frac{\pi}{4}, \frac{\pi}{2}]$.
+$f$ est paire et $\frac{\pi}{2}$-périodique : il suffit de l'étudier sur la demi-période $[0, \frac{\pi}{4}]$. La parité donne ensuite $f$ sur $[-\frac{\pi}{4}, \frac{\pi}{4}]$, intervalle de longueur une période, puis la périodicité donne $f$ sur $\mathbb{R}$. Comme $f(\frac{\pi}{2} - x) = f(-x) = f(x)$, la courbe est symétrique par rapport à la droite $x = \frac{\pi}{4}$.
 
-Sur $[-\pi, 2\pi]$, le graphe est une succession de six arches situées au-dessus de l'axe des abscisses : $f$ s'annule aux points $k\frac{\pi}{2}$ pour $k \in \{-2,-1,0,1,2,3,4\}$ et vaut $1$ aux points $\frac{\pi}{4} + k\frac{\pi}{2}$. La représentation graphique demandée n'étant pas reproductible en texte dans ce format, on en donne ci-dessous l'allure et les valeurs caractéristiques.
+Sur $[0, \frac{\pi}{4}]$, on a $2x \in [0, \frac{\pi}{2}]$, donc $f(x) = \sin(2x)$. La dérivée $f'(x) = 2\cos(2x)$ y est positive : $f$ croît de $0$ à $1$. La tangente est horizontale en $\frac{\pi}{4}$, et la demi-tangente à droite en $0$ a pour pente $2$. Par parité, la demi-tangente à gauche en $0$ a pour pente $-2$ : la courbe a un point anguleux en chaque $k\frac{\pi}{2}$.
+
+Sur $[-\pi, 2\pi]$, le graphe est une succession de six arches situées au-dessus de l'axe des abscisses : $f$ s'annule aux points $k\frac{\pi}{2}$ pour $k \in \{-2,-1,0,1,2,3,4\}$ et vaut $1$ aux points $\frac{\pi}{4} + k\frac{\pi}{2}$. Allure du graphe :
 
 ```text
-  1 |   /\      /\      /\      /\      /\      /\
-    |  /  \    /  \    /  \    /  \    /  \    /  \
-  0 |-/----\--/----\--/----\--/----\--/----\--/----\----> x
-      -π   -π/2    0    π/2    π   3π/2   2π
-      sommets 1 en -3π/4, -π/4, π/4, 3π/4, 5π/4, 7π/4
+  1      .-.     .-.     .-.     .-.     .-.     .-.
+        /   \   /   \   /   \   /   \   /   \   /   \
+       /     \ /     \ /     \ /     \ /     \ /     \
+  0 --+-------+-------+-------+-------+-------+-------+--> x
+     -π     -π/2      0      π/2      π     3π/2     2π
+     sommets (valeur 1) en -3π/4, -π/4, π/4, 3π/4, 5π/4, 7π/4
 ```
 
 ### Q9
@@ -143,26 +151,31 @@ $$\boxed{\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x = \frac{-1}{4n^2-1}.}$$
 
 #### Solution
 
-$f$ est paire, donc $b_k(f) = 0$ pour tout $k \geq 1$.
+D'après Q7, $f$ est $T$-périodique avec $T = \frac{\pi}{2}$, de pulsation $\omega = \frac{2\pi}{T} = 4$ ; elle est continue.
 
-Comme $f$ est $\frac{\pi}{2}$-périodique, $a_k(f) = 0$ dès que $k$ n'est pas multiple de $4$ : en découpant $[0,2\pi]$ en quatre intervalles de longueur $\frac{\pi}{2}$ et en posant $x = u + j\frac{\pi}{2}$, il apparaît le facteur $\sum_{j=0}^{3} i^{kj}$, nul si $4 \nmid k$.
+$f$ est paire, donc $b_n(f) = 0$ pour tout $n \geq 1$.
 
-Pour $k = 4n$ avec $n \geq 1$ :
+Le coefficient $a_0(f)$ est la valeur moyenne de $f$ sur une période : $a_0(f) = \frac{2}{\pi}$ (Q9).
 
-$$a_{4n}(f) = \frac{4}{\pi}\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x = -\frac{4}{\pi(4n^2-1)} \quad \mathrm{(Q11)}.$$
+Pour $n \geq 1$, d'après Q11 :
 
-De plus $a_0(f) = \frac{4}{\pi}\int_0^{\pi/2}\sin(2x)\,\mathrm{d}x = \frac{4}{\pi}$.
+$$
+\begin{aligned}
+a_n(f) &= \frac{2}{T}\int_0^{T} f(x)\cos(4nx)\,\mathrm{d}x \\
+&= \frac{4}{\pi}\int_0^{\pi/2}\sin(2x)\cos(4nx)\,\mathrm{d}x \\
+&= -\frac{4}{\pi(4n^2-1)}.
+\end{aligned}
+$$
 
-Coefficients de Fourier de $f$ :
+Coefficients de Fourier de $f$ (période $\frac{\pi}{2}$) :
 
-- $a_0(f) = \frac{4}{\pi}$ ;
-- pour $n \geq 1$, $a_{4n}(f) = -\frac{4}{\pi(4n^2-1)}$ ;
-- $a_k(f) = 0$ si $k$ n'est pas multiple de $4$ ;
-- $b_k(f) = 0$ pour tout $k \geq 1$.
+- $a_0(f) = \frac{2}{\pi}$ ;
+- pour $n \geq 1$, $a_n(f) = -\frac{4}{\pi(4n^2-1)}$ ;
+- $b_n(f) = 0$ pour tout $n \geq 1$.
 
 La série de Fourier de $f$ est donc :
 
-$$f(x) = \frac{2}{\pi} - \frac{4}{\pi}\sum_{n=1}^{+\infty}\frac{\cos(4nx)}{4n^2-1}.$$
+$$\frac{2}{\pi} - \frac{4}{\pi}\sum_{n=1}^{+\infty}\frac{\cos(4nx)}{4n^2-1}.$$
 
 ### Q13
 
@@ -201,7 +214,11 @@ donc $f^2 = \frac{1}{2}(f + \mathrm{Id}_{\mathbb{R}^2})$.
 
 #### Solution
 
-Le polynôme $X^2 - \frac{1}{2}X - \frac{1}{2} = (X-1)\left(X + \frac{1}{2}\right)$ annule $f$ (Q14) et est scindé à racines simples, donc $f$ est diagonalisable.
+Le polynôme caractéristique de $A$ est
+
+$$\chi_A(X) = \left(X - \frac{1}{4}\right)^2 - \frac{9}{16} = (X-1)\left(X + \frac{1}{2}\right).$$
+
+$f$ admet deux valeurs propres distinctes, $1$ et $-\frac{1}{2}$, en dimension $2$ : $f$ est diagonalisable.
 
 $f(x,y) = (x,y)$ équivaut à $x + 3y = 4x$ et $3x + y = 4y$, soit $x = y$ : $E_1 = \ker(f - \mathrm{Id}) = \operatorname{Vect}((1,1))$.
 
@@ -223,7 +240,7 @@ $$\boxed{f^{-1} = 2f - \mathrm{Id}_E.}$$
 
 #### Solution
 
-$f - \frac{1}{2}\mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomorphismes de $E$ (combinaisons linéaires d'endomorphismes) ; leurs noyaux sont des sous-espaces vectoriels de $E$.
+$f - \mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomorphismes de $E$ (combinaisons linéaires d'endomorphismes) ; leurs noyaux sont des sous-espaces vectoriels de $E$.
 
 ### Q18
 
@@ -231,7 +248,7 @@ $f - \frac{1}{2}\mathrm{Id}_E$ et $f + \frac{1}{2}\mathrm{Id}_E$ sont des endomo
 
 On a $(f - \mathrm{Id}_E)\circ\left(f + \frac{1}{2}\mathrm{Id}_E\right) = f^2 - \frac{1}{2}f - \frac{1}{2}\mathrm{Id}_E = 0$, et de même $\left(f + \frac{1}{2}\mathrm{Id}_E\right)\circ(f - \mathrm{Id}_E) = 0$.
 
-L'identité de Bézout $-\frac{2}{3}(X-1) + \frac{2}{3}\left(X + \frac{1}{2}\right) = 1$ donne, pour tout $x \in E$ :
+Pour tout $x \in E$, on vérifie directement (les termes en $f(x)$ se compensent) que :
 
 $$x = \frac{2}{3}\left(f + \frac{1}{2}\mathrm{Id}_E\right)(x) - \frac{2}{3}(f - \mathrm{Id}_E)(x),$$
 
@@ -256,8 +273,6 @@ $$\dim\operatorname{Im}(f - \mathrm{Id}_E) = n - \dim\ker(f - \mathrm{Id}_E) = \
 d'où l'égalité
 
 $$\boxed{\ker\left(f + \frac{1}{2}\mathrm{Id}_E\right) = \operatorname{Im}(f - \mathrm{Id}_E).}$$
-
-(Remarque : lu avec $\frac{1}{2}$ sur les deux facteurs du composé, l'énoncé suggérerait $\ker(f + \frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f - \frac{1}{2}\mathrm{Id})$, ce qui est faux car $f - \frac{1}{2}\mathrm{Id}_E$ est inversible — il vaut $\frac{1}{2}\mathrm{Id}$ sur $\ker(f - \mathrm{Id})$ et $-\mathrm{Id}$ sur $\ker(f + \frac{1}{2}\mathrm{Id})$ ; on retient l'égalité démontrée ci-dessus.)
 
 ### Q20
 
@@ -308,17 +323,19 @@ $$\lim_{n\to+\infty} a_n = \frac{2}{3}, \qquad \lim_{n\to+\infty} b_n = \frac{1}
 
 #### Solution
 
-$$\frac{t^n e^{-t^2}}{e^{-t^2/2}} = t^n e^{-t^2/2} \xrightarrow[t\to+\infty]{} 0,$$
+Pour $t > 0$, en posant $u = t^2$ :
 
-par croissance comparée ($\ln t = o(t^2)$). Donc
+$$t^2 \cdot t^n e^{-t^2} = t^{n+2}e^{-t^2} = u^{\frac{n+2}{2}}e^{-u} \xrightarrow[t\to+\infty]{} 0,$$
 
-$$t^n e^{-t^2} = o\!\left(e^{-t^2/2}\right) \quad (t \to +\infty).$$
+par croissance comparée (l'exponentielle l'emporte sur toute puissance). Donc
+
+$$t^n e^{-t^2} = o\!\left(\frac{1}{t^2}\right) \quad (t \to +\infty).$$
 
 ### Q25
 
 #### Solution
 
-Sur $[0,1]$, la fonction $t \mapsto t^n e^{-t^2}$ est continue, donc intégrable. Au voisinage de $+\infty$, $t^n e^{-t^2} = o(e^{-t})$ car $t^n e^{-t^2 + t} \to 0$, et $\int_1^{+\infty} e^{-t}\,\mathrm{d}t$ converge. Par comparaison de fonctions positives, $\int_0^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ converge.
+Sur $[0,1]$, la fonction $t \mapsto t^n e^{-t^2}$ est continue, donc intégrable. Au voisinage de $+\infty$, $t^n e^{-t^2} = o\left(\frac{1}{t^2}\right)$ (Q24), et $\int_1^{+\infty} \frac{\mathrm{d}t}{t^2}$ converge (intégrale de Riemann, $2 > 1$). Par comparaison de fonctions positives, $\int_0^{+\infty} t^n e^{-t^2}\,\mathrm{d}t$ converge.
 
 ### Q26
 
@@ -334,7 +351,7 @@ qui converge d'après Q25. L'intégrale sur $\mathbb{R}$ tout entier converge do
 
 #### Solution
 
-Soit $P \in \mathbb{R}[X]$. Au voisinage de $\pm\infty$, $|P(t)|e^{-t^2/2} \to 0$ par croissance comparée, donc $|P(t)|e^{-t^2} = o\left(e^{-t^2/2}\right)$ en $\pm\infty$. Or $e^{-t^2/2}$ est intégrable sur $\mathbb{R}$ (gaussienne) et $P(t)e^{-t^2}$ est continue sur $\mathbb{R}$ : par comparaison, $\int_{-\infty}^{+\infty} P(t)e^{-t^2}\,\mathrm{d}t$ converge (absolument).
+Soit $P = \sum_{k=0}^{d} c_k X^k \in \mathbb{R}[X]$. Pour tout réel $t$, $P(t)e^{-t^2} = \sum_{k=0}^{d} c_k\,t^k e^{-t^2}$. Chaque intégrale $\int_{-\infty}^{+\infty} t^k e^{-t^2}\,\mathrm{d}t$ converge (Q26). Par linéarité des intégrales convergentes, $\int_{-\infty}^{+\infty} P(t)e^{-t^2}\,\mathrm{d}t$ converge.
 
 ### Q28
 
@@ -358,7 +375,7 @@ $$\boxed{I_{2p+1} = 0.}$$
 
 #### Solution
 
-On admet $I_0 = \sqrt{\pi}$. D'après Q28, $I_{2p} = \frac{2p-1}{2}I_{2p-2}$, d'où par récurrence $I_{2p} = \frac{(2p-1)(2p-3)\cdots 3 \cdot 1}{2^p}\sqrt{\pi}$. Comme $(2p)! = (2p)(2p-2)\cdots 2 \cdot (2p-1)!! = 2^p p!\,(2p-1)!!$, on a $(2p-1)!! = \frac{(2p)!}{2^p p!}$, donc
+On admet $I_0 = \sqrt{\pi}$. D'après Q28, $I_{2p} = \frac{2p-1}{2}I_{2p-2}$, d'où par récurrence $I_{2p} = \frac{(2p-1)(2p-3)\cdots 3 \cdot 1}{2^p}\sqrt{\pi}$. On note $(2p-1)!!$ ce produit des entiers impairs (égal à $1$ si $p = 0$). Comme $(2p)! = (2p)(2p-2)\cdots 2 \cdot (2p-1)!! = 2^p p!\,(2p-1)!!$, on a $(2p-1)!! = \frac{(2p)!}{2^p p!}$, donc
 
 $$\boxed{I_{2p} = \frac{(2p)!}{2^{2p}\,p!}\sqrt{\pi}.}$$
 
@@ -425,7 +442,7 @@ Appliquée à $\sin$ (de classe $C^\infty$) à l'ordre $1$, entre $a$ et $a + \l
 
 $$\sin(a+\lambda) = \sin a + \lambda\cos a + \int_a^{a+\lambda} (a+\lambda-t)(-\sin t)\,\mathrm{d}t.$$
 
-Le reste est majoré en module par $\int_a^{a+\lambda}(a+\lambda-t)\,\mathrm{d}t = \frac{\lambda^2}{2}$ (et $\frac{|\lambda|^2}{2}$ si $\lambda < 0$), d'où
+Par le changement de variable affine $t = a + \lambda u$ (valable quel que soit le signe de $\lambda$), ce reste vaut $-\lambda^2\int_0^1 (1-u)\sin(a+\lambda u)\,\mathrm{d}u$. Comme $|\sin| \leq 1$, son module est au plus $\lambda^2\int_0^1 (1-u)\,\mathrm{d}u = \frac{\lambda^2}{2}$, d'où
 
 $$\left|\sin(a+\lambda) - \sin a - \lambda\cos a\right| \leq \frac{\lambda^2}{2}.$$
 
@@ -496,4 +513,4 @@ $$\boxed{S(x) = \frac{1}{2}e^{-x^2/4}\int_0^x e^{t^2/4}\,\mathrm{d}t.}$$
 - **Problème 2** : de $f^2 = \frac{1}{2}(f+\mathrm{Id})$ on déduit $f^{-1} = 2f - \mathrm{Id}$, la décomposition $E = \ker(f-\mathrm{Id}) \oplus \ker(f+\frac{1}{2}\mathrm{Id})$ et $\ker(f+\frac{1}{2}\mathrm{Id}) = \operatorname{Im}(f-\mathrm{Id})$ ; enfin $f^n = a_n f + b_n\mathrm{Id}$ avec $a_n = \frac{2}{3}(1-(-\frac{1}{2})^n) \to \frac{2}{3}$ et $b_n \to \frac{1}{3}$.
 - **Problème 3** : moments gaussiens $I_{2p} = \frac{(2p)!}{2^{2p}p!}\sqrt{\pi}$, $I_{2p+1} = 0$ ; $F(x,y) = \frac{3}{4} + \frac{1}{2}(x^2+4xy+y^2) + x^2y^2$ a trois points critiques et $(0,0)$ n'est pas un extremum local ; $S'(x) = C(x) = \frac{1}{2} - \frac{x}{2}S(x)$, donc $S(x) = \frac{1}{2}e^{-x^2/4}\int_0^x e^{t^2/4}\,\mathrm{d}t$.
 
-Méthodes à retenir : linéariser avant d'intégrer (Q10-Q11), utiliser la parité et la périodicité pour tuer des coefficients de Fourier (Q12), Bézout + théorème du rang pour les noyaux (Q18-Q19), récurrence linéaire d'ordre 2 pour les puissances (Q21-Q22), IPP avec $t e^{-t^2}$ (Q28, Q40), Taylor avec reste intégral pour dériver sous le signe somme (Q37-Q38), facteur intégrant (Q42).
+Méthodes à retenir : linéariser avant d'intégrer (Q10-Q11), utiliser la parité et la périodicité pour tuer des coefficients de Fourier (Q12), décomposition explicite + théorème du rang pour les noyaux (Q18-Q19), récurrence linéaire d'ordre 2 pour les puissances (Q21-Q22), IPP avec $t e^{-t^2}$ (Q28, Q40), Taylor avec reste intégral pour dériver sous le signe somme (Q37-Q38), facteur intégrant (Q42).

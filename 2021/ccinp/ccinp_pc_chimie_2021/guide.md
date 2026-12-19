@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f23b9c5e0c7b95381489f6f8356af780848a9978#diff-a6959ad0e4bec1a6f1d8f705904ff4050d76866e521210d27d83af5bef5ed4bd) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@
 **Problème 1 (Q1–Q25) — Synthèse asymétrique de la (–)-swainsonine** (chimie organique, d'après Organic Letters 2011, 13, 6452) :
 
 - *Partie I* : synthèse de l'intermédiaire I à partir de la (–)-érythronolactone — préparation de la N-tert-butylsulfinylimine 5 (Q1–Q4), préparation du 3-triméthylsilylprop-2-yn-1-ol 10 par réaction de Grignard puis silylation (Q5–Q11, avec spectres RMN ¹H et IR), puis addition du mélange d'allénylzincs 12a/12b sur la sulfinimine (Q12–Q14) ;
-- *Partie II* : accès à la (–)-swainsonine — désilylation au méthanolate de potassium (Q15–Q16), cyclisation (Q17–Q20), protonation et N-allylation (Q21–Q22), métathèse des alcènes au carbène de Grubbs I (Q23), déprotection finale (Q24), stéréoisomère conduisant à la 8-épi-swainsonine (Q25).
+- *Partie II* : accès à la (–)-swainsonine — désilylation de l'alcyne au méthanolate de potassium (Q15–Q16), hydrogénation ménagée, coupure de l'éther silylé, mésylation et cyclisation (Q17–Q20), coupure du groupe sulfinyle et N-allylation (Q21–Q22), métathèse des alcènes au carbène de Grubbs I (Q23), hydrogénation finale (Q24), stéréoisomère conduisant à la 8-épi-swainsonine (Q25).
 
 Notions mobilisées : familles fonctionnelles et mécanismes aux flèches courbes, spectroscopie RMN ¹H/IR, acidité (pKa) et réactions acide-base, réactifs organométalliques (Grignard, allénylzinc), silicium électrophile et liaison Si–F, stéréochimie (R/S, chiralité axiale des allènes, diastéréoisomérie), mésylation, mécanisme de Chauvin de la métathèse.
 
@@ -21,13 +22,11 @@ Notions mobilisées : familles fonctionnelles et mécanismes aux flèches courbe
 
 - *Partie I* : structure électronique de Au, structure CFC et masse volumique, diagramme d'OM des complexes ML₆/ML₄, géométrie de AuCl₄⁻ (Q26–Q31) ;
 - *Partie II* : synthèse du chlorure d'or (III) — eau régale, potentiels standard, constantes d'équilibre, surtensions (Q32–Q36), synthèse industrielle à 250 °C sous 10 bar de Cl₂ (Q37–Q39) ;
-- *Partie III* : applications — catalyse par AuCl₃ (hydratation d'alcyne, Q40–Q43) et étude cinétique de la réduction de AuCl₄⁻ par HCOOH (Q44–Q50 : ordres partiels, loi d'Arrhenius).
+- *Partie III* : applications — catalyse par AuCl₃ (synthèse de cétones aromatiques à partir d'alcynes, Q40–Q43) et étude cinétique de la réduction de AuCl₄⁻ par HCOOH (Q44–Q50 : ordres partiels, loi d'Arrhenius).
 
 Notions mobilisées : configuration électronique et classification, empilement CFC, théorie du champ cristallin (OM des complexes), thermochimie, électrochimie (Nernst, E°, K, surtensions, courbes i–E), cinétique formelle (loi de vitesse, ordres, méthode des vitesses initiales, pseudo-ordre, Arrhenius).
 
 **Difficulté et gestion du temps** : 4 h pour 50 questions (environ 4–5 min par question en moyenne) ; les questions de calcul rapide (Q16, Q28, Q32–Q34, Q39, Q48–Q50) et de cours (Q26, Q29, Q31, Q44) rapportent vite des points — ne pas s'y attarder. Les mécanismes (Q8, Q18, Q41, Q43) demandent de la précision dans les flèches courbes. **Questions abordables à ne pas manquer** : Q1, Q5–Q11, Q13, Q15–Q16, Q26–Q28, Q31–Q34, Q38–Q39, Q44, Q48–Q50.
-
-**Limite de la source** : extraction texte sans OCR ; les schémas réactionnels et les figures 2 et 3 (ainsi que les diagrammes de spectres) sont des images sans texte. Pour ces questions, la méthode est donnée et la réponse déductible du texte, la limite étant signalée (voir la revue).
 
 ## Problème 1 — Synthèse asymétrique de la (–)-swainsonine
 
@@ -36,6 +35,8 @@ Deux parties indépendantes ; notations simplifiées autorisées pour les mécan
 **Rappel de cours** : un mécanisme se rédige avec des flèches courbes allant des doublets nucléophiles (ou liaisons π) vers les sites électrophiles, en respectant la règle de l'octet et la conservation des atomes et des charges. En spectroscopie, le déplacement chimique situe le proton (tableau fourni), la multiplicité renseigne sur le nombre de voisins (n+1), et l'échange avec D₂O fait disparaître le signal des protons labiles (O–H).
 
 **Partie I — Synthèse de l'intermédiaire I**
+
+**I.1 — Synthèse de la N-tert-butylsulfinylimine 5**
 
 ### Q1
 > [!INDICATION]
@@ -57,43 +58,72 @@ La (–)-érythronolactone est la γ-lactone de l'acide érythronique, 3,4-dihyd
      CH — OH
 ```
 
-Groupes caractéristiques entourés : la fonction **ester cyclique (lactone)** (C=O dans le cycle, famille ester) et les deux fonctions **alcool secondaire** (C–OH, famille alcool).
+Groupes caractéristiques à entourer : le groupe **ester** –C(=O)–O–, inclus dans le cycle (ester cyclique, ou lactone), de la famille des **esters**, et les deux groupes **hydroxyle** –OH, de la famille des **alcools** (ici secondaires). Sur le dessin de l'énoncé, les deux liaisons C–OH sont en arrière du plan : les deux groupes OH sont du même côté du cycle.
 
 ### Q2
 > [!INDICATION]
-> Lire sur le schéma original de la flèche 1 → 2 les réactifs et les groupes qui disparaissent/apparaissent, puis écrire les flèches courbes du nucléophile vers l'électrophile.
+> Comparer 1 et 2 : quel groupe caractéristique de 1 est transformé, et quel réactif apporte le groupe OMe ? Quel est le rôle de H₂SO₄ ?
 
 > [!INDICATION]
-> Vérifier à chaque étape la règle de l'octet et la conservation de la charge ; le schéma étant une image non lisible dans l'extraction texte, la méthode est donnée et la limite signalée dans la revue.
+> C'est une addition nucléophile suivie d'une élimination sur un ester, en catalyse acide : commencer par activer le carbonyle, puis rendre l'oxygène du cycle bon groupe partant avant de l'éliminer.
 
 #### Solution
-Le schéma réactionnel 1 → 2 est une image non lisible dans l'extraction texte : la transformation exacte n'est pas identifiable avec certitude et aucune structure n'est inventée ici. Méthode de rédaction d'un mécanisme (à appliquer sur le schéma original) : faire partir chaque flèche courbe d'un doublet nucléophile (ou d'une liaison π) vers l'atome électrophile, respecter la règle de l'octet à chaque étape, conserver les atomes et la charge globale, ne faire intervenir que les espèces présentes dans le milieu, et faire apparaître les intermédiaires entre crochets. Limite signalée dans la revue.
+La transformation 1 → 2 (H₂SO₄ en quantité catalytique, méthanol à reflux) ouvre la lactone 1 en ester méthylique 2, HO–CH₂–CH(OBn)–CH(OBn)–CO₂Me. C'est une **transestérification en catalyse acide**, par addition nucléophile puis élimination. En notation simplifiée, on ne représente que le groupe ester du cycle, –C(=O)–O–CH₂–.
+
+1. **Activation électrophile** : un doublet de l'oxygène du carbonyle capte un proton ; le carbone de l'ion obtenu, stabilisé par mésomérie, est plus électrophile.
+2. **Addition nucléophile** : un doublet de l'oxygène du méthanol attaque ce carbone et le doublet π se rabat sur l'oxygène ; on obtient un intermédiaire tétraédrique.
+3. **Prototropie** : le proton porté par l'oxygène du méthanol fixé passe sur l'oxygène intracyclique, qui devient un bon groupe partant.
+4. **Élimination** : un doublet du groupe OH reforme la liaison C=O et la liaison entre le carbone et l'oxygène intracyclique se rompt. Le cycle s'ouvre : l'alcool primaire HO–CH₂– est libéré.
+5. **Déprotonation** : l'ester protoné cède son proton ; on obtient 2 et le catalyseur est régénéré.
+
+```text
+1.  >C=O  +  H⁺                 ⇌   >C=O⁺–H   ↔   >C⁺–O–H
+2.  >C⁺–OH  +  CH3–OH           ⇌   HO–C(–O–CH2–)–O⁺(H)–CH3
+3.  HO–C(–O–CH2–)–O⁺(H)–CH3     ⇌   HO–C(–OCH3)–O⁺(H)–CH2–
+4.  HO–C(–OCH3)–O⁺(H)–CH2–      ⇌   H–O⁺=C(–OCH3)–   +   HO–CH2–
+5.  H–O⁺=C(–OCH3)–              ⇌   O=C(–OCH3)–   +   H⁺
+```
+
+Toutes les étapes sont renversables : le méthanol, solvant en très large excès, déplace l'équilibre vers l'ester méthylique 2.
 
 > [!METHODE]
-> Règle de rédaction d'un mécanisme : une flèche par mouvement de doublet, octet respecté, charge et atomes conservés.
+> Sur un ester en catalyse acide, l'ordre des étapes est toujours le même : protonation du carbonyle, addition du nucléophile, prototropie, élimination du groupe partant protoné, déprotonation. Chaque flèche part d'un doublet et la charge globale se conserve.
 
 ### Q3
 > [!INDICATION]
-> La sulfinimine 5 provient classiquement de la condensation d'un aldéhyde avec la tert-butanesulfinamide : quel doit être le groupe fonctionnel de 4 ?
+> Comparer 3 et 4 : quel groupe caractéristique est transformé ? S'agit-il d'une oxydation ou d'une réduction ?
 
 > [!INDICATION]
-> Si 3 → 4 transforme un alcool primaire en aldéhyde, penser oxydation ménagée (PCC, Dess–Martin, Swern). Schéma image : hypothèse signalée dans la revue.
+> Il faut un donneur d'hydrure qui s'arrête au stade de l'aldéhyde : penser au réactif encombré que l'on emploie à basse température, en quantité stœchiométrique.
 
 #### Solution
-Le schéma 3 → 4 est une image non lisible : la transformation n'est pas identifiable avec certitude. Toutefois, la N-tert-butylsulfinylimine 5 étant classiquement obtenue par condensation d'un **aldéhyde** avec la tert-butanesulfinamide, l'espèce 4 est très vraisemblablement un aldéhyde ; 3 → 4 serait alors une **oxydation ménagée d'un alcool primaire en aldéhyde**, par exemple au PCC (CH₂Cl₂) ou au periodinane de Dess–Martin, ou par oxydation de Swern (DMSO, (COCl)₂, Et₃N, −78 °C). Hypothèse non confirmable sur le texte seul — limite signalée dans la revue.
+La transformation 3 → 4 convertit le groupe ester –CO₂Me en groupe aldéhyde –CHO : c'est une **réduction ménagée d'un ester en aldéhyde**. On utilise **un seul équivalent d'hydrure de diisobutylaluminium (DIBAL-H)**, dans un solvant apolaire anhydre (toluène ou dichlorométhane), **à basse température (−78 °C)** et sous atmosphère inerte, puis on hydrolyse le milieu à froid. À cette température, l'intermédiaire d'addition de l'hydrure est stable jusqu'à l'hydrolyse, ce qui évite la réduction jusqu'à l'alcool primaire. LiAlH₄ ne conviendrait pas : il réduirait l'ester en alcool primaire.
 
 ### Q4
 > [!INDICATION]
-> Appliquer les règles de Cahn–Ingold–Prelog : classer les 4 substituants du carbone asymétrique par Z décroissant.
+> Classer les quatre substituants du carbone 1 avec les règles de Cahn, Ingold et Prelog. Pour départager les deux substituants carbonés, comparer les atomes qu'ils portent ; une double liaison compte deux fois l'atome lié.
 
 > [!INDICATION]
-> Orienter le substituant de priorité 4 vers l'arrière, puis lire le sens 1 → 2 → 3 (horaire = R, antihoraire = S). Structure de 5 sur image : méthode donnée, limite signalée dans la revue.
+> Repérer où pointe l'atome d'hydrogène, non dessiné, à partir de la liaison C–OBn hachurée, puis lire le sens de rotation 1 → 2 → 3.
 
 #### Solution
-La structure de l'espèce 5 étant une image, les priorités de Cahn–Ingold–Prelog ne peuvent être établies avec certitude. Méthode : classer les quatre substituants du carbone asymétrique par numéro atomique décroissant (priorité 1 à 4) ; orienter le substituant 4 vers l'arrière ; si le parcours 1 → 2 → 3 est horaire, descripteur **R**, sinon **S** (un doublet libre compte comme un substituant de priorité minimale). Limite signalée dans la revue.
+Le carbone 1 de 5 porte quatre substituants différents : –OBn, –CH(OBn)–, –CH=N– et H. Classement de Cahn, Ingold et Prelog :
+
+- rang 1 : **–OBn** (atome O, Z = 8) ;
+- rang 2 : **–CH(OBn)–**, dont le carbone porte (O, C, H) ;
+- rang 3 : **–CH=N–**, dont le carbone porte (N, N, H), la double liaison comptant deux fois l'azote ; au premier point de différence, O l'emporte sur N, donc ce groupe passe après le précédent ;
+- rang 4 : **H**.
+
+Sur le dessin de l'énoncé, la liaison C–OBn est en arrière du plan : l'atome d'hydrogène, non représenté, pointe vers l'avant. Vu de face, le parcours 1 → 2 → 3 (OBn en bas, carbone voisin en haut à gauche, carbone de l'imine en haut à droite) se fait dans le sens horaire. Comme le substituant de rang 4 pointe vers l'observateur, le sens réel est inverse.
+
+$$
+\boxed{\text{le carbone 1 de 5 est de configuration } S}
+$$
+
+La géométrie de ce carbone n'a pas changé depuis la lactone, où il est R : c'est le classement des deux substituants carbonés qui s'inverse quand le groupe ester (O, O, O) est remplacé par le groupe imine (N, N, H).
 
 > [!PIEGE]
-> Ne pas oublier d'orienter la molécule (priorité 4 vers l'arrière) avant de lire le sens de rotation : c'est l'erreur classique du descripteur R/S.
+> Quand le substituant de rang 4 pointe vers l'observateur, le sens lu sur le dessin est l'inverse du sens réel. Autre confusion fréquente : un descripteur peut changer au cours d'une synthèse sans que la géométrie du carbone change.
 
 **I.2 — Synthèse du 3-triméthylsilylprop-2-yn-1-ol 10**
 
@@ -109,9 +139,11 @@ La structure de l'espèce 5 étant une image, les priorités de Cahn–Ingold–
 #### Solution
 D'après le tableau de données (O–H : 1,0–6,0 ppm ; C≡C–H : 2,0–2,5 ppm ; –CH–O– : 3,5–4,8 ppm) :
 
-- **A (doublet, ≈ 4,2 ppm)** : les **2 H du groupe CH₂–OH** (–CH–O–), couplés au H acétylénique (J ≈ 2–3 Hz) → doublet ;
-- **B (triplet, ≈ 2,4 ppm)** : le **1 H acétylénique C≡C–H**, couplé aux 2 H du CH₂ → triplet ;
-- **C (singulet)** : le **1 H de l'hydroxyle O–H** (déplacement variable, 1,0–6,0 ppm).
+- **A (doublet, ≈ 4,3 ppm)** : les **2 H du groupe CH₂–OH** (–CH–O–), couplés au H acétylénique (J ≈ 2–3 Hz) → doublet ;
+- **B (triplet, ≈ 2,5 ppm)** : le **1 H acétylénique C≡C–H**, couplé aux 2 H du CH₂ → triplet ;
+- **C (singulet, ≈ 1,8 ppm)** : le **1 H de l'hydroxyle O–H** (déplacement variable, 1,0–6,0 ppm).
+
+Les hauteurs des paliers d'intégration sont bien dans le rapport 2 : 1 : 1.
 
 Réaction responsable de la disparition de C avec D₂O (échange proton/deutérium) :
 
@@ -126,14 +158,19 @@ Le proton de l'alcool est remplacé par un deutérium, non observé en RMN ¹H.
 
 ### Q6
 > [!INDICATION]
-> Repérer les trois bandes A, B, C sur le spectre (C vers les hautes fréquences, A vers les basses) et les confronter aux gammes du tableau de données IR.
+> Lire le nombre d'onde de chaque bande repérée (A et B sont très proches, C est isolée) et le confronter aux gammes du tableau de données IR.
+
+> [!INDICATION]
+> Deux liaisons du tableau absorbent dans la même région : la largeur de la bande permet de les distinguer.
 
 #### Solution
-D'après le tableau de données IR :
+Sur le spectre, les bandes A et B sont toutes deux voisines de 3 300 cm⁻¹ et la bande C est voisine de 2 100 cm⁻¹. D'après le tableau de données IR :
 
-- **C (bande large et intense vers 3 200–3 650 cm⁻¹)** : vibration **ν(O–H)** de l'alcool (large par liaison hydrogène ; chevauchée par ν(≡C–H) vers 3 250–3 300 cm⁻¹) ;
-- **B (bande moyenne vers 2 840–2 960 cm⁻¹)** : vibrations **ν(C–H)** du CH₂ (alcane) ;
-- **A (bande faible vers 2 000–2 260 cm⁻¹)** : vibration **ν(C≡C)** de la liaison triple (faible car peu polaire).
+- **A (bande large et intense, vers 3 350 cm⁻¹)** : vibration d'élongation **ν(O–H)** de l'alcool, élargie par les liaisons hydrogène (3 200–3 650 cm⁻¹) ;
+- **B (bande fine et intense, vers 3 290 cm⁻¹, qui émerge de la bande large)** : vibration d'élongation **ν(C–H) de l'alcyne terminal** ≡C–H (3 250–3 300 cm⁻¹) ;
+- **C (bande fine et faible, vers 2 120 cm⁻¹)** : vibration d'élongation **ν(C≡C)** de la triple liaison (2 000–2 260 cm⁻¹).
+
+Les deux petites bandes vers 2 900 cm⁻¹, que l'énoncé ne repère pas, sont celles des liaisons C–H du groupe CH₂ (2 840–2 960 cm⁻¹).
 
 ### Q7
 > [!INDICATION]
@@ -156,52 +193,36 @@ ce qui donne le rendement de 73 % de la réaction de formation.
 
 ### Q8
 > [!INDICATION]
-> Chaque température soulignée sert à éviter une réaction secondaire : laquelle à haute température lors de la formation d'un Grignard (penser couplage) ? Quelles réactions acide-base très exothermiques ont lieu lors des ajouts suivants (alcool propargylique, puis TMSCl) ?
+> Les trois mentions soulignées concernent la préparation de l'organomagnésien 6. Quelle propriété de ce réactif impose d'écarter toute trace d'eau ?
 
 > [!INDICATION]
-> Écrire les équations des réactions à éviter (couplage de Wurtz ; protonation du Grignard par l'alcool avec dégagement d'éthane ; hydrolyse de l'excès de Grignard et de TMSCl lors de la trempe acide).
+> Pour l'addition lente : quelle réaction peut avoir lieu entre l'organomagnésien déjà formé et le bromoéthane encore présent dans le ballon ? Penser aussi à l'exothermicité.
 
 #### Solution
-Les conditions soulignées visent à éviter les réactions secondaires exothermiques et les pertes de réactifs volatils :
+Les trois conditions soulignées dans le protocole (THF **anhydre**, verrerie **passée à l'étuve**, addition **goutte-à-goutte** du bromoéthane) concernent la préparation de l'organomagnésien 6.
 
-- **T < 50 °C** pendant l'addition de EtBr : la formation du Grignard est exothermique ; à plus haute température, le **couplage de Wurtz** se développe :
-
-$$
-\mathrm{2\,CH_3CH_2Br + Mg \rightarrow CH_3CH_2{-}CH_2CH_3 + MgBr_2}
-$$
-
-(butane), qui consomme EtBr et Mg et fait chuter le rendement ;
-- **T < 10 °C** pendant l'addition du prop-2-yn-1-ol : la réaction acide-base avec le Grignard est quasi totale (pKa 13,6 ≪ pKa de l'éthane ≈ 50) et très exothermique, avec dégagement d'éthane :
+- **THF anhydre et verrerie passée à l'étuve** : il faut éliminer toute trace d'eau. L'organomagnésien est une base très forte (pKa du couple de l'éthane égal à 50) : l'eau le détruirait par une réaction acide-base totale.
 
 $$
-\mathrm{HC{\equiv}CCH_2OH + CH_3CH_2MgBr \rightarrow HC{\equiv}CCH_2OMgBr + CH_3CH_3 \uparrow}
+\mathrm{CH_3CH_2MgBr + H_2O \rightarrow CH_3CH_3 + \tfrac{1}{2}\,Mg(OH)_2 + \tfrac{1}{2}\,MgBr_2}
 $$
 
-Réaction très exothermique, maintenue à T < 10 °C pour éviter l'emballement ;
-- **T < 25 °C** pendant l'addition de TMSCl : la silylation est exothermique et TMSCl est volatil (éb. ≈ 57 °C) ; on évite ainsi les pertes par évaporation et l'emballement ;
-- **reflux pendant 2 h** : achève la silylation ;
-- **trempe par H₂SO₄ aqueux** : détruit l'excès de Grignard et hydrolyse les sels de magnésium :
+L'atmosphère inerte répond au même souci : elle écarte la vapeur d'eau, le dioxygène et le dioxyde de carbone de l'air, qui réagissent aussi avec l'organomagnésien.
 
 $$
-\mathrm{CH_3CH_2MgBr + H_3O^+ \rightarrow CH_3CH_3 \uparrow + Mg^{2+} + H_2O}
+\mathrm{CH_3CH_2MgBr + CO_2 \rightarrow CH_3CH_2CO_2MgBr}
 $$
 
-$$
-\mathrm{R{-}OMgBr + H_3O^+ \rightarrow R{-}OH + Mg^{2+} + H_2O}
-$$
-
-et détruit l'excès de TMSCl :
+- **Addition goutte-à-goutte du bromoéthane** : le bromoéthane reste en faible concentration dans le ballon, ce qui limite le **couplage de Wurtz** entre l'organomagnésien déjà formé et le bromoéthane qui n'a pas encore réagi.
 
 $$
-\mathrm{TMSCl + H_2O \rightarrow TMSOH + HCl}
+\mathrm{CH_3CH_2MgBr + CH_3CH_2Br \rightarrow CH_3CH_2CH_2CH_3 + MgBr_2}
 $$
 
-$$
-\mathrm{2\,TMSOH \rightarrow TMS{-}O{-}TMS + H_2O}
-$$
+L'addition lente permet aussi de maîtriser l'échauffement : la formation de l'organomagnésien est très exothermique et le protocole impose de rester en dessous de 50 °C (le THF bout à 66 °C).
 
 > [!METHODE]
-> Un réactif de Grignard est à la fois nucléophile (carbone δ−) et basique : il protonne tout substrat acide (alcool, alcyne terminal) avec dégagement de l'alcane correspondant — d'où les basses températures et la trempe acide contrôlée.
+> Un organomagnésien est à la fois nucléophile (carbone δ−) et très basique : il déprotone tout composé à hydrogène acide (eau, alcool, alcyne terminal) en donnant l'alcane correspondant. C'est ce qui impose un milieu rigoureusement anhydre, et c'est aussi ce qu'exploite la suite du protocole (Q9).
 
 ### Q9
 > [!INDICATION]
@@ -233,7 +254,7 @@ Les deux réactions acide-base sont quasi totales.
 > Comparer les électronégativités de Pauling de Si (1,9) et Cl (3,2) : quel atome porte le δ+ (site électrophile) ?
 
 > [!INDICATION]
-> Le carbone nucléophile est celui de l'acétylure de 8 : écrire la substitution sur le silicium et donner la structure de 9.
+> Combien de sites nucléophiles l'espèce 8 possède-t-elle, et combien d'équivalents de TMSCl introduit-on ? Contrôler la structure proposée avec la formule brute de 9 donnée par l'énoncé.
 
 #### Solution
 Électronégativités de Pauling : χ(Cl) = 3,2 > χ(Si) = 1,9, donc la liaison est polarisée :
@@ -242,39 +263,44 @@ $$
 \mathrm{Si^{\delta+}{-}Cl^{\delta-}}
 $$
 
-Le silicium porte la charge partielle positive : c'est le site **électrophile**. L'atome de carbone nucléophile de l'acétylure de 8 attaque le silicium de TMSCl (et Cl⁻ part) :
+Le silicium porte la charge partielle positive : c'est le site **électrophile** de TMSCl. L'espèce 8 possède deux sites nucléophiles, le carbone de l'acétylure et l'oxygène de l'alcoolate, et l'on introduit deux équivalents de TMSCl (1,45 mol pour 0,72 mol) : chaque site attaque un atome de silicium et substitue un ion chlorure.
 
 $$
-\mathrm{BrMg{-}C{\equiv}C{-}CH_2{-}OMgBr + TMSCl \rightarrow TMS{-}C{\equiv}C{-}CH_2{-}OMgBr + MgBrCl}
+\mathrm{BrMg{-}C{\equiv}C{-}CH_2{-}OMgBr + 2\,Me_3SiCl \rightarrow Me_3Si{-}C{\equiv}C{-}CH_2{-}O{-}SiMe_3 + 2\,MgBrCl}
 $$
 
-L'espèce **9** est donc l'alcoolate silylé sur l'alcyne : $\mathrm{TMS{-}C{\equiv}C{-}CH_2{-}OMgBr}$.
+L'espèce **9** est donc $\mathrm{Me_3Si{-}C{\equiv}C{-}CH_2{-}O{-}SiMe_3}$, soit TMS–C≡C–CH₂–O–TMS. Sa formule brute est bien C₉H₂₀OSi₂, celle de l'énoncé. L'hydrolyse acide coupe ensuite la liaison O–Si de l'éther silylé et libère l'alcool 10 ; la liaison C–Si de l'alcyne est conservée.
+
+> [!PIEGE]
+> Ne silyler que le carbone de l'acétylure donnerait une espèce à un seul atome de silicium, incompatible avec la formule C₉H₂₀OSi₂ : la formule brute fournie par l'énoncé sert de contrôle.
 
 ### Q11
 > [!INDICATION]
 > Quel est le rôle d'une extraction liquide-liquide (solubilité du produit organique dans Et₂O vs sels minéraux dans l'eau) ? À quoi servent les lavages (eau, puis saumure) et le séchage sur MgSO₄ ?
 
 #### Solution
-- **Extraction au diéthyléther** : le produit 10, organique et apolaire, passe de la phase aqueuse (contenant H₂SO₄, les sels de magnésium et les produits minéraux) vers la phase éthérée ; les deux extractions de 400 mL épuisent la phase aqueuse.
+- **Extraction au diéthyléther** : le produit 10, peu soluble dans l'eau et très soluble dans l'éther, passe de la phase aqueuse (contenant H₂SO₄, les sels de magnésium et les produits minéraux) vers la phase éthérée ; les deux extractions de 400 mL épuisent la phase aqueuse.
 - **Lavages à l'eau** : éliminent l'acide sulfurique résiduel et les sels minéraux dissous dans la phase organique.
 - **Lavage à la saumure (NaCl saturé)** : diminue la solubilité des composés organiques dans l'eau (relargage), ce qui facilite la séparation des phases et casse les émulsions ; c'est aussi un pré-séchage.
 - **Séchage sur MgSO₄ anhydre** : piège les dernières traces d'eau ; la concentration à l'évaporateur rotatif élimine l'éther, puis la distillation sous vide purifie 10.
 
+**I.3 — Obtention de l'intermédiaire I**
+
 ### Q12
 > [!INDICATION]
-> Quelle base conjuguée obtient-on en arrachant un H du carbone propargylique de 11 ? Écrire ses deux formes mésomères (propargyle/allène).
+> Quelle base conjuguée obtient-on en arrachant un H du carbone 1 de 11 ? Chercher ses formes mésomères.
 
 > [!INDICATION]
-> Comparer pKa(RC≡CH) ≈ 23 (tableau) à celui d'un alcane (≈ 50) : les H propargyliques sont les plus acides.
+> Passer en revue les autres atomes d'hydrogène de 11 : leur base conjuguée serait-elle stabilisée par délocalisation ? Attention, l'alcyne de 11 ne porte plus d'hydrogène acétylénique.
 
 #### Solution
-Les atomes d'hydrogène portés par le carbone propargylique (position 1) sont les plus acides de l'espèce 11 car leur base conjuguée est stabilisée par **mésomérie avec la liaison C≡C** (équilibre propargyle/allène) :
+Dans 11, TMS–C≡C–CH₂–OMOM, l'alcyne ne porte plus d'hydrogène acétylénique. La base conjuguée obtenue en arrachant un H du carbone 1 est un carbanion **stabilisé par mésomérie** : la charge négative se délocalise sur la triple liaison (forme propargylique et forme allénique).
 
 $$
-\mathrm{^{-}CH_2{-}C{\equiv}C{-}R \leftrightarrow CH_2{=}C{=}CH{-}R}
+\mathrm{TMS{-}C{\equiv}C{-}\overset{\ominus}{C}H{-}OMOM \;\longleftrightarrow\; TMS{-}\overset{\ominus}{C}{=}C{=}CH{-}OMOM}
 $$
 
-à laquelle s'ajoute l'effet inductif attracteur du substituant porté par ce carbone. D'après le tableau de pKa : pKa(RC≡CH) ≈ 23, contre ≈ 50 pour un alcane : les H propargyliques sont donc beaucoup plus acides que les autres H de la molécule, et le sec-butyllithium (base très forte) les arrache quantitativement.
+S'y ajoute l'effet inductif attracteur de l'atome d'oxygène lié à ce carbone. Les autres atomes d'hydrogène de 11 (groupes CH₃ du TMS, groupes O–CH₂–O et O–CH₃ du MOM) donneraient des carbanions sans délocalisation, comparables à celui d'un alcane (pKa de l'ordre de 50). Les H du carbone 1 sont donc les plus acides, et le sec-butyllithium, base très forte, les arrache quantitativement. La forme allénique annonce la structure des allénylzincs 12a et 12b.
 
 > [!METHODE]
 > Pour justifier qu'un H est « le plus acide », comparer les pKa et invoquer la stabilisation de la base conjuguée (mésomérie, effet inductif).
@@ -284,44 +310,52 @@ $$
 > Rappeler la géométrie d'un allène (deux π perpendiculaires) : quelles conditions sur les substituants terminaux rendent la molécule chirale (chiralité axiale) ?
 
 > [!INDICATION]
-> Le mélange est préparé à partir de réactifs achiraux sans influence chirale : que vaut alors le rapport des deux énantiomères (racémique) ? Pourquoi aucune activité optique ?
+> Deux énantiomères ont des pouvoirs rotatoires spécifiques opposés : que dit la loi de Biot pour un mélange dont le pouvoir rotatoire est nul ?
 
 #### Solution
-L'allénylzinc 12a (par exemple $\mathrm{TMS{-}CH{=}C{=}CH{-}ZnBr}$) est un **allène** : les deux liaisons π cumulées sont dans des plans perpendiculaires, et chaque carbone terminal porte deux substituants différents. La molécule ne possède alors ni plan ni centre de symétrie : elle est **chirale** (chiralité axiale, axe C₂) ; 12b est son énantiomère.
+L'allénylzinc 12a est l'**allène** $\mathrm{(TMS)(BrZn)C{=}C{=}CH(OMOM)}$. Les deux liaisons π cumulées sont dans des plans perpendiculaires : le plan qui contient TMS et ZnBr est perpendiculaire au plan qui contient H et OMOM. Chaque carbone terminal porte deux substituants différents : la molécule n'a ni plan ni centre de symétrie et n'est pas superposable à son image dans un miroir. Elle est **chirale** (chiralité axiale, sans atome de carbone asymétrique) ; 12b est son énantiomère.
 
-Le mélange étant obtenu à partir de réactifs achiraux et en l'absence de toute influence chirale, il est **racémique** : 12a et 12b sont formés en proportions égales,
+Deux énantiomères ont des pouvoirs rotatoires spécifiques opposés. D'après la loi de Biot, le pouvoir rotatoire du mélange est proportionnel à la différence de leurs concentrations : il n'est nul que si elles sont égales. Le mélange est donc **racémique** :
 
 $$
 \boxed{x_{12a} = x_{12b} = 50\,\%}
 $$
 
-et le mélange n'a aucune activité optique.
+C'est le résultat attendu, puisque 12a et 12b sont formés à partir de l'espèce 11, achirale, sans induction asymétrique.
 
 > [!PIEGE]
 > Un allène n'est chiral que si chaque carbone terminal porte deux substituants différents ; un allène symétrique (ex. H₂C=C=CH₂) est achiral.
 
 ### Q14
 > [!INDICATION]
-> L'addition sur la C=N de la sulfinimine crée un nouveau centre stéréogène. La sulfinimine 5 étant énantiopure, combien de configurations reste-t-il possibles pour les produits formés ?
+> Comparer les formules de 5, de 12a et de I : combien d'atomes de carbone asymétriques la réaction crée-t-elle ? Les centres stéréogènes déjà présents dans 5 sont-ils touchés ?
 
 > [!INDICATION]
-> Deux stéréoisomères au total (I et un autre) : quelle relation d'isomérie les lie (mêmes configurations sauf au nouveau centre) ?
+> Deux stéréoisomères qui ont en commun la configuration de certains centres stéréogènes peuvent-ils être énantiomères ?
 
 #### Solution
-L'addition du mélange d'allénylzincs sur la C=N de la sulfinimine 5 **crée un nouveau centre stéréogène** (le carbone portant l'azote). La sulfinimine 5 étant énantiopure (configuration fixée du carbone 1 et du soufre du groupe sulfinyle), seuls les stéréoisomères différant par la configuration du **nouveau** centre peuvent se former : il se forme donc, outre I majoritaire, **un seul autre stéréoisomère**, qui est un **diastéréoisomère de I** (mêmes configurations de C1 et de S, configuration opposée du carbone créé). (Au total, la constitution admet 2² = 4 stéréoisomères si les deux configurations du soufre étaient possibles, formant deux couples d'énantiomères ; seules deux sont réellement formées à partir de 5 énantiopure.)
+L'addition de l'allénylzinc sur la liaison C=N de 5, suivie de l'hydrolyse, crée **deux nouveaux atomes de carbone asymétriques** : le carbone lié à l'azote (ancien carbone de l'imine) et le carbone qui porte le groupe OMOM (ancien carbone terminal de l'allène). Les trois centres stéréogènes apportés par 5, énantiopure, gardent leur configuration : les deux carbones qui portent OBn et l'atome de soufre.
+
+Il y a donc 2² = 4 stéréoisomères possibles, dont I. La réaction forme :
+
+$$
+\boxed{3 \text{ autres stéréoisomères}}
+$$
+
+L'énoncé les représente avec deux liaisons de configuration non précisée. Ces quatre stéréoisomères ont la même configuration pour les trois centres hérités de 5 et diffèrent par un ou deux des nouveaux centres, jamais par tous leurs centres stéréogènes : aucun n'est l'image d'un autre dans un miroir. Ils sont donc tous **diastéréoisomères** entre eux, et en particulier diastéréoisomères de I. Des diastéréoisomères se forment en quantités inégales, d'où le caractère majoritaire de I.
 
 > [!METHODE]
-> Pour compter les stéréoisomères formés : fixer les éléments stéréogènes apportés par le réactif énantiopur, ne faire varier que ceux créés par la réaction, et conclure sur les relations (diastéréoisomères si un seul élément varie).
+> Pour compter les stéréoisomères formés : fixer les éléments stéréogènes apportés par le réactif énantiopur, ne faire varier que ceux que la réaction crée (2ⁿ possibilités pour n centres créés), puis conclure sur les relations. Deux stéréoisomères qui ne diffèrent que par une partie de leurs centres sont diastéréoisomères.
 
 #### Compléments de cours — Partie I (problème 1)
 
 **Familles fonctionnelles et spectroscopies.** La lactone est un ester cyclique. En RMN ¹H, la multiplicité suit la règle n+1 et les déplacements chimiques dépendent de l'environnement (tableau du sujet) ; les protons labiles (O–H, N–H) s'échangent avec D₂O (disparition du signal). En IR, ν(O–H) alcool est large et intense vers 3 200–3 650 cm⁻¹, ν(C≡C) est faible vers 2 000–2 260 cm⁻¹.
 
-**Réactifs de Grignard.** R–MgX se forme par insertion de Mg dans C–X ; c'est une base forte (alcane RH formé par protonation, pKa ≈ 50) et un nucléophile. Réactions parasites : couplage de Wurtz (2 R–X + Mg → R–R) à haute température. Le dosage au diiode (R–MgX + I₂ → R–I) permet de titrer le réactif formé.
+**Réactifs de Grignard.** R–MgX se forme par insertion de Mg dans C–X ; c'est une base forte (alcane RH formé par protonation, pKa ≈ 50) et un nucléophile. Réactions parasites : destruction par l'eau (milieu anhydre indispensable) et couplage de Wurtz (R–MgX + R–X → R–R + MgX₂), limité par une addition lente. Le dosage au diiode (R–MgX + I₂ → R–I) permet de titrer le réactif formé.
 
 **Silicium électrophile.** χ(Si) = 1,9 < χ(Cl) = 3,2 : la liaison Si–Cl est polarisée Si^δ+–Cl^δ− ; les nucléophiles (acétylures, alcoolate) attaquent le silicium. La liaison Si–F (≈ 565 kJ·mol⁻¹) est la plus forte : c'est la force motrice des désilylations par les fluorures (mécanisme A–E via un silicium pentacoordonné).
 
-**Stéréochimie.** Règles de Cahn–Ingold–Prelog pour R/S. Allènes à substituants terminaux différents : chiralité axiale. Un mélange racémique (50/50 d'énantiomères) est optiquement inactif. Addition diastéréosélective sur une sulfinimine énantiopure (auxiliaire d'Ellman) : création d'un centre stéréogène, produits diastéréoisomères.
+**Stéréochimie.** Règles de Cahn–Ingold–Prelog pour R/S. Allènes à substituants terminaux différents : chiralité axiale. Un mélange racémique (50/50 d'énantiomères) est optiquement inactif. Addition diastéréosélective sur une sulfinimine énantiopure (auxiliaire d'Ellman) : création de deux atomes de carbone asymétriques, quatre produits diastéréoisomères.
 
 **Partie II — Accès à la (–)-swainsonine**
 
@@ -341,7 +375,7 @@ $$
 \mathrm{MeOH + CO_3^{2-} \rightleftharpoons MeO^- + HCO_3^-}
 $$
 
-Constante d'équilibre (règle pKa : acide le plus fort à gauche) :
+Constante d'équilibre (quotient des constantes d'acidité des deux couples) :
 
 $$
 K = 10^{\,pK_a(\mathrm{HCO_3^-}) - pK_a(\mathrm{MeOH})}
@@ -388,39 +422,43 @@ Explication par les solubilités dans le méthanol : KHCO₃ y est **insoluble**
 
 ### Q17
 > [!INDICATION]
-> Le schéma 13 → 14 étant une image non lisible, raisonner à partir des étapes voisines : 14 → 15 est une désilylation par F⁻ (Q18) et 15 porte un OH libre (Q19) — quelle transformation de 13 cela suggère-t-il pour 13 → 14 ?
+> Comparer 13 et 14 : la triple liaison terminale –C≡C–H de 13 devient une double liaison terminale –CH=CH₂ dans 14. Quelle transformation est-ce ?
 
 > [!INDICATION]
-> Proposer des conditions usuelles (réactif de la flèche, solvant anhydre, température) sans inventer de structure non confirmée ; limite signalée dans la revue.
+> Il faut réduire l'alcyne en alcène **sans aller jusqu'à l'alcane** et sans toucher aux éthers (OBn, OTBS) : penser au catalyseur au palladium désactivé employé pour l'hydrogénation ménagée des alcynes.
 
 #### Solution
-Le schéma 13 → 14 est une image non lisible dans l'extraction texte : la transformation n'est pas identifiable avec certitude et l'on ne propose pas de conditions inventées. Méthode : lire les réactifs au-dessus de la flèche du schéma original, choisir un solvant anhydre adapté à la fonction réactive (protection d'alcool, réaction organométallique, etc.) et fixer la température en fonction de l'exothermicité. Limite signalée dans la revue.
+La transformation 13 → 14 convertit l'alcyne terminal –C≡C–H en alcène terminal –CH=CH₂ : c'est une **hydrogénation ménagée** (semi-hydrogénation) de la triple liaison. On emploie du **dihydrogène H₂** (pression voisine de 1 bar, un seul équivalent consommé) en présence du **catalyseur de Lindlar** (palladium déposé sur CaCO₃, empoisonné par des sels de plomb et de la quinoléine), à température ambiante, dans un solvant comme l'acétate d'éthyle ou le méthanol. Le catalyseur empoisonné arrête la réduction au stade de l'alcène et laisse intacts les éthers benzyliques (OBn) et l'éther silylé (OTBS), qu'une hydrogénation sur palladium actif couperait (cf. Q24).
 
 ### Q18
 > [!INDICATION]
-> La désilylation par un fluorure passe par une addition de F⁻ sur le silicium (acide de Lewis) : écrire l'intermédiaire pentacoordonné (silicium hypervalent).
+> 14 porte un éther silylé R–CH₂–O–Si(tBu)Me₂ (groupe TBS) : la désilylation par un fluorure commence par l'addition de F⁻ sur le silicium (acide de Lewis). Écrire l'intermédiaire pentacoordonné (silicium hypervalent).
 
 > [!INDICATION]
-> L'élimination rompt la liaison Si–C (ou Si–O) : quels produits partent, et pourquoi la liaison Si–F est-elle la force motrice ?
+> L'élimination rompt la liaison **Si–O** : c'est l'ion alcoolate R–CH₂–O⁻ qui part (puis se protone en alcool 15). Pourquoi la formation de la liaison Si–F est-elle la force motrice ?
 
 #### Solution
-Mécanisme d'addition-élimination (A–E) au silicium hypervalent. L'espèce 14 porte un groupe triméthylsilyle sur l'atome à désilyler ; un ion fluorure F⁻ (réactif fluoré, ex. TBAF) attaque le silicium, acide de Lewis (Si^δ+), pour former un **silicate pentacoordonné** (silicium hypervalent) :
+La transformation 14 → 15 coupe l'**éther silylé** R–CH₂–O–Si(tBu)Me₂ (groupe TBS, porté par l'alcool primaire) et libère l'alcool primaire R–CH₂–OH ; le réactif est un fluorure (ici nBu₄N⁺F⁻, TBAF). Mécanisme d'addition-élimination (A–E) au silicium hypervalent.
+
+1. **Addition** : l'ion fluorure F⁻, nucléophile, attaque l'atome de silicium, électrophile (liaison Si–O polarisée, Si^δ+). Le silicium, élément de la 3ᵉ période, s'entoure de cinq liaisons : on obtient un **silicate pentacoordonné** (silicium hypervalent), chargé négativement.
 
 $$
-\mathrm{R{-}SiMe_3 + F^- \rightarrow [R{-}SiMe_3(F)]^-}
+\mathrm{R{-}CH_2{-}O{-}Si(tBu)Me_2 + F^- \rightarrow [R{-}CH_2{-}O{-}Si(F)(tBu)Me_2]^-}
 $$
 
-puis, par élimination, la liaison Si–R se rompt (le carbanion R⁻ part) et il se forme le fluorure de triméthylsilyle :
+2. **Élimination** : le doublet de la liaison Si–O se rabat sur l'oxygène et l'ion **alcoolate** est expulsé, tandis que se forme le fluorure de silyle F–Si(tBu)Me₂.
 
 $$
-\mathrm{[R{-}SiMe_3(F)]^- \rightarrow R^- + Me_3Si{-}F}
+\mathrm{[R{-}CH_2{-}O{-}Si(F)(tBu)Me_2]^- \rightarrow R{-}CH_2{-}O^- + F{-}Si(tBu)Me_2}
 $$
 
+3. **Protonation** de l'alcoolate par l'eau du milieu : on obtient l'alcool 15.
+
 $$
-\mathrm{R^- + H^+ \rightarrow R{-}H \ (= 15,\ \text{produit désilylé})}
+\mathrm{R{-}CH_2{-}O^- + H_2O \rightarrow R{-}CH_2{-}OH + HO^-}
 $$
 
-La force motrice est la formation de la liaison **Si–F très forte** (≈ 565 kJ·mol⁻¹, à comparer à Si–C ≈ 320 kJ·mol⁻¹ et Si–O ≈ 450 kJ·mol⁻¹).
+La force motrice est la formation de la liaison **Si–F très forte** (≈ 565 kJ·mol⁻¹, contre ≈ 450 kJ·mol⁻¹ pour Si–O).
 
 ### Q19
 > [!INDICATION]
@@ -442,26 +480,69 @@ Représentation topologique de 16 : le groupe –O–SO₂–CH₃ (mésylate �
 
 ### Q20
 > [!INDICATION]
-> 16 porte un mésylate (bon groupe partant) et 17 est cyclique avec un azote basique (Q21) : penser à une substitution nucléophile intramoléculaire (SN2) par l'azote sur le carbone porteur de –OMs.
+> Le réactif est NaH : l'ion hydrure H⁻ (base très forte) arrache le proton porté par l'azote de la sulfinamide de 16. Quel gaz se dégage alors ?
 
 > [!INDICATION]
-> Le schéma étant une image, le gaz et le mécanisme exact ne sont pas déductibles du texte seul : donner la méthode (flèche du doublet de N vers C–OMs, départ de MsO⁻) et signaler la limite dans la revue.
+> L'amidure ainsi formé (N⁻) fait une **substitution nucléophile intramoléculaire (SN2)** sur le carbone primaire porteur de –OMs : flèche du doublet de N vers ce carbone, départ de MsO⁻, fermeture d'un cycle à cinq chaînons (pyrrolidine 17).
 
 #### Solution
-Le schéma 16 → 17 est une image non lisible : le gaz dégagé et le mécanisme exact ne sont pas déductibles du texte seul, et rien n'est inventé ici. Méthode : si 16 → 17 est une cyclisation intramoléculaire par substitution nucléophile du mésylate par l'azote de la sulfinamide, le mécanisme est une SN2 (flèche du doublet de N vers le carbone porteur de –OMs, départ de MsO⁻), formant le cycle 17. Limite signalée dans la revue.
+Le réactif est NaH. Le gaz dégagé est le **dihydrogène H₂**. L'ion hydrure apporté par NaH est une base très forte (pKₐ du couple H₂/H⁻ égal à 35) : il arrache le proton porté par l'azote de la sulfinamide de 16 (pKₐ voisin de 25). La constante de cette réaction vaut 10^(35 − 25) = 10¹⁰ et le départ du gaz la rend totale.
+
+1. **Réaction acide-base** : le doublet de l'ion hydrure attaque l'atome d'hydrogène lié à l'azote ; le doublet de la liaison N–H reste sur l'azote, qui porte alors une charge négative.
+
+$$
+\mathrm{R{-}NH{-}S(O)tBu + H^- \rightarrow R{-}\overset{\ominus}{N}{-}S(O)tBu + H_2}
+$$
+
+2. **Substitution nucléophile intramoléculaire (SN2)** : un doublet de l'azote attaque le carbone primaire qui porte le groupe mésylate, à l'opposé de la liaison C–O ; dans le même temps, cette liaison se rompt et l'ion mésylate CH₃SO₃⁻, très bon nucléofuge, est expulsé.
+
+L'azote se lie ainsi au carbone CH₂ situé en bout de chaîne : avec les trois carbones qui les séparent, il ferme un cycle à cinq chaînons (pyrrolidine), ce qui donne 17. Le carbone attaqué est un CH₂ : aucun centre stéréogène n'est modifié.
+
+$$
+\mathrm{16 + NaH \rightarrow 17 + H_2 + CH_3SO_3Na}
+$$
 
 ### Q21
 > [!INDICATION]
-> En milieu acide, quelle espèce acide protonne l'azote basique de 17 ? Écrire l'échange de proton (doublet de N vers H de H₃O⁺).
+> La transformation 17 → 18 coupe la liaison **N–S** (retrait de l'auxiliaire sulfinyle) : les deux gaz de l'énoncé sont le 2-méthylpropène et le monoxyde de soufre S=O. Commencer par protoner l'azote (doublet de N vers H de H₃O⁺).
+
+> [!INDICATION]
+> L'azote protoné devient un bon groupe partant : la liaison N–S se rompt en libérant l'amine ; le fragment tert-butyle–S(O)⁺ se fragmente en carbocation tert-butyle (→ 2-méthylpropène) et S=O. L'amine est enfin protonée en ammonium (contre-ion Cl⁻).
 
 #### Solution
-En milieu acide, l'azote basique de 17 est protoné (réaction acide-base) : le doublet de N attaque le proton de H₃O⁺, la liaison O–H se rompt :
+La transformation 17 → 18 coupe la liaison N–S : l'azote se retrouve dans un ion ammonium et le groupe tert-butylsulfinyle part sous forme de 2-méthylpropène et de monoxyde de soufre, tous deux gazeux. On note R₂N–S(O)–C(CH₃)₃ l'espèce 17.
+
+1. **Protonation de l'azote** : un doublet de l'azote capte un proton de l'acide.
 
 $$
-\mathrm{17 + H_3O^+ \rightarrow 18 + H_2O}
+\mathrm{R_2N{-}S(O){-}C(CH_3)_3 + H^+ \rightleftharpoons R_2\overset{\oplus}{N}H{-}S(O){-}C(CH_3)_3}
 $$
 
-L'espèce **18** est le **chlorure d'alkylammonium** : ion alkylammonium (N–H⁺) avec Cl⁻ comme contre-ion.
+2. **Rupture de la liaison N–S** : le doublet de cette liaison se rabat sur l'azote chargé positivement, devenu bon groupe partant ; l'amine secondaire R₂NH est libérée.
+
+$$
+\mathrm{R_2\overset{\oplus}{N}H{-}S(O){-}C(CH_3)_3 \rightarrow R_2NH + (CH_3)_3C{-}\overset{\oplus}{S}{=}O}
+$$
+
+3. **Fragmentation** : le doublet de la liaison C–S se rabat sur le soufre ; on obtient le monoxyde de soufre et un carbocation tertiaire, stabilisé par ses trois groupes méthyle.
+
+$$
+\mathrm{(CH_3)_3C{-}\overset{\oplus}{S}{=}O \rightarrow (CH_3)_3C^{\oplus} + S{=}O}
+$$
+
+4. **Élimination (E1)** : le carbocation perd un proton en position β ; il se forme le 2-méthylpropène.
+
+$$
+\mathrm{(CH_3)_3C^{\oplus} \rightarrow (CH_3)_2C{=}CH_2 + H^+}
+$$
+
+5. **Protonation de l'amine** par l'acide chlorhydrique (pKₐ du couple voisin de 11) : on obtient le chlorure d'alkylammonium 18.
+
+$$
+\mathrm{R_2NH + HCl \rightarrow R_2NH_2^+ + Cl^-}
+$$
+
+Le départ des deux gaz (2-méthylpropène et S=O) rend la transformation totale.
 
 ### Q22
 > [!INDICATION]
@@ -484,41 +565,63 @@ $$
 > Le carbène actif du cycle est le méthylidène [Ru]=CH₂ : représenter les deux cyclobutanes métalliques (Ru + 3 carbones).
 
 #### Solution
-Mécanisme de Chauvin de la métathèse des alcènes, appliqué à la diène 19 dont la double liaison entourée est la plus réactive. Après un premier échange avec une double liaison terminale (départ d'éthylène C₂H₄), l'espèce active est le **carbène I** = méthylidène de ruthénium :
+Mécanisme de Chauvin de la métathèse des alcènes (RCM, fermeture de cycle intramoléculaire), appliqué à la diène 19 dont la double liaison entourée (groupe N-allyle) est la plus réactive vis-à-vis du carbène de Grubbs I, [Ru]=CHPh.
+
+- **Métallacycle I** : cycloaddition [2+2] du carbène de Grubbs I [Ru]=CHPh sur la double liaison du groupe N-allyle de 19. Son ouverture (cyclorétro-[2+2]) libère le **styrène** PhCH=CH₂ et donne le **carbène I**.
 
 ```text
-   carbène I :   L₂Cl₂Ru=CH₂
+Métallacycle I                        Carbène I
+
+ [Ru] ─── CH ── CH2 ── N<             [Ru] ══ CH ── CH2 ── N<
+   │       │
+Ph─CH ─── CH2
 ```
 
-- **Métallacycle I** : cycloaddition [2+2] du carbène sur la double liaison entourée de 19 → cyclobutane métallique :
+Le **carbène I** est donc [Ru]=CH–CH₂–N< (carbène de ruthénium portant le fragment issu du N-allyle), et non le méthylidène [Ru]=CH₂.
+
+- **Métallacycle II** : cycloaddition [2+2] **intramoléculaire** du carbène I sur l'autre double liaison de 19 (le groupe vinyle CH₂=CH–CH(OMOM)–). Les deux atomes de carbone du cycle appartiennent à 19.
 
 ```text
-      CH₂ — C(19)
-     /         \
-   Ru           C(19)
-     \         /
-      ————————
+ [Ru] ─── CH ── CH2 ── N ───────┐
+   │       │                    │
+  CH2 ─── CH ── CH(OMOM) ── CH ─┘
 ```
 
-- **Métallacycle II** : cycloaddition [2+2] intramoléculaire du nouveau carbène Ru=CH–(fragment de 19) avec la seconde double liaison de 19 → second cyclobutane métallique (les deux atomes de carbone du cycle appartiennent à 19) ;
-- **Cyclorétro-[2+2]** du métallacycle II → alcène cyclique **20** (noyau bicyclique) + régénération du carbène [Ru]=CH₂.
+L'ouverture (cyclorétro-[2+2]) du métallacycle II libère la double liaison C=C du bicycle **20** et le carbène [Ru]=CH₂ (méthylidène, carbène II). Ce dernier réagit avec une nouvelle molécule de 19 (métallacycle III) : de l'éthylène se dégage et le carbène I est régénéré.
 
 > [!METHODE]
 > Métathèse des alcènes (Chauvin) : [M]=CR₂ + C=C → métallacyclobutane → cyclorétro-[2+2] → nouveau C=C + nouveau [M]=CR₂. Les fragments alkylidène sont échangés entre les alcènes.
 
 ### Q24
 > [!INDICATION]
-> « Les fonctions alcool sont libérées » : penser déprotection par hydrolyse acide (acétonide → diol) en milieu aqueux acide dilué.
+> 21 porte encore une double liaison C=C (issue de la métathèse) et deux éthers benzyliques (OBn) ; 22, la (–)-swainsonine, est saturée et porte trois OH libres. Quelle réaction réduit la C=C **et** coupe les éthers benzyliques ?
+
+> [!INDICATION]
+> L'hydrogénation catalytique sur Pd/C réduit l'alcène et réalise l'**hydrogénolyse** des liaisons O–CH₂Ph (départ de toluène), libérant les fonctions alcool.
 
 #### Solution
-La transformation 21 → 22 libère les fonctions alcool : c'est une **déprotection par hydrolyse acide** des groupements protecteurs des alcools (acétonide), par exemple à l'aide d'un acide aqueux dilué (HCl ou H₂SO₄ dilué dans un mélange THF/eau, ou TFA/H₂O), à température ambiante ou à reflux doux. Les diols sont alors libérés et l'on obtient la **(–)-swainsonine**. (Nature exacte des protecteurs : schéma image, limite signalée dans la revue.)
+La transformation 21 → 22 est une **hydrogénation catalytique** sur **palladium sur charbon (Pd/C)** : **dihydrogène H₂** (pression de 1 bar ou un peu plus), catalyseur solide, dans un solvant comme le méthanol ou l'éthanol, à température ambiante. Dans ces conditions, deux transformations ont lieu :
+
+- **réduction de la double liaison C=C** du cycle à six chaînons (issue de la métathèse) ;
+- **hydrogénolyse des deux éthers benzyliques** (coupure des liaisons O–CH₂Ph, avec formation de toluène) : les fonctions alcool sont libérées.
+
+$$
+\mathrm{R{-}O{-}CH_2Ph + H_2 \xrightarrow{Pd/C} R{-}OH + CH_3Ph}
+$$
+
+On obtient la **(–)-swainsonine**, trihydroxyindolizidine saturée.
 
 ### Q25
 > [!INDICATION]
-> La (–)-swainsonine est obtenue à partir de I (Q14) ; la 8-épi-swainsonine est son épimère en C8 : quel autre stéréoisomère de la réaction 12a/12b + 5 convient donc ?
+> La (–)-8-épi-swainsonine ne diffère de la (–)-swainsonine que par la configuration du carbone 8 (celui qui porte OH sur le cycle à six chaînons). De quel carbone de I ce C8 provient-il ?
+
+> [!INDICATION]
+> C8 provient du carbone portant OMOM. Il faut donc le stéréoisomère de I identique en tout sauf à ce carbone : c'est l'un des trois diastéréoisomères dénombrés en Q14.
 
 #### Solution
-C'est **l'autre stéréoisomère** formé lors de la réaction du mélange racémique 12a/12b avec la sulfinimine 5 (Q14) — c'est-à-dire le diastéréoisomère minoritaire, et non I — qui conduit, par la même stratégie de synthèse, à la **(–)-8-épi-swainsonine** (épimère en C8 de la (–)-swainsonine obtenue à partir de I).
+La (–)-8-épi-swainsonine ne diffère de la (–)-swainsonine que par la configuration du carbone 8, qui porte un groupe OH. Ce carbone provient du carbone de I qui porte le groupe OMOM. Le carbone voisin, à la jonction des deux cycles, provient du carbone de I lié à l'azote : il a la même configuration dans les deux alcaloïdes.
+
+Il faut donc partir du **stéréoisomère qui ne diffère de I que par la configuration du carbone portant OMOM** : même configuration que I pour le carbone lié à l'azote, pour les deux carbones qui portent OBn et pour le soufre. C'est l'un des trois diastéréoisomères de I dénombrés à la question Q14.
 
 #### Compléments de cours — Partie II (problème 1)
 
@@ -611,13 +714,15 @@ Dans le complexe ML₆ octaédrique, les 5 orbitales d du métal se séparent en
 > Retirer les deux ligands selon z : quelles OM à composante z (d_z², d_xz, d_yz) voient leur énergie baisser ? Laquelle concentre toute l'interaction σ dans le plan xy (d_x²−y², la plus haute) ?
 
 #### Solution
-En passant de ML₆ octaédrique à ML₄ plan carré (retrait des deux ligands selon z) :
+En passant de ML₆ octaédrique à ML₄ plan carré (retrait des deux ligands situés le long de l'axe z) :
 
-- **f6, f7, f8** = d_xy, d_xz, d_yz : d_xz et d_yz **baissent** (plus de ligands selon z) ; d_xy, désormais dans le plan des ligands, monte légèrement ;
-- **f9** = d_z² : baisse nettement (le lobe selon z n'est plus déstabilisé) ;
-- **f10** = d_x²−y² : **monte** et devient la plus haute (toute l'interaction σ antiante se concentre dans le plan xy, les 4 lobes pointant vers les 4 ligands).
+- **f6, f7, f8** = d_xy, d_xz, d_yz : ces orbitales ne recouvraient les orbitales d'aucun ligand, ni dans l'octaèdre ni dans le plan carré (leurs lobes pointent entre les axes). Elles restent **non liantes, à la même énergie** que f1, f2, f3 ;
+- **f9** = d_z² : dans l'octaèdre, ses deux gros lobes selon ±z pointaient vers les ligands de l'axe z (interaction antiliante forte) ; ces ligands retirés, il ne subsiste que le faible recouvrement de son tore, dans le plan xy, avec les quatre ligands restants. L'orbitale est **fortement stabilisée** et devient presque non liante, juste au-dessus de f6, f7, f8 ;
+- **f10** = d_x²−y² : ses quatre lobes pointent toujours vers les quatre ligands du plan xy, et l'axe z est dans ses plans nodaux ; le départ des ligands de l'axe z ne supprime aucune interaction. Elle reste **fortement antiliante** et devient la plus haute.
 
-Représentations : **f9 = d_z²** (deux lobes selon ±z et toreau dans le plan xy) ; **f10 = d_x²−y²** (quatre lobes selon ±x et ±y, dirigés vers les ligands).
+La dégénérescence de f4 et f5 est ainsi levée.
+
+Représentations : **f9 = d_z²** (deux lobes selon ±z et un tore dans le plan xy) ; **f10 = d_x²−y²** (quatre lobes selon ±x et ±y, dirigés vers les ligands).
 
 ### Q31
 > [!INDICATION]
@@ -767,21 +872,27 @@ Le potentiel mixte est l'intersection de la branche anodique de l'or avec la bra
 
 ### Q36
 > [!INDICATION]
-> x + y = 4 et la charge vaut 3 − x : énumérer les 5 complexes par remplacement progressif de Cl⁻ par H₂O (A = x = 4).
+> L'énoncé donne la formule AuCl_x(HO)_y⁻ avec x + y = 4 : les quatre ligands (Cl⁻ ou HO⁻) sont anioniques et l'or est au degré +III, donc la charge vaut toujours −1. Énumérer les 5 complexes par remplacement progressif de Cl⁻ par HO⁻ (A = x = 4).
 
 > [!INDICATION]
-> L'aquation libère Cl⁻ : forte [Cl⁻] et pH bas déplacent vers AuCl₄⁻ (domaine très acide, à lire sur la figure 2).
+> Quand le pH augmente, [HO⁻] augmente : les ligands Cl⁻ sont remplacés un à un par HO⁻. AuCl₄⁻ prédomine donc à bas pH — lire l'intervalle sur la figure 2.
 
 #### Solution
-Les complexes sont $\mathrm{AuCl_x(H_2O)_y^{(3-x)+}}$ avec x + y = 4 ; l'aquation successive remplace les Cl⁻ par des H₂O. Dans l'ordre des pH croissants (figure 2) :
+Les complexes s'écrivent $\mathrm{AuCl_x(HO)_y^-}$ avec x + y = 4 : l'or, au nombre d'oxydation +III, est entouré de quatre ligands anioniques (chlorure ou hydroxyde), si bien que la charge vaut **toujours −1**. Quand le pH augmente, la concentration en ions hydroxyde augmente et les ligands chlorure sont remplacés un à un par des ligands hydroxyde :
+
+$$
+\mathrm{AuCl_4^- + HO^- \rightleftharpoons AuCl_3(HO)^- + Cl^-}
+$$
+
+Dans l'ordre des pH croissants (y croissant, figure 2) :
 
 - **A** = $\mathrm{AuCl_4^-}$ ;
-- **B** = $\mathrm{AuCl_3(H_2O)}$ ;
-- **C** = $\mathrm{[AuCl_2(H_2O)_2]^+}$ ;
-- **D** = $\mathrm{[AuCl(H_2O)_3]^{2+}}$ ;
-- **E** = $\mathrm{[Au(H_2O)_4]^{3+}}$.
+- **B** = $\mathrm{AuCl_3(HO)^-}$ ;
+- **C** = $\mathrm{AuCl_2(HO)_2^-}$ ;
+- **D** = $\mathrm{AuCl(HO)_3^-}$ ;
+- **E** = $\mathrm{Au(HO)_4^-}$.
 
-La prédominance de AuCl₄⁻ est compatible avec le domaine **très acide** (forte concentration en Cl⁻ et pH bas), qui déplace les équilibres d'aquation $\mathrm{AuCl_4^- + H_2O \rightleftharpoons AuCl_3(H_2O) + Cl^-}$ vers la gauche ; l'intervalle exact se lit sur la figure 2 (image non OCRisée — typiquement pH ≲ 2).
+Sur la figure 2, la courbe A (AuCl₄⁻) reste à près de 100 % jusque vers pH 4, puis décroît et croise la courbe B vers pH 5 : **AuCl₄⁻ prédomine pour un pH inférieur à 5 environ** (et est pratiquement seul, > 95 %, pour pH < 4), condition largement remplie en milieu chlorhydrique concentré.
 
 **II.2 — Synthèse industrielle**
 
@@ -826,41 +937,50 @@ Commentaire : le rendement est inférieur à 100 % (pertes mécaniques lors du d
 
 ## Partie III — Applications du chlorure d'or (III)
 
-**Rappel de cours** : catalyse acide de Lewis (AuCl₃ active la triple liaison C≡C envers l'attaque nucléophile de l'eau) ; protodémétallation (échange H/métal, régénération du catalyseur, le NO du métal ne change pas) ; cinétique formelle (loi de vitesse v = k[A]^p[B]^q, méthode des vitesses initiales, pseudo-ordre en présence d'un réactif en excès, loi d'Arrhenius ln k = ln A − E_a/RT).
+**Rappel de cours** : catalyse par acide de Lewis (AuCl₃ active la triple liaison C≡C envers l'attaque d'un nucléophile) ; benzannulation d'Asao-Yamamoto (un ortho-alcynylbenzaldéhyde et un alcyne donnent une cétone naphtalénique, via un ion benzopyrylium, une cycloaddition [4+2] puis sa rétro) ; déauration sans changement du degré d'oxydation de l'or ; cinétique formelle (loi de vitesse v = k[A]^p[B]^q, méthode des vitesses initiales, pseudo-ordre en présence d'un réactif en excès, loi d'Arrhenius ln k = ln A − E_a/RT).
 
 ### Q40
 > [!INDICATION]
-> Le cycle transforme un alcyne en cétone en présence d'eau : écrire l'équation bilan (hydratation de l'alcyne, orientation Markovnikov).
+> Repérer les deux réactifs qui entrent dans le cycle (l'ortho-alcynylbenzaldéhyde à l'étape (1), l'alcyne R¹–C≡C–R² à l'étape (3)) et le produit libéré à l'étape (5). Le catalyseur AuCl₃ n'apparaît pas dans le bilan.
 
 #### Solution
-Le cycle catalytique décrit l'**hydratation de l'alcyne** (addition d'eau sur la triple liaison, orientation Markovnikov) catalysée par AuCl₃, qui conduit à la cétone :
+Le cycle catalytique décrit une **benzannulation** (Asao-Yamamoto) : un ortho-alcynylbenzaldéhyde (benzaldéhyde portant un groupe –C≡C–R en ortho) et un alcyne R¹–C≡C–R² donnent, sous catalyse par AuCl₃, une **cétone naphtalénique**. Tous les atomes des réactifs se retrouvent dans le produit (addition, sans sous-produit ni eau) :
 
 $$
-\boxed{\mathrm{R^1{-}C{\equiv}C{-}R^2 + H_2O \xrightarrow{AuCl_3\ (cat.)} R^1{-}CO{-}CH_2{-}R^2}}
+\boxed{\mathrm{R{-}C{\equiv}C{-}C_6H_4{-}CHO + R^1{-}C{\equiv}C{-}R^2 \xrightarrow{AuCl_3\ (cat.)} C_{10}H_5(R^1)(R^2){-}CO{-}R}}
 $$
+
+Le produit est un naphtalène qui porte le groupe acyle –CO–R, R¹ et R² ; l'hydrogène de l'ancien groupe aldéhyde se retrouve sur le noyau.
 
 ### Q41
 > [!INDICATION]
-> Étape (2) : AuCl₃ (acide de Lewis) coordonne l'alcyne et l'active ; l'eau attaque par son doublet le carbone le plus substitué (Markovnikov), les électrons π formant la liaison C–Au.
+> Étape (2) : AuCl₃ (acide de Lewis) a coordonné la triple liaison ortho à l'étape (1) et l'a rendue électrophile. Le nucléophile est **intramoléculaire** : c'est l'oxygène du groupe aldéhyde. Écrire les flèches (doublet de O vers l'alcyne, π de l'alcyne vers Au).
 
 #### Solution
-Étape (2) : la coordination de l'alcyne sur AuCl₃ (acide de Lewis) appauvrit la liaison C≡C en électrons π et la rend électrophile. Mécanisme aux flèches courbes : le doublet de l'oxygène de H₂O attaque le carbone le plus substitué de la triple liaison (orientation Markovnikov, la charge positive se développant sur le carbone le mieux stabilisé), tandis que les électrons π de la liaison C≡C se déplacent pour former la liaison C–Au sur l'autre carbone. On obtient un intermédiaire vinyl-or portant un groupe –OH₂⁺, qui par déprotonation conduit à l'énol (puis à la cétone par tautomérie).
+À l'issue de l'étape (1), la triple liaison (ortho du benzaldéhyde) est coordonnée à AuCl₃, acide de Lewis : appauvrie en électrons, elle est devenue électrophile. L'étape (2) est une **addition nucléophile intramoléculaire** de l'oxygène du groupe aldéhyde sur cet alcyne activé (cyclisation 6-endo-dig). On note C(α) le carbone de la triple liaison lié au cycle benzénique et C(β) celui qui porte R. Deux flèches courbes :
+
+- la première part d'un doublet non liant de l'oxygène du carbonyle et pointe vers C(β) : la liaison O–C(β) se forme et ferme un cycle à six atomes ;
+- la seconde part du doublet π de la triple liaison coordonné à l'or et pointe vers l'or : la liaison σ C(α)–Au se forme.
+
+On obtient l'**ion benzopyrylium** (cycle à six atomes contenant l'oxygène, aromatique) : l'oxygène, engagé dans trois liaisons, porte une charge formelle positive, et l'or, lié à C(α), une charge formelle négative ; l'espèce reste globalement neutre.
 
 ### Q42
 > [!INDICATION]
-> Étape (4) : le carbone vinylique lié à l'or (riche en électrons) est protoné : nommer cette réaction (protodémétallation) et le type de substitution auquel elle s'apparente (électrophile, échange H/métal).
+> À l'étape (3), l'ion benzopyrylium (oxadiène, 4 e⁻ π) et l'alcyne (diénophile) font une cycloaddition [4+2] : il se forme un adduit ponté oxabicyclique. Que devient ce pont à l'étape (4) ?
 
 #### Solution
-L'étape (4) est une **protodémétallation** : le groupement –AuCl₃ fixé sur le carbone vinylique est remplacé par un proton H⁺ (attaque électrophile de H⁺ sur le carbone riche en électrons lié à l'or), ce qui régénère le catalyseur AuCl₃. Elle s'apparente à une **substitution électrophile sur le carbone** (échange H/métal, analogue à une démercuration).
+À l'**étape (3)**, l'alcyne R¹–C≡C–R² (diénophile) s'additionne sur l'ion benzopyrylium (oxadiène, quatre électrons π) : cette cycloaddition **[4+2] de type Diels-Alder** forme un adduit ponté oxabicyclique portant R¹ et R².
+
+L'**étape (4)** est le processus inverse : l'adduit ponté se fragmente par une **rétro-cycloaddition [4+2]**, le pont oxygéné s'ouvrant tandis que le carbocycle à six atomes s'aromatise en noyau naphtalénique. L'étape (4) s'apparente donc à une **rétro-Diels-Alder**.
 
 ### Q43
 > [!INDICATION]
-> Étape (5) : processus concerté (migration de H de l'O vers le C vinylique avec départ de AuCl₃ et formation de C=O). Une élimination réductrice suppose une réduction du métal : le NO de Au change-t-il ici ?
+> Étape (5) : l'intermédiaire aryl-or issu de l'étape (4) libère AuCl₃ de façon concertée (la liaison C–Au se rompt, l'oxocarbénium redevient carbonyle, le naphtalène s'aromatise). Une élimination réductrice suppose une réduction du métal : le NO de Au change-t-il ici ?
 
 #### Solution
-L'étape (5) peut être décrite comme un processus **concerté** : migration du proton de l'oxygène vers le carbone vinylique accompagnée du départ de AuCl₃ et de la formation de la liaison C=O (tautomérisation de l'énol en cétone), sans rupture hétérolytique préliminaire.
+L'intermédiaire issu de l'étape (4) est un aryl-or : le noyau naphtalénique en formation porte encore la liaison C(α)–Au et un oxocarbénium. L'étape (5) en est l'effondrement **concerté** : la liaison C(α)–Au se rompt en formant la double liaison qui achève l'aromatisation du naphtalène, la dernière liaison C–O se défait et l'oxygène redevient le carbonyle de la cétone –CO–R ; AuCl₃ est libéré. L'aromatisation du naphtalène est la force motrice.
 
-Ce n'est **pas** une élimination réductrice : dans une élimination réductrice, le métal est **réduit** (ici Au passerait de +III à +I) avec formation d'une liaison C–H (ou C–C) et perte de deux ligands. Or, dans ce cycle catalytique, AuCl₃ est régénéré tel quel : le nombre d'oxydation de l'or reste **+III** à toutes les étapes. (Schéma exact de l'étape (5) : image, limite signalée dans la revue.)
+Ce n'est **pas** une élimination réductrice : dans une élimination réductrice, le métal est **réduit** (ici Au passerait de +III à +I) avec formation d'une liaison C–C (ou C–H) entre deux ligands qui quittent le métal. Or un seul ligand (C(α)) quitte l'or, en emportant le doublet de la liaison C–Au, et AuCl₃ est régénéré tel quel : le nombre d'oxydation de l'or reste **+III**.
 
 > [!PIEGE]
 > « Élimination réductrice » exige une diminution du nombre d'oxydation du métal : vérifier toujours le NO du métal avant et après l'étape.
@@ -882,17 +1002,21 @@ L'espèce prédominante est **HCOOH** (fraction ≈ 1/(1+10^(2,7−3,8)) ≈ 93 
 
 ### Q45
 > [!INDICATION]
-> λ₀ est choisie là où seule AuCl₄⁻ absorbe et où sa bande est maximale (≈ 230 nm, lecture de la figure 3) ; les courbes (a) et (b) sont deux spectres à deux instants : lequel correspond au début (absorbance maximale) ?
+> λ₀ est choisie là où seule AuCl₄⁻ absorbe et où sa bande est maximale (≈ 310 nm, lecture de la figure 3) ; les courbes (a) et (b) sont deux spectres à deux instants : lequel correspond au début (absorbance maximale) ?
 
 #### Solution
-λ₀ est choisie au **maximum d'absorption de AuCl₄⁻** dans la fenêtre tracée (≈ 230 nm, lecture graphique indicatif — figure 3 en image), où seul AuCl₄⁻ absorbe (HCOOH n'absorbe pas) et où la variation d'absorbance est maximale. Comme la réaction consomme AuCl₄⁻, l'absorbance à λ₀ diminue au cours du temps :
+λ₀ est choisie au **maximum d'absorption de AuCl₄⁻**, situé vers **310 nm** sur la figure 3, où seul AuCl₄⁻ absorbe (HCOOH n'absorbe pas dans cette région) et où la variation d'absorbance au cours du temps est la plus grande (mesures les plus précises). Comme la réaction consomme AuCl₄⁻, l'absorbance à λ₀ diminue au cours du temps : la courbe la plus haute est celle de l'instant initial.
 
 $$
-\boxed{\text{(a)} : t_0 = 0 \text{ (absorbance maximale, } [\mathrm{AuCl_4^-}] = C_0)}
+\boxed{\lambda_0 \approx 310\ \mathrm{nm}}
 $$
 
 $$
-\boxed{\text{(b)} : t = 120\ \text{min (AuCl_4^- consommé)}}
+\boxed{\text{(a)} : t_0 = 0 \text{ (absorbance maximale)}}
+$$
+
+$$
+\boxed{\text{(b)} : t = 120\ \text{min (absorbance la plus faible)}}
 $$
 
 ### Q46
@@ -900,13 +1024,13 @@ $$
 > Loi de Beer–Lambert à λ₀ (une seule espèce absorbante) : A = ε·l·[AuCl₄⁻] → [AuCl₄⁻](t) = A(t)/(ε·l).
 
 > [!INDICATION]
-> v = −d[AuCl₄⁻]/dt : la vitesse initiale v₀ se lit sur la pente de la tangente à l'origine de A(t).
+> v = −(1/2)·d[AuCl₄⁻]/dt (nombre stœchiométrique 2) : la vitesse initiale v₀ se lit sur la pente de la tangente à l'origine de A(t).
 
 #### Solution
-À λ₀, seule AuCl₄⁻ absorbe : loi de Beer–Lambert A = ε·l·[AuCl₄⁻], d'où [AuCl₄⁻](t) = A(t)/(ε·l). La vitesse vaut v = −d[AuCl₄⁻]/dt = −(1/(ε·l))·dA/dt. La **vitesse initiale v₀** est donc la pente de la tangente à l'origine de la courbe A(t), multipliée par −1/(ε·l) :
+À λ₀, seule AuCl₄⁻ absorbe : loi de Beer–Lambert A = ε·l·[AuCl₄⁻], d'où [AuCl₄⁻](t) = A(t)/(ε·l). Le nombre stœchiométrique de AuCl₄⁻ valant 2 dans l'équation de la réaction, la vitesse de réaction s'écrit v = −(1/2)·d[AuCl₄⁻]/dt = −(1/(2ε·l))·dA/dt. La **vitesse initiale v₀** se déduit donc de la pente de la tangente à l'origine de la courbe A(t) :
 
 $$
-\boxed{v_0 = -\frac{1}{\varepsilon\,l}\left(\frac{dA}{dt}\right)_{t=0}}
+\boxed{v_0 = -\frac{1}{2\,\varepsilon\,l}\left(\frac{dA}{dt}\right)_{t=0}}
 $$
 
 ### Q47
@@ -974,10 +1098,10 @@ La loi de vitesse est $v = k\,[\mathrm{AuCl_4^-}]\,[\mathrm{HCOOH}]^{1/2}$. Un o
 Série C : [HCOOH]₀ fixé, température variable, d'où k_obs = k(T)[HCOOH]₀^q et, par la loi d'Arrhenius k = A·exp(−E_a/RT) :
 
 $$
-\ln k_{\mathrm{obs}} = \ln A + q\ln[\mathrm{HCOOH}]_0 - \frac{E_a}{R}\cdot\frac{1}{T}
+\ln k_{\mathrm{obs}} = \ln\!\left(A\,[\mathrm{HCOOH}]_0^{\,q}\right) - \frac{E_a}{R}\cdot\frac{1}{T}
 $$
 
-Le graphe ln k_obs = f(1/T) a pour pente −E_a/R = −4,44×10³ K et pour ordonnée à l'origine 11,8 (R² = 0,996). Donc :
+Le graphe ln k_obs = f(1/T) a pour pente −E_a/R = −4,44×10³ K et pour ordonnée à l'origine 11,8 (R² = 0,996). On en tire les deux grandeurs caractéristiques : l'**énergie d'activation** E_a et le **facteur pré-exponentiel** A.
 
 $$
 E_a = 4{,}44{\times}10^{3} \times 8{,}31
@@ -987,10 +1111,20 @@ $$
 \boxed{E_a \approx 36{,}9\ \mathrm{kJ\cdot mol^{-1}} \approx 37\ \mathrm{kJ\cdot mol^{-1}}}
 $$
 
-et, en unités de k_obs (s⁻¹) :
+Le temps étant exprimé en minutes et p = 1, k_obs est en min⁻¹. L'ordonnée à l'origine donne le facteur pré-exponentiel de k_obs :
 
 $$
-\boxed{A = e^{11{,}8} \approx 1{,}3{\times}10^{5}\ \mathrm{s^{-1}}}
+\boxed{A\,[\mathrm{HCOOH}]_0^{\,q} = e^{11{,}8} \approx 1{,}3{\times}10^{5}\ \mathrm{min^{-1}}}
+$$
+
+On en déduit celui de k, avec q = 1/2 et [HCOOH]₀ = 1,5×10⁻³ mol·L⁻¹ :
+
+$$
+A = \frac{1{,}3{\times}10^{5}}{(1{,}5{\times}10^{-3})^{1/2}}
+$$
+
+$$
+\boxed{A \approx 3{,}4{\times}10^{6}\ \mathrm{L^{1/2}\cdot mol^{-1/2}\cdot min^{-1}}}
 $$
 
 > [!METHODE]
@@ -998,7 +1132,7 @@ $$
 
 #### Compléments de cours — Partie III (problème 2)
 
-**Catalyse par Au(III) (Yamamoto, 2002).** AuCl₃ est un acide de Lewis qui coordonne l'alcyne et l'active envers l'attaque nucléophile de l'eau (Markovnikov) → intermédiaire vinyl-or → protodémétallation (échange H/Au, régénération du catalyseur) → cétone. Le NO de l'or reste +III : pas d'élimination réductrice.
+**Catalyse par Au(III) (benzannulation d'Asao-Yamamoto, 2002).** AuCl₃, acide de Lewis, coordonne et active la triple liaison ortho d'un alcynylbenzaldéhyde ; l'oxygène du carbonyle s'y additionne (formation de l'ion benzopyrylium, étape 2), qui subit une cycloaddition [4+2] avec un alcyne (étape 3) puis une rétro-[4+2] (étape 4, aromatisation en naphtalène), avant déauration (étape 5) → cétone naphtalénique. Le NO de l'or reste +III : pas d'élimination réductrice.
 
 **Cinétique formelle de la réduction de AuCl₄⁻ par HCOOH.** v = k[AuCl₄⁻]^p[HCOOH]^q ; méthode des vitesses initiales (pentes des log) ; pseudo-ordre k_obs = k[HCOOH]₀^q quand HCOOH est en excès ; résultats : p = 1, q = 1/2 (mécanisme non élémentaire), E_a ≈ 37 kJ·mol⁻¹, A ≈ 1,3×10⁵ s⁻¹. Suivi spectrophotométrique à λ₀ (Beer–Lambert, une seule espèce absorbante) : v₀ = pente initiale de A(t) × (−1/(εl)).
 
@@ -1013,4 +1147,4 @@ $$
 
 **Questions classiques transposables** : Q5–Q6 (spectres d'un alcool propargylique), Q8–Q10 (Grignard + silylation), Q13–Q14 (allène chiral, addition diastéréosélective), Q15–Q16 (pKa + précipitation), Q28 (masse volumique d'un CFC), Q29–Q31 (OM des complexes, d⁸ plan carré), Q32–Q35 (E°, K, complexation, eau régale, surtensions), Q37–Q39 (Le Chatelier industriel, rendement), Q48–Q50 (ordres par pentes de log, Arrhenius).
 
-**Limites** : les questions appuyées sur des images non OCRisées (schémas réactionnels du problème 1, figures 2 et 3 du problème 2, structures des espèces 1–22) ont été traitées par la méthode et les réponses déductibles du texte (pKa, tableaux, équations des régressions de la figure 4) ; les lectures graphiques (λ₀, intervalle de pH de Q36) sont données à titre indicatif — la revue détaille ces limites.
+**Limites** : les schémas réactionnels du problème 1, les structures des espèces 1–22 et les figures 1 à 4 du problème 2 ont été lus directement sur le sujet ; les réponses (conditions opératoires, mécanismes, formules et lectures graphiques de λ₀ et de l'intervalle de pH de Q36) sont donc fermes. Seuls les descripteurs stéréochimiques fins (Q4) reposent sur l'orientation des liaisons telles qu'elles sont dessinées sur le sujet.

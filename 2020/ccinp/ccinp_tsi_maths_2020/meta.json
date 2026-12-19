@@ -15,6 +15,16 @@
       "effort": "high",
       "vitesse": null,
       "perimetre": "Rédaction du corrigé complet (brut et guidé) des 42 questions de l'épreuve."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "claude-opus-5-5",
+      "provider": "claude",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-19T01:11:24+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],
