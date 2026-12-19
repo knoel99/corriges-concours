@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ccinp/ccinp_tpc_modelisation-de-systemes-physiques-ou-chimiques_2020/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 19/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/16f769ffe1cd1a37aae46035caceba1158131703#diff-3c3aace2231554baadd390703152aaf0004a0acb0ac00d2441f4be893a7cf8b3) |
 
 ## Présentation du sujet
 
