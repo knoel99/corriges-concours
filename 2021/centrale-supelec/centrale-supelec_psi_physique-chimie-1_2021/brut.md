@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_psi_physique-chimie-1_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -221,7 +222,7 @@ Posons $X=c^2(T_i-T_\infty)/(\kappa D)$. Le rapport $(T_c-T_\infty)/(T_i-T_\inft
 
 $$\boxed{c=\sqrt{\frac{\kappa D X}{T_i-T_\infty}}\simeq2{,}8\times10^{-5}\ \mathrm{m\,s^{-1}}}$$
 
-**Le front avance d’environ dix centimètres par heure** dans ce modèle de diffusion longitudinale.
+**Le front avance d’environ dix centimètres par heure** dans ce modèle de diffusion longitudinale. Cette vitesse est très faible : la conduction seule ne peut pas expliquer la rapidité de propagation d’un incendie réel, qui tient surtout à la convection et au rayonnement (Q11).
 
 ### Q22
 #### Solution
@@ -316,9 +317,12 @@ E_{L\to K}&=(-14{,}3)-(-88{,}0)=73{,}7\ \mathrm{keV} &&(K_\alpha).
 ### Q33
 #### Solution
 
-Les pics cités à **$10{,}5$ et $12{,}6\ \mathrm{keV}$** s’attribuent respectivement aux groupes **$L_\alpha$ et $L_\beta$** du plomb. Dans la gamme de plus haute énergie, les signatures K à rechercher sont **$K_\alpha$ vers $74\ \mathrm{keV}$** et **$K_\beta$ vers $85\ \mathrm{keV}$**. L’extraction ne permet pas de pointer les pics sur chaque tracé.
+Les pics sont étiquetés sur les deux tracés de la figure 5 :
 
-Le tableau ne donne qu’un écart $E_M-E_L=11{,}3\ \mathrm{keV}$ pour $M\to L$ : **il ne reproduit pas les deux valeurs**. Les couches réelles comprennent plusieurs sous-couches d’énergies distinctes ; différentes transitions aboutissant dans la couche L donnent plusieurs raies.
+- **spectre basse énergie** : $\mathrm{Pb}=10{,}50$, $12{,}60$ et $14{,}70\ \mathrm{keV}$, raies du groupe **L** (arrivée dans la couche L) ; les deux premières sont $L_\alpha$ et $L_\beta$ dans la nomenclature usuelle ;
+- **spectre haute énergie** : $\mathrm{Pb}=74{,}20$ et $85{,}40\ \mathrm{keV}$, raies du groupe **K** : $K_\alpha$ ($L\to K$) et $K_\beta$ ($M\to K$), à moins de $1\ \%$ des $73{,}7$ et $85{,}0\ \mathrm{keV}$ de Q32. Elles exigent une excitation d’au moins $88\ \mathrm{keV}$ : source de cadmium 109.
+
+Le tableau ne donne qu’un écart $E_M-E_L=11{,}3\ \mathrm{keV}$ pour $M\to L$ : **il ne reproduit pas les deux valeurs** $10{,}5$ et $12{,}6\ \mathrm{keV}$, qui encadrent $11{,}3\ \mathrm{keV}$. Les couches réelles comprennent plusieurs sous-couches d’énergies distinctes (nombres quantiques $\ell$ et $j$, couplage spin-orbite) ; différentes transitions entre sous-couches de M et de L donnent plusieurs raies. Le troisième pic, vers $14{,}7\ \mathrm{keV}$, est voisin de l’énergie de liaison de L ($14{,}3\ \mathrm{keV}$) : transition depuis une couche plus externe.
 
 ## Partie III — L’eau
 
@@ -368,7 +372,7 @@ Au sortir de la seule vaporisation, à $100\,^\circ\mathrm C$ et à la même pre
 ### Q38
 #### Solution
 
-On étalonne la photographie, par exemple avec un arc-boutant de hauteur estimée $30\ \mathrm m$. On repère l’orifice, l’angle initial $\beta$ au-dessus de l’horizontale et, si le sommet du jet est visible, sa hauteur $h$ **au-dessus de l’orifice**. En assimilant le mouvement d’une parcelle d’eau à un mouvement balistique sans frottement :
+On étalonne la photographie avec les dimensions de l’édifice (tours de $69\ \mathrm m$, arc-boutant de $30\ \mathrm m$). Pour le jet de premier plan, on repère l’orifice, l’angle initial $\beta$ au-dessus de l’horizontale et, si le sommet du jet est visible, sa hauteur $h$ **au-dessus de l’orifice**. En assimilant le mouvement d’une parcelle d’eau à un mouvement balistique sans frottement :
 
 $$\boxed{V_e=\frac{\sqrt{2gh}}{\sin\beta}}$$
 
@@ -376,7 +380,11 @@ Si le sommet n’est pas visible, un point de coordonnées $(X,H)$ relatives à 
 
 $$H=X\tan\beta-\frac{gX^2}{2V_e^2\cos^2\beta}.$$
 
-**La photographie n’est pas mesurable dans l’extrait : on ne peut pas en déduire une valeur numérique de $V_e$.** La hauteur de l’arc-boutant ne donne pas, à elle seule, la montée du jet.
+Une lecture approximative de la figure 6, à l’échelle des tours, donne une montée $h\simeq20\ \mathrm m$ pour un angle initial $\beta\simeq55^\circ$ :
+
+$$\boxed{V_e\simeq\frac{\sqrt{2\times9{,}81\times20}}{\sin55^\circ}\simeq24\ \mathrm{m\,s^{-1}}}$$
+
+C’est un ordre de grandeur, à $30\ \%$ près : de $20$ à $30\ \mathrm{m\,s^{-1}}$. Les frottements de l’air exigent une vitesse initiale plus grande pour la même hauteur : cette valeur est plutôt une borne basse. Une pression de service de $6\ \mathrm{bar}$ (Q46) ne peut guère donner plus de $\sqrt{2\times5\times10^5/10^3}\simeq32\ \mathrm{m\,s^{-1}}$. La hauteur de l’arc-boutant ne donne pas, à elle seule, la montée du jet : elle sert d’étalon.
 
 ### Q39
 #### Solution
@@ -385,7 +393,7 @@ Dans le tuyau de diamètre intérieur $d=70\ \mathrm{mm}$ :
 
 $$\boxed{V=\frac{4Q}{\pi d^2}\simeq2{,}2\ \mathrm{m\,s^{-1}}}$$
 
-Même dirigée verticalement, cette vitesse ne permettrait qu’une montée $V^2/(2g)\simeq0{,}24\ \mathrm m$. **Le jet de portée architecturale est bien plus rapide.** La buse a une section de sortie $S_e$ inférieure à celle du tuyau : à débit conservé, $V_e=Q/S_e$ augmente, une partie de l’énergie de pression étant convertie en énergie cinétique.
+Même dirigée verticalement, cette vitesse ne permettrait qu’une montée $V^2/(2g)\simeq0{,}24\ \mathrm m$. **Le jet de portée architecturale est bien plus rapide** : $V_e\simeq24\ \mathrm{m\,s^{-1}}$ (Q38), soit environ onze fois $V$. La buse a une section de sortie $S_e$ inférieure à celle du tuyau : à débit conservé, $V_e=Q/S_e$ augmente, une partie de l’énergie de pression étant convertie en énergie cinétique. Ici $S_e=Q/V_e\simeq3{,}5\times10^{-4}\ \mathrm{m^2}$, soit un diamètre de sortie d’environ $2\ \mathrm{cm}$ pour $7\ \mathrm{cm}$ au tuyau.
 
 ### Q40
 #### Solution
@@ -420,7 +428,7 @@ $J$ a la dimension d’une pression par unité de longueur ; $\rho V^2$ a celle 
 ### Q44
 #### Solution
 
-Le tableau donne approximativement des pertes proportionnelles à $Q^2$ aux grands débits : à $200\ \mathrm m$, tripler le débit de $500$ à $1500\ \mathrm{L\,min^{-1}}$ multiplie la perte par neuf. On prolonge donc l’estimation $f\simeq0{,}0164$ jusqu’au Reynolds demandé, proche de celui de la dernière ligne. Avec le logarithme décimal de Colebrook :
+Le Reynolds demandé est proche de celui de la dernière ligne du tableau ($1500\ \mathrm{L\,min^{-1}}$, $V\simeq6{,}5\ \mathrm{m\,s^{-1}}$, $\mathrm{Re}\simeq4{,}5\times10^5$) : à $200\ \mathrm m$, la perte est de $9{,}9\ \mathrm{bar}$, soit $J\simeq4950\ \mathrm{Pa\,m^{-1}}$ et $f=2dJ/(\rho V^2)=2\times0{,}070\times4950/(10^3\times6{,}5^2)\simeq0{,}0164$. C’est la valeur de Q43 : les pertes sont proportionnelles à $Q^2$ (tripler le débit de $500$ à $1500\ \mathrm{L\,min^{-1}}$ les multiplie par neuf). On garde donc $f\simeq0{,}0164$ au Reynolds demandé. Avec le logarithme décimal de Colebrook :
 
 $$\boxed{\frac{\varepsilon}{d}
 =3{,}7\left(10^{-1/(2\sqrt f)}-\frac{2{,}51}{\mathrm{Re}\sqrt f}\right)
@@ -455,4 +463,4 @@ C’est **environ un million de litres**, soit $1{,}08\times10^6\ \mathrm{kg}$ d
 
 ## Bilan
 
-Le PCI conduit à environ **$456\ \mathrm{kJ}$ libérés par mole d’unités de formule du bois**, tandis que le modèle de poutre prévoit une propagation longitudinale lente, d’environ **$0{,}10\ \mathrm{m\,h^{-1}}$**. Le domaine de stabilité de PbO en air chaud est cohérent avec la fumée jaune ; la fluorescence X permet d’identifier l’élément plomb. À $500\ \mathrm{L\,min^{-1}}$, la puissance thermique absorbée par l’eau vaporisée est de l’ordre de **$11\ \mathrm{MW}$ par lance**, à distinguer de la puissance mécanique à fournir à l’eau par la pompe, de l’ordre du **kilowatt**.
+Le PCI conduit à environ **$456\ \mathrm{kJ}$ libérés par mole d’unités de formule du bois**, tandis que le modèle de poutre prévoit une propagation longitudinale lente, d’environ **$0{,}10\ \mathrm{m\,h^{-1}}$**. Le domaine de stabilité de PbO en air chaud est cohérent avec la fumée jaune ; la fluorescence X permet d’identifier l’élément plomb. À $500\ \mathrm{L\,min^{-1}}$, la puissance thermique absorbée par l’eau vaporisée est de l’ordre de **$11\ \mathrm{MW}$ par lance**, à distinguer de la puissance mécanique à fournir à l’eau par la pompe, de l’ordre de **$7{,}5\ \mathrm{kW}$**.
