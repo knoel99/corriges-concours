@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/gendarmerie/gendarmerie_officier_option-finances-publiques_2025/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ca50bd964f28158c091b22cb0c6f0d532539c7bd#diff-71b847f0c1f6bb7b69a6e1c2d243a44f8eefb8dcf86c50ba2030ded02ce22815) |
 
 **Problématique** : Comment l’État peut-il faire de la cession de ses actifs un acte de bonne gestion de son patrimoine, alors qu’elle échange un bien durable, et les leviers d’action qui s’y attachent, contre une recette qui ne se renouvelle pas ?
 

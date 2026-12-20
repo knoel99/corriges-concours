@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/gendarmerie/gendarmerie_officier_option-finances-publiques_2025/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ca50bd964f28158c091b22cb0c6f0d532539c7bd#diff-d249b47217670486a98cf2c0940fd9f8476e74916f368d4bad254aa432b16e56) |
 
 ## Présentation du sujet
 
