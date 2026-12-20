@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_allemand_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@ Dieses erlernte Schweigen wirkt in den von *Cicero* beschriebenen Familien nach 
 
 Auf der Fotografie erinnert eine ins Pflaster eingelassene Platte mit der Aufschrift *Berliner Mauer* und den Jahreszahlen 1961 und 1989 an die Teilung. Ottos Hinweis auf die frühere innerdeutsche Grenze erfüllt eine ähnliche Funktion. Er macht die Teilung auf dem Weg nach Thüringen an einem konkreten Ort vorstellbar. Bei einem Besuch der früheren Stasi-Zentrale mit einer neunten Klasse beobachtet Otto, dass ein solcher Ort die Jugendlichen berühren kann. Für viele ergibt sich daraus jedoch kaum ein Bezug zur eigenen Familiengeschichte.
 
-Otto erwartet auch von der Schule, dass sie ihren Kindern die Repression in der DDR vermittelt. Ihre Töchter berichten jedoch, die deutsche Teilung sei in ihrem Unterricht bisher kein Thema gewesen. Die von der Deutschen Welle beschriebenen Nachwendekinder kennen dagegen bereits öffentliche Deutungen aus dem Unterricht und den Medien. In der Wahrnehmung der DDR beobachtet Nichelmann zwei Extreme, die Beschränkung auf die Unterdrückung und die Verklärung des Alltags. Er hält die Erinnerung an die Opfer der SED-Diktatur für unverzichtbar und wünscht sich Familienerzählungen, die auch nach persönlichen Entscheidungen in diesem Staat fragen. Otto wiederum hofft, dass ihre Töchter sie eines Tages danach fragen, wie sie selbst in der DDR gehandelt hat.
+Otto erwartet auch von der Schule, dass sie ihren Kindern die Repression in der DDR vermittelt. Ihre Töchter berichten jedoch, die deutsche Teilung sei in ihrem Unterricht bisher kein Thema gewesen. Die von der Deutschen Welle beschriebenen Nachwendekinder kennen dagegen bereits öffentliche Deutungen aus dem Unterricht und den Medien. In der Wahrnehmung der DDR beobachtet Nichelmann zwei Extreme, die Beschränkung auf die Unterdrückung und die Verklärung des Alltags. Er hält die Erinnerung an die Opfer der SED-Diktatur für wichtig, vermisst aber Familiengeschichten zwischen diesen Extremen und das klärende Gespräch zwischen den Generationen. Otto wiederum hofft, dass ihre Töchter sie eines Tages danach fragen, wie sie selbst in der DDR gehandelt hätte.
 
 So greifen im Dossier verschiedene Formen der Erinnerung ineinander. Die Markierung im Pflaster macht die Teilung im heutigen Stadtbild sichtbar. Der Unterricht kann das Funktionieren der Diktatur erklären. Die Gespräche in den Familien erschließen, was Teilung und Diktatur im Leben einzelner Menschen bedeuteten. Ob diese Erfahrungen weitergegeben werden, hängt davon ab, welche Fragen gestellt werden und wer bereit ist, darauf zu antworten.
 

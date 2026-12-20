@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_allemand_2020/guide.md) |
 
 ## Présentation du sujet
 
 L’épreuve commune aux filières MP, PC et PSI dure quatre heures, sans dictionnaire ni outil de traduction. La partie A demande **600 à 675 mots en allemand**, précédés d’un titre, sur les documents 1 à 4. La partie B demande **500 à 600 mots en allemand** en réaction au document 5. Le même contexte historique appelle deux démarches. La synthèse expose les liens entre les documents, tandis que le texte d’opinion défend une position personnelle à partir de l’éditorial.
 
-Les trois articles du dossier abordent la mémoire de la RDA à travers des générations qui ont connu la division à des âges différents. La photographie donne un point de départ concret pour relier cette mémoire à l’espace public. Dans son éditorial du 3 octobre 2019 pour la *Deutsche Welle*, Kay-Alexander Scholz élargit la réflexion aux suites sociales de la réunification.
+Les trois articles du dossier abordent la mémoire de la RDA à travers des générations qui ne se situent pas de la même façon face à la division : celles qui l’ont vécue, adultes ou enfants, et celles qui étaient trop jeunes en 1989 ou pas encore nées. La photographie donne un point de départ concret pour relier cette mémoire à l’espace public. Dans son éditorial du 3 octobre 2019 pour la *Deutsche Welle*, Kay-Alexander Scholz élargit la réflexion aux suites sociales de la réunification.
 
 Une répartition possible est de consacrer 2 h 10 à la partie A, 1 h 40 à la partie B et 10 min à la vérification finale. Visez environ 630 mots pour la synthèse et 550 pour l’opinion, en prévoyant plusieurs paragraphes dès le brouillon.
 
@@ -47,7 +48,7 @@ Dieses erlernte Schweigen wirkt in den von *Cicero* beschriebenen Familien nach 
 
 Auf der Fotografie erinnert eine ins Pflaster eingelassene Platte mit der Aufschrift *Berliner Mauer* und den Jahreszahlen 1961 und 1989 an die Teilung. Ottos Hinweis auf die frühere innerdeutsche Grenze erfüllt eine ähnliche Funktion. Er macht die Teilung auf dem Weg nach Thüringen an einem konkreten Ort vorstellbar. Bei einem Besuch der früheren Stasi-Zentrale mit einer neunten Klasse beobachtet Otto, dass ein solcher Ort die Jugendlichen berühren kann. Für viele ergibt sich daraus jedoch kaum ein Bezug zur eigenen Familiengeschichte.
 
-Otto erwartet auch von der Schule, dass sie ihren Kindern die Repression in der DDR vermittelt. Ihre Töchter berichten jedoch, die deutsche Teilung sei in ihrem Unterricht bisher kein Thema gewesen. Die von der Deutschen Welle beschriebenen Nachwendekinder kennen dagegen bereits öffentliche Deutungen aus dem Unterricht und den Medien. In der Wahrnehmung der DDR beobachtet Nichelmann zwei Extreme, die Beschränkung auf die Unterdrückung und die Verklärung des Alltags. Er hält die Erinnerung an die Opfer der SED-Diktatur für unverzichtbar und wünscht sich Familienerzählungen, die auch nach persönlichen Entscheidungen in diesem Staat fragen. Otto wiederum hofft, dass ihre Töchter sie eines Tages danach fragen, wie sie selbst in der DDR gehandelt hat.
+Otto erwartet auch von der Schule, dass sie ihren Kindern die Repression in der DDR vermittelt. Ihre Töchter berichten jedoch, die deutsche Teilung sei in ihrem Unterricht bisher kein Thema gewesen. Die von der Deutschen Welle beschriebenen Nachwendekinder kennen dagegen bereits öffentliche Deutungen aus dem Unterricht und den Medien. In der Wahrnehmung der DDR beobachtet Nichelmann zwei Extreme, die Beschränkung auf die Unterdrückung und die Verklärung des Alltags. Er hält die Erinnerung an die Opfer der SED-Diktatur für wichtig, vermisst aber Familiengeschichten zwischen diesen Extremen und das klärende Gespräch zwischen den Generationen. Otto wiederum hofft, dass ihre Töchter sie eines Tages danach fragen, wie sie selbst in der DDR gehandelt hätte.
 
 So greifen im Dossier verschiedene Formen der Erinnerung ineinander. Die Markierung im Pflaster macht die Teilung im heutigen Stadtbild sichtbar. Der Unterricht kann das Funktionieren der Diktatur erklären. Die Gespräche in den Familien erschließen, was Teilung und Diktatur im Leben einzelner Menschen bedeuteten. Ob diese Erfahrungen weitergegeben werden, hängt davon ab, welche Fragen gestellt werden und wer bereit ist, darauf zu antworten.
 
