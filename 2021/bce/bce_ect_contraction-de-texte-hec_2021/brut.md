@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bce/bce_ect_contraction-de-texte-hec_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d6d5d379070797cdaa6004e35bd2262d8b55455#diff-d9c12cba052bdfc7ae308fc6dad691fa116d754e841aa6181a09514f40c038ba) |
 
 **Problématique** : Comment le dialogue qui se noue dès le premier regard entre maître et élèves forme-t-il chacun au-delà des savoirs transmis ?
 
