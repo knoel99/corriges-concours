@@ -26,6 +26,16 @@
       "date": "2026-12-15T12:35:06+00:00",
       "modifications": true,
       "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "claude-fable-5-2",
+      "provider": "claude",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-20T11:47:31+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],
