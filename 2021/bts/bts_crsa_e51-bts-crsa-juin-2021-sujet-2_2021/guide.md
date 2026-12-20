@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e51-bts-crsa-juin-2021-sujet-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -55,11 +56,11 @@ L'accélération est la dérivée de la vitesse. La première rampe est rectilig
 
 $$a_1=\frac{V_{\max}}{0{,}4\,\mathrm{s}}$$
 
-Le document ressources 1 contient une ligne « Limite de vitesse » à $50\,\mathrm{mm/s}$. En adoptant cette valeur comme vitesse limite de calcul, conformément à la lecture suggérée par l'énoncé, on obtient
+Le document ressources 1 contient, dans le tableau des fonctions de sécurité, une ligne « Limite de vitesse » à $50\,\mathrm{mm/s}$. C'est la vitesse que le fournisseur impose au robot, et l'énoncé la désigne comme vitesse limite de calcul. On obtient
 
 $$\boxed{a_1=125\,\mathrm{mm/s^2}}$$
 
-La donnée indépendante imposée pour la suite est $130\,\mathrm{mm/s^2}$. La colonne de la fiche qui porte les $50\,\mathrm{mm/s}$ s'intitule « Tolérance ». La pente calculée dépend donc de l'interprétation retenue par l'exercice. La vitesse nominale du point outil est donnée ailleurs dans la fiche.
+Le sujet impose ensuite $130\,\mathrm{mm/s^2}$, valeur légèrement supérieure à ce résultat. La colonne des valeurs porte l'en-tête « Tolérance », mais ces $50\,\mathrm{mm/s}$ sont bien la limite de vitesse. La vitesse nominale du TCP ($1\,\mathrm{m/s}$) n'est pas celle retenue, car l'énoncé impose la limite de la fonction de sécurité.
 
 > [!METHODE]
 > Sur un graphe de vitesse, la pente fournit l'accélération et l'aire fournit le déplacement. La Q6 fera intervenir l'autre lecture du même type de graphe.
@@ -314,7 +315,7 @@ Les gammes de la ressource 6 sont à double effet. En guidage à paliers lisses,
 
 **La désignation candidate est `DFM-32-125-P-A-GF`.** Pour valider le choix, comparer la hauteur globale du vérin dans son orientation de montage à la hauteur dégagée au pied du magasin. Les ressources 7 et 8 fournissent des plans pour les diamètres 6, 10, 12 et 16 mm. La vérification de la hauteur du diamètre 32 mm reste ouverte avec ces extraits.
 
-Avec les dimensions lues sur le document réponses 1, le choix serait différent. Une course de 100 mm couvrirait les 94 mm mesurés, et le `DFM-12-100-P-A-GF` satisferait la limite de 35 mm avec la cote `H1` de 28 mm orientée verticalement. Ce second choix dépend de la confirmation de ces dimensions.
+Le dessin du document réponses 1, à l'échelle 1:5, donnerait environ 94 mm de course et 35 mm de hauteur, et pourrait conduire à une autre désignation, `DFM-12-100-P-A-GF` (cote `H1` de 28 mm, à comparer à la hauteur ainsi lue). Cette lecture ne porte pas sur la ressource 5 que la question désigne : elle n'est pas retenue ici.
 
 ### Q14
 
@@ -333,8 +334,8 @@ Sur la vue de dessus, inscrire le plateau entre les guides du magasin avec un je
 | Étape | Action du tiroir | Appui de la boîte suivante |
 |---|---|---|
 | Départ, vérin rentré | Le tiroir libère le passage vertical. | La boîte est portée par celle du bas. |
-| Sortie vers la gauche | La face avant pousse la boîte du bas. Le plateau entre sous la pile au fur et à mesure. | Le plateau remplace la boîte éjectée. |
-| Rentrée du tiroir | Le plateau revient sous la pile retenue latéralement par le magasin et dégage l'ouverture. | La boîte descend par gravité jusqu'au plan de pose. |
+| Sortie vers la gauche du dessin | La face avant pousse la boîte du bas. Le plateau entre sous la pile au fur et à mesure. | Le plateau remplace la boîte éjectée. |
+| Rentrée du tiroir | Le plateau se retire de sous la pile, qui reste retenue latéralement par le magasin, et dégage l'ouverture. | La boîte descend par gravité jusqu'au plan de pose. |
 
 > [!METHODE]
 > Pour vérifier un tiroir de dépilage, suivre l'appui de la pile pendant tout le mouvement. Un contrôle limité aux deux positions extrêmes peut laisser un instant où la boîte suivante bascule dans le passage.
@@ -378,7 +379,7 @@ En mode échantillon, une seule ventouse est obturée par le savon. Elle doit co
 
 On peut construire trois groupes en prenant la ventouse centrale pour l'échantillon, les quatre positions adjacentes pour compléter le format B et les deux extrémités pour compléter le format A.
 
-| Éjecteur | Désignation et référence Schmalz | Ventouses | Débit demandé |
+| Éjecteur | Désignation et référence Schmalz | Ventouse(s) n° | Débit demandé |
 |---|---|---|---:|
 | 1 | `SCPS 07 G02 NO M12-5 PNP`, 10.02.02.04111 | 4 | 8,3 L/min |
 | 2 | `SCPS 10 G02 NO M12-5 PNP`, 10.02.02.04113 | 2, 3, 5, 6 | 33,2 L/min |

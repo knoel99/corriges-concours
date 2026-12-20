@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e51-bts-crsa-juin-2021-sujet-2_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -42,7 +43,7 @@ En prenant pour $V_{\max}$ les $50\,\mathrm{mm/s}$ de la ligne « Limite de vite
 
 $$\boxed{a_1=125\,\mathrm{mm/s^2}}$$
 
-Cette lecture correspond à l'ordre de grandeur imposé ensuite par le sujet, $130\,\mathrm{mm/s^2}$. Les $50\,\mathrm{mm/s}$ figurent dans la colonne « Tolérance » de la fiche. La valeur de la consigne de sécurité effective reste donc indéterminée.
+Cette limite est celle de la fonction de sécurité du fournisseur, que l'énoncé désigne comme vitesse limite ; la colonne de ces valeurs porte l'en-tête « Tolérance ». La vitesse nominale du TCP ($1\,\mathrm{m/s}$) n'est donc pas celle retenue. Le sujet impose ensuite $130\,\mathrm{mm/s^2}$, valeur légèrement supérieure à ce résultat.
 
 ### Q3
 
@@ -190,13 +191,13 @@ Ces valeurs sont des lectures graphiques pour une poussée directe.
 
 On filtre d'abord les vérins guidés à paliers lisses de la ressource 6 par le diamètre minimal de la Q11 et par la course de la Q12. Les diamètres de 6 et 10 mm sont limités à une course de 20 mm. Ceux de 12 à 25 mm sont limités à 100 mm. Le premier couple compatible avec l'effort et la course mesurée est donc **diamètre 32 mm, course 125 mm**.
 
-La désignation correspondante est **`DFM-32-125-P-A-GF`**. Le code `P` désigne l'amortissement élastique des deux côtés, `A` la détection par capteurs de proximité et `GF` le guidage à paliers lisses. **Le choix est conditionné à une hauteur de montage d'environ 47 mm au plus.** Les plans dimensionnels fournis dans les ressources 7 et 8 couvrent les diamètres 6, 10, 12 et 16 mm. La hauteur du modèle de 32 mm reste à vérifier.
+La désignation candidate est **`DFM-32-125-P-A-GF`**. Le code `P` désigne l'amortissement élastique des deux côtés, `A` la détection par capteurs de proximité et `GF` le guidage à paliers lisses. **Le choix est conditionné à une hauteur de montage d'environ 47 mm au plus.** Les plans dimensionnels fournis dans les ressources 7 et 8 couvrent les diamètres 6, 10, 12 et 16 mm. La hauteur du modèle de 32 mm reste à vérifier.
 
 ### Q14
 
 #### Solution
 
-Sur le document réponses 1, fixer à la platine mobile du vérin un **tiroir à plateau horizontal**, dont la face avant plane et large pousse la boîte inférieure vers la gauche. Prévoir des arêtes arrondies, une surface supérieure lisse et des fixations affleurantes. Le dessus du plateau passe juste sous le plan de séparation des deux premières boîtes. Sa largeur laisse du jeu avec les guides et sa longueur maintient l'appui de la pile lors de la sortie complète.
+Sur le document réponses 1, fixer à la platine mobile du vérin un **tiroir à plateau horizontal**, dont la face avant plane et large pousse la boîte inférieure vers la gauche du dessin (sur la figure de la page 9, l'axe $x$ pointe vers la droite). Prévoir des arêtes arrondies, une surface supérieure lisse et des fixations affleurantes. Le dessus du plateau passe juste sous le plan de séparation des deux premières boîtes. Sa largeur laisse du jeu avec les guides et sa longueur maintient l'appui de la pile lors de la sortie complète.
 
 | Position du tiroir | Situation dans le magasin |
 |---|---|
