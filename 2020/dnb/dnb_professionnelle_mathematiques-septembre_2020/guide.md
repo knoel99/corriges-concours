@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_professionnelle_mathematiques-septembre_2020/guide.md) |
 
 ## Présentation du sujet
 
 L’épreuve 20PROMATMEAG1 dure 2 heures et vaut 100 points. L’annexe de la page 5, qui contient le QCM et le script Scratch à compléter, est à rendre avec la copie. La calculatrice avec mode examen actif ou la calculatrice sans mémoire de type collège est autorisée.
 
-Les cinq exercices portent sur le calcul et les statistiques, la géométrie du triangle, la lecture graphique, les probabilités et la programmation.
+Les cinq exercices portent sur le calcul et les statistiques, la géométrie du triangle, la lecture graphique, les probabilités et la programmation. Notions mobilisées : somme des angles d’un triangle, triangle isocèle, théorème de Pythagore, médiane, coefficient directeur d’une droite, probabilité en situation d’équiprobabilité, instruction « si » de Scratch. Difficulté : niveau du DNB professionnel, 17 questions ; les plus délicates sont la lecture du graphique (exercice 3) et le décompte des bouées restantes (exercice 4, question 2).
 
 Le QCM et le premier tirage de bouée sont rapides à traiter. Prévoir du temps pour justifier les étapes de géométrie et lire les seuils sur le graphique. L’énoncé demande de laisser une trace de toute recherche, même inachevée. Pour utiliser le guidé, chercher seul, ouvrir l’indication si nécessaire et réessayer avant de lire la solution.
 
@@ -310,3 +311,4 @@ Le dernier bloc « dire » affiche **699**, soit **699 € à régler**.
 - Pour contrôler un calcul, refaire une substitution dans la formule ou dans les deux membres de l’équation. En géométrie, justifier chaque longueur à partir des angles ou des cotes avant de l’utiliser dans Pythagore.
 - En lecture graphique, préciser l’unité qui répond à la question et vérifier chaque borne de la plage lue, notamment en cas de seuil strict.
 - Pour un tirage ou un programme à plusieurs cas, dresser d’abord l’inventaire des données applicables à la situation. Ce repérage fixe le dénominateur de la probabilité ou les tarifs à multiplier.
+- Prérequis à revoir : théorème de Pythagore et triangle isocèle (exercice 2), coefficient directeur et médiane (exercice 1), probabilité en situation d’équiprobabilité (exercice 4), test « si » de Scratch (exercice 5).
