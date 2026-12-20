@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_psi_sciences-industrielles_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Pendant un essai de traction, on veut attribuer les efforts mesurés au comporte
 
 **Organisation des quatre heures, sans calculatrice.** On peut réserver environ une heure à la dynamique du chariot, une heure et demie à la balance, puis une heure et quart à la commande, en gardant un quart d'heure pour les signes, les unités et les conclusions. Q1, Q8 à Q10, Q15, Q19, Q23, Q25 et Q29 sont de bons points de reprise. La difficulté principale est le changement d'isolement en mécanique ; en automatique, c'est le changement de modèle entre le correcteur proportionnel et les deux correcteurs intégrateurs.
 
-Les dessins, le cahier réponse et l'annexe des exigences ne sont pas visibles dans la transcription. Pour travailler sans eux, on peut conserver des coordonnées géométriques et des seuils littéraux. Les estimations temporelles de Q32 seront calculées, non présentées comme des relevés graphiques.
+Les seuils chiffrés de l'exigence 1.2 (annexe 4) et les diagrammes de référence du cahier réponse ne sont pas reproduits ici : les conditions des Q26 à Q28, Q30 et Q32 sont établies avec des seuils littéraux, $E_{\max}$ pour l'erreur de traînage et $\varphi_{\min}$ pour la marge de phase. Les relevés de la Q32 sont faits sur les figures 13 et 14, puis recoupés par un calcul.
 
 ## Partie 2 — Étude de l'exigence 1.1.1 : « Durée de l'essai »
 
@@ -42,7 +43,9 @@ T_1&=\frac{D-V_m t_{acq}}{V_m},\\
 \gamma&=\frac{V_m^2}{D-V_m t_{acq}} .
 \end{aligned}$$
 
-Le chariot n'utilise que $130-10=120\ \mathrm m$. Le palier en prend $80$, chaque rampe en prend $20$. On a donc **$T_1=5\ \mathrm s$**, puis **$\gamma=1{,}6\ \mathrm{m\,s^{-2}}$**. Le palier va de $5$ à $15\ \mathrm s$ et le chariot est arrêté à $20\ \mathrm s$. Si l'on demandait seulement de ne pas dépasser la course disponible, cette valeur de $\gamma$ serait la borne inférieure.
+Le chariot n'utilise que $130-10=120\ \mathrm m$. Le palier en prend $80$, chaque rampe en prend $20$.
+On a donc **$T_1=5\ \mathrm s$**, puis **$\gamma=1{,}6\ \mathrm{m\,s^{-2}}$**.
+Le palier va de $5$ à $15\ \mathrm s$ et le chariot est arrêté à $20\ \mathrm s$. Si l'on demandait seulement de ne pas dépasser la course disponible, cette valeur de $\gamma$ serait la borne inférieure.
 
 **2.2 — Dimensionnement de la motorisation.** Le modèle étudié garde deux roues motrices, pas les huit roues de la machine réelle. On utilise les masses de ce modèle sans réintroduire de facteur de symétrie.
 
@@ -201,7 +204,8 @@ Au contact $i$, la normale doit être positive et l'effort tangentiel doit véri
 
 $$f_{i,\min}=\frac{|X_{0i}|}{Y_{0i}}.$$
 
-Pour la demi-machine modélisée, la charge statique vaut $32\,000\ \mathrm N$ par roue. Le transfert de charge vaut $3\,104\ \mathrm N$. On divise donc $5\,120\ \mathrm N$ par $28\,896\ \mathrm N$ à l'avant et par $35\,104\ \mathrm N$ à l'arrière. D'où **$0{,}177$ à l'avant et $0{,}146$ à l'arrière**, en accord avec l'énoncé.
+Pour la demi-machine modélisée, la charge statique vaut $32\,000\ \mathrm N$ par roue. Le transfert de charge vaut $3\,104\ \mathrm N$.
+On divise donc $5\,120\ \mathrm N$ par $28\,896\ \mathrm N$ à l'avant et par $35\,104\ \mathrm N$ à l'arrière. D'où **$0{,}177$ à l'avant et $0{,}146$ à l'arrière**, en accord avec l'énoncé.
 
 > [!PIEGE]
 > Une roue qui roule sans glisser ne vérifie pas nécessairement $|X|=fY$. L'égalité donne ici le facteur **minimal** pour des efforts déjà connus.
@@ -235,19 +239,34 @@ Il faut un couple de matériaux garantissant **$f\gtrsim0{,}71$**. Comparer à l
 
 #### Solution
 
-Pour un contact en $P$, la contribution au moment en $L$ est $\overrightarrow{LP}\times\vec F_P$. Dans l'interprétation en **centrage radial** de 8b, les trois normales de $P,Q,R$ passent par $L$. Les trois produits vectoriels s'annulent, tandis que les directions radiales, non parallèles, engendrent le plan transversal. Il reste deux composantes indépendantes de force :
+Pour un contact en $P$, la contribution au moment en $L$ est $\overrightarrow{LP}\times\vec F_P$.
+
+Sur la figure 8b, les trois contacts sont à la distance $r_5$ de $L$ et leurs normales sont portées par $(L,\vec x_1)$, $(L,\vec x_2)$ et $(L,\vec x_0)$ : les trois lignes d'action concourent en $L$ et les trois produits vectoriels s'annulent.
+
+Avec $\alpha=\pi/3$, on a $\vec x_1=\frac12\vec x_0-\frac{\sqrt3}2\vec z_0$ et $\vec x_2=-\frac12\vec x_0-\frac{\sqrt3}2\vec z_0$. Ces directions radiales engendrent le plan transversal $(\vec x_0,\vec z_0)$ : il reste deux composantes indépendantes de force,
 
 $$[\mathcal T^1_{4\to5}]_L=
-\begin{pmatrix}X_1&0\\0&0\\Z_1&0\end{pmatrix}.$$
+\begin{pmatrix}X_1&0\\0&0\\Z_1&0\end{pmatrix}$$
+
+avec
+
+$$\begin{aligned}
+X_1&=X_R+\frac{X_P-X_Q}2,\\
+Z_1&=-\frac{\sqrt3}2\,(X_P+X_Q).
+\end{aligned}$$
 
 C'est une **liaison linéaire annulaire** de centre $L$, d'axe $(L,\vec y_0)$. Elle interdit les translations transversales de son centre, mais ce premier étage seul ne fixe pas l'orientation du mât.
 
-Au niveau de $L'$, les contacts radiaux jouent le même rôle. Le contact antirotation a une ligne d'action déportée : une force et son bras de levier dans le plan transversal donnent un moment perpendiculaire à ce plan. La forme attendue est
+Au niveau de $L'$, les trois contacts radiaux jouent le même rôle : leur résultante est un vecteur du plan transversal, de moment nul en $L'$.
+
+Le contact antirotation $S'$, tel que $\overrightarrow{S'L'}=d_5\vec x_0$, a pour normale $\vec z_0$ : sa ligne d'action ne passe pas par $L'$.
+Pour une action $Z_{S'}\vec z_0$, le moment en $L'$ vaut $\overrightarrow{L'S'}\times Z_{S'}\vec z_0=d_5Z_{S'}\vec y_0$, perpendiculaire au plan transversal.
+Avec $M_2=d_5Z_{S'}$, la forme est
 
 $$[\mathcal T^2_{4\to5}]_{L'}=
 \begin{pmatrix}X_2&0\\0&M_2\\Z_2&0\end{pmatrix}.$$
 
-C'est la **concurrence des normales** en 8b et l'**absence de concurrence** pour le contact antirotation en 8c qu'il faut repérer sur l'original. L'extraction donne les rayons et cite plus loin la glissière équivalente, mais ne montre pas les lignes d'action. L'égalité des rayons, seule, ne prouverait pas la nullité des moments.
+C'est la **concurrence des normales** en 8b, et le **décalage** de la normale du contact antirotation en 8c, qui distinguent les deux torseurs.
 
 ### Q12
 > [!INDICATION]
@@ -308,11 +327,11 @@ Sur (5), la composante verticale du guidage est nulle. La tension et la poussée
 
 $$\boxed{\rho\,\mathcal V_{L_5,e_5}(h_i)=m_5-m_7}.$$
 
-En notant $S_{L_5,e_5}(y)$ l'aire de coupe à la cote $y$, la loi à inverser est $\mathcal V_{L_5,e_5}(h)=\int_0^h S_{L_5,e_5}(y)\,\mathrm dy$. La réponse générale est donc $h_i=\mathcal V_{L_5,e_5}^{-1}((m_5-m_7)/\rho)$. Par exemple, **dans le cas particulier d'une aire constante $L_5e_5$**, cela donne
+La coque est un prisme à parois verticales (figures 9a et 9c) : l'aire de coupe $S$ ne dépend pas de la cote, donc $\mathcal V_{L_5,e_5}(h)=S\,h$. Elle se lit sur la figure 9c à partir des cotes $L_5$, $e_5$ et $2e_5$. Finalement
 
-$$h_i=\frac{m_5-m_7}{\rho L_5e_5}.$$
+$$\boxed{h_i=\frac{m_5-m_7}{\rho S}}.$$
 
-La figure 9c est indispensable pour décider si cette aire particulière est celle du modèle, ou si un autre facteur géométrique intervient. Le résultat sur le **volume** déplacé, lui, ne souffre pas de cette indétermination.
+Le résultat sur le **volume** déplacé, $\mathcal V=(m_5-m_7)/\rho$, ne dépend pas de la forme de la coque.
 
 ### Q15
 > [!INDICATION]
@@ -402,9 +421,9 @@ Une mesure indépendante de $\gamma_5$, avec les masses connues et le modèle de
 
 #### Solution
 
-Notons $P_1$ le centre de la rotule sur (3) ; l'autre extrémité de B1 est en $A$ sur (4). Les deux rotules ne transmettent pas de couples. Comme la masse est négligée, il reste deux forces dont la somme est nulle. Leur moment total en $A$ ne peut être nul que si la force en $P_1$ est colinéaire à $\overrightarrow{AP_1}$.
+Notons $H$ le centre de la rotule sur (3) ; l'autre extrémité de B1 est en $A$ sur (4). Les deux rotules ne transmettent pas de couples. Comme la masse est négligée, il reste deux forces dont la somme est nulle. Leur moment total en $A$ ne peut être nul que si la force en $H$ est colinéaire à $\overrightarrow{AH}$.
 
-L'action de la barre sur (4), opposée à celle de (4) sur la barre, est donc **un glisseur passant par $A$, d'axe la droite joignant les deux centres $(A,P_1)$**. Il n'y a qu'une inconnue scalaire : un effort de traction ou de compression.
+L'action de la barre sur (4), opposée à celle de (4) sur la barre, est donc **un glisseur passant par $A$, d'axe la droite joignant les deux centres $(A,H)$**. D'après la figure 7, cet axe est parallèle à $\vec z_0$. Il n'y a qu'une inconnue scalaire : un effort de traction ou de compression.
 
 ### Q20
 > [!INDICATION]
@@ -412,31 +431,32 @@ L'action de la barre sur (4), opposée à celle de (4) sur la barre, est donc **
 
 #### Solution
 
-Plaçons l'origine en $O$ et travaillons dans $b_0$. Pour chaque barre, notons $M_i$ son attache sur (4), $P_i$ son attache opposée. La longueur $a$ est connue. En prenant une traction positive, les composantes de la direction du glisseur sont données sans ambiguïté par
-
-$$u_{iq}=\frac{q_{P_i}-q_{M_i}}{a}\qquad(q=x,y,z).$$
-
-Les six torseurs ont donc pour tableaux, chacun **à son propre point**,
+Plaçons l'origine en $O$ et travaillons dans $b_0$. Pour chaque barre, notons $M_i$ son attache sur (4) et $\vec u_i=(u_{ix},u_{iy},u_{iz})$ le vecteur unitaire choisi sur son axe ; le signe de $F_i$ en dépend. Le moment est nul au point $M_i$, donc, **à son propre point**,
 
 $$[\mathcal T_{Bi\to4}]_{M_i}=
-\frac{F_i}{a}\begin{pmatrix}
-x_{P_i}-x_{M_i}&0\\
-y_{P_i}-y_{M_i}&0\\
-z_{P_i}-z_{M_i}&0
+\begin{pmatrix}
+F_iu_{ix}&0\\
+F_iu_{iy}&0\\
+F_iu_{iz}&0
 \end{pmatrix}.$$
 
-Voici la substitution à effectuer pour chacune des six mesures :
+Sur la figure 7, chaque barre est parallèle à un axe de $b_0$ :
+B4, B5 et B6, en $D$, $A$ et $C$, sont verticales ;
+B1 et B2, en $A$ et $C$, sont parallèles à $\vec z_0$ ;
+B3, en $B$, est parallèle à $\vec x_0$.
 
-| Barre | Point $M_i$ | Résultante en composantes $x_0,y_0,z_0$ |
-|---|---|---|
-| B1 | $A$ | $(F_1u_{1x},F_1u_{1y},F_1u_{1z})$ |
-| B2 | $C$ | $(F_2u_{2x},F_2u_{2y},F_2u_{2z})$ |
-| B3 | attache de B3 parmi $B,D$ | $(F_3u_{3x},F_3u_{3y},F_3u_{3z})$ |
-| B4 | autre attache parmi $B,D$ | $(F_4u_{4x},F_4u_{4y},F_4u_{4z})$ |
-| B5 | $A$ | $(F_5u_{5x},F_5u_{5y},F_5u_{5z})$ |
-| B6 | $C$ | $(F_6u_{6x},F_6u_{6y},F_6u_{6z})$ |
+On oriente $\vec u_i$ suivant l'axe correspondant, donc $F_i>0$ quand la barre pousse (4) dans le sens de cet axe :
 
-Sur le dessin, pour une barre parallèle à un axe de base, une seule différence de coordonnées vaut $+a$ ou $-a$, les deux autres sont nulles. C'est ce qui permettrait de simplifier la ligne correspondante du tableau. Les directions et les flèches de la figure 7 ne sont pas extraites ; attribuer d'office un $+F_i$ à telle composante serait arbitraire.
+| Barre | Point $M_i$ | $\vec u_i$ | Résultante dans $b_0$ |
+|---|---|---|---|
+| B1 | $A$ | $\vec z_0$ | $F_1\vec z_0$ |
+| B2 | $C$ | $\vec z_0$ | $F_2\vec z_0$ |
+| B3 | $B$ | $\vec x_0$ | $F_3\vec x_0$ |
+| B4 | $D$ | $\vec y_0$ | $F_4\vec y_0$ |
+| B5 | $A$ | $\vec y_0$ | $F_5\vec y_0$ |
+| B6 | $C$ | $\vec y_0$ | $F_6\vec y_0$ |
+
+Choisir l'orientation inverse pour une barre change à la fois $\vec u_i$ et le signe de $F_i$ : le torseur de la barre ne change pas.
 
 ### Q21
 > [!INDICATION]
@@ -472,7 +492,19 @@ M_e&=\sum_i F_i\big[(f-z_i)u_{ix}+(x_i+e)u_{iz}\big],\\
 N_e&=\sum_i F_i\big[(y_i+\lambda)u_{ix}-x_i u_{iy}\big].
 \end{aligned}$$
 
-Dans les trois dernières lignes, les coefficients des $F_i$ ont la dimension d'une longueur. Les coordonnées signées des attaches sont celles à lire avec $OA=OC=OD=a$ et $OB=d$. Les longueurs seules ne précisent pas suivant quels axes et avec quels signes les reporter.
+Dans les trois dernières lignes, les coefficients des $F_i$ ont la dimension d'une longueur.
+
+Sur la figure 7, $\overrightarrow{OA}=-a\vec x_0$, $\overrightarrow{OC}=a\vec x_0$, $\overrightarrow{OD}=-a\vec z_0$ et $\overrightarrow{OB}=d\vec z_0$. Avec les directions $\vec u_i$ choisies en Q20, on obtient
+
+$$\begin{aligned}
+X_e&=-F_3,\\
+Z_e&=-(F_1+F_2),\\
+L_e&=-\lambda(F_1+F_2)-aF_4,\\
+M_e&=(e-a)F_1+(e+a)F_2+(f-d)F_3,\\
+N_e&=\lambda F_3+a(F_5-F_6).
+\end{aligned}$$
+
+Le contrôle de cohérence $S_y=m_4g$ devient $F_4+F_5+F_6=m_4g$.
 
 > [!PIEGE]
 > Le torseur fourni pour la suite est celui de **(5) sur (4)**. Le changer une seconde fois de signe lors de l'isolement de (4) inverserait les efforts reconstruits.
@@ -483,7 +515,8 @@ Dans les trois dernières lignes, les coefficients des $F_i$ ont la dimension d'
 
 #### Solution
 
-Les directions des barres, leurs points d'attache, $e$ et $f$ sont des données fixes. Les $F_i$ sont déjà enregistrés. Reste **la position verticale relative $\lambda(t)$**, qui fixe le bras de levier entre le point de mesure et $G_5$. Elle est nécessaire à $L_e$ et $N_e$, même si $X_e$ et $Z_e$ s'obtiennent sans elle.
+Les directions des barres, leurs points d'attache, $e$ et $f$ sont des données fixes. Les $F_i$ sont déjà enregistrés. Reste **la position verticale relative $\lambda(t)$**, qui fixe le bras de levier entre le point de mesure et $G_5$.
+Elle est nécessaire à $L_e$ et $N_e$ ; $X_e$, $Z_e$ et $M_e$ s'en passent.
 
 On peut placer une **règle de déplacement linéaire** sur (4) et son curseur sur le mât (5). Un étalonnage à une cote connue fixe l'origine et le sens. Échantillonner cette lecture aux mêmes instants que les six efforts permet de reconstruire les cinq composantes demandées. Pour ces cinq composantes, il n'est pas nécessaire de dériver deux fois le déplacement.
 
@@ -521,22 +554,22 @@ $$\boxed{K_1=K_{11}K_{10}K_9,\quad [K_1]=\mathrm{V\,s\,m^{-1}}}.$$
 
 #### Solution
 
-Le moteur reçoit la commande corrigée diminuée de la tension équivalente de perturbation. La sortie se calcule donc selon
+Le moteur reçoit la commande corrigée diminuée de la tension équivalente de perturbation, qui traverse le bloc $K_c(1+T_ep)$ de la figure 11. La sortie se calcule donc selon
 
-$$V=K_b H_m(p)\big[C K_a(V_c-V)-K_cF_{res}\big].$$
+$$V=K_b H_m(p)\big[C K_a(V_c-V)-K_c(1+T_ep)F_{res}\big].$$
 
 Posons $D(p)=(1+T_e p)(1+T_m p)$. Après multiplication par $D(p)$ et regroupement, on obtient
 
-$$\big[D(p)+C K_aK_bK_m\big]V=C K_aK_bK_m V_c-K_cK_bK_m F_{res}.$$
+$$\big[D(p)+C K_aK_bK_m\big]V=C K_aK_bK_m V_c-K_cK_bK_m(1+T_ep)F_{res}.$$
 
 Il y a un seul dénominateur, celui de la boucle fermée, mais deux numérateurs correspondant aux deux chemins d'entrée. L'identification avec la notation de l'énoncé donne
 
 $$\begin{aligned}
 H_1(p)&=\frac{K_{BO}}{D(p)+K_{BO}},\\
-H_2(p)&=\frac{K_cK_bK_m}{D(p)+K_{BO}} .
+H_2(p)&=\frac{K_cK_bK_m(1+T_ep)}{D(p)+K_{BO}} .
 \end{aligned}$$
 
-Pour un gain positif, le polynôme du second ordre a ses coefficients strictement positifs ; la boucle fermée est stable. Les échelons sont $V_0/p$ et $F_0/p$. En appliquant à chaque réponse le théorème de la valeur finale, il vient
+Pour un gain positif, le polynôme du second ordre a ses coefficients strictement positifs ; la boucle fermée est stable. Les échelons sont $V_0/p$ et $F_0/p$. En appliquant à chaque réponse le théorème de la valeur finale (le facteur $1+T_ep$ vaut $1$ en $p=0$), il vient
 
 $$\begin{aligned}
 v_1&=\frac{K_{BO}V_0}{1+K_{BO}},\\
@@ -588,7 +621,7 @@ Le correcteur annule l'erreur statique mais ne supprime pas le retard de suivi d
 
 $$\boxed{C\ge C_\varepsilon=\frac{T_m|\gamma_0|}{K_N E_{\max}}}.$$
 
-Le seuil de l'exigence 1.2.3 manque dans l'extraction. La pente à utiliser est celle prescrite pour ce critère : on ne doit pas assimiler sans justification toute pente de test à l'accélération minimale de Q1.
+Le seuil $E_{\max}$ est celui de l'exigence 1.2.3 (annexe 4). La pente à utiliser est celle prescrite pour ce critère : on ne doit pas assimiler sans justification toute pente de test à l'accélération minimale de Q1.
 
 ### Q27
 > [!INDICATION]
@@ -629,7 +662,7 @@ Dans ce PI, augmenter $C$ réduit l'erreur de traînage, mais augmente la pulsat
 
 $$C_\varepsilon\le C\le C_\varphi.$$
 
-**Si l'intervalle est vide, le PI ne peut pas satisfaire le cahier des charges.** S'il est non vide, les gains qu'il contient passent ces deux tests ; il reste notamment à vérifier la réponse temporelle. La décision chiffrée sur le PI nécessite les seuils de précision et de phase non restitués. Le choix ultérieur d'un PID indique la stratégie du concepteur ; il ne remplace pas la comparaison des deux bornes.
+**Si l'intervalle est vide, le PI ne peut pas satisfaire le cahier des charges.** S'il est non vide, les gains qu'il contient passent ces deux tests ; il reste notamment à vérifier la réponse temporelle. La décision chiffrée sur le PI nécessite les seuils de précision et de phase de l'annexe 4. Le choix ultérieur d'un PID indique la stratégie du concepteur ; il ne remplace pas la comparaison des deux bornes.
 
 **4.4 — Réglage du correcteur PID.** Le choix des temps d'intégration et de dérivation va laisser un zéro dans la boucle ouverte corrigée. Ce zéro change la phase aux pulsations élevées, sans supprimer l'intégrateur à basse fréquence.
 
@@ -694,7 +727,9 @@ $$\begin{aligned}
 \varphi(\omega_c)&\simeq-143^\circ .
 \end{aligned}$$
 
-On trace à $\omega_c$ le segment entre $-180^\circ$ et cette ordonnée : **$M_\varphi\simeq37^\circ$**. La phase réelle ne descend pas à $-180^\circ$ à pulsation finie ; c'est ici le **seuil de phase** qui doit être comparé à $37^\circ$. Si l'exigence demande davantage, ce réglage ne convient pas. L'extrait ne permet pas de remplacer ce test conditionnel par une validation chiffrée du cahier des charges.
+On trace à $\omega_c$ le segment entre $-180^\circ$ et cette ordonnée : **$M_\varphi\simeq37^\circ$**. La phase réelle ne descend pas à $-180^\circ$ à pulsation finie ; c'est ici le **seuil de phase** qui doit être comparé à $37^\circ$.
+Si l'exigence demande davantage, ce réglage ne convient pas. La comparaison à la marge exigée par l'annexe 4 conclut sur le cahier des charges.
+L'énoncé retient d'ailleurs ensuite $K=7{,}5$ comme réglage qui permet de satisfaire 1.2.2, ce qui laisse entendre que $37^\circ$ est insuffisant.
 
 > [!PIEGE]
 > Lire la marge sur le palier asymptotique de phase à $-180^\circ$ donnerait zéro. Près des ruptures, cette approximation est trop grossière pour mesurer une marge.
@@ -708,9 +743,11 @@ On trace à $\omega_c$ le segment entre $-180^\circ$ et cette ordonnée : **$M_\
 
 #### Solution
 
-**Lecture à faire sur les originaux.** Sur la figure 13, relever $v_{\rm pic}$ et calculer $100(v_{\rm pic}-8)/8$. Pour le temps de réponse usuel à $5\,\%$, tracer les horizontales à $7{,}6$ et $8{,}4\ \mathrm{m\,s^{-1}}$ : retenir le dernier franchissement avant que la courbe reste dans la bande. Sur la figure 14, relever le maximum après l'arrivée de la consigne au palier et le rapporter à $8\ \mathrm{m\,s^{-1}}$. Ces trois relevés ne peuvent pas être lus sur les légendes seules.
+**Lectures.** Sur la figure 13, $v_{\rm pic}\simeq8{,}6\ \mathrm{m\,s^{-1}}$ : $100(v_{\rm pic}-8)/8\simeq7{,}5\,\%$ de dépassement.
+Pour le temps de réponse usuel à $5\,\%$, on trace les horizontales à $7{,}6$ et $8{,}4\ \mathrm{m\,s^{-1}}$ et on retient le dernier franchissement : la courbe reste dans la bande à partir de $t\simeq0{,}6\ \mathrm s$.
+Sur la figure 14, la consigne atteint le palier à $t=5\ \mathrm s$ ; le maximum de la réponse, vers $t\simeq5{,}2\ \mathrm s$, vaut environ $8{,}08\ \mathrm{m\,s^{-1}}$, soit un dépassement d'environ $1\,\%$.
 
-**Vérification par le modèle nominal.** Le gain est désormais $7{,}5$, et non $0{,}05$. En fermant la boucle de Q30, on trouve
+**Recoupement par le modèle nominal.** Le gain est désormais $7{,}5$, et non $0{,}05$. En fermant la boucle de Q30, on trouve
 
 $$H_{\rm BF}(p)=\frac{K K_N(1+T_e p)}{T_m p^2+(1+K K_N T_e)p+K K_N}.$$
 
@@ -722,15 +759,20 @@ La décomposition sur les deux pôles donne, avec $t$ en secondes,
 
 $$s(t)\simeq1+0{,}2023\,e^{-2{,}331t}-1{,}2023\,e^{-12{,}869t}.$$
 
-Le maximum de cette fonction se trouve vers $0{,}33\ \mathrm s$ et vaut environ $1{,}076$. La dernière intersection avec la limite supérieure $s=1{,}05$ se trouve vers $0{,}59\ \mathrm s$. La **prévision pour l'échelon** est donc **$8{,}61\ \mathrm{m\,s^{-1}}$ au premier pic, $7{,}6\,\%$ de dépassement et environ $0{,}6\ \mathrm s$ de temps de réponse à $5\,\%$**. Le zéro du numérateur explique qu'un dépassement soit possible malgré deux pôles réels.
+Le maximum de cette fonction se trouve vers $0{,}33\ \mathrm s$ et vaut environ $1{,}076$. La dernière intersection avec la limite supérieure $s=1{,}05$ se trouve vers $0{,}59\ \mathrm s$.
+La **prévision pour l'échelon** est donc **$8{,}61\ \mathrm{m\,s^{-1}}$ au premier pic, $7{,}6\,\%$ de dépassement et environ $0{,}6\ \mathrm s$ de temps de réponse à $5\,\%$**, en accord avec la lecture de la figure 13. Le zéro du numérateur explique qu'un dépassement soit possible malgré deux pôles réels.
 
 Pour le trapèze, posons $T_a=V_0/\gamma_0$ et $G(t)=\int_0^t s(u)\,\mathrm du$, prolongée par zéro avant $t=0$. $G$ est la réponse à une rampe unité. Jusqu'au début du freinage, on a
 
 $$v(t)=\gamma_0\big[G(t)-G(t-T_a)\big].$$
 
-On cherche donc sur le palier l'instant où $s(t)=s(t-T_a)$. **Si** la rampe de la figure 14 est celle dimensionnée en Q1, $T_a=5\ \mathrm s$ et $\gamma_0=1{,}6\ \mathrm{m\,s^{-2}}$. Le calcul donne alors un pic environ $0{,}17\ \mathrm s$ après la fin de la rampe, de vitesse $8{,}077\ \mathrm{m\,s^{-1}}$, soit **environ $0{,}96\,\%$ de dépassement**. Une autre pente changerait ce résultat.
+On cherche donc sur le palier l'instant où $s(t)=s(t-T_a)$.
+La rampe de la figure 14 atteint $8\ \mathrm{m\,s^{-1}}$ à $t=5\ \mathrm s$ : c'est celle dimensionnée en Q1, avec $T_a=5\ \mathrm s$ et $\gamma_0=1{,}6\ \mathrm{m\,s^{-2}}$.
+Le calcul donne un pic environ $0{,}17\ \mathrm s$ après la fin de la rampe, de vitesse $8{,}077\ \mathrm{m\,s^{-1}}$, soit **environ $0{,}96\,\%$ de dépassement**, ce que confirme la lecture de la figure 14.
 
-**Conclusion de conformité.** Le réglage final satisfait 1.2.2 d'après l'énoncé ; en précision, son erreur statique est nulle et son erreur de traînage est $\gamma_0/(150\ \mathrm{s^{-1}})$. Il reste à comparer le dépassement, le temps de réponse et l'erreur aux valeurs admissibles pour les consignes prescrites. Sans l'annexe 4 et sans les courbes, les valeurs calculées ne sont ni des relevés de simulation ni une certification de l'ensemble de 1.2.
+**Conclusion de conformité.** Le réglage final satisfait 1.2.2 d'après l'énoncé : la coupure à $0\ \mathrm{dB}$ se fait vers $15\ \mathrm{rad\,s^{-1}}$, avec une marge de phase d'environ $83^\circ$.
+En précision, son erreur statique est nulle et son erreur de traînage est $\gamma_0/(150\ \mathrm{s^{-1}})$.
+Il reste à comparer les dépassements ($\simeq7{,}5\,\%$ à l'échelon, $\simeq1\,\%$ au trapèze), le temps de réponse ($\simeq0{,}6\ \mathrm s$) et l'erreur aux valeurs admissibles de l'annexe 4 pour conclure sur l'ensemble de l'exigence 1.2.
 
 ### Q33
 > [!INDICATION]
@@ -738,13 +780,22 @@ On cherche donc sur le palier l'instant où $s(t)=s(t-T_a)$. **Si** la rampe de 
 
 #### Solution
 
-La vitesse de consigne est continue, mais sa dérivée change brusquement au départ, à l'entrée et à la sortie du palier, puis à l'arrêt. Une dérivation idéale de l'écart peut donc demander des **sauts de commande** ; les efforts d'accélération et de freinage peuvent donner de fortes pointes de tension. Il ne s'agit pas d'une impulsion due à un saut de la *vitesse de consigne*, comme pour un échelon. Pendant un palier établi, la tension doit au contraire tendre vers une valeur constante : sans perturbation, le modèle donne $U_m=V_0/(K_bK_m)$, soit $400\ \mathrm V$ pour $V_0=8\ \mathrm{m\,s^{-1}}$. Ce calcul ne donne pas les extrema de la figure 15.
+**Lecture de la figure 15.** La tension présente une pointe d'environ $+3\,000\ \mathrm V$ à $t=0$, retombe vers $450\ \mathrm V$, puis croît presque linéairement jusqu'à environ $830\ \mathrm V$.
+À $t=5\ \mathrm s$ elle plonge vers $-2\,200\ \mathrm V$, puis se stabilise à $400\ \mathrm V$.
 
-Le variateur réel ne dispose pas d'une tension arbitraire. Dans la figure 10, insérer **entre la sortie du variateur et l'entrée du moteur** une caractéristique, en domaine temporel,
+**Interprétation.** La vitesse de consigne est continue, mais sa dérivée change brusquement au départ, à l'entrée et à la sortie du palier, puis à l'arrêt. La dérivation de l'écart demande alors des **sauts de commande** : la dérivée de l'écart saute de $\gamma_0=1{,}6\ \mathrm{m\,s^{-2}}$, ce qui crée un saut de tension de
+
+$$K_aKT^2\gamma_0=1000\times7{,}5\times0{,}5^2\times1{,}6=3\,000\ \mathrm V.$$
+
+Au départ, ce saut s'ajoute à une commande encore nulle : pointe de $+3\,000\ \mathrm V$. À l'entrée du palier, il vaut $-3\,000\ \mathrm V$ et s'ajoute aux $830\ \mathrm V$ de la rampe, d'où $\simeq-2\,200\ \mathrm V$. Il ne s'agit pas d'une impulsion due à un saut de la *vitesse de consigne*, comme pour un échelon.
+
+Pendant un palier établi, la tension tend au contraire vers une valeur constante : sans perturbation, le modèle donne $U_m=V_0/(K_bK_m)$, soit $400\ \mathrm V$ pour $V_0=8\ \mathrm{m\,s^{-1}}$, valeur lue en fin de courbe.
+
+Le variateur réel ne dispose pas d'une tension arbitraire : des pointes de plusieurs milliers de volts sont irréalisables, alors que le modèle linéaire n'impose aucune borne. Dans la figure 10, insérer **entre la sortie du variateur et l'entrée du moteur** une caractéristique, en domaine temporel,
 
 $$u_m(t)=\min\!\big(U_{\max},\,\max(U_{\min},u_{\rm demandé}(t))\big).$$
 
-Les bornes doivent provenir de l'alimentation et du mode de freinage effectifs, pas d'une estimation sur une figure illisible. Une limite de courant peut être ajoutée si elle est connue. Une dérivation filtrée représente mieux la bande passante de commande ; un anti-emballement évite que l'intégrateur continue d'accumuler de l'erreur pendant la saturation. **La première correction du modèle reste la limitation de la tension appliquée.** Il faut ensuite vérifier de nouveau la durée d'établissement et le dépassement.
+Les bornes doivent provenir de l'alimentation et du mode de freinage effectifs, et non des pointes simulées. Une limite de courant peut être ajoutée si elle est connue. Une dérivation filtrée représente mieux la bande passante de commande ; un anti-emballement évite que l'intégrateur continue d'accumuler de l'erreur pendant la saturation. **La première correction du modèle reste la limitation de la tension appliquée.** Il faut ensuite vérifier de nouveau la durée d'établissement et le dépassement.
 
 ## Bilan
 

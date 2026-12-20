@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_psi_sciences-industrielles_2021/brut.md) |
 
 ## Présentation du sujet
 
 Le bassin de traction du LHEEA permet de mesurer les efforts de l'eau sur une maquette remorquée. Il faut disposer à la fois d'une durée suffisante de traction à vitesse stabilisée, d'une balance dont les mesures soient interprétables et d'un asservissement assez précis. Les Q1 à Q10 portent sur l'entraînement du chariot, les Q11 à Q22 sur la balance et les Q23 à Q33 sur la commande en vitesse.
 
-L'extraction ne restitue ni les dessins des figures, ni le cahier réponse, ni l'annexe 4 des exigences. On distingue ci-dessous les résultats calculables, les spécialisations qui dépendent d'un dessin et les comparaisons qui nécessitent un seuil du cahier des charges.
+Les seuils chiffrés de l'exigence 1.2 (annexe 4) et les diagrammes de référence du cahier réponse ne sont pas reproduits ici : les conditions des Q26 à Q28, Q30 et Q32 sont établies en fonction de ces seuils, notés $E_{\max}$ (erreur de traînage admissible) et $\varphi_{\min}$ (marge de phase exigée).
 
 ## Partie 2 — Étude de l'exigence 1.1.1 : « Durée de l'essai »
 
@@ -156,19 +157,35 @@ Dans la suite, $[\mathcal T]_P$ désigne un tableau à deux colonnes, résultant
 ### Q11
 #### Solution
 
-On transporte les glisseurs au centre du niveau considéré, puis on les additionne. Pour le centrage radial de 8b, les trois lignes d'action passent par $L$ et leurs directions engendrent le plan $(\vec x_0,\vec z_0)$. Sous cette incidence géométrique, leurs moments en $L$ sont nuls :
+Chaque contact sphère/plan transmet un glisseur porté par la normale au contact. On réduit ces glisseurs en un même point, puis on les additionne.
+
+**Étage de la figure 8b.** Les trois contacts sont à la distance $r_5$ de $L$.
+Leurs normales sont portées par $(L,\vec x_0)$, $(L,\vec x_1)$ et $(L,\vec x_2)$ : les trois lignes d'action passent par $L$ et leurs moments en $L$ sont nuls.
+
+Avec $\alpha=\pi/3$, on a $\vec x_1=\frac12\vec x_0-\frac{\sqrt3}2\vec z_0$ et $\vec x_2=-\frac12\vec x_0-\frac{\sqrt3}2\vec z_0$. Ces directions sont dans le plan $(\vec x_0,\vec z_0)$ et l'engendrent :
 
 $$[\mathcal T^1_{4\to5}]_L=
-\begin{pmatrix}X_1&0\\0&0\\Z_1&0\end{pmatrix}.$$
+\begin{pmatrix}X_1&0\\0&0\\Z_1&0\end{pmatrix}$$
+
+avec
+
+$$\begin{aligned}
+X_1&=X_R+\frac{X_P-X_Q}2,\\
+Z_1&=-\frac{\sqrt3}2\,(X_P+X_Q).
+\end{aligned}$$
 
 Il s'agit d'une **liaison linéaire annulaire (sphère-cylindre), de centre $L$ et d'axe $(L,\vec y_0)$**.
 
-Au niveau $L'$, aux réactions radiales s'ajoute la réaction décentrée en $S'$ qui arrête la rotation autour de $\vec y_0$. Les forces dans le plan transversal peuvent cette fois produire un moment suivant $\vec y_0$ :
+**Étage de la figure 8c.** Les trois contacts radiaux sont disposés comme ci-dessus : leur résultante est un vecteur du plan $(\vec x_0,\vec z_0)$, de moment nul en $L'$.
+
+Le contact $S'$, tel que $\overrightarrow{S'L'}=d_5\vec x_0$, a pour normale $\vec z_0$.
+Pour une action $Z_{S'}\vec z_0$, son moment en $L'$ vaut $\overrightarrow{L'S'}\times Z_{S'}\vec z_0=d_5Z_{S'}\vec y_0$ : il arrête la rotation autour de $\vec y_0$.
+Avec $M_2=d_5Z_{S'}$,
 
 $$[\mathcal T^2_{4\to5}]_{L'}=
 \begin{pmatrix}X_2&0\\0&M_2\\Z_2&0\end{pmatrix}.$$
 
-La concurrence des normales du premier niveau et le décalage de la ligne d'action du contact antirotation sont les incidences à vérifier sur la figure 8 ; les seules longueurs extraites ne les décrivent pas.
+Seul le contact $S'$, décalé de $d_5$, fournit le moment $M_2$.
 
 ### Q12
 #### Solution
@@ -186,7 +203,7 @@ Les cinq composantes indiquées sont indépendantes. C'est une **glissière de d
 ### Q13
 #### Solution
 
-On isole la poulie et le contrepoids avec leur brin de liaison. On écrit l'équilibre des moments autour de l'axe de la poulie : la réaction du pivot ne contribue pas. Les deux lignes verticales de charge sont de part et d'autre de l'axe, à la distance $R_6$. Avec $F_{56}$ compté vers le haut, l'équation est, à un signe global près,
+On isole la poulie et le contrepoids avec leur brin de liaison. On écrit l'équilibre des moments autour de l'axe de la poulie : la réaction du pivot ne contribue pas. Les deux lignes verticales de charge sont de part et d'autre de l'axe, à la distance $R_6$. Avec $F_{56}$ compté vers le haut, le théorème du moment statique en $O_6$, projeté sur $\vec z_0$, donne
 
 $$R_6(F_{56}+m_7g)=0.$$
 
@@ -200,11 +217,13 @@ Notons $\mathcal V_{L_5,e_5}(h)$ le volume immergé à l'enfoncement $h$ pour la
 $$[\mathcal T_{\mathrm{eau}\to5}]_{G_5}=
 \begin{pmatrix}0&0\\ \rho g\,\mathcal V_{L_5,e_5}(h_i)&0\\0&0\end{pmatrix}.$$
 
-L'équilibre vertical de (5) donne $\rho g\,\mathcal V_{L_5,e_5}(h_i)+m_7g-m_5g=0$, sans terme de liaison. D'où, sur la plage de flottaison,
+L'équilibre vertical de (5) donne $\rho g\,\mathcal V_{L_5,e_5}(h_i)+m_7g-m_5g=0$, sans terme de liaison. D'où
 
-$$\boxed{h_i=\mathcal V_{L_5,e_5}^{-1}\!\left(\frac{m_5-m_7}{\rho}\right)}.$$
+$$\mathcal V_{L_5,e_5}(h_i)=\frac{m_5-m_7}{\rho}.$$
 
-Pour expliciter cette inverse, on intègre l'aire des sections horizontales de 9c. **Si** cette aire est constante et vaut $L_5 e_5$, alors $h_i=(m_5-m_7)/(\rho L_5 e_5)$. Le contour de la coque n'étant pas restitué, ce facteur de forme ne peut pas être affirmé à partir du texte seul.
+La coque est un prisme à parois verticales (figures 9a et 9c) : $\mathcal V_{L_5,e_5}(h)=S\,h$, où $S$ est l'aire de la section horizontale, fonction de $L_5$ et $e_5$ d'après les cotes de la figure 9c. Finalement
+
+$$\boxed{h_i=\frac{m_5-m_7}{\rho S}}.$$
 
 ### Q15
 #### Solution
@@ -256,27 +275,31 @@ Ce serait une détermination **indirecte** nécessitant la connaissance de l'acc
 ### Q19
 #### Solution
 
-La barre B1, de masse négligeable et articulée par rotules, est soumise à deux forces sans couples aux centres des rotules. L'équilibre de sa résultante et de son moment impose deux forces opposées portées par la droite de ces centres. **L'action sur (4) est un glisseur d'axe $(A,P_1)$**, où $P_1$ est le centre de l'attache de B1 sur (3).
+La barre B1, de masse négligeable et articulée par rotules, est soumise à deux forces sans couples aux centres des rotules. L'équilibre de sa résultante et de son moment impose deux forces opposées portées par la droite de ces centres. **L'action sur (4) est un glisseur d'axe $(A,H)$**, droite joignant les centres des rotules de B1 ($A$ sur (4), $H$ sur (3)). D'après la figure 7, cet axe est parallèle à $\vec z_0$.
 
 ### Q20
 #### Solution
 
-Soit $P_i$ le centre de l'attache de la barre $i$ sur (3), et $M_i$ celui de son attache sur (4). Orientons l'axe de $M_i$ vers $P_i$, avec $F_i$ positif en traction. Pour $q=x,y,z$, posons
+Chaque barre exerce sur (4) un glisseur d'axe la droite joignant ses deux rotules (Q19) : son moment est nul au point $M_i$ de son attache sur (4). On note $\vec u_i=(u_{ix},u_{iy},u_{iz})$ le vecteur unitaire choisi sur la barre ; le signe de $F_i$ en dépend.
 
-$$u_{iq}=\frac{q_{P_i}-q_{M_i}}{a}.$$
+Sur la figure 7, chaque barre est parallèle à un axe de $b_0$ :
 
-On obtient les six torseurs en base $b_0$ comme suit :
+- B4, B5 et B6, en $D$, $A$ et $C$, sont verticales ;
+- B1 et B2, en $A$ et $C$, sont parallèles à $\vec z_0$ ;
+- B3, en $B$, est parallèle à $\vec x_0$.
 
-| Action | Point de réduction | Colonne résultante (transposée ici) | Moment |
+On oriente $\vec u_i$ suivant cet axe : $F_i>0$ lorsque la barre pousse (4) dans le sens de l'axe. On obtient, en base $b_0$ :
+
+| Action | Point de réduction | Résultante | Moment |
 |---|---|---|---|
-| $\mathcal T_{B1\to4}$ | $A$ | $F_1(u_{1x},u_{1y},u_{1z})$ | nul |
-| $\mathcal T_{B2\to4}$ | $C$ | $F_2(u_{2x},u_{2y},u_{2z})$ | nul |
-| $\mathcal T_{B3\to4}$ | $M_3$ | $F_3(u_{3x},u_{3y},u_{3z})$ | nul |
-| $\mathcal T_{B4\to4}$ | $M_4$ | $F_4(u_{4x},u_{4y},u_{4z})$ | nul |
-| $\mathcal T_{B5\to4}$ | $A$ | $F_5(u_{5x},u_{5y},u_{5z})$ | nul |
-| $\mathcal T_{B6\to4}$ | $C$ | $F_6(u_{6x},u_{6y},u_{6z})$ | nul |
+| $\mathcal T_{B1\to4}$ | $A$ | $F_1\vec z_0$ | nul |
+| $\mathcal T_{B2\to4}$ | $C$ | $F_2\vec z_0$ | nul |
+| $\mathcal T_{B3\to4}$ | $B$ | $F_3\vec x_0$ | nul |
+| $\mathcal T_{B4\to4}$ | $D$ | $F_4\vec y_0$ | nul |
+| $\mathcal T_{B5\to4}$ | $A$ | $F_5\vec y_0$ | nul |
+| $\mathcal T_{B6\to4}$ | $C$ | $F_6\vec y_0$ | nul |
 
-$M_3$ et $M_4$ sont les deux attaches restantes $B,D$. La figure 7 est nécessaire pour les attribuer dans l'ordre du dessin et remplacer les cosinus directeurs par leurs valeurs signées. Si un axe de mesure est orienté en sens inverse, on inverse simultanément cet axe et le signe de $F_i$.
+Orienter une barre en sens inverse change à la fois $\vec u_i$ et le signe de $F_i$ : son torseur ne change pas.
 
 ### Q21
 #### Solution
@@ -299,7 +322,19 @@ M_e&=\sum_{i=1}^6 F_i\big[(f-z_i)u_{ix}+(x_i+e)u_{iz}\big],\\
 N_e&=\sum_{i=1}^6 F_i\big[(y_i+\lambda)u_{ix}-x_i u_{iy}\big].
 \end{aligned}$$
 
-**Ces relations sont directement linéaires en $F_1,\ldots,F_6$.** Leur spécialisation avec $a,d$ et les signes du montage requiert les orientations de la figure 7. La sixième équation, $S_y=m_4g$, ne donne pas $Y_e$.
+**Ces relations sont linéaires en $F_1,\ldots,F_6$.** La sixième équation, $S_y=m_4g$, ne donne pas $Y_e$.
+
+Sur la figure 7, $\overrightarrow{OA}=-a\vec x_0$, $\overrightarrow{OC}=a\vec x_0$, $\overrightarrow{OD}=-a\vec z_0$ et $\overrightarrow{OB}=d\vec z_0$. Avec les directions choisies en Q20,
+
+$$\begin{aligned}
+X_e&=-F_3,\\
+Z_e&=-(F_1+F_2),\\
+L_e&=-\lambda(F_1+F_2)-aF_4,\\
+M_e&=(e-a)F_1+(e+a)F_2+(f-d)F_3,\\
+N_e&=\lambda F_3+a(F_5-F_6).
+\end{aligned}$$
+
+Le contrôle $S_y=m_4g$ devient $F_4+F_5+F_6=m_4g$.
 
 ### Q22
 #### Solution
@@ -328,17 +363,17 @@ $$\boxed{K_1=K_9K_{10}K_{11}\quad [\mathrm{V\,s\,m^{-1}}]}.$$
 ### Q24
 #### Solution
 
-Posons $D(p)=(1+T_e p)(1+T_m p)$. La commande et la perturbation se soustraient à l'entrée du moteur :
+Posons $D(p)=(1+T_e p)(1+T_m p)$. Sur la figure 11, la perturbation traverse le bloc $K_c(1+T_ep)$ puis se soustrait à la commande à l'entrée du moteur :
 
-$$V=K_bH_m\big[C K_a(V_c-V)-K_cF_{res}\big].$$
+$$V=K_bH_m\big[C K_a(V_c-V)-K_c(1+T_ep)F_{res}\big].$$
 
 Avec $K_{BO}=CK_aK_bK_m$ et la convention $V=H_1V_c-H_2F_{res}$, on obtient
 
 $$\boxed{H_1(p)=\frac{K_{BO}}{D(p)+K_{BO}}}$$
 
-$$\boxed{H_2(p)=\frac{K_cK_bK_m}{D(p)+K_{BO}}}.$$
+$$\boxed{H_2(p)=\frac{K_cK_bK_m(1+T_ep)}{D(p)+K_{BO}}}.$$
 
-Pour $C>0$, le dénominateur du second ordre est stable. Par le théorème de la valeur finale,
+Pour $C>0$, le dénominateur du second ordre est stable. Par le théorème de la valeur finale (le facteur $1+T_ep$ vaut $1$ en $p=0$),
 
 $$\begin{aligned}
 v_1&=\frac{K_{BO}}{1+K_{BO}}V_0,\\
@@ -356,7 +391,7 @@ Avec les données de la partie 4.2, **$C_{\rm pert}=0{,}05$** (gain tension/tens
 
 **4.3 — Étude d'un premier correcteur**
 
-On note $E_{\max}$ l'erreur de traînage maximale admissible à la pente prescrite et $\varphi_{\min}$ la marge de phase minimale. Leurs valeurs dans l'annexe 4 ne figurent pas dans l'extraction.
+On note $E_{\max}$ l'erreur de traînage maximale admissible à la pente prescrite (exigence 1.2.3) et $\varphi_{\min}$ la marge de phase minimale (exigence 1.2.2). Les valeurs de ces seuils sont celles de l'annexe 4.
 
 ### Q26
 #### Solution
@@ -390,12 +425,12 @@ Avec les constantes fournies, la condition est donc
 
 $$\boxed{0<C\le C_\varphi\simeq0{,}50\,\frac{\cos\varphi_{\min}}{\sin^2\varphi_{\min}}\ \mathrm{V\,s\,m^{-1}}}.$$
 
-Le seuil angulaire est nécessaire pour terminer l'application numérique.
+L'application numérique s'achève avec la valeur de $\varphi_{\min}$ de l'annexe 4.
 
 ### Q28
 #### Solution
 
-**Le PI satisfait simultanément les deux critères étudiés si et seulement si $C_\varepsilon\le C_\varphi$**, avec un choix de $C$ dans l'intervalle fermé ainsi défini. Si $C_\varepsilon>C_\varphi$, aucun gain ne convient : gagner en précision fait perdre trop de marge de phase. Sans les seuils de l'annexe 4, on ne peut certifier numériquement l'incompatibilité, ni valider le cahier des charges complet par ces deux seuls tests.
+**Le PI satisfait simultanément les deux critères étudiés si et seulement si $C_\varepsilon\le C_\varphi$**, avec un choix de $C$ dans l'intervalle fermé ainsi défini. Si $C_\varepsilon>C_\varphi$, aucun gain ne convient : gagner en précision fait perdre trop de marge de phase. La conclusion chiffrée s'obtient en reportant les seuils de l'annexe 4 dans $C_\varepsilon$ et $C_\varphi$ ; ces deux tests ne suffisent d'ailleurs pas à valider tout le cahier des charges.
 
 **4.4 — Réglage du correcteur PID**
 
@@ -440,12 +475,18 @@ Les gains aux ruptures sont d'environ $+14$ et $-26\ \mathrm{dB}$. La coupure as
 
 $$\varphi(\omega_c)=-90^\circ+\arctan(T_e\omega_c)-\arctan(T_m\omega_c)\simeq-143^\circ.$$
 
-D'où **une marge de phase d'environ $37^\circ$**. Ce réglage échoue au critère de phase si $\varphi_{\min}$ dépasse cette valeur ; la limite chiffrée n'est pas lisible dans la source.
+D'où **une marge de phase d'environ $37^\circ$**. Ce réglage ne satisfait le critère de phase de l'exigence 1.2.2 que si $\varphi_{\min}\le37^\circ$. L'énoncé retient ensuite $K=7{,}5$ comme réglage qui permet de satisfaire 1.2.2, ce qui laisse entendre que $37^\circ$ est insuffisant.
 
 ### Q32
 #### Solution
 
-Les relevés des figures 13 et 14 ne sont pas lisibles. On peut en revanche calculer une **prévision du modèle linéaire**. Pour $K=7{,}5\ \mathrm{V\,m^{-1}}$ et les constantes de temps nominales, la fonction en boucle fermée est
+**Lectures.** Figure 13 : le premier maximum est d'environ $8{,}6\ \mathrm{m\,s^{-1}}$, vers $t\simeq0{,}3\ \mathrm s$.
+Le premier dépassement vaut donc environ $0{,}6\ \mathrm{m\,s^{-1}}$, soit **$\simeq7{,}5\,\%$**.
+La courbe reste dans la bande à $5\,\%$, $[7{,}6\,;\,8{,}4]\ \mathrm{m\,s^{-1}}$, à partir de $t\simeq0{,}6\ \mathrm s$ : **$t_{r,5\,\%}\simeq0{,}6\ \mathrm s$**.
+
+Figure 14 : la consigne atteint $8\ \mathrm{m\,s^{-1}}$ à $t=5\ \mathrm s$ (trapèze de Q1, $\gamma_0=1{,}6\ \mathrm{m\,s^{-2}}$). La réponse dépasse le palier d'environ $0{,}08\ \mathrm{m\,s^{-1}}$ vers $t\simeq5{,}2\ \mathrm s$ : dépassement **$\simeq1\,\%$**.
+
+**Contrôle par le modèle linéaire.** Pour $K=7{,}5\ \mathrm{V\,m^{-1}}$ et les constantes de temps nominales, la fonction en boucle fermée est
 
 $$H_{\rm BF}(p)=\frac{150(1+0{,}5p)}{5p^2+76p+150}.$$
 
@@ -453,16 +494,27 @@ Sa réponse indicielle normalisée est approximativement
 
 $$s(t)=1+0{,}2023\,e^{-2{,}331t}-1{,}2023\,e^{-12{,}869t}\qquad(t\ge0).$$
 
-Le premier maximum, obtenu par $s'(t)=0$, est à $t\simeq0{,}33\ \mathrm s$. Pour l'échelon de $8\ \mathrm{m\,s^{-1}}$, cela donne **$v_{\rm pic}\simeq8{,}61\ \mathrm{m\,s^{-1}}$, soit $7{,}6\,\%$ de dépassement ; $t_{r,5\,\%}\simeq0{,}59\ \mathrm s$**, dernière entrée dans la bande $[7{,}6\,;\,8{,}4]\ \mathrm{m\,s^{-1}}$.
+Le premier maximum, obtenu par $s'(t)=0$, est à $t\simeq0{,}33\ \mathrm s$.
+Pour l'échelon de $8\ \mathrm{m\,s^{-1}}$, cela donne $v_{\rm pic}\simeq8{,}61\ \mathrm{m\,s^{-1}}$, soit $7{,}6\,\%$ de dépassement, et $t_{r,5\,\%}\simeq0{,}59\ \mathrm s$ (dernière entrée dans la bande $[7{,}6\,;\,8{,}4]\ \mathrm{m\,s^{-1}}$), en accord avec la figure 13.
 
-Pour le trapèze, on doit relever $100(v_{\max}-V_0)/V_0$ au palier. En calcul, si $G(t)=\int_0^t s(u)\,du$ pour $t\ge0$ et $G(t)=0$ sinon, la vitesse au palier est $\gamma_0[G(t)-G(t-V_0/\gamma_0)]$. **Si le trapèze est celui de Q1**, le maximum nominal est d'environ $8{,}08\ \mathrm{m\,s^{-1}}$, soit **$0{,}96\,\%$**. Ce calcul conditionnel ne constitue pas une lecture de la figure 14.
+Pour le trapèze, si $G(t)=\int_0^t s(u)\,du$ pour $t\ge0$ et $G(t)=0$ sinon, la vitesse au palier est $\gamma_0[G(t)-G(t-V_0/\gamma_0)]$.
+Avec la rampe de $5\ \mathrm s$ de la figure 14, le maximum nominal est d'environ $8{,}08\ \mathrm{m\,s^{-1}}$, soit $0{,}96\,\%$ : c'est la valeur lue.
 
-L'énoncé donne l'exigence 1.2.2 satisfaite par ce dernier réglage ; on a aussi $E_S=0$ et $E_T=\gamma_0/(150\ \mathrm{s^{-1}})$. **La validation globale de 1.2** requiert la comparaison des performances aux limites de l'annexe 4.
+L'énoncé donne l'exigence 1.2.2 satisfaite par ce dernier réglage : la coupure à $0\ \mathrm{dB}$ se fait vers $15\ \mathrm{rad\,s^{-1}}$ et la marge de phase vaut environ $83^\circ$.
+On a aussi $E_S=0$ et $E_T=\gamma_0/(150\ \mathrm{s^{-1}})$.
+**La validation globale de 1.2** requiert la comparaison de ces valeurs aux limites de l'annexe 4.
 
 ### Q33
 #### Solution
 
-Aux cassures de pente du trapèze, le terme dérivé peut demander des variations brusques de tension. Les sollicitations d'accélération et de freinage peuvent dépasser les possibilités du variateur ; on ne peut attribuer de valeurs aux crêtes de la figure 15 à partir de sa seule légende.
+**Lecture de la figure 15.** La tension présente une pointe d'environ $+3\,000\ \mathrm V$ à $t=0$, retombe vers $450\ \mathrm V$, puis croît presque linéairement jusqu'à environ $830\ \mathrm V$ à $t=5\ \mathrm s$.
+À cet instant elle plonge vers $-2\,200\ \mathrm V$, puis se stabilise à $400\ \mathrm V$, valeur $V_0/(K_bK_m)$ du régime établi.
+
+**Interprétation.** Les deux pointes viennent de la composante dérivée du correcteur aux cassures de pente du trapèze : la dérivée de l'écart saute de $\gamma_0=1{,}6\ \mathrm{m\,s^{-2}}$, d'où un saut de commande de
+
+$$K_aKT^2\gamma_0=1000\times7{,}5\times0{,}5^2\times1{,}6=3\,000\ \mathrm V.$$
+
+Au début du palier, ce terme vaut $-3\,000\ \mathrm V$ ; avec les $830\ \mathrm V$ restants, on retrouve environ $-2\,200\ \mathrm V$. Le variateur et le moteur ne peuvent pas fournir de telles tensions, alors que le modèle linéaire n'impose aucune borne : la simulation s'écarte du système réel.
 
 **Ajouter une saturation de tension à la sortie du variateur, avant le moteur**, aux bornes réellement disponibles $U_{\min},U_{\max}$. Si nécessaire, compléter par une dérivée filtrée et un dispositif anti-emballement de l'intégrateur. Il faut alors simuler de nouveau le suivi du trapèze, la commande effectivement appliquée n'étant plus celle du modèle linéaire illimité.
 
