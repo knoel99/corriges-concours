@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ena/ena_docteurs_note-danalyse-et-de-propositions_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d15b795035ff4d75151f0141092420e46005bae8#diff-bfb2be067f8d3119a6a5c81c72b6a31785fd68c41857b2c3af261a3ba8f82e01) |
 
 **Problématique** : Comment réduire les usages évitables et la transmission des résistances tout au long de la chaîne alimentaire sans compromettre les soins, les revenus agricoles et l’accès à une alimentation saine ?
 
