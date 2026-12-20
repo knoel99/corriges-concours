@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_cim_e51-bts-cim-juin-complet-e51-2015_2015/brut.md) |
 
 ## Présentation du sujet
 
@@ -285,7 +286,7 @@ Sur le développé du DR 3/5, les axes C et D sont verticaux. **Je privilégie u
          ←──── sens de laminage ────→
 ```
 
-La flexion de service sollicite surtout les branches du ressort dans le sens longitudinal, vertical sur ce développé. Ce sens serait favorable à la tenue en fatigue des branches, mais parallèle aux plis. Le choix donne ici priorité au formage du petit rayon. Un fibrage oblique à 45° constitue un compromis si les essais de fatigue l’exigent.
+La flexion de service sollicite surtout les branches du ressort dans leur longueur. Après pliage, cette longueur est la hauteur des joues, perpendiculaire aux plis : sur le développé, elle est horizontale. Le fibrage horizontal sert donc à la fois le formage du petit rayon et la tenue en fatigue des branches. Le dossier ne donne pas de courbe de fatigue : cette conclusion repose sur la règle des fibres, non sur un essai.
 
 ### Q3.4
 
