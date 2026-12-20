@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_p-prime_deuxieme-composition-de-mathematiques_1988/brut.md) |
 
 ## Présentation du sujet
 
@@ -96,7 +97,7 @@ La continuité fournit un zéro de $f'$ dans $(a,x_1)$.
 
 Si $f(b)f'(b)<0$, les accroissements finis entre le dernier zéro et $b$ fournissent de même une valeur de $f'$ de même signe que $f(b)$, puis un zéro de $f'$ après le dernier zéro de $f$.
 
-Dans chacun de ces deux cas, **$Z(f')\ge Z(f)$**, y compris lorsque $Z(f)=0$.
+Si $r\ge1$, les zéros déjà comptés (ceux d'ordre $m_j-1$ et ceux de Rolle) sont tous dans $[x_1,x_r]$ : le zéro supplémentaire, situé avant $x_1$ dans le premier cas et après $x_r$ dans le second, lui est donc distinct. Dans chacun de ces deux cas, **$Z(f')\ge Z(f)$**, y compris lorsque $Z(f)=0$, où l'inégalité est triviale.
 
 ### Q7
 
@@ -140,7 +141,7 @@ $$
 
 **I.5.** La dérivée continue $\varphi'$ garde un signe strict sur $J_1$.
 
-La fonction $\varphi$ est donc strictement monotone, et $I'=\varphi^{-1}(I)$ est un intervalle que $\varphi$ envoie bijectivement sur $I$.
+La fonction $\varphi$ est donc strictement monotone, et $I'=\varphi^{-1}(I)$ est un intervalle que $\varphi$ envoie bijectivement sur $I$, puisque $I\subset J\subset\varphi(J_1)$.
 
 Soit $t_0\in I'$ et $x_0=\varphi(t_0)$. Par I.1.a, on écrit $\varphi(t)-x_0=(t-t_0)v(t)$ avec $v(t_0)=\varphi'(t_0)\ne0$.
 
@@ -204,7 +205,7 @@ Comme $(-1)^{N(a)}=\operatorname{sgn}(a_0a_n)$, on obtient **$N(a)-Z(f)$ entier 
 
 #### Solution
 
-**II.2.** Pour le polynôme $f(x)=\sum_{j=0}^n a_j x^j$, la fonction $t\mapsto f(e^{-t})$ est la somme exponentielle de II.1 avec $\lambda_j=j$. La bijection $t\mapsto e^{-t}$ conserve les multiplicités par I.5. Ainsi
+**II.2.** Pour le polynôme $f(x)=\sum_{j=0}^n a_j x^j$, la fonction $t\mapsto f(e^{-t})$ est la somme exponentielle de II.1 avec $\lambda_j=j$. La bijection $t\mapsto e^{-t}$ conserve les multiplicités par I.5, appliqué avec $J=]0,+\infty[=\varphi(\mathbb R)$. Ainsi
 
 $$
 \boxed{N(a)-Z_+(f)\in 2\mathbb N}
@@ -244,7 +245,7 @@ $$
 
 Chaque passage de $f_j$ à $f_{j+1}$ fait perdre exactement une unité à l'ordre en $1$ tant qu'il est positif, puisque $x$ ne s'annule pas en $1$.
 
-Ainsi $F(j)=0$ pour $1\le j<n$. Ces $n-1$ zéros distincts atteignent la borne de a.
+Ainsi $F(j)=0$ pour $1\le j<n$. Ces $n-1$ zéros distincts atteignent la borne de II.3.a.
 
 **Les zéros de $F$ sont exactement $1,\ldots,n-1$, tous simples.** Pour $n=1$, la liste est vide.
 
@@ -290,7 +291,7 @@ $$
 \boxed{F'(x)=\sum_{n\ge0}(-\lambda_n a_n)e^{-\lambda_n x}}
 $$
 
-Si la série dérivée converge en un point, elle y converge absolument, puisque ses termes sont de signe constant à partir d'un rang. On a $|\lambda_n|\ge1$ pour $n$ assez grand. Par comparaison, la série initiale converge au même point. **L'abscisse de la série dérivée est donc $\alpha$.**
+Si la série dérivée converge en un point, elle y converge absolument, puisque ses termes sont de signe constant à partir d'un rang. On a $|\lambda_n|\ge1$ pour $n$ assez grand. Par comparaison, la série initiale converge au même point. Réciproquement, pour $x>\alpha$, la majoration ci-dessus appliquée au compact $K=\{x\}$ (avec $\alpha<y<x$) donne la convergence absolue de la série dérivée en $x$. **L'abscisse de la série dérivée est donc $\alpha$.**
 
 ### Q20
 
@@ -322,7 +323,7 @@ Pour $\rho<+\infty$, son abscisse vaut $\alpha=-\log\rho$, par convergence des s
 
 Si $\rho=+\infty$, on a $\alpha=-\infty$.
 
-L'application $t\mapsto e^{-t}$ envoie bijectivement $(\alpha,+\infty)$ sur $(0,\rho)$ et $F(t)=f(e^{-t})$. Par II.4.d et I.5,
+L'application $t\mapsto e^{-t}$ envoie bijectivement $(\alpha,+\infty)$ sur $(0,\rho)$ et $F(t)=f(e^{-t})$. Pour $f$ restreinte à l'intervalle $]0,\rho[$ (contenu dans $\varphi(\mathbb R)=]0,+\infty[$), I.5 et II.4.d donnent
 
 $$
 \boxed{Z_{(0,\rho)}(f)\le N(a)}
@@ -358,7 +359,7 @@ L'entrée à la ligne $k+1$ et à la colonne $j$ est $h_{n_j}^{(k)}(x_0)$. Le sy
 
 #### Solution
 
-**III.2.a.** Si le wronskien d'une sous-famille de $p$ fonctions s'annulait, III.1 fournirait une combinaison ayant un zéro d'ordre au moins $p$. Son vecteur, complété par des zéros, a au plus $p-1$ changements de signe. Cela contredit $P_n$. **Chaque wronskien est non nul et de signe constant** par continuité sur $I$.
+**III.2.a.** Si le wronskien d'une sous-famille de $p$ fonctions s'annulait, III.1 fournirait une combinaison ayant un zéro d'ordre au moins $p$. Son vecteur, complété par des zéros, a au plus $p-1$ changements de signe. Cela contredit $P_n$. **Chaque wronskien est non nul et de signe constant** par continuité sur $I$ ; on note $\varepsilon(n_1,\ldots,n_p)$ ce signe.
 
 ### Q25
 
@@ -370,19 +371,19 @@ $$
 \boxed{a_i=(-1)^{n+i}\frac{\Delta_i}{\Delta}}
 $$
 
-La combinaison correspondante a un zéro d'ordre $n$ en $x_0$ pour $n\ge1$. Par $P_n$, son vecteur de $n+1$ coefficients réalise $n$ changements de signe. Tous sont donc non nuls et leurs signes alternent. En particulier,
+La combinaison correspondante a un zéro d'ordre $n$ en $x_0$ pour $n\ge1$. Par $P_n$, son vecteur de $n+1$ coefficients réalise au moins $n$ changements de signe ; un vecteur de $n+1$ termes en réalise au plus $n$, donc exactement $n$. Tous les coefficients sont donc non nuls et leurs signes alternent. En particulier,
 
 $$
 \boxed{\operatorname{sgn}(a_0a_i)=(-1)^i}
 $$
 
-Le produit des formules pour $a_0$ et $a_i$ montre que $\operatorname{sgn}(a_0a_i)=(-1)^i\operatorname{sgn}(\Delta_0\Delta_i)$. **Les wronskiens obtenus en omettant un indice quelconque ont le même signe**, par a.
+Le produit des formules pour $a_0$ et $a_i$ montre que $\operatorname{sgn}(a_0a_i)=(-1)^i\operatorname{sgn}(\Delta_0\Delta_i)$. Comme $\operatorname{sgn}(a_0a_i)=(-1)^i$, on en déduit $\operatorname{sgn}(\Delta_0\Delta_i)=1$. **Les wronskiens obtenus en omettant un indice quelconque ont le même signe**, chacun étant de signe constant par a. Ainsi $\varepsilon(0,\ldots,i-1,i+1,\ldots,n)$, signe de $\Delta_i$, ne dépend pas de $i$ : il vaut $\varepsilon(1,\ldots,n)$ pour $i=0$ et $\varepsilon(0,\ldots,n-1)$ pour $i=n$.
 
 ### Q26
 
 #### Solution
 
-**III.2.c.** Toute sous-famille vérifie la propriété $P$ correspondant à sa taille, puisque l'insertion de coefficients nuls ne modifie pas $N$. Deux ensembles de $p$ indices qui diffèrent d'un indice sont obtenus en ôtant chacun un indice à leur réunion de taille $p+1$. Leurs wronskiens ont donc le même signe, par b appliqué à la réunion. Une suite de tels remplacements relie deux ensembles quelconques de taille $p$.
+**III.2.c.** Toute sous-famille vérifie la propriété $P$ correspondant à sa taille, puisque l'insertion de coefficients nuls ne modifie pas $N$. Deux ensembles de $p$ indices qui diffèrent d'un indice sont obtenus en ôtant chacun un indice à leur réunion de taille $p+1$. Leurs wronskiens ont donc le même signe, par b appliqué à la réunion (le raisonnement de b vaut pour cette sous-famille de $p+1$ fonctions, qui vérifie la propriété $P$ de sa taille). Une suite de tels remplacements relie deux ensembles quelconques de taille $p$.
 
 Lorsque $p=n+1$, la famille est unique. **On a obtenu $Q_n$.**
 
@@ -450,7 +451,7 @@ Le numérateur est non nul et son signe ne dépend que de $p+1$ par $Q_n$. Le d�
 
 **III.3.c.** III.2 prouve $P_n\Rightarrow Q_n$. Montrons la réciproque par récurrence sur $n$.
 
-Pour $n=0$, $Q_0$ dit que $h_0$ ne s'annule pas, donc $P_0$ est vérifiée. Supposons $Q_n$ vraie.
+Pour $n=0$, $Q_0$ dit que $h_0$ ne s'annule pas, donc $P_0$ est vérifiée. Supposons $n\ge1$ et l'implication $Q_{n-1}\Rightarrow P_{n-1}$ acquise, et soit $h_0,\ldots,h_n$ vérifiant $Q_n$.
 
 Soit $h=\sum_{j=0}^n a_jh_j$ avec $a\ne0$. Si $N(a)=0$, les $h_j$ ont le même signe strict par $Q_n$ et les coefficients non nuls ont le même signe.
 
@@ -466,7 +467,7 @@ $$
 N(b)=N(a)-1
 $$
 
-D'après b et la récurrence, $Z_I((h/h_i)')\le N(a)-1$. Sur chaque segment de $I$, I.2.c et I.2.d donnent $Z(h/h_i)\le N(a)$. La borne vaut sur $I$ entier en prenant des segments contenant des listes finies de zéros ou un éventuel zéro d'ordre infini. La multiplication par $h_i$ conserve les ordres par I.4. **On a $P_n$, d'où l'équivalence des deux propriétés.**
+D'après III.3.b, la suite $H_0,\ldots,H_{n-1}$ vérifie $Q_{n-1}$, donc $P_{n-1}$ par récurrence ; comme $(h/h_i)'=\sum_k b_kH_k$ avec $b\ne0$, on a $Z_I((h/h_i)')\le N(b)=N(a)-1$. Sur chaque segment de $I$, I.2.c et I.2.d donnent $Z(h/h_i)\le N(a)$. La borne vaut sur $I$ entier en prenant des segments contenant des listes finies de zéros ou un éventuel zéro d'ordre infini. La multiplication par $h_i$ conserve les ordres par I.4. **On a $P_n$, d'où l'équivalence des deux propriétés.**
 
 ### Q31
 
