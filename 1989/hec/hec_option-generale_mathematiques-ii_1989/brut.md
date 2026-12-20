@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1989/hec/hec_option-generale_mathematiques-ii_1989/brut.md) |
 
 ## Présentation du sujet
 
@@ -15,7 +16,7 @@ Cette épreuve de quatre heures étudie une promenade aléatoire sur quatre case
 ### Q1
 #### Solution
 
-**I.1.** Notons $X=(x_1,x_2,x_3,x_4)^\top$ et $Y=(y_1,y_2,y_3,y_4)^\top$. Pour expliciter les signes du système, normalisons sa dernière ligne en mettant $+1$ devant $x_4$. Le système normalisé est $BX=Z$, avec
+**I.1.** Notons $X=(x_1,x_2,x_3,x_4)^\top$ et $Y=(y_1,y_2,y_3,y_4)^\top$. Le système du sujet s'écrit $(-B)X=Y$, où $B$ est la matrice ci-dessous ; en multipliant ses deux membres par $-1$, on obtient la forme normalisée $BX=Z$, avec $Z=-Y$ :
 
 $$
 B=\begin{pmatrix}
@@ -25,8 +26,6 @@ B=\begin{pmatrix}
 -1/4&0&0&1
 \end{pmatrix}.
 $$
-
-Ainsi $Z=Y$ dans l'écriture $BX=Y$, et $Z=-Y$ dans l'écriture $(-B)X=Y$.
 
 Les colonnes de $B$ ont une somme nulle. La somme des quatre équations impose donc $\sum_{i=1}^4 y_i=0$. Réciproquement, si cette somme est nulle, on peut choisir $x_1$ librement : les lignes 4, 3 et 2 déterminent successivement $x_4,x_3,x_2$. La première équation est alors satisfaite puisque son premier membre, comme son second membre, est l'opposé de la somme des trois autres.
 
@@ -47,17 +46,11 @@ x_2&=3t+z_2+z_3+z_4.
 \end{aligned}
 $$
 
-La somme prescrite s'écrit $10t+z_2+2z_3+3z_4=a$. Elle détermine $t$ de manière unique. Pour la forme $BX=Y$, la réponse est donc
+La somme prescrite s'écrit $10t+z_2+2z_3+3z_4=a$. Elle détermine $t$ de manière unique. Pour le système du sujet, $(-B)X=Y$, on a $z_j=-y_j$ : la somme prescrite donne $t=(a+y_2+2y_3+3y_4)/10$, et la solution unique est
 
-$$
-t=\frac{a-y_2-2y_3-3y_4}{10},
-$$
+$$\boxed{(x_1,x_2,x_3,x_4)=(4t,\ 3t-y_2-y_3-y_4,\ 2t-y_3-y_4,\ t-y_4).}$$
 
-$$\boxed{(x_1,x_2,x_3,x_4)=(4t,\ 3t+y_2+y_3+y_4,\ 2t+y_3+y_4,\ t+y_4).}$$
-
-Pour la forme $(-B)X=Y$, c'est-à-dire avec dernière équation $x_1/4-x_4=y_4$, la même solution normalisée se lit avec $s=(a+y_2+2y_3+3y_4)/10$ :
-
-$$\boxed{(x_1,x_2,x_3,x_4)=(4s,\ 3s-y_2-y_3-y_4,\ 2s-y_3-y_4,\ s-y_4).}$$
+Variante $BX=Y$, dont le second membre est $+Y$ (ce n'est pas le système du sujet) : on remplace $y$ par $-y$, soit $t=(a-y_2-2y_3-3y_4)/10$ et $(x_1,x_2,x_3,x_4)=(4t,\ 3t+y_2+y_3+y_4,\ 2t+y_3+y_4,\ t+y_4)$.
 
 ## Partie II — Suite définie par une moyenne
 
@@ -188,7 +181,9 @@ u_{n+4}&=\frac14(u_n+u_{n+1}+u_{n+2}+u_{n+3}).
 \end{aligned}
 $$
 
-D'après la partie II, $(u_n)$ converge, vers un réel $L$. Les limites des quatre composantes de $Q_n$ sont donc respectivement $L,3L/4,L/2,L/4$. Leur somme vaut $1$, d'où $5L/2=1$ et
+**III.1.c)** Les quatre premières valeurs se calculent par $A$ : $Q_1=(1/4,1/4,1/4,1/4)^\top$, $Q_2=(5/16,5/16,5/16,1/16)^\top$, $Q_3=(25/64,25/64,9/64,5/64)^\top$, donc $q(0,1)=1$, $q(1,1)=1/4$, $q(2,1)=5/16$ et $q(3,1)=25/64$. Ce sont les $p_0,\dots,p_3$ de la partie II. La suite $(u_n)$ vérifie la récurrence de la partie II et ces mêmes conditions initiales : par récurrence forte, $u_n=p_n$ pour tout $n$. Elle converge donc, vers $L=\lim p_n$, encadrée comme en II.3.b. Les limites des quatre composantes de $Q_n$ sont alors respectivement $L,3L/4,L/2,L/4$ : les quatre suites convergent.
+
+**III.1.d)** La somme des quatre composantes vaut $1$ à tout instant, le jeton étant toujours sur une case. À la limite, $5L/2=1$, d'où
 
 $$\boxed{\lim_{n\to\infty}Q_n=\frac1{10}(4,3,2,1)^\top.}$$
 
@@ -226,7 +221,7 @@ De façon équivalente, $(A-I_4)E_n=Q_{n+1}-Q_0$. Par espérance dans III.2.a,
 
 $$\sum_{i=1}^4\mathbb E[Y(n,i)]=n+1.$$
 
-Or $I_4-A=B$ est la matrice normalisée de la partie I. Posons $s_j=q(n+1,j)$ pour $j=2,3,4$. Les trois dernières composantes de $Q_0-Q_{n+1}$ sont $-s_2,-s_3,-s_4$. En appliquant I.2 avec $a=n+1$ et en notant
+Or $I_4-A=B$ est la matrice normalisée de la partie I. Posons $s_j=q(n+1,j)$ pour $j=2,3,4$. Les trois dernières composantes de $Q_0-Q_{n+1}$ sont $-s_2,-s_3,-s_4$. En appliquant la formule générale de I.2 (forme $BX=Z$, avec $z=Q_0-Q_{n+1}$) et $a=n+1$, en notant
 
 $$t_n=\frac{n+1+s_2+2s_3+3s_4}{10},$$
 
@@ -257,7 +252,7 @@ Les restes $\varepsilon_i(n)$ tendent vers zéro car ils sont des combinaisons l
 ### Q17
 #### Solution
 
-**IV.1.a)** Pour atteindre $C_2$ pour la première fois, le jeton demeure d'abord sur $C_1$, puis en sort, à un instant $k\ge1$, vers $C_j$ avec $j\in\{2,3,4\}$. Pour chaque $j$ fixé, cette sortie à l'instant $k$ a pour probabilité $4^{-k}$. Le jeton atteint alors $C_2$ à l'instant $k+j-2$.
+**IV.1.a)** Pour atteindre $C_2$ pour la première fois, le jeton demeure d'abord sur $C_1$, puis en sort, à un instant $k\ge1$, vers $C_j$ avec $j\in\{2,3,4\}$. Pour chaque $j$ fixé, cette sortie à l'instant $k$ a pour probabilité $4^{-k}$ : le jeton reste $k-1$ fois sur $C_1$ (probabilité $4^{-(k-1)}$), puis choisit $C_j$ (probabilité $1/4$). Le jeton atteint alors $C_2$ à l'instant $k+j-2$.
 
 Pour $n=1$, seule une sortie directe vers $C_2$ est possible. Pour $n=2$, on ajoute à la sortie vers $C_2$ à l'instant 2 la sortie vers $C_3$ à l'instant 1. Pour $n\ge3$, les trois cases de sortie sont possibles. En sommant ces probabilités disjointes :
 
@@ -314,7 +309,7 @@ L'équation caractéristique $4x^2-x-1=0$ a pour racines
 
 $$\lambda_\pm=\frac{1\pm\sqrt{17}}8.$$
 
-Comme leur somme vaut $1/4$, la suite ci-dessous a les valeurs initiales $1,1/4$ et satisfait la récurrence :
+Au rang 0, le quotient ci-dessous vaut $1$ ; au rang 1, il vaut $\lambda_++\lambda_-=1/4$. La suite ci-dessous a donc les valeurs initiales $1,1/4$ et satisfait la récurrence :
 
 $$\boxed{r(n,1)=\frac{\lambda_+^{\,n+1}-\lambda_-^{\,n+1}}{\lambda_+-\lambda_-}.}$$
 

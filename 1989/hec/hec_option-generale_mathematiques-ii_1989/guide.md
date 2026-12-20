@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1989/hec/hec_option-generale_mathematiques-ii_1989/guide.md) |
 
 ## Présentation du sujet
 
@@ -33,7 +34,7 @@ On cherche d'abord **quels seconds membres sont possibles**, puis **quelle solut
 
 #### Solution
 
-Pour rendre le signe du second membre explicite, on écrit le système sous la forme normalisée $BX=Z$ : on divise les deux membres par le coefficient de $x_4$ dans la dernière ligne. La matrice avec ce coefficient ramené à $+1$ est
+Pour rendre le signe du second membre explicite, on écrit le système sous la forme normalisée $BX=Z$ : on divise les deux membres par le coefficient de $x_4$ dans la dernière ligne, qui vaut $-1$. La matrice avec ce coefficient ramené à $+1$ est
 
 $$
 B=\begin{pmatrix}
@@ -44,7 +45,7 @@ B=\begin{pmatrix}
 \end{pmatrix}.
 $$
 
-Avec $B$ à gauche, les composantes $z_i$ sont les $y_i$ ; si l'on part de la matrice opposée, ce sont les $-y_i$.
+Le système du sujet a pour matrice $-B$ : sa forme normalisée est donc $BX=Z$ avec $z_i=-y_i$ pour tout $i$. Si l'on écrivait $BX=Y$, on aurait $z_i=y_i$ : ce n'est pas le système du sujet, et cette variante ne sert qu'à comparer les signes dans Q2.
 
 Dans la première colonne, $3/4$ est compensé par trois coefficients $-1/4$. Dans chacune des colonnes suivantes, les deux coefficients non nuls sont $1$ et $-1$. En additionnant les équations, tous les $x_i$ disparaissent. Le second membre doit donc avoir une somme nulle.
 
@@ -84,8 +85,8 @@ $$\boxed{t=\frac{a-z_2-2z_3-3z_4}{10}.}$$
 
 Ces quatre expressions donnent la solution unique, car imposer $a$ fixe le seul paramètre libre. Explicitement :
 
-- avec la dernière équation $x_4-x_1/4=y_4$, prendre $z_j=y_j$ dans les formules ;
-- avec la dernière équation $x_1/4-x_4=y_4$, prendre $t=(a+y_2+2y_3+3y_4)/10$ et le quadruplet $(4t,\,3t-y_2-y_3-y_4,\,2t-y_3-y_4,\,t-y_4)$.
+- pour le système du sujet, dont la dernière équation est $x_1/4-x_4=y_4$, prendre $z_j=-y_j$ : $t=(a+y_2+2y_3+3y_4)/10$ et le quadruplet $(4t,\,3t-y_2-y_3-y_4,\,2t-y_3-y_4,\,t-y_4)$ ;
+- pour la variante $BX=Y$, dont la dernière équation est $x_4-x_1/4=y_4$ (ce n'est pas celle du sujet), prendre $z_j=y_j$ dans les formules.
 
 > [!METHODE]
 > Pour contrôler les coefficients, annuler le second membre. Les solutions sont alors les multiples de $(4,3,2,1)$. Leur somme n'est nulle que pour le multiple nul : prescrire une somme distingue bien une unique solution.
@@ -337,9 +338,9 @@ u_{n+4}&=\tfrac14u_{n+3}+q(n+3,2)\\
 \end{aligned}
 $$
 
-La dernière identité est la récurrence de la partie II. On sait donc que $u_n$ a une limite $L$. Les trois autres identités donnent les limites des probabilités en $C_4,C_3,C_2$ : un décalage fixe d'indice ne modifie pas une limite. En rangeant cette fois les cases dans l'ordre $C_1,C_2,C_3,C_4$, on trouve le vecteur limite $(L,3L/4,L/2,L/4)^\top$.
+La dernière identité est la récurrence de la partie II. Les quatre premières valeurs, $q(0,1)=1$, $q(1,1)=1/4$, $q(2,1)=5/16$ et $q(3,1)=25/64$, sont les $p_0,\dots,p_3$ de la partie II (on les obtient en itérant $A$ depuis $Q_0$). Les suites $(u_n)$ et $(p_n)$ vérifient donc la même relation d'ordre 4 avec les mêmes conditions initiales : $u_n=p_n$ pour tout $n$. Ainsi $(u_n)$ converge vers $L=\lim p_n$, et l'encadrement de II.3.b lui est applicable (**III.1.c**). Les trois autres identités donnent les limites des probabilités en $C_4,C_3,C_2$ : un décalage fixe d'indice ne modifie pas une limite. En rangeant cette fois les cases dans l'ordre $C_1,C_2,C_3,C_4$, on trouve le vecteur limite $(L,3L/4,L/2,L/4)^\top$, donc quatre suites convergentes.
 
-Le jeton est toujours sur l'une de ces quatre cases. La somme des coordonnées vaut $1$ à tout rang, donc également à la limite. Il vient $5L/2=1$. En notant $\pi$ le vecteur limite,
+**III.1.d)** Le jeton est toujours sur l'une de ces quatre cases. La somme des coordonnées vaut $1$ à tout rang, donc également à la limite. Il vient $5L/2=1$. En notant $\pi$ le vecteur limite,
 
 $$\boxed{\pi=\frac1{10}(4,3,2,1)^\top.}$$
 
@@ -444,7 +445,7 @@ $$
 **III.2.d — Terme linéaire et terme constant.**
 
 > [!INDICATION]
-> Ne diviser pas toute l'expression par $n$ : cela effacerait le terme constant recherché. Isoler plutôt la dépendance en $n$ dans $t_n$.
+> Évitez de diviser toute l'expression par $n$ : cela effacerait le terme constant recherché. Isoler plutôt la dépendance en $n$ dans $t_n$.
 
 > [!INDICATION]
 > Remplacer les trois probabilités terminales par « limite plus reste tendant vers zéro ». Dans une combinaison linéaire fixe, les restes auront encore cette propriété.
@@ -613,7 +614,7 @@ $$\boxed{r(n,2)=r(n,4)=\frac{\lambda_+^{\,n}-\lambda_-^{\,n}}{\sqrt{17}}.}$$
 
 #### Solution
 
-Juste avant d'entrer en $C_3$, le jeton est soit en $C_1$, soit en $C_4$. Le passage vers $C_3$ se fait respectivement avec probabilité $1/4$ ou $1$. Comme les probabilités $r$ garantissent que ce passage sera le premier,
+Juste avant d'entrer en $C_3$, le jeton est soit en $C_1$, soit en $C_4$. Le passage vers $C_3$ se fait respectivement avec probabilité $1/4$ ou $1$. Comme $r(n-1,1)$ et $r(n-1,4)$ excluent déjà toute visite antérieure de $C_3$, ce passage est le premier :
 
 $$\mathbb P(V=n)=\tfrac14 a_{n-1}+r(n-1,4).$$
 
@@ -645,5 +646,5 @@ La résolution donne $\boxed{\mathbb E[V]=3}$.
 Trois distinctions permettent de refaire le problème sans mémoriser ses formules :
 
 1. **Convergence et identification de la limite.** Les fenêtres emboîtées bornent les termes ; le poids d'au moins un minimum dans chaque moyenne force les deux bornes limites à coïncider. La conservation de la probabilité totale fixe ensuite la valeur de la limite pour la promenade.
-2. **Position et cumul des visites.** $Q_n$ concerne un instant ; $E_n$ est une somme depuis l'instant 0. Multiplier cette somme par $A$ décale ses bornes, ce qui explique à la fois le terme $Q_{n+1}$ dans le système et la somme prescrite $n+1$.
+2. **Position et cumul des visites.** $Q_n$ concerne un instant ; $E_n$ est une somme depuis l'instant 0. Multiplier cette somme par $A$ décale ses bornes, ce qui fait apparaître le terme $Q_{n+1}$ dans le système ; la somme prescrite $n+1$ vient, elle, du comptage des instants $0,\dots,n$.
 3. **Occupation et premier passage.** Pour compter les visites, on garde toutes les trajectoires. Pour dater une première visite, on ne fait entrer dans la cible que les trajectoires qui l'ont évitée jusque-là. C'est cette restriction, et non un changement des règles de déplacement, qui produit la récurrence de la partie IV.
