@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_deuxieme-epreuve-de-mathematiques_1985/brut.md) |
 
 ## Présentation du sujet
 
@@ -90,7 +91,7 @@ $$
 
 #### Solution
 
-Écrivons $S_r=S_{4,r}(n)$ pour cette question. Les évaluations en $1$ et $-1$ donnent
+Écrivons $S_r=S_{4,r}(n)$ pour cette question. Pour $n\ge1$, les évaluations en $1$ et $-1$ donnent
 
 $$
 S_0+S_1+S_2+S_3=2^n
@@ -164,7 +165,7 @@ $$
 (A_p\overline{A_p})_{u,v}=\sum_{m=1}^{p}\alpha^{(u-v)(m-1)}
 $$
 
-La différence $u-v$ est un multiple de $p$ seulement si $u=v$, car sa valeur absolue est strictement inférieure au module. La question précédente donne donc
+La différence $u-v$ est un multiple de $p$ seulement si $u=v$, car $|u-v|\le p-1<p$. La question précédente donne donc
 
 $$
 \boxed{A_p\overline{A_p}=pI_p}
@@ -272,7 +273,7 @@ $$
 \sin x=\phi_1(x)-\phi_3(x)
 $$
 
-Dans les séries trigonométriques, le signe $(-1)^m$ aux rangs $2m$ et $2m+1$ distingue les deux classes dans chaque parité. Par addition et soustraction,
+Dans les séries trigonométriques, le signe $(-1)^m$ aux rangs $2m$ et $2m+1$ distingue les deux classes dans chaque parité : les rangs $4t$ et $4t+1$ ont le signe $+$, les rangs $4t+2$ et $4t+3$ le signe $-$. Par addition et soustraction,
 
 $$
 \boxed{\phi_0(x)=\frac{\cosh x+\cos x}{2}}
@@ -296,7 +297,7 @@ $$
 
 #### Solution
 
-Dans la convention de l’énoncé, $a_0$ est la moyenne de $f$. L’intégrale de $t^2$ sur une période donne
+Dans la convention de l’énoncé, $a_0$ est la moyenne de $f$. Avec $\frac{1}{2\pi}\int_0^{2\pi}t^2\,dt=\frac{1}{2\pi}\cdot\frac{8\pi^3}{3}$, on obtient
 
 $$
 \boxed{a_0=\frac{4\pi^2}{3}}
@@ -312,7 +313,7 @@ $$
 \int_0^{2\pi}t\cos(nt)\,dt=0
 $$
 
-Une autre intégration par parties, puis l’emploi de ces deux intégrales, donnent
+Une autre intégration par parties sur $t^2$ donne des termes de bord nuls pour $a_n$ (car $\sin(2n\pi)=0$) et égaux à $-4\pi^2/n$ pour $b_n$ (car $\cos(2n\pi)=1$). Avec ces deux intégrales, on obtient
 
 $$
 a_n=-\frac{2}{n\pi}\int_0^{2\pi}t\sin(nt)\,dt
