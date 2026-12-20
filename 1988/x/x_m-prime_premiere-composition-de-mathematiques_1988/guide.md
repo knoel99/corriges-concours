@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_m-prime_premiere-composition-de-mathematiques_1988/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Le spectre $\operatorname{sp}X$ compte les valeurs propres avec leur multiplicit
 
 La partie I enchaîne des applications de la décomposition en somme directe, du théorème du rang et de la similitude. Dans la partie II, on passe des matrices de rang $1$ à la classification de $\Phi$. Le point qui demande le plus d’attention est le passage d’une formule valable à $y$ fixé à une formule qui vaut simultanément pour tous les $y$. La partie III exploite cette classification. On peut chercher les calculs de déterminants et de traces des Q11 et Q12 avant d’avoir établi les formes finales de la partie II.
 
-Sur les quatre heures, les Q1 à Q4 et Q5 à Q7 donnent des points d’appui pour la suite. Si la preuve de Q9.c bloque, avancer en admettant provisoirement la classification de la partie II permet de traiter les mécanismes propres à la partie III. Avant de lire une solution, essayez de tirer une étape de la première indication. Les questions les plus structurantes proposent une seconde piste.
+La partie I est indépendante de la suite : les Q5 à Q7 donnent les points d’appui de la partie II. Si la preuve de Q9.c bloque, avancer en admettant provisoirement la classification de la partie II permet de traiter les mécanismes propres à la partie III. Avant de lire une solution, essayez de tirer une étape de la première indication. Les questions les plus structurantes proposent une seconde piste.
 
 ## Partie I
 
@@ -106,11 +107,11 @@ Si $s\notin\operatorname{sp}X$, alors $\Gamma(X)$ est inversible et son rang est
 
 Lorsque $s$ est une valeur propre non nulle, le spectre au sens de l’énoncé peut laisser la comparaison indéterminée. En dimension $4$, prenons $D=\operatorname{diag}(0,1,1,-1)$ et $D'=D+E_{23}$. Les deux matrices sont triangulaires de même diagonale, de trace $1$ et de rang $3$.
 
-Le noyau de $D-I$ est de dimension $2$. Celui de $D'-I$ est de dimension $1$. Il s’ensuit que $\operatorname{rg}\Gamma(D)=2$ et $\operatorname{rg}\Gamma(D')=3$.
+Le noyau de $D-I$ est de dimension $2$. Celui de $D'-I$ est de dimension $1$. Les noyaux de $D$ et de $D'$ sont tous deux la droite $\mathbb C e_1$ : $d_0=1$ dans les deux cas. Il s’ensuit que $\operatorname{rg}\Gamma(D)=3+1-2=2$ et $\operatorname{rg}\Gamma(D')=3+1-1=3$.
 
 En dimension $3$, le cas où $s\ne 0$ appartient au spectre de $X$ singulière se précise. Une des trois valeurs propres est $0$ et une autre $s$.
 
-La dernière est donc $0$, car leur somme vaut $s$. Ainsi $s$ est simple, d’où $\operatorname{rg}\Gamma(X)=2$. Comme $X$ est singulière, son rang est au plus $2$ et aucune diminution stricte ne se produit dans ce cas.
+La dernière est donc $0$, car leur somme vaut $s$. Ainsi $s$ est simple, d’où $\operatorname{rg}\Gamma(X)=2$. Comme $s\ne 0$ et $X$ est singulière, son rang vaut $1$ ou $2$ : si $\operatorname{rg}X=2$, les rangs sont égaux ; si $\operatorname{rg}X=1$, $\operatorname{rg}\Gamma(X)=2>\operatorname{rg}X$.
 
 > [!PIEGE]
 > La présence de $s$ dans le spectre suffit pour décider si $X-sI$ est singulière. Pour lire le rang exact, il faut la dimension de l’espace propre. La multiplicité de $s$ dans le polynôme caractéristique donne une borne supérieure de cette dimension.
@@ -196,7 +197,7 @@ Elles sont indépendantes, car $Xu$ parcourt tout le plan image. On obtient **$X
 
 La matrice $xy^{\mathsf T}$ a rang $1$, tout comme son image par $\Phi$. La Q5.a donne $\Phi(xy^{\mathsf T})=pq^{\mathsf T}$ avec $p,q\ne 0$.
 
-Dans toute autre écriture, le premier facteur engendre la même droite image, donc vaut $\lambda p$ pour un certain $\lambda\in\mathbb C^*$. L’égalité des matrices impose alors que le second facteur vaille $\lambda^{-1}q$. **Les couples possibles sont exactement les $(\lambda p,\lambda^{-1}q)$ pour $\lambda\ne 0$.**
+Dans toute autre écriture, le premier facteur engendre la même droite image, donc vaut $\lambda p$ pour un certain $\lambda\in\mathbb C^*$. L’égalité des matrices impose alors que le second facteur vaille $\lambda^{-1}q$. **Le couple n’est donc pas unique : les couples possibles sont exactement les $(\lambda p,\lambda^{-1}q)$ pour $\lambda\ne 0$.**
 
 ### Q6.b
 
