@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_ses-specialite-jour-1_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -74,7 +75,7 @@ La **démocratisation scolaire** désigne, au sens d’une réduction des inéga
 
 #### Solution
 
-Le chômage structurel désigne la part du chômage qui persiste du fait du fonctionnement du marché du travail, par exemple lorsque les qualifications offertes et demandées diffèrent ou que des rigidités freinent l’embauche. Les politiques de flexibilisation cherchent à faciliter l’ajustement des emplois, des horaires ou des rémunérations aux besoins des entreprises. Elles peuvent agir sur les décisions d’embauche et sur l’adaptation des emplois aux transformations de l’activité.
+Le chômage structurel désigne la part du chômage qui persiste du fait du fonctionnement du marché du travail, par exemple lorsque les qualifications offertes et demandées diffèrent ou que des rigidités freinent l’embauche. Les politiques de flexibilisation cherchent à faciliter l’ajustement des emplois, des horaires ou des rémunérations aux besoins des entreprises. Elles peuvent agir sur les décisions d’embauche et sur l’adaptation des emplois aux transformations de l’activité. Le développement examine d’abord les freins liés à la rupture des contrats et au salaire minimum, puis le rôle de la flexibilité interne.
 
 Lorsque la rupture d’un contrat est perçue comme coûteuse ou incertaine, une entreprise peut renoncer à embaucher, même si elle a besoin de main-d’œuvre. Dans le sondage OpinionWay de 2015 auprès de 1 001 chefs d’entreprise (document 3), environ 16 % des répondants citent les difficultés de rupture du contrat comme leur principale préoccupation à l’embauche, et 15 % citent la rigidité des contrats. Clarifier les procédures de rupture ou rendre leur coût prévisible peut réduire le risque anticipé au moment de recruter. Dans le document 1, la droite de tendance est croissante. En 2018, le taux de chômage est proche de 9 % en France pour un indice de rigidité d’environ 2,8, contre un taux proche de 4 % et un indice voisin de 1 en Nouvelle-Zélande. La dispersion des points et le fait que le graphique porte sur le chômage total obligent à tenir compte des différences de conjoncture et de structure entre les pays pour expliquer ces écarts.
 
@@ -130,7 +131,7 @@ Le militantisme partisan permet de contribuer à la définition et à la diffusi
 
 L’engagement associatif peut devenir politique lorsque l’association cherche à rendre un problème public et à infléchir les décisions collectives. Dans le document 3, en 2019, 3 % de la population de 15 ans et plus donnent du temps à une association du secteur de l’environnement. Ce secteur rassemble 11 % des bénévoles associatifs, qui peuvent intervenir dans plusieurs secteurs. Une association environnementale peut, par exemple, organiser une campagne pour convaincre les élus locaux d’agir contre la pollution. L’objectif de la démarche donne ici à l’engagement bénévole sa dimension politique.
 
-Enfin, la consommation est une forme d’engagement lorsque des individus orientent leurs achats pour faire avancer une cause. Ils peuvent boycotter un produit ou privilégier des biens dont les conditions de fabrication correspondent à leurs convictions. En modifiant la demande, ils cherchent à infléchir les pratiques des producteurs. Le document 1 rapporte les réponses de 1 420 personnes qui consomment des produits biologiques au moins une fois par mois. Parmi elles, 45 % citent la préservation de l’environnement comme motif de consommation et 59 % la santé. Le premier motif illustre la dimension collective que peut prendre l’achat de produits biologiques. Un même consommateur peut poursuivre plusieurs objectifs.
+Enfin, la consommation est une forme d’engagement lorsque des individus orientent leurs achats pour faire avancer une cause. Ils peuvent boycotter un produit ou privilégier des biens dont les conditions de fabrication correspondent à leurs convictions. En modifiant la demande, ils cherchent à infléchir les pratiques des producteurs. Le document 1 rapporte les réponses de 1 420 personnes qui consomment des produits biologiques au moins une fois par mois. Parmi elles, 45 % citent la préservation de l’environnement comme motif de consommation et 59 % la santé. Le motif environnemental illustre la dimension collective que peut prendre l’achat de produits biologiques. Un même consommateur peut poursuivre plusieurs objectifs.
 
 **L’engagement politique s’exerce ainsi à travers plusieurs formes complémentaires**, qui permettent aussi bien d’agir sur les organisations que de mettre une cause à l’agenda public ou d’infléchir les pratiques économiques.
 

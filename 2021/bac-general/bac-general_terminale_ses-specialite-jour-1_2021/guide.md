@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_ses-specialite-jour-1_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -201,7 +202,7 @@ $$
 84 - 57 = 27
 $$
 
-**La hausse d’ensemble manifeste la massification et le rapprochement des taux indique une démocratisation partielle.** La réduction se mesure entre les deux extrémités de la série, avec des variations intermédiaires. Le dernier écart demeure important. Le graphique regroupe aussi toutes les voies du baccalauréat. Pour comparer la répartition entre ces voies ou l’accès à l’enseignement supérieur, il faudrait des données complémentaires.
+**La hausse d’ensemble manifeste la massification et le rapprochement des taux indique une démocratisation partielle.** La réduction se mesure entre les deux extrémités de la série, avec des variations intermédiaires. Le dernier écart demeure important. Le graphique ne précise pas quelles voies du baccalauréat sont retenues. Pour comparer la répartition entre les voies ou l’accès à l’enseignement supérieur, il faudrait des données complémentaires.
 
 > [!PIEGE]
 > Pour évaluer la démocratisation au sens d’une réduction des inégalités, comparez les écarts entre les groupes à plusieurs dates. La courbe d’ensemble est la mesure de la diffusion du diplôme.
@@ -231,7 +232,7 @@ $$
 
 **Proposition rédigée**
 
-Le chômage structurel provient notamment de difficultés durables d’appariement ou de règles qui peuvent, dans certaines conditions, freiner les recrutements. Les politiques de flexibilisation cherchent à faciliter l’ajustement des emplois, des horaires ou des rémunérations. Elles peuvent combattre certains mécanismes du chômage structurel en réduisant le risque associé à l’embauche et en facilitant l’adaptation des emplois.
+Le chômage structurel provient notamment de difficultés durables d’appariement ou de règles qui peuvent, dans certaines conditions, freiner les recrutements. Les politiques de flexibilisation cherchent à faciliter l’ajustement des emplois, des horaires ou des rémunérations. Elles peuvent combattre certains mécanismes du chômage structurel en réduisant le risque associé à l’embauche et en facilitant l’adaptation des emplois. Le développement examine d’abord les freins liés à la rupture des contrats et au salaire minimum, puis le rôle de la flexibilité interne.
 
 Un employeur peut hésiter à recruter lorsqu’il anticipe un coût de rupture élevé ou incertain. Le document 3 montre qu’environ 16 % des chefs d’entreprise interrogés citent les difficultés liées à la rupture du contrat comme principal frein déclaré et 15 % la rigidité des contrats. Préciser les conditions de rupture et rendre leurs coûts plus prévisibles peut donc faciliter certains recrutements. Le document 1 présente une association positive entre rigidité et taux de chômage. En 2018, la France est proche de 9 % de chômage pour un indice d’environ 2,8. En Nouvelle-Zélande, le taux est proche de 4 % pour un indice voisin de 1. La dispersion du nuage de points invite à prendre aussi en compte la conjoncture et la structure des économies avant d’attribuer un effet à la législation.
 
