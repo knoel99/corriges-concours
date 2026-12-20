@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_mathematiques-antilles-guyane_2019/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/891944a22b77e04d58632ebbf8644a3e72bbacd0#diff-4e2a3b3624ad2d7c61dcbda043236b0bbb1c4aec886b8db937e12c4c2069e03c) |
 
 ## Présentation du sujet
 
