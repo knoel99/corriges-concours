@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/hec/hec_option-generale_mathematiques-i_1985/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/af5389d1945507ae453bb9be7e0d72370146a5c2#diff-617b7e85e4c415e6e5a25f0309887cba9127ac5f90e00f95713de7a4cf8d901b) |
 
 ## Présentation du sujet
 
