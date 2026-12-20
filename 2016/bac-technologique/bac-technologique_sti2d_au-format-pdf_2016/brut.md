@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2016/bac-technologique/bac-technologique_sti2d_au-format-pdf_2016/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/81389a1d81dca6652e1c3fb500fcbc4a8fbaea2b#diff-1dc404b2f66f15712f53f39d6f2b9a4adc908be554e23bcd072eeff2b4512ad9) |
 
 ## Présentation du sujet
 
