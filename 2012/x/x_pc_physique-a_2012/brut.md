@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2012/x/x_pc_physique-a_2012/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/591ac69ab5f12d4e08f0bc17d9528896ab3da100#diff-6f2c4b0477148914a490f4501116978e3fe3e8a3f0741fb53beda889afe0516a) |
 
 ## Présentation du sujet
 
