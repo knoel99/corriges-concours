@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_generale_mathematiques-septembre-centres-etrangers_2020/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6aefa7f2bd911feb64a30a20a24775016065a824#diff-7c7281f1fc390c6926181a845d5d99a6957bf0b893249291bf4fee7e34829622) |
 
 ## Présentation du sujet
 
