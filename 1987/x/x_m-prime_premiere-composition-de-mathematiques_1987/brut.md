@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_m-prime_premiere-composition-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -22,7 +23,7 @@ $$
 c_{-p}=\overline{c_p}.
 $$
 
-L'entrée en ligne $q$ et colonne $p$ vaut $c_{p-q}$. Elle est le conjugué de l'entrée symétrique. Ainsi **$A_n(f)$ est hermitien et $H_n(f)$ est la forme quadratique hermitienne associée**.
+L'entrée en ligne $q$ et colonne $p$ vaut $c_{p-q}$. Elle est le conjugué de l'entrée symétrique. Ce placement rend exacte l'identité $H_n(f)(z)=(z\mid A_n(f)(z))$ ; le placement transposé a mêmes valeurs propres et même déterminant. Ainsi **$A_n(f)$ est hermitien et $H_n(f)$ est la forme quadratique hermitienne associée**.
 
 Posons $S_z(\theta)=\sum_{p=0}^{n}z_p e^{-ip\theta}$. En développant le module au carré, on obtient
 
@@ -44,7 +45,7 @@ Soit $P(X)=\sum_{p=0}^{n}z_pX^p$. Pour $z\ne 0$, ce polynôme est non nul et de 
 
 L'application $\theta\mapsto e^{-i\theta}$ est injective sur $[0,2\pi[$, d'où au plus $n$ zéros.
 
-Pour $n\geq 1$, $P(X)=X^n-1$ donne exactement $n$ zéros sur cet intervalle. Pour $n=0$, tout polynôme constant non nul donne zéro annulation. **Le maximum est $n$.**
+Pour $n\geq 1$, $P(X)=X^n-1$ donne exactement $n$ zéros sur cet intervalle. Pour $n=0$, un polynôme constant non nul ne s'annule jamais. **Le maximum est $n$.**
 
 ### Q2.b
 
@@ -208,9 +209,9 @@ $$
 I(\rho)=2^{-j}I\bigl(\rho^{2^j}\bigr).
 $$
 
-Comme $\rho^{2^j}\to 0$, la fonction $\ln g_{\rho^{2^j}}$ tend uniformément vers zéro. Il en résulte $I(\rho)=0$.
+Comme $\rho^{2^j}\to 0$, la fonction $\ln g_{\rho^{2^j}}$ tend uniformément vers zéro, donc $I(\rho^{2^j})$ reste borné. Le facteur $2^{-j}$ tend vers zéro : il en résulte $I(\rho)=0$.
 
-Pour $\rho=1$, la relation donne $I(1)=I(1)/2$. Pour $\rho=-1$, elle donne alors $I(-1)=I(1)/2$. Finalement, pour tout $\rho\in[-1,1]$,
+Pour $\rho=1$, la relation donne $I(1)=I(1)/2$, donc $I(1)=0$ puisque cette intégrale est finie. Pour $\rho=-1$, elle donne alors $I(-1)=I(1)/2=0$. Finalement, pour tout $\rho\in[-1,1]$,
 
 $$
 \boxed{I(\rho)=0}.
@@ -288,7 +289,7 @@ $$
 
 #### Solution
 
-Pour $|t|<1/M$, la fonction $1+tf$ est strictement positive et reste un polynôme trigonométrique de degré au plus un. Les résultats de la partie II s'appliquent à cette fonction. Par Q1.c et Q2.c de cette partie, le logarithme de la limite de la racine d'ordre $n+1$ du déterminant est la moyenne de $\ln(1+tf)$. Ainsi $\Phi_n(t)$ converge vers
+Pour $|t|<1/M$, la fonction $1+tf$ est strictement positive et reste un polynôme trigonométrique de degré au plus un. Les résultats de la partie II s'appliquent à cette fonction. Par Q1.c et Q2.c de la partie II, le logarithme de la limite de la racine d'ordre $n+1$ du déterminant est la moyenne de $\ln(1+tf)$. Ainsi $\Phi_n(t)$ converge vers
 
 $$
 \boxed{\Phi(t)=\frac{1}{2\pi}\int_0^{2\pi}\ln(1+tf(\theta))\,\mathrm d\theta}.
