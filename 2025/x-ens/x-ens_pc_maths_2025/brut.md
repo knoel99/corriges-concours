@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/be076d896385de4c49e4037dea0cd007393f3d0c#diff-82ced8921162c8f35d1b723e729153aac9af067ec60263efe3792e6823760b04) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/x-ens/x-ens_pc_maths_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -237,7 +238,7 @@ $$\boxed{\chi_B(x)=\chi_A(x)\left(1-\sum_{k=1}^n\frac{\langle \mathbf{w}_k,\math
 
 #### Solution
 
-**(a)** Ici $J$ désigne l’ensemble des indices $k$ pour lesquels $\langle \mathbf{w}_k,\mathbf{u}\rangle$ est non nul. Par orthonormalité,
+**(a)** Ici $J$ désigne l’ensemble des indices $k$ pour lesquels $\langle \mathbf{w}_k,\mathbf{u}\rangle$ est non nul. Par orthonormalité de la base propre, et comme $\mathbf{u}$ est unitaire,
 
 $$\sum_{k=1}^n\langle \mathbf{w}_k,\mathbf{u}\rangle^2=1.$$
 
