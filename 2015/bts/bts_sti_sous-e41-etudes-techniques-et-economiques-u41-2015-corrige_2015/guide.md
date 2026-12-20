@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-corrige_2015/guide.md) |
 
 ## Présentation du sujet
 
@@ -75,7 +76,7 @@ Pour tracer le contour à la règle, placer l’origine au coin supérieur gauch
 Tracer les deux parements, chacun à deux BA 13 à joints croisés, à raison de 1,25 mm par peau au 1/10 pour des plaques de 12,5 mm. Selon les DT 7 et 8, la cavité entre parements mesure au moins **70 mm**, soit **7 mm** au 1/10. Les montants intermédiaires sont doublés dos à dos et posés en quinconce, avec l’entraxe maximal de **0,60 m** sur une même face. Le DR 2 représente trois couples appuyés sur chaque face. Les décaler d’une face à l’autre, fermer aux appuis et hachurer les panneaux de laine de 70 mm en continu. Reporter les repères de Q3. En coupe de pied, représenter de bas en haut le plancher, le ruban résilient à cellules fermées et le rail bas R 70. Placer le mastic acrylique entre plancher et parement. En tête, la séparation atteint le plafond béton ou la sous-face de couverture. Les doublages et plafonds suspendus viennent en butée.
 
 > [!PIEGE]
-> Le croisement des joints concerne les plaques d'une même face. Le quinconce concerne les montants qui soutiennent les deux faces. Si l'on dessine un montant intermédiaire partagé par les deux parements, on crée une liaison différente de l'ossature alternée prescrite.
+> Le croisement des joints concerne les plaques d'une même face. Le quinconce concerne les montants : ceux d'une face sont décalés par rapport à ceux de l'autre face. Si l'on dessine un montant intermédiaire partagé par les deux parements, on crée une liaison différente de l'ossature alternée prescrite.
 
 ### Q3
 > [!INDICATION]
@@ -347,6 +348,9 @@ $$
 > [!METHODE]
 > La moyenne pondérée est indispensable si les effectifs diffèrent. S'ils ont aussi des volumes horaires différents, additionner les heures individuelles réelles au dénominateur. Le taux de 24,25 €/h utilisé plus loin provient d'une consigne propre au sous-détail.
 
+> [!PIEGE]
+> Ne pas mélanger deux bases horaires. Le dossier de correction imprime 151,55 h (35 h × 4,33), puis retranche 3 % de 36 h pour arriver à 146,87 h productives. La présence réelle est de 36 h par semaine, soit 155,88 h, et la base de 35 h ne sert qu'au salaire mensuel. Ce même dossier compte cinq paniers exonérés (188,36 €) alors que le vendredi finit à midi, et additionne 1 569,39 € pour un OE1 dont les postes font 1 568,99 €. Il arrive ainsi à 24,09 €/h pour l'équipe, contre 23,15 € ici.
+
 ## 2.1.2 — Calcul du prix de vente hors taxe
 
 Établir le coût des fournitures et le temps de main-d'œuvre séparément. Pour les fournitures, suivre dans l'ordre le conditionnement, la remise et la quantité nécessaire par mètre carré. Pour les frais, noter à côté de chaque pourcentage l'assiette demandée dans le DT 12 bis.
@@ -432,6 +436,8 @@ K=\frac{4\,421\,811{,}26}{3\,163\,463{,}38}
 $$
 
 Avec la durée imprimée au **DT 12**, soit **0,75 h/m² par couche**, on obtient 1,93 h/m² en conservant la ligne de ponçage du DR 10. Le DS passe à 52,25912 €/m² et le **prix de vente à 73,05 € HT/m²**. Si les deux ponçages sont intégralement comptés dans le rebouchage et l’enduisage repassé, supprimer la ligne séparée de 0,01 h, ce qui donne 1,92 h/m² et **72,71 € HT/m²** avec le temps de peinture du DT 12. Cette divergence de durée doit être levée pour un prix contractuel.
+
+**Écart avec le dossier de correction (Q12).** Le DR 10 imprimé aboutit à 27,14 € HT. Il applique 0,39 € de frais de chantier à un déboursé sec de 19,46 € (2,22 % de 19,46 € donnent 0,43 €), et chiffre le dégraissage à 0,00 € : le coût de 0,06 € par m² y est lu comme un prix au litre (3,352 € le litre, à raison de 1/60 L/m², donne 0,0559 € par m²). Le DT 12 imprime 0,75 h/m² par couche ; à 0,075 h/m² par couche, il donnerait exactement les 0,15 h du DR 10, mais cette lecture n'est pas retenue sans confirmation.
 
 > [!METHODE]
 > Le produit des trois coefficients successifs se simplifie. Le rapport CP/DS applique les frais de chantier, le rapport CR/CP ajoute les frais généraux, et CA/CR ajoute la marge. Dans leur produit, les assiettes intermédiaires s'éliminent. Le rapport CA/DS permet donc une vérification indépendante du prix, à partir des chiffres non arrondis.
@@ -561,6 +567,8 @@ La TVA à 20 % s’élève à **10 919,73 €** et le **total TTC à 65 518,36 �
 
 > [!METHODE]
 > Contrôler le devis avec la somme des neuf postes déjà chiffrés, 49 394,50 €, et le forfait de nettoyage de 2 268,00 €. Seul l'article 7.6.1 change lorsqu'on révise son métré ou son temps unitaire. En gardant la base constante, on peut refaire rapidement les trois totaux.
+
+**Écart avec le DR 13 imprimé.** Le DR 13 du dossier de correction porte 25,48 €/m² pour la ligne 7.6.1, soit 2 741,39 €, et un total HT de 54 403,89 €. Sa TVA imprimée, 10 663,16 €, n'est pas égale à 20 % de ce total (10 880,78 €) ; le TTC imprimé est de 65 067,06 €. Cette rédaction retient le prix recalculé de Q12, 27,29 €/m², soit 2 936,13 € pour la ligne et 54 598,63 € HT.
 
 ## Étude 3 — Revêtements de sols
 
@@ -744,11 +752,11 @@ Le montant du lot 06 est **61 237,04 € HT** (DT 17). Le total HT de la facture
 Le bilan se mesure sur le prix de vente effectivement signé. Aucune pénalité facturée n’est documentée.
 
 $$
-B_{\mathrm{réel}}=PV_{\mathrm{HT}}-PR
+B_{\text{réel}}=PV_{\mathrm{HT}}-PR
 $$
 
 $$
-t_{\mathrm{réel}}=\frac{B_{\mathrm{réel}}}{PV_{\mathrm{HT}}}
+t_{\text{réel}}=\frac{B_{\text{réel}}}{PV_{\mathrm{HT}}}
 $$
 
 **Bénéfice réalisé : 1 965,60 €, soit 3,21 % du prix de vente HT.** L’écart à l’objectif initial de 8 % est de **4,79 points**.
@@ -761,6 +769,8 @@ $$
 
 > [!METHODE]
 > En distinguant bénéfice et hausse de vente, écrire deux calculs séparés. Le premier prend la différence entre le prix signé et le coût constaté. Le second résout l'objectif de marge sur un nouveau prix. Leurs pourcentages répondent à des questions différentes. Pour analyser la cause de l'écart, il faut comparer poste par poste les coûts prévus et réels.
+
+**Écart d'arrondi avec le dossier de correction.** Le dossier imprime 59 271,45 € de prix de revient constaté, contre 59 271,44 € ici ; l'écart d'un centime n'a pas d'effet sur le pourcentage de 3,21 %.
 
 ## Bilan
 
