@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_mp-pc-psi_francais_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/133bbcf00d10c84c29454061a1d7a36fbccb5907#diff-d56cde0816446d7c4e35be92aac8ca95621e59d43becf3dccc973d1294c02dc3) |
 
 **Problématique** : Dans quelle mesure la possibilité de se manquer, pour une espèce dont l’existence est improbable, éclaire-t-elle la capacité de vivre malgré tout, et à quelles conditions cette persistance demeure-t-elle humaine ?
 
