@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-2_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ea6b62d8b03c2befe23d3bc68e3d7f6d7eaf76f6#diff-a2020a0f23df0f3f4e131cfd011e7d88eb3ccac84351912758329d64a8c9277c) |
 
 ## Présentation du sujet
 
