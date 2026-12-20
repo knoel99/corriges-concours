@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_svt-specialite-jour-1_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -22,13 +23,15 @@ Le patrimoine génétique d’une lignée eucaryote peut s’enrichir par la for
 
 Une mutation dans un gène peut créer un nouvel allèle en modifiant la séquence de l’ADN. Par exemple, l’allèle O le plus courant du gène *ABO* contient une délétion d’un nucléotide qui décale le cadre de lecture. La protéine codée perd son activité enzymatique. Chez les animaux, une mutation peut être héritée si elle est portée par un gamète qui participe à la fécondation.
 
-Une duplication crée une copie supplémentaire d’un segment d’ADN. Lors de la méiose, un mauvais alignement des chromosomes homologues peut entraîner un crossing-over inégal entre deux chromatides. L’une reçoit alors une copie supplémentaire du segment. Après duplication, des mutations peuvent différencier les copies, avec parfois des fonctions ou des périodes d’expression distinctes. Les gènes des chaînes β de l’hémoglobine adulte et γ de l’hémoglobine fœtale ont des séquences semblables et occupent des loci voisins. Ces observations s’expliquent par des duplications suivies de divergences au sein d’une famille de gènes. La multiplication peut aussi concerner des jeux entiers de chromosomes. Le blé tendre, issu d’hybridations et de doublements chromosomiques, possède trois jeux chromosomiques d’origines différentes, chacun en deux exemplaires.
+Une duplication crée une copie supplémentaire d’un segment d’ADN. Lors de la méiose, un mauvais alignement des chromosomes homologues peut entraîner un crossing-over inégal entre deux chromatides non sœurs. L’une reçoit alors une copie supplémentaire du segment. Après duplication, des mutations peuvent différencier les copies, avec parfois des fonctions ou des périodes d’expression distinctes. Les gènes des chaînes β de l’hémoglobine adulte et γ de l’hémoglobine fœtale ont des séquences semblables et occupent des loci voisins. Ces observations s’expliquent par des duplications suivies de divergences au sein d’une famille de gènes. La polyploïdie, qui multiplie des jeux entiers de chromosomes, peut aussi enrichir le génome. Le blé tendre, issu d’hybridations et de doublements chromosomiques, possède trois jeux chromosomiques d’origines différentes, chacun en deux exemplaires.
+
+Les éléments transposables sont des séquences qui se déplacent dans le génome ou s’y copient. Lorsqu’un rétrotransposon passe par un intermédiaire ARN, sa copie s’insère ailleurs et le nombre de copies augmente ; environ 45 % du génome humain dérive d’éléments transposables, surtout de rétrotransposons. Chez le maïs, les croisements de Barbara McClintock ont révélé des éléments mobiles, Ac et Ds. Un élément Ds inséré dans un gène de pigmentation empêche la coloration du grain ; son excision dans certaines cellules produit des grains tachetés.
 
 Un transfert horizontal fait passer de l’ADN entre organismes en dehors de la filiation. Si cet ADN s’intègre au génome et se transmet, il peut apporter une fonction nouvelle. Chez le puceron du pois, certains gènes de synthèse de caroténoïdes présentent une forte parenté avec des gènes fongiques. Cette parenté, discordante avec celle des espèces, étaye l’acquisition de gènes provenant d’un champignon.
 
 L’endosymbiose est une association durable dans laquelle un organisme vit à l’intérieur d’un autre. Des bactéries ont subsisté et se sont multipliées au sein de cellules hôtes ancestrales. Leur intégration progressive a donné les mitochondries et les chloroplastes, qui possèdent leur propre ADN. La comparaison des séquences chloroplastiques avec celles de bactéries révèle notamment leur parenté avec les cyanobactéries. Au cours de l’intégration, des gènes de l’endosymbiote ont été transférés au noyau de l’hôte. Chez les plantes à fleurs, la petite sous-unité de la Rubisco est ainsi codée par des gènes nucléaires puis importée dans le chloroplaste.
 
-**Les mutations et les duplications font évoluer l’ADN déjà présent. Les transferts horizontaux et l’intégration d’endosymbiotes apportent des séquences d’origine extérieure qui peuvent ensuite être héritées.**
+**Les mutations, les duplications et les transpositions font évoluer l’ADN déjà présent. Les transferts horizontaux et l’intégration d’endosymbiotes apportent des séquences d’origine extérieure qui peuvent ensuite être héritées.**
 
 ## Exercice 1 — Deuxième proposition — Réflexe et mouvement (7 points)
 

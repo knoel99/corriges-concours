@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_svt-specialite-jour-1_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -37,13 +38,15 @@ Un allèle est une version d’un gène. Une substitution, une insertion ou une 
 
 Une duplication apporte une copie supplémentaire. En prophase I de méiose, deux chromosomes homologues peuvent s’apparier avec un décalage au niveau de séquences qui se ressemblent. Un échange entre deux chromatides non sœurs peut alors dupliquer un segment sur une chromatide et produire une délétion sur l’autre. Les copies conservées au fil des générations peuvent accumuler des mutations différentes. Les gènes des chaînes γ de l’hémoglobine fœtale et β de l’hémoglobine adulte sont voisins et présentent des ressemblances de séquence. Leur parenté et leurs périodes d’expression différentes illustrent la formation d’une famille multigénique par duplication et divergence.
 
-L’augmentation du nombre de copies peut aussi toucher des jeux chromosomiques entiers. Un hybride réunit des chromosomes de deux origines. Un doublement peut restituer à chaque chromosome un homologue de même origine pour l’appariement méiotique. Les hybridations et les doublements qui ont jalonné l’histoire du blé tendre expliquent la coexistence de trois jeux chromosomiques, A, B et D, chacun en deux exemplaires.
+L’augmentation du nombre de copies peut aussi toucher des jeux chromosomiques entiers, ce que l’on nomme polyploïdie. Un hybride réunit des chromosomes de deux origines. Un doublement peut restituer à chaque chromosome un homologue de même origine pour l’appariement méiotique. Les hybridations et les doublements qui ont jalonné l’histoire du blé tendre expliquent la coexistence de trois jeux chromosomiques, A, B et D, chacun en deux exemplaires.
+
+Les éléments transposables sont des séquences capables de changer de place dans le génome ou de s’y copier. Un rétrotransposon est transcrit en ARN puis rétrotranscrit en ADN ; la copie s’insère à un nouveau site et le nombre de copies augmente. Environ 45 % du génome humain dérive d’éléments transposables, surtout de rétrotransposons. Chez le maïs, les croisements de Barbara McClintock ont révélé des éléments mobiles, Ac et Ds. Un élément Ds inséré dans un gène de pigmentation empêche la coloration du grain ; son excision dans certaines cellules produit des grains tachetés.
 
 Un transfert horizontal fait passer de l’ADN d’un organisme à un autre en dehors de la filiation. Lorsque la séquence est intégrée et transmise, elle peut enrichir les fonctions de la lignée receveuse. Le puceron du pois possède des gènes impliqués dans la synthèse des caroténoïdes dont les séquences sont très proches de gènes de champignons. Les parentés établies pour ces gènes diffèrent de la parenté entre le puceron et les champignons à l’échelle des espèces. Cette discordance étaye un transfert ancien de gènes d’origine fongique.
 
 Dans une endosymbiose, un organisme vit durablement à l’intérieur d’une cellule hôte. Des bactéries hébergées par des cellules ancestrales se sont multipliées et ont été transmises aux cellules filles. L’intégration progressive de ces bactéries a donné les mitochondries et les chloroplastes. Leur ADN propre et la parenté de leurs séquences avec celles des bactéries en sont des indices. Les séquences chloroplastiques, par exemple, sont apparentées à celles des cyanobactéries. Pendant cette intégration, des gènes ont été conservés dans les organites et d’autres transférés au génome nucléaire. Chez les plantes à fleurs, la petite sous-unité de la Rubisco est codée dans le noyau puis importée dans le chloroplaste. La transmission des organites et de l’ADN nucléaire perpétue l’apport génétique de l’endosymbiose.
 
-**Des modifications internes créent des allèles et multiplient des copies. Des acquisitions d’ADN s’ajoutent à ces mécanismes. Leurs effets s’inscrivent dans l’évolution lorsque les séquences sont héritées par les générations suivantes.**
+**Des modifications internes créent des allèles, multiplient des copies et déplacent des séquences. Des acquisitions d’ADN s’ajoutent à ces mécanismes. Leurs effets s’inscrivent dans l’évolution lorsque les séquences sont héritées par les générations suivantes.**
 
 > [!METHODE]
 > Pour argumenter avec une comparaison de séquences, indiquez ce qui se ressemble et ce que cette ressemblance permet d’inférer. Deux gènes apparentés chez un même organisme peuvent conserver la trace d’une duplication. Une parenté inattendue à l’échelle d’un gène peut faire rechercher un transfert horizontal.
@@ -187,6 +190,6 @@ Les différences entre conditions persistent aux deux dates. L’infection est d
 
 ## Bilan
 
-Pour un texte argumenté, associez chaque mécanisme à un fait précis et expliquez ce que ce fait établit. En génétique, revoyez la mutation, la duplication et les acquisitions d’ADN au cours de l’évolution. Pour le mouvement, entraînez-vous à construire le trajet d’un message depuis le récepteur jusqu’à l’effecteur et à expliquer le couplage entre l’excitation de la fibre et sa contraction.
+Pour un texte argumenté, associez chaque mécanisme à un fait précis et expliquez ce que ce fait établit. En génétique, revoyez la mutation, la duplication, la transposition et les acquisitions d’ADN au cours de l’évolution. Pour le mouvement, entraînez-vous à construire le trajet d’un message depuis le récepteur jusqu’à l’effecteur et à expliquer le couplage entre l’excitation de la fibre et sa contraction.
 
 Dans une étude de documents, relevez d’abord une comparaison chiffrée avec son unité et ses conditions. Formulez ensuite l’inférence qu’elle autorise. Ce raisonnement se transpose à la comparaison d’autres isoformes de protéines ou à l’étude d’une autre symbiose avec des lots témoins et des traceurs.
