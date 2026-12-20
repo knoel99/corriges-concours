@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_arabe_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -38,7 +39,7 @@ La synthèse fait ressortir les enseignements du dossier à l’échelle du mond
 | **1. Mohamed Saïdi, Insaniyat, 1998** | Les coutumes traduisent des valeurs et des manières de faire face aux besoins de la vie collective. Leur rencontre avec de nouveaux usages peut susciter des conflits au sein de la famille. L’exemple de la fête montre la persistance de la pratique et l’adaptation de sa fonction sociale. |
 | **2. La rédaction d’Al-Qabas, 25 avril 2019** | Trois parcours différencient les formes de l’appui familial. Les parents de Lina Al-Dhakir financent l’édition de son roman et l’aident à le faire distribuer. Dina Chabib reçoit l’essentiel de son financement de sa famille et sollicite aussi ses avis. Loulwa Al-Sudairi privilégie l’autonomie au démarrage, tout en gardant la possibilité d’un soutien familial. L’article souligne la nécessité d’une gestion rigoureuse et relève que le projet peut à son tour resserrer les liens. |
 | **3. Émile Amin, supplément culturel d’Al-Ittihad, 24 août 2016** | Les horaires de travail et le coût de la vie raréfient les moments partagés. Amin distingue la fonction de culture commune qu’il attribue à la télévision nationale de l’effet des chaînes satellitaires, puis décrit l’évolution des salutations de fête et les usages d’Internet chez les adolescents. Il formule des inquiétudes sur la conversation et l’apprentissage de la vie sociale tout en reconnaissant des apports de la technique. |
-| **4. Tichrine, dessin publié le 12 mars 2019** | Des mains griffues dépassent d’une porte qui porte l’inscription « وسائل التواصل الاجتماعي ». Un personnage tente de la repousser et les personnes assises sur un canapé paraissent effrayées. Le dessin fait du seuil du domicile le lieu d’une irruption. Il donne une forme visuelle à une inquiétude comparable à celle d’Amin. |
+| **4. Tichrine, dessin publié le 12 mars 2019** | Des créatures griffues s’entassent derrière une porte surmontée de l’inscription « وسائل التواصل الاجتماعي ». Un personnage tente de la repousser et les personnes assises sur un canapé paraissent effrayées. Le dessin fait du seuil du domicile le lieu d’une irruption. Il donne une forme visuelle à une inquiétude comparable à celle d’Amin. |
 
 **Problématique** — كيف تتغير الروابط الأسرية في العالم العربي، ومتى تضعف هذه التحولات أواصر القرب أو تفتح سبلا جديدة للتعاون؟
 
@@ -60,13 +61,13 @@ La question permet d’examiner ensemble ce qui arrive aux occasions de présenc
 
 تنبع أهمية العادات عند سعيدي من دور العائلة في بناء المجتمع. فهي تصوغ في ممارساتها المتوارثة طرقا لتدبير الحياة وتعبر بها عن قيم الجماعة. وقد اهتز توازنها مع التحولات الاقتصادية والاجتماعية التي طرأت على المجتمع القروي المحافظ، ولا سيما حين أثار دخول ممارسات جديدة نزاعا بين المتمسكين بالموروث باسم الهوية والداعين إلى تجاوزه باسم حرية المبادرة. وعند أمين يظهر ضعف الصلات في تراجع فرص اللقاء. فالسكن الذي كان يضم أجيالا عدة، والمائدة التي كانت تجمع الآباء بالأبناء، أتاحا تبادل الكلام والمشاركة في الهموم. ومع ارتفاع تكاليف العيش وطول ساعات العمل يقل الوقت الذي يتاح فيه مثل هذا الاجتماع.
 
-ويكشف العيد عن وجهين لتغير العادات. فسعيدي يلاحظ أن العائلة واصلت الاحتفال وهي توائم بين الموروث والظروف المستجدة، وأن شواغل المجتمع وآماله تتقدم في مناسبة لها دلالات دينية. أما أمين فيركز على تراجع الزيارة بعد صلاة العيد، وهي زيارة كانت تقوي الصلات بين الأهل وغيرهم. ويبين كيف حلت المكالمة محلها، فغاب اللقاء وبقي الصوت، ثم حل البريد الإلكتروني أو الرسالة القصيرة محل المكالمة عند كثيرين. وهكذا تظل التهنئة قائمة في مثال أمين، فيما تتغير كثافة المشاركة التي تصحبها، وهي المشاركة التي يعنى بها سعيدي في دراسته للاحتفال.
+ويكشف العيد عن وجهين لتغير العادات. فسعيدي يلاحظ أن العائلة واصلت الاحتفال وهي توائم بين الموروث والظروف المستجدة، وأن شواغل المجتمع وآماله تتقدم في مناسبة لها دلالات دينية. أما أمين فيركز على تراجع الزيارة بعد صلاة العيد، وهي زيارة كانت تقوي الصلات بين الأهل وغيرهم. ويبين كيف حلت المكالمة محلها، فغاب اللقاء وبقي الصوت، ثم حل البريد الإلكتروني أو الرسالة القصيرة محل المكالمة عند كثيرين. وهكذا يتخذ الكاتبان من العيد نموذجا، فيعنى سعيدي باستمرار الاحتفال وتكيفه مع الحاضر، ويعنى أمين بتراجع كثافة التواصل الإنساني الذي كان يصحبه.
 
 * * *
 
-ويرصد أمين تحولا داخل وسائل الإعلام نفسها. فقد أتاح التلفزيون الوطني في زمن الانشغال بقضايا التحرر مرجعا ثقافيا مشتركا، ثم غلبت على الفضائيات العربية، في تقديره، اهتمامات الاستهلاك، وأتاحت القنوات الأجنبية نماذج يخشى أن يقلدها الأطفال والمراهقون. وفي المنزل يستأثر التلفاز بانتباه الحاضرين فتضيق فرص الحوار حتى عندما يلتئم شمل الأسرة. كما يتساءل أمين عما يكتسبه المراهق من مهارات التعامل مع الآخرين حين تصبح المحادثة السريعة عبر الإنترنت ملاذا يوميا، مع إقراره بما للتكنولوجيا من جوانب نافعة.
+ويرصد أمين تحولا داخل وسائل الإعلام نفسها. فقد أتاح التلفزيون الوطني في زمن الانشغال بقضايا التحرر مرجعا ثقافيا مشتركا، ثم غلبت على الفضائيات العربية، في تقديره، اهتمامات الاستهلاك، وأتاحت القنوات الأجنبية نماذج يخشى أن يقلدها الأطفال والمراهقون. وفي المنزل يستأثر التلفاز بانتباه الحاضرين فتضيق فرص الحوار حتى عندما يلتئم شمل الأسرة. كما يرى أمين أن المراهقين، وقد اتخذوا المحادثة السريعة عبر الإنترنت ملاذا يوميا، لا يكتسبون منها مهارات اجتماعية كافية، مع إقراره بما للتكنولوجيا من جوانب نافعة.
 
-ويصور رسم تشرين هذا الخوف في مشهد منزلي. فمن وراء باب تعلوه عبارة «وسائل التواصل الاجتماعي» تمتد أيد ذات مخالب يحاول رجل صدها أمام أسرة مذعورة تتابع المشهد من الأريكة. ويجعل الرسم من دخول هذه الوسائل اقتحاما للبيت. وفي مقال القبس تستعمل دينا شبيب واتساب لتستطلع آراء أقاربها في شعار متجرها ومنتجاته. وفي حين يخشى أمين أن تستغرق أداة الاتصال انتباه الفرد، تصبح الأداة في مثال دينا وسيلة لإشراك الأسرة في تطوير المشروع.
+ويصور رسم تشرين هذا الخوف في مشهد منزلي. فمن وراء باب تعلوه عبارة «وسائل التواصل الاجتماعي» تتدافع كائنات ذات مخالب يحاول رجل صدها أمام أسرة مذعورة تتابع المشهد من الأريكة. ويجعل الرسم من دخول هذه الوسائل اقتحاما للبيت. وفي مقال القبس تستعمل دينا شبيب واتساب لتستطلع آراء أقاربها في شعار متجرها ومنتجاته. وفي حين يخشى أمين أن تستغرق أداة الاتصال انتباه الفرد، تصبح الأداة في مثال دينا وسيلة لإشراك الأسرة في تطوير المشروع.
 
 * * *
 
