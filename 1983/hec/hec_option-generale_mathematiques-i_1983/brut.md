@@ -5,75 +5,66 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1983/hec/hec_option-generale_mathematiques-i_1983/brut.md) |
 
 ## Présentation du sujet
 
-Épreuve de Mathématiques I du concours d'admission HEC, option générale, session 1983 (calculatrices et tout matériel électronique interdits ; seule une règle graduée est autorisée). Pour un réel $a$ fixé ($a > 0$ en partie I), le sujet comporte deux parties :
+Épreuve de Mathématiques I du concours d'admission HEC, option générale, session 1983 (calculatrices et tout matériel électronique interdits ; seule une règle graduée est autorisée). Pour un réel $a$ fixé ($a \ge 0$ en partie I), le sujet comporte deux parties :
 
-- **Partie I** : étude de la suite récurrente affine $u_{n+1} = a + \frac{u_n}{2}$, $u_0 = a$ (question 1) ; d'une suite « dominée » $v_{n+1} \le a + \frac{v_n}{2}$ (question 2) ; d'inégalités et d'intégrales liées à $e^{-x}$ (question 3) ; d'une suite $w_{n+1} \le a + \frac{w_n}{4}\int_0^n e^{-x}\,dx$ (question 4) ;
+- **Partie I** : étude de la suite $u_{n+1} = a + \frac{1-e^{-n}}{2}\,u_n$, $u_0 = a$ (question 1) ; d'une suite « dominée » $v_{n+1} \le a + \frac{1-e^{-n}}{2}\,v_n$ (question 2) ; d'inégalités et d'intégrales liées à $e^{-x}$ et $e^{-x^3}$ (question 3) ; d'une suite $w_{n+1} \le a + \frac{w_n}{4}\int_0^n e^{-x^3}\,dx$ (question 4) ;
 - **Partie II** : pour une fonction continue $f$ sur $\mathbb{R}_+$, majoration sous une hypothèse intégrale du type $f(x) \le a + \int_0^x f(t)e^{-t}\,dt$ (question 2, en trois cas de difficulté croissante), généralisation à un noyau $h \ge 0$ intégrable (question 4), puis obtention de la borne optimale $f(x) \le a\,e^{1-e^{-x}}$ par itération (question 5).
 
 Les questions sont notées **Q1 à Q9 en continu** : Q1–Q4 = questions 1 à 4 de la partie I, Q5–Q9 = questions 1 à 5 de la partie II ; les sous-questions (a), (b), (c) sont traitées à l'intérieur de chaque solution.
 
-**Convention de lecture de la source.** L'extraction du sujet a perdu les signes « moins » des exposants (ainsi $e^{-x}$, $e^{-t}$, $e^{-3t}$ apparaissent comme « e x », « e t ») et quelques constantes sont peu lisibles. Les lectures retenues ci-dessous sont les seules qui rendent chaque énoncé démontrable ; elles sont signalées au fil du texte et discutées dans la revue.
+**Convention de lecture de la source.** Le texte extrait du PDF perd les signes « moins » des exposants (ainsi $e^{-x^3}$ apparaît comme « e x 3 ») ; les énoncés ont été relus sur l'image du PDF, qui est lisible : relations (1) et (2) avec le coefficient $\frac{1-e^{-n}}{2}$, intégrales de I.3 et relation (3) en $e^{-x^3}$, relation (5) en $e^{-t^3}$, noyau $e^{-t}$ de la relation (4). L'image porte « $a \ge 0$ » en partie I (le texte extrait porte « $a > 0$ ») ; seul le contre-exemple de I.2(c) suppose $a > 0$.
 
-## Partie I — Suites récurrentes et exponentielle ($a > 0$)
+## Partie I — Suites récurrentes et exponentielle ($a \ge 0$)
 
 ### Q1
 #### Solution
 
 On a $u_0 = a$ et, pour tout $n \in \mathbb{N}$ :
 
-$$u_{n+1} = a + \frac{u_n}{2}.$$
+$$u_{n+1} = a + c_n\,u_n, \qquad c_n = \frac{1 - e^{-n}}{2}.$$
 
-**(a)** Montrons par récurrence que $u_n \le 2a$ pour tout $n$. Initialisation : $u_0 = a \le 2a$ car $a > 0$. Hérédité : si $u_n \le 2a$, alors
+Les coefficients vérifient $c_0 = 0$, $0 \le c_n \le \frac12$, et $(c_n)$ est croissante de limite $\frac12$.
 
-$$u_{n+1} = a + \frac{u_n}{2} \le a + a = 2a,$$
+**(a)** Montrons par récurrence que $u_n \le 2a$ pour tout $n$. Initialisation : $u_0 = a \le 2a$ car $a \ge 0$. Hérédité : si $u_n \le 2a$, alors, puisque $0 \le c_n \le \frac12$,
+
+$$u_{n+1} = a + c_n u_n \le a + c_n \cdot 2a \le a + a = 2a,$$
 
 ce qui achève la récurrence.
 
-**(b)** Pour tout $n$, d'après (a) :
+**(b)** Montrons par récurrence que $u_{n+1} \ge u_n$. Pour $n = 0$ : $u_1 = a + c_0 u_0 = a = u_0$. Supposons la suite croissante jusqu'au rang $n \ge 1$ : alors $u_n \ge u_0 = a \ge 0$ et $u_n \ge u_{n-1}$. Comme $c_n \ge c_{n-1} \ge 0$,
 
-$$u_{n+1} - u_n = a - \frac{u_n}{2} = \frac{2a - u_n}{2} \ge 0,$$
+$$u_{n+1} = a + c_n u_n \ge a + c_{n-1} u_n \ge a + c_{n-1} u_{n-1} = u_n,$$
 
-donc la suite $(u_n)$ est croissante.
+ce qui achève la récurrence : la suite $(u_n)$ est croissante.
 
-**(c)** D'après (a) et (b), $(u_n)$ est croissante et majorée par $2a$ : elle converge vers une limite $\ell$. Par continuité de $x \mapsto a + x/2$, le passage à la limite dans la relation de récurrence donne
+**(c)** D'après (a) et (b), $(u_n)$ est croissante et majorée par $2a$ : elle converge vers une limite $\ell$. Comme $c_n \to \frac12$ et $u_n \to \ell$, le passage à la limite dans $u_{n+1} = a + c_n u_n$ donne
 
 $$\ell = a + \frac{\ell}{2},$$
 
-d'où $\ell = 2a$. On peut expliciter la suite : par récurrence,
-
-$$\boxed{u_n = 2a - \frac{a}{2^n}}$$
-
-(car $u_0 = 2a - a = a$ et $a + \frac{1}{2}\left(2a - \frac{a}{2^n}\right) = 2a - \frac{a}{2^{n+1}}$), ce qui confirme la limite :
+d'où $\ell = 2a$ (il n'y a pas de formule explicite simple pour $u_n$ ici). Ainsi :
 
 $$\boxed{\lim_{n \to \infty} u_n = 2a.}$$
 
 ### Q2
 #### Solution
 
-**(a)** L'énoncé sous-entend la condition initiale $v_0 \le a$ (sans elle l'assertion est fausse : $v_0 = 3a$ et $v_1 = a + \frac{3a}{2} = \frac{5a}{2}$ donnent $v_1 > u_1 = \frac{3a}{2}$). Montrons par récurrence la borne plus précise : pour tout entier $n$,
+**(a)** Montrons que $v_n \le u_n$ pour tout $n \ge 1$, sans aucune hypothèse sur $v_0$. Pour $n = 1$ : $v_1 \le a + c_0 v_0 = a = u_1$, car $c_0 = 0$. Si $v_n \le u_n$ pour un $n \ge 1$, alors, comme $c_n \ge 0$, la relation (2) donne
 
-$$v_n \le u_n + \frac{v_0 - a}{2^n}.$$
+$$v_{n+1} \le a + c_n v_n \le a + c_n u_n = u_{n+1},$$
 
-Pour $n = 0$, c'est une égalité. Si la propriété est vraie au rang $n$, alors, d'après (2) :
-
-$$v_{n+1} \le a + \frac{v_n}{2} \le a + \frac{u_n}{2} + \frac{v_0 - a}{2^{n+1}} = u_{n+1} + \frac{v_0 - a}{2^{n+1}},$$
-
-ce qui achève la récurrence. En particulier, dès que $v_0 \le a$ :
+ce qui achève la récurrence. Ainsi :
 
 $$\boxed{v_n \le u_n \quad \text{pour tout } n \ge 1.}$$
 
-**(b)** D'après (a), pour tout $n \ge 1$, en utilisant $u_n \le 2a$ (Q1) et $2^n \ge 1$ :
+**(b)** Pour $n \ge 1$, $v_n \le u_n \le 2a$ d'après (a) et Q1(a). La suite $(v_n)$ est donc majorée, par $\max(v_0, 2a)$ :
 
-$$v_n \le u_n + \frac{v_0 - a}{2^n} \le 2a + \max(v_0 - a,\, 0).$$
+$$\boxed{v_n \le \max(v_0,\, 2a) \quad \text{pour tout } n.}$$
 
-La suite $(v_n)$ est donc majorée :
-
-$$\boxed{v_n \le 2a + \max(v_0 - a,\, 0).}$$
-
-**(c)** Prenons la suite définie par $v_n = a$ si $n$ est pair et $v_n = 0$ si $n$ est impair. Vérifions (2) : si $n$ est pair, $v_{n+1} = 0 \le a + \frac{a}{2}$ ; si $n$ est impair, $v_{n+1} = a \le a + 0$. La relation (2) est satisfaite, et $(v_n)$ n'est pas convergente (elle admet deux valeurs d'adhérence, $0$ et $a$). Une suite vérifiant (2) n'est donc pas nécessairement convergente.
+**(c)** Pour $a > 0$, prenons la suite définie par $v_n = a$ si $n$ est pair et $v_n = 0$ si $n$ est impair. Vérifions (2) : si $n$ est pair, $v_{n+1} = 0 \le a + c_n a$ ; si $n$ est impair, $v_{n+1} = a \le a + c_n \cdot 0$. La relation (2) est satisfaite, et $(v_n)$ n'est pas convergente (elle admet deux valeurs d'adhérence, $0$ et $a$). Une suite vérifiant (2) n'est donc pas nécessairement convergente.
 
 ### Q3
 #### Solution
@@ -88,44 +79,40 @@ Sur $[0,1]$, on a $e^{-x} \le 1$, donc $\varphi''(x) \ge 0$ : $\varphi'$ est cro
 
 $$\boxed{e^{-x} \le 1 - x + \frac{x^2}{2} \quad \text{pour tout } x \in [0,1].}$$
 
-**(b)** En intégrant l'inégalité (a) entre $0$ et $1$ :
+**(b)** Pour $x \in [0,1]$, $x^3 \in [0,1]$ : on peut donc remplacer $x$ par $x^3$ dans (a), soit $e^{-x^3} \le 1 - x^3 + \frac{x^6}{2}$. En intégrant entre $0$ et $1$ :
 
-$$\int_0^1 e^{-x}\,dx \le \int_0^1 \left(1 - x + \frac{x^2}{2}\right) dx = \left[x - \frac{x^2}{2} + \frac{x^3}{6}\right]_0^1 = \frac{2}{3},$$
+$$\int_0^1 e^{-x^3}\,dx \le \int_0^1 \left(1 - x^3 + \frac{x^6}{2}\right) dx = \left[x - \frac{x^4}{4} + \frac{x^7}{14}\right]_0^1 = 1 - \frac{1}{4} + \frac{1}{14} = \frac{23}{28}.$$
 
-$$\boxed{\int_0^1 e^{-x}\,dx \le \frac{2}{3}.}$$
+Comme $\frac{23}{28} \le \frac{5}{6}$ (soit $138 \le 140$) :
 
-**(c)** Pour $X > 0$ :
+$$\boxed{\int_0^1 e^{-x^3}\,dx \le \frac{5}{6}.}$$
 
-$$\int_0^X e^{-x}\,dx = 1 - e^{-X} \xrightarrow[X \to +\infty]{} 1,$$
+**(c)** Pour $x \ge 1$, $x^3 \ge x$, donc $0 < e^{-x^3} \le e^{-x}$. Pour $X \ge 1$ :
 
-donc l'intégrale $\int_0^{+\infty} e^{-x}\,dx$ est convergente (et vaut $1$). De plus :
+$$0 \le \int_1^X e^{-x^3}\,dx \le \int_1^X e^{-x}\,dx = e^{-1} - e^{-X} \le e^{-1} \le \frac{1}{2},$$
 
-$$\int_1^{+\infty} e^{-x}\,dx = e^{-1} \le \frac{1}{2},$$
+car $e \ge 2$ (par exemple $e = \sum_{k \ge 0} \frac{1}{k!} \ge 1 + 1 = 2$). La fonction $X \mapsto \int_1^X e^{-x^3}\,dx$ est donc croissante et majorée : l'intégrale $\int_1^{+\infty} e^{-x^3}\,dx$ converge et
 
-car $e \ge 2$ (par exemple $e = \sum_{k \ge 0} \frac{1}{k!} \ge 1 + 1 = 2$). En particulier, pour tout $n$ :
+$$\boxed{\int_1^{+\infty} e^{-x^3}\,dx \le \frac{1}{2}.}$$
 
-$$\int_0^n e^{-x}\,dx = 1 - e^{-n} \le 1.$$
+Comme $\int_0^1 e^{-x^3}\,dx$ est finie, $\int_0^{+\infty} e^{-x^3}\,dx$ est convergente. En particulier, pour tout $n \ge 0$ :
+
+$$0 \le \int_0^n e^{-x^3}\,dx \le \frac{5}{6} + \frac{1}{2} = \frac{4}{3}.$$
 
 ### Q4
 #### Solution
 
-On lit la relation (3) sous la forme : pour tout $n \in \mathbb{N}$,
+On pose $\gamma_n = \frac{1}{4}\int_0^n e^{-x^3}\,dx$ : la relation (3) s'écrit $w_{n+1} \le a + \gamma_n w_n$. D'après Q3(b) et (c), $0 \le \int_0^n e^{-x^3}\,dx \le \frac{4}{3}$ pour tout $n$, donc :
 
-$$w_{n+1} \le a + \frac{w_n}{4}\int_0^n e^{-x}\,dx.$$
+$$0 \le \gamma_n \le \frac{1}{3}.$$
 
-D'après Q3(c), $\int_0^n e^{-x}\,dx = 1 - e^{-n} \le 1$, donc :
+Montrons par récurrence que $w_n \le M$, où $M = \max\left(w_0,\, \frac{3a}{2},\, 0\right) \ge 0$. C'est vrai pour $n = 0$. Si $w_n \le M$, alors, puisque $0 \le \gamma_n \le \frac{1}{3}$ :
 
-$$w_{n+1} \le a + \frac{w_n}{4}.$$
+$$w_{n+1} \le a + \gamma_n w_n \le a + \gamma_n M \le a + \frac{M}{3} \le M,$$
 
-Soit $(z_n)$ la suite définie par $z_0 = w_0$ et $z_{n+1} = a + \frac{z_n}{4}$. Par récurrence (même comparaison qu'en Q2), $w_n \le z_n$ pour tout $n$. Or le point fixe de $z \mapsto a + z/4$ est $L = \frac{4a}{3}$, d'où la forme explicite
+la dernière inégalité équivalant à $M \ge \frac{3a}{2}$, vraie par définition de $M$. La suite $(w_n)$ est donc majorée :
 
-$$z_n = \frac{4a}{3} + \frac{w_0 - \frac{4a}{3}}{4^n},$$
-
-et finalement :
-
-$$\boxed{w_n \le \frac{4a}{3} + \left|w_0 - \frac{4a}{3}\right|}$$
-
-la suite $(w_n)$ est majorée. (Si la constante lue sur la source est $\frac{3}{4}$ au lieu de $\frac{1}{4}$, le point fixe est $4a$ : même méthode, même conclusion — voir revue.)
+$$\boxed{w_n \le \max\left(w_0,\, \frac{3a}{2},\, 0\right) \quad \text{pour tout } n.}$$
 
 ## Partie II — Majoration d'une fonction continue (lemme de Gronwall)
 
@@ -171,7 +158,7 @@ On isole $f(x)$ :
 
 $$f(x)\left(1 - e^{-k} + e^{-x}\right) \le a + \int_0^k f(t)e^{-t}\,dt =: C_k,$$
 
-où $C_k$ est une constante finie ($f$ continue sur le compact $[0,k]$). Comme $1 - e^{-k} + e^{-x} \ge 1 - e^{-k} > 0$ pour $x > k$ :
+où $C_k$ est une constante finie ($f$ continue sur le compact $[0,k]$). Pour $k \ge 1$ (le cas $k = 0$ annule le coefficient $1 - e^{-k}$ ; un seul $k \ge 1$ suffit pour conclure), $1 - e^{-k} + e^{-x} \ge 1 - e^{-k} > 0$ pour $x > k$ :
 
 $$f(x) \le \frac{C_k}{1 - e^{-k} + e^{-x}}$$
 
@@ -185,7 +172,7 @@ Sur $[0,k]$, la croissance donne $f(x) \le f(k)$. Finalement, $f$ est majorée s
 
 $$g(x) = f(t_x) \le a + \int_0^{t_x} f(t)e^{-t}\,dt \le a + \int_0^{t_x} g(t)e^{-t}\,dt,$$
 
-car $f \le g$ pointvement. Comme $g \ge f \ge 0$, on a $\int_{t_x}^x g(t)e^{-t}\,dt \ge 0$, donc
+car $f \le g$ ponctuellement. Comme $g \ge f \ge 0$, on a $\int_{t_x}^x g(t)e^{-t}\,dt \ge 0$, donc
 
 $$g(x) \le a + \int_0^x g(t)e^{-t}\,dt :$$
 
@@ -202,23 +189,13 @@ La fonction $g^+$, croissante, vérifie donc (4) (avec $|a|$) : d'après (a), el
 
 On suppose que $f$ vérifie, pour tout $x \in \mathbb{R}_+$, la relation (5) :
 
-$$f(x) \le a + \int_0^x f(t)e^{-3t}\,dt.$$
+$$f(x) \le a + \int_0^x f(t)\,e^{-t^3}\,dt.$$
 
-Posons $G(x) = a + \int_0^x f(t)e^{-3t}\,dt$. Alors $f \le G$, $G$ est dérivable, et
+C'est la relation (6) de II.4 avec $h(t) = e^{-t^3}$ : $h$ est continue et positive sur $\mathbb{R}_+$, et $\int_0^{+\infty} h$ converge avec $\int_0^{+\infty} h \le \frac{4}{3}$ (Q3(b) et (c)). La question 8 ci-dessous donne alors
 
-$$G'(x) = f(x)e^{-3x} \le G(x)e^{-3x}.$$
+$$f(x) \le a\,e^{\int_0^x e^{-t^3}\,dt} \le \max(a, 0)\,e^{4/3},$$
 
-Considérons $H(x) = G(x)\,e^{\frac{e^{-3x}}{3}}$. Alors
-
-$$H'(x) = \left(G'(x) - G(x)e^{-3x}\right)e^{\frac{e^{-3x}}{3}} \le 0,$$
-
-donc $H(x) \le H(0) = a$, c'est-à-dire
-
-$$\boxed{f(x) \le G(x) \le a\,e^{\frac{1 - e^{-3x}}{3}}.}$$
-
-Si $a > 0$, cette borne majore $f(x)$ par $a e^{1/3}$ ; si $a \le 0$, elle est $\le 0$. Dans les deux cas, **la fonction $f$ est majorée**.
-
-(Si le « 3 » de la source se lit comme un coefficient devant l'intégrale plutôt qu'un exposant, on obtient de même $f(x) \le a e^{3(1-e^{-x})} \le a e^3$ : même conclusion — voir revue.)
+et **la fonction $f$ est majorée**.
 
 ### Q8
 #### Solution
@@ -298,7 +275,7 @@ La borne obtenue en (c) est donc optimale.
 
 ## Bilan
 
-- **Partie I.** Suite affine $u_{n+1} = a + u_n/2$ : point fixe $2a$, forme explicite $u_n = 2a - a/2^n$, convergence monotone. Comparaison de suites : $v_{n+1} \le a + v_n/2$ avec $v_0 \le a$ entraîne $v_n \le u_n$ (lemme général $v_n \le u_n + (v_0-a)/2^n$) ; la suite $(v_n)$ reste majorée mais peut diverger (contre-exemple alterné $a, 0, a, 0, \dots$). Inégalité $e^{-x} \le 1 - x + x^2/2$ sur $[0,1]$ (fonction auxiliaire, $\varphi'' \ge 0$) ; $\int_0^1 e^{-x}dx \le 2/3$ ; $\int_0^{+\infty} e^{-x}dx = 1$. Suite $w_{n+1} \le a + \frac{w_n}{4}\int_0^n e^{-x}dx \le a + w_n/4$ : comparaison à une suite affine de point fixe $4a/3$, d'où la majoration.
-- **Partie II.** $g(x) = \sup_{[0,x]} f$ existe (compacité), est croissante et continue. Lemme de majoration (Gronwall) : si $f(x) \le a + \int_0^x f(t)k(t)\,dt$ avec $k \ge 0$ continue et $\int_0^{+\infty} k < +\infty$, alors $f(x) \le a e^{\int_0^x k}$ (preuve par facteur intégrant, ou par les trois cas de la question 2). Cas $k(t) = e^{-t}$ : borne optimale $f(x) \le a e^{1-e^{-x}}$, atteinte pour $f_0(x) = a e^{1-e^{-x}}$, et obtenue par itération $\varphi(x) \le \varepsilon(1-e^{-x})^n/n! \to 0$. Cas $k(t) = e^{-3t}$ : $f(x) \le a e^{(1-e^{-3x})/3} \le a e^{1/3}$.
+- **Partie I.** Suite $u_{n+1} = a + c_n u_n$, $c_n = \frac{1-e^{-n}}{2} \to \frac12$ : croissante, majorée par $2a$, de limite $2a$ (passage à la limite). Comparaison : $v_{n+1} \le a + c_n v_n$ avec $c_0 = 0$ entraîne $v_n \le u_n$ pour $n \ge 1$, sans hypothèse sur $v_0$ ; la suite $(v_n)$ est majorée mais peut diverger (contre-exemple alterné $a, 0, a, 0, \dots$, pour $a > 0$). Inégalité $e^{-x} \le 1 - x + x^2/2$ sur $[0,1]$ (fonction auxiliaire, $\varphi'' \ge 0$) ; en remplaçant $x$ par $x^3$, $\int_0^1 e^{-x^3}dx \le \frac{23}{28} \le \frac56$ ; $\int_1^{+\infty} e^{-x^3}dx \le e^{-1} \le \frac12$. Suite $w_{n+1} \le a + \gamma_n w_n$ avec $0 \le \gamma_n \le \frac13$ : majorée par $\max(w_0, \frac{3a}{2}, 0)$.
+- **Partie II.** $g(x) = \sup_{[0,x]} f$ existe (compacité), est croissante et continue. Lemme de majoration (Gronwall) : si $f(x) \le a + \int_0^x f(t)k(t)\,dt$ avec $k \ge 0$ continue et $\int_0^{+\infty} k < +\infty$, alors $f(x) \le a e^{\int_0^x k}$ (preuve par facteur intégrant, Q8). Cas $k(t) = e^{-t}$ : borne optimale $f(x) \le a e^{1-e^{-x}}$, atteinte pour $f_0(x) = a e^{1-e^{-x}}$, et obtenue par itération $\varphi(x) \le \varepsilon(1-e^{-x})^n/n! \to 0$. Cas $k(t) = e^{-t^3}$ (Q7) : $f(x) \le \max(a,0)\,e^{4/3}$.
 - **Pré-requis à revoir** : suites monotones et point fixe d'une contraction affine ; continuité sur un compact, bornes atteintes ; intégration et changement de variable ; inégalité de Gronwall et méthode du facteur intégrant.
-- **Limites de la source** : extraction OCR du sujet (signes « moins » des exposants perdus, quelques constantes peu lisibles en I.3, I.4, II.3) ; les lectures retenues sont celles qui rendent les énoncés démontrables — le détail figure dans la revue.
+- **Limites de la source** : le texte extrait du PDF perd les signes « moins » des exposants ; les énoncés ont été relus sur l'image du PDF. Aucun rapport de jury ni copie publiée ne figure dans le dossier source : les attentes du jury ne sont pas vérifiées ici.
