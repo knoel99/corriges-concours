@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bac-technologique/bac-technologique_sti2d_corrige-sujet-sti2d-nouvelle-caledonie-2019_2019/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3614a01afa876a9f3713ad53a599b7c41c8f861c#diff-abfbec1122ba9ce2e6d55640a456f7e7a9e200ce5823ba41a16b8e29b973e00d) |
 
 ## Présentation du sujet
 
