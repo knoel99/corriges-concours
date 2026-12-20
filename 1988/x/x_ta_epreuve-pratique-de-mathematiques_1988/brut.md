@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_ta_epreuve-pratique-de-mathematiques_1988/brut.md) |
 
 ## Présentation du sujet
 
-**Matériel de calcul** · JavaScript, avec arithmétique rationnelle et arrondis décimaux vers l'extérieur.
+**Matériel de calcul** · calculatrice et tables ; encadrements arrondis vers l'extérieur.
 
 Cette épreuve de deux heures étudie, pour $x>0$ et $p$ entier strictement positif, les fonctions
 
@@ -414,6 +415,8 @@ $$
 \boxed{b_n=-e\sum_{p=1}^n(p-1)!}.
 $$
 
+Ces formules valent pour $p\ge1$ ; on prend $a_0=b_0=0$, valeurs sans emploi puisque les sommes commencent à $p=1$.
+
 Explicitement, pour $x>0$,
 
 $$
@@ -440,7 +443,7 @@ Le quotient de deux termes consécutifs du minorant est $(n+1)/x$, donc il est s
 
 #### Solution
 
-**II.5 c)** — Pour $n\ge2$, la relation de Q7 donne
+**II.5 c)** — Pour $n\ge1$, la relation de Q7 donne
 
 $$
 \frac{r_n}{r_{n-1}}-1=\frac{e-e^x/x^n}{f_n(x)}.
