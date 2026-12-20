@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_sti-2d-nc-2017-remplacement_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -112,7 +113,7 @@ $$
 $$
 
 > [!PIEGE]
-> Les 207 000 trajets transférés économisent 882,65 t côté voiture et génèrent 28,23 t côté tram-train. L’économie nette est leur différence. Elle représente environ 4,84 % des émissions annuelles initiales des trajets domicile-travail en voiture.
+> Les 207 000 trajets transférés économisent 882,65 t côté voiture et génèrent 28,23 t côté tram-train. L’économie nette est leur différence, soit 854,41 t : les montants ci-dessus sont arrondis, le calcul garde les valeurs exactes. Elle représente environ 4,84 % des émissions annuelles initiales des trajets domicile-travail en voiture.
 
 ### Q1.1.4
 
@@ -124,10 +125,10 @@ $$
 
 #### Solution
 
-**Le report modal étudié contribue à l’objectif de réduction des émissions du PDU.** Il économiserait environ 854 tonnes de CO₂ par an sur les déplacements domicile-travail d’un axe qui représente 20 % des GES routiers de la zone. À l’échelle de tout le PDU, la figure 2 du DT1 indique une baisse des émissions routières de 475 à 440 kilotonnes d’équivalent CO₂ entre 2010 et 2013. Le graphique mesure une évolution globale du trafic routier. Le calcul du report modal chiffre un effet de moindre ampleur, limité aux trajets transférés dans le scénario.
+**Le report modal étudié contribue à l’objectif de réduction des émissions du PDU.** Il économiserait environ 854 tonnes de CO₂ par an sur les déplacements domicile-travail d’un axe qui représente 20 % des GES routiers de la zone. À l’échelle de tout le PDU, la figure 2 du DT1 indique une baisse des émissions routières de 475 à 440 kilotonnes d’équivalent CO₂ entre 2010 et 2013. Le graphique mesure une évolution globale des émissions de GES du transport routier de la zone. Le calcul du report modal chiffre un effet de moindre ampleur, limité aux trajets transférés dans le scénario.
 
 > [!METHODE]
-> Le taux de report de 5 % s’applique aux trajets domicile-travail en voiture sur l’axe. La part de 20 % concerne les GES de l’ensemble du trafic de l’axe dans le bilan routier du PDU. Préciser le périmètre de chaque quantité évite d’attribuer la baisse régionale mesurée au seul report étudié.
+> Le taux de report de 5 % s’applique aux trajets domicile-travail en voiture sur l’axe. La part de 20 % concerne les GES de l’ensemble du trafic de l’axe dans le bilan routier du PDU. Préciser le périmètre de chaque quantité évite d’attribuer au seul report étudié la baisse mesurée à l’échelle du PDU.
 
 **Étude 1.2 — Comment faciliter l’accès au tram-train des passagers PMR ?**
 
@@ -362,7 +363,7 @@ $$
 
 **La rame peut franchir la zone de transition dans les conditions de l’essai.** Elle atteint la fin de la section avant de s’arrêter.
 
-La différence de 73,46 m entre la distance d’arrêt et la longueur de la section neutre est une marge de distance pour la vitesse d’entrée de l’essai.
+La rame s’arrête donc 73,46 m après la fin de la section neutre, soit 173,46 m − 100 m.
 
 **Étude 1.4 — Comment informer les voyageurs en l’absence de GPS ?**
 
@@ -454,7 +455,7 @@ Les 64 incréments couvrent ensemble un tour de 360°. Le pas angulaire vaut don
 
 #### Solution
 
-En roulement sans glissement, un tour correspond à la circonférence de la roue du tram-train, de diamètre $D$.
+En roulement sans glissement, un tour correspond à la circonférence de la roue du tram-train, de diamètre $D = 0{,}6\,\mathrm{m}$, valeur donnée par l’énoncé.
 
 $$
 d_{\mathrm{tour}} = \pi D
@@ -564,7 +565,7 @@ $$
 
 #### Solution
 
-Si l’événement d’ouverture est associé à une gare connue, le recalage étudié dans cette question rétablit la position de référence à chaque arrêt. **L’erreur s’accumule alors sur un seul trajet intergare**, au lieu d’atteindre environ 110 m sur toute la ligne à dérive constante. L’odométrie est donc pertinente pour estimer la position entre deux gares avec ce recalage. Dans la stratégie B décrite par le DT10, le calcul odométrique sert au suivi du parcours et les annonces restent déclenchées manuellement par le conducteur.
+Si l’événement d’ouverture est associé à une gare connue, le recalage étudié dans cette question rétablit la position de référence à chaque arrêt. **L’erreur s’accumule alors sur un seul trajet intergare**, au lieu d’atteindre environ 110 m sur toute la ligne à dérive constante. L’odométrie est donc pertinente pour estimer la position entre deux gares avec ce recalage. Dans la stratégie B décrite par le DT10, le calcul odométrique sert au suivi du parcours et les annonces restent déclenchées manuellement par le conducteur. Ce raisonnement suppose que l’ouverture des portes recale la position à chaque gare. Or le DT10 exclut cette synchronisation en stratégie B après deux minutes de trajet : la conclusion vaut donc pour les intergares parcourues dans ce délai.
 
 > [!METHODE]
 > Le recalage en gare efface l’écart accumulé jusque-là en redonnant une référence de position. La distance estimée sur le tronçon suivant dépend encore de l’étalonnage du diamètre et des conditions de roulement.
@@ -580,7 +581,7 @@ Les appareils d’appui reçoivent les charges des poutres et transmettent les e
 
 #### Solution
 
-Le DT12 indique que le pont est franchi par **les automobilistes, les piétons, les cyclistes, les usagers en camion et les voyageurs du tram-train**.
+Le DT12 classe les usagers qui franchissent le pont en quatre catégories : **les usagers en voiture** (automobilistes), **les usagers légers** (piétons et cyclistes), **les usagers spéciaux** (camions) et **les usagers en transports en commun** (voyageurs du tram-train).
 
 ### Q2.2
 
