@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_mathematiques-specialite-metropole-2_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6d9afb62b205b97ee67277870935bb5dac8c19d9#diff-98459f6d48e2a2bd5b16bc3a6ddf2f1e87208b253633a9606ab5f7c38142a591) |
 
 ## Présentation du sujet
 
