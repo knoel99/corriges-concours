@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_hggsp-specialite-jour-1_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2fc34ed95a1bb861683f1239565328a826985ef8#diff-0e5e5c85cf6efa3d476b16a207739de4ef58fd3c23f734baa87ecaa8986a4731) |
 
 ## Sujet 1 — Quels sont les moyens pour construire la paix depuis 1648 ?
 
