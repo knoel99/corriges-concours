@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e52-recherche-de-solutions-constructives-sujet-1_2015/guide.md) |
 
 ## Présentation du sujet
 
@@ -172,7 +173,7 @@ Les deux tests sont cumulatifs. Dépasser un plafond suffit à échouer au contr
 | Consommation avec géographie, sans bonification | 120 | 110 | Dépassement de 10 |
 | Consommation avec géographie et bonification | 120 | 125 | Marge de 5 |
 
-**Avec la formule imprimée, le bâtiment ne satisfait pas au contrôle demandé.** La consommation est trop élevée, même avec la bonification. Si l’on rétablit la modulation géographique et si le bois assure aussi l’ECS, **les deux critères étudiés sont respectés**. Ces deux points nécessitent confirmation avant de conclure favorablement sur le permis.
+**Avec la formule imprimée, le bâtiment ne satisfait pas au contrôle demandé.** La consommation est trop élevée, même avec la bonification. Avec le seul terme géographique, le plafond vaut 110 et la consommation le dépasse de 10. Si l’on rétablit la modulation géographique et si le bois assure aussi l’ECS, **les deux critères étudiés sont respectés**. Ces deux points nécessitent confirmation avant de conclure favorablement sur le permis. Le dossier ne précise que le chauffage au bois : la conformité n’est donc pas établie.
 
 > [!METHODE]
 > Dans une note de calcul, associer chaque plafond à la formule et aux hypothèses qui l’ont produit. Cela permet de retrouver immédiatement pourquoi deux lectures d’une même annexe peuvent conduire à des décisions différentes.
@@ -717,7 +718,7 @@ $$\boxed{d_{\mathrm{pied}}=1{,}53\ \mathrm m}$$
 | Ouverture de la porte de la chambre | 0,80 m de largeur nominale | 0,93 m | **Oui** sur la largeur nominale |
 | Largeur du couloir | 0,90 m | 1,31 m | **Oui** |
 
-Le vantail s’ouvre dans la chambre, vers le mur 1. Le cercle de rotation de diamètre 1,50 m est dessiné au pied du lit, à côté du débattement de la porte. La cote nominale de la porte est suffisante. Pour vérifier les 0,77 m de passage utile, il faudrait connaître l’espace réellement libre entre l’ouvrant à 90° et le bâti.
+Le vantail s’ouvre dans la chambre, vers le mur 1. Le cercle de rotation de diamètre 1,50 m est dessiné au pied du lit, à côté du débattement de la porte. La cote nominale de la porte est suffisante. Pour vérifier les 0,77 m de passage utile, il faudrait connaître l’espace réellement libre entre l’ouvrant à 90° et le bâti. Les données sur les fenêtres (éléments de manœuvre à mi-hauteur, allège de 0,90 m) n’ont pas de ligne dans le DR4 : elles ne sont pas contrôlées ici.
 
 **La non-conformité mesurable porte sur le côté du couloir.** Le déficit y est de 6 cm. Le passage à droite est exactement au minimum.
 
@@ -750,7 +751,7 @@ $$L_{\text{couloir,après}}=(1{,}31-0{,}06)\ \mathrm m$$
 
 $$\boxed{L_{\text{couloir,après}}=1{,}25\ \mathrm m}$$
 
-Le couloir reste plus large que le minimum retenu. Il faut reporter la porte avec sa cloison, vérifier son débattement, garder libre le cercle de 1,50 m et implanter le radiateur sans empiéter sur les passages. Les 6 cm sont un gain **net après finitions**.
+Le couloir reste plus large que le minimum retenu. Il faut reporter la porte avec sa cloison, vérifier son débattement, garder libre le cercle de 1,50 m et implanter le radiateur sans empiéter sur les passages. Ce gain de 6 cm porte sur les cotes du plan : il reste à vérifier sur les cotes finies, que le plan ne précise pas.
 
 ## Bilan
 
