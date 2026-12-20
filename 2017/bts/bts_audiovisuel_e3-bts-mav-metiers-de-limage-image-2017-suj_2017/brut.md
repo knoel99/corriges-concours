@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-suj_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -198,7 +199,7 @@ $$N_{\mathrm{seuil}}\simeq\frac{f'^2}{c\,h}$$
 
 $$N_{\mathrm{seuil}}\simeq\frac{34^2}{0{,}008\times17\,500}$$
 
-On trouve 8,26. **Au demi-diaphragme le plus proche, on lit $f/8$. Pour garantir les 7 m avec ce critère de netteté, on ferme au demi-cran suivant, $f/9{,}5$.**
+On trouve 8,26. **Au demi-diaphragme le plus proche de cette valeur, on retient $f/8$.** Avec $f/8$, le dernier plan net est à 6,9 m, soit 9 cm en deçà des 7 m demandés. Fermer au demi-cran suivant, $f/9{,}5$, garantirait les 7 m, mais il s’éloigne davantage de la valeur calculée, alors que la question demande le réglage « au plus juste ».
 
 ## 3.3. Choix du niveau de lumière à produire sur le plateau
 
@@ -274,7 +275,7 @@ $$d_{\max}=d_0\sqrt{\frac{E_0}{E_{\mathrm{cible}}}}$$
 
 $$d_{\max}=5\sqrt{\frac{488}{500}}\ \mathrm{m}$$
 
-On trouve **4,94 m** pour atteindre 500 lx. Pour la consigne « environ 500 lux », on peut retenir **5 m**.
+La distance maximale est donc **4,94 m** pour atteindre 500 lx. À 5 m, le niveau tombe à 488 lx, soit 2,4 % sous la cible.
 
 ## 4.3. Câblage et contrôle à distance des projecteurs
 
@@ -434,7 +435,7 @@ Le croquis situe les cinq points sur la partie utile du diagramme. Le tableau do
 
 ### Q1.1.5
 #### Solution
-De D65 vers M, le mélange s’éloigne du bleu et se rapproche du côté RG. Il faut **renforcer le rouge et le vert par rapport au bleu, avec un renforcement plus marqué du rouge**. Ainsi le rapport rouge/vert augmente aussi.
+De D65 vers M, le mélange s’éloigne du bleu et se rapproche du côté RG. Il faut **renforcer le rouge et le vert par rapport au bleu, avec un renforcement plus marqué du rouge**. Ainsi le rapport rouge/vert augmente aussi. Comme chaque commande est bornée à 100 %, on agit par diminution : le rouge reste à son maximum, le vert et surtout le bleu baissent.
 
 ### Q1.1.6
 #### Solution

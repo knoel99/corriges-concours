@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-suj_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -76,7 +77,7 @@ $$n_{\mathrm{joint}}\simeq 3{,}50\times 1{,}587$$
 
 La coupure représente 5,56 pixels. Dans la fenêtre de l’annexe 2, sélectionner **« Bezel Correction » et régler 6 pixels pour « All Vertical » et 6 pixels pour « All horizontal »**, à chaque jonction.
 
-Une diagonale du décor doit ressortir de l’autre côté du joint dans le prolongement de sa première portion. Avec quatre colonnes, on rencontre trois joints verticaux. La case du logiciel concerne un seul de ces joints, le même réglage étant répété sur les trois.
+Une diagonale du décor doit ressortir de l’autre côté du joint dans le prolongement de sa première portion. Avec quatre colonnes, on rencontre trois joints verticaux. La ligne « All Vertical » de l’annexe 2 couvre tous ces joints : une seule valeur suffit pour les trois.
 
 > [!METHODE]
 > Vérifier la correction sur une mire de lignes obliques. L’appliquer à un seul étage de la chaîne pour éviter de masquer deux fois la même bande.
@@ -390,7 +391,7 @@ Le quotient de 1,40 par 0,40 redonne 3,5. Une hyperfocale plus grande ramènerai
 > Sur l’annexe 7, croiser la verticale de la focale et l’horizontale de l’hyperfocale. Suivre l’oblique jusqu’à sa légende.
 
 > [!INDICATION]
-> Distinguer la graduation la plus proche de celle qui assure une marge du côté de la netteté.
+> Comparer la graduation la plus proche de la valeur calculée à la graduation voisine, en lisant la limite de netteté de chacune.
 
 #### Solution
 À 34 mm et 17,5 m, l’intersection dans l’annexe 7 se lit **au voisinage de $f/8$**, entre les droites 8 et 9,5. Avec le cercle de confusion $c=0{,}008\ \mathrm{mm}$ indiqué sur l’abaque, le seuil théorique est
@@ -399,7 +400,7 @@ $$N_{\mathrm{seuil}}\simeq\frac{f'^2}{c\,h}$$
 
 $$N_{\mathrm{seuil}}\simeq\frac{34^2}{0{,}008\times17\,500}$$
 
-On trouve 8,26. **Au demi-diaphragme le plus proche, on lit $f/8$. Pour garantir les 7 m avec ce critère de netteté, on ferme au demi-cran suivant, $f/9{,}5$.**
+On trouve 8,26. **Au demi-diaphragme le plus proche de cette valeur, on retient $f/8$** (écart de 0,26, contre 1,24 pour $f/9{,}5$).
 
 On peut quantifier l’écart en réutilisant la branche arrière de l’abaque, dans la même approximation.
 
@@ -410,7 +411,7 @@ $$D_2\simeq\frac{hD}{h-D}$$
 | $f/8$ | 18,06 m | 6,91 m |
 | $f/9{,}5$ | 15,21 m | 7,45 m |
 
-L’écart au fond est d’environ neuf centimètres avec la première graduation. La section suivante impose explicitement sa propre borne pratique de 8.
+L’écart au fond est d’environ neuf centimètres avec la graduation f/8. Fermer à $f/9{,}5$ garantirait les 7 m, mais la question demande le réglage « au plus juste » ; la section 3.3 fixe d’ailleurs la borne pratique à 8.
 
 ## 3.3. Choix du niveau de lumière à produire sur le plateau
 
@@ -536,7 +537,7 @@ $$d_{\max}=d_0\sqrt{\frac{E_0}{E_{\mathrm{cible}}}}$$
 
 $$d_{\max}=5\sqrt{\frac{488}{500}}\ \mathrm{m}$$
 
-On trouve **4,94 m** pour atteindre 500 lx. Pour la consigne « environ 500 lux », on peut retenir **5 m**.
+La distance maximale est donc **4,94 m** pour atteindre 500 lx.
 
 À 5 m, on manque 12 lx, soit 2,4 % de l’objectif. Pour exiger au moins 500 lx à pleine puissance, il faut donc rapprocher légèrement le panneau. La colonne de 3 m, à 1 356 lx, conduit à la même distance limite.
 
@@ -1005,7 +1006,7 @@ Il faut **au moins cinq départs de 16 A**. La répartition réelle doit aussi r
 Quatre départs à 3 680 W ne permettraient que 14 720 W. Le quotient théorique est voisin de 4,31. Cinq départs offrent ensemble 18 400 VA. Ce calcul fixe un minimum global. Les données ne détaillent ni les courants de tous les blocs secteur ni la répartition des lampes de 6 kW.
 
 > [!PIEGE]
-> Pour les vingt écrans, l’annexe 1a donne une charge apparente cumulée de 7 100 VA. Cette donnée sert à vérifier les courants. L’introduire dans la somme des watts de Q2.2 mélangerait deux grandeurs.
+> Pour les vingt écrans, l’annexe 1a donne 355 VA par écran, soit 7 100 VA au total. Cette donnée sert à vérifier les courants. L’introduire dans la somme des watts de Q2.2 mélangerait deux grandeurs.
 
 ## 3. Étude de la prise de vue
 
