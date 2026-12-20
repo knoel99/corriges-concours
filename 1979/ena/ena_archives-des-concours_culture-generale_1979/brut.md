@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1979/ena/ena_archives-des-concours_culture-generale_1979/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/40cfa7831d9210c978871d8b2b91e63d5a1834b2#diff-3149599bb8b8e621dd813ae0cd0ff27a8f227ab86c302ca8c8826572d89a8f2d) |
 
 **Premier concours externe — Le temps et la politique.**
 
