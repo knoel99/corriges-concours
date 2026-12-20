@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_epreuve-pratique-de-mathematiques_1985/brut.md) |
 
 ## Présentation du sujet
 
@@ -62,7 +63,7 @@ Les deux bornes rationnelles sont respectivement $1979/630$ et $3959/1260$.
 
 #### Solution
 
-Pour $q\ge 1$, on intègre par parties en prenant $x^{p+1}/(p+1)$ pour primitive de $x^p$. Le terme de bord s’annule en zéro par le facteur $x^{p+1}$ et en un par le facteur $(1-x)^q$. Il vient
+Pour $q\ge 1$, on intègre par parties en prenant $x^{p+1}/(p+1)$ pour primitive de $x^p$. Le terme de bord s’annule en zéro par le facteur $x^{p+1}$ et en un par le facteur $(1-x)^q$. Comme la dérivée de $(1-x)^q$ vaut $-q(1-x)^{q-1}$, le signe moins de l’intégration par parties disparaît. Il vient
 
 $$\boxed{I_{p,q}=\frac{q}{p+1}I_{p+1,q-1}}$$
 
@@ -108,7 +109,13 @@ $$4Q_2(x)=16(1-x^2+x^4-x^6)+x^8 R(x)$$
 
 $$R(x)=15+8x-43x^2+48x^3-27x^4+8x^5-x^6$$
 
+En divisant par 4, les coefficients de $Q_2$ sont :
+
+$$Q_2(x)=4-4x^2+4x^4-4x^6+\frac{15}{4}x^8+2x^9-\frac{43}{4}x^{10}+12x^{11}-\frac{27}{4}x^{12}+2x^{13}-\frac{1}{4}x^{14}$$
+
 En intégrant terme à terme, on obtient
+
+$$J_2=4-\frac43+\frac45-\frac47+\frac5{12}+\frac15-\frac{43}{44}+1-\frac{27}{52}+\frac17-\frac1{60}$$
 
 $$\boxed{J_2=\frac{47171}{15015}}$$
 
@@ -116,7 +123,7 @@ Au millionième,
 
 $$\boxed{J_2\simeq 3{,}141592}$$
 
-Par définition, $J_2=\pi+\lambda_2 E_2$. Puisque $-\lambda_2>0$, l’encadrement de Q4 donne
+Le terme constant $4$ de $P_2$ contribue $I=\pi$ (Q1), donc $J_2=\pi+\lambda_2 E_2$. Puisque $-\lambda_2>0$, l’encadrement de Q4 donne
 
 $$\boxed{J_2-\lambda_2\frac{K_2}{2}<\pi}$$
 
@@ -138,7 +145,7 @@ Par Q3, $K_3=(12!)^2/25!$, d’où
 
 $$\boxed{K_3=\frac1{67603900}}$$
 
-La différence s’écrit
+Le terme constant de $P_3$ contribue $\pi$, comme en Q1, donc la différence s’écrit
 
 $$\pi-J_3=-\frac1{16}\int_0^1\frac{x^{12}(1-x)^{12}}{1+x^2}\,\mathrm{d}x$$
 

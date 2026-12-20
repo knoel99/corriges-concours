@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_epreuve-pratique-de-mathematiques_1985/guide.md) |
 
 ## Présentation du sujet
 
@@ -107,7 +108,7 @@ Les bornes exactes sont $1979/630$ et $3959/1260$. Elles valent environ $3{,}141
 
 $$I_{p,q}=[u(x)v(x)]_0^1-\int_0^1 u'(x)v(x)\,\mathrm{d}x$$
 
-En zéro, c’est $v$ qui s’annule, car $p+1$ est strictement positif. En un, c’est $u$ qui s’annule, car $q\ge 1$. Le signe de la dérivée de $u$ compense celui qui précède l’intégrale. Ainsi,
+En zéro, c’est $v$ qui s’annule, car $p+1$ est strictement positif. En un, c’est $u$ qui s’annule, car $q\ge 1$. Comme $u'(x)=-q(1-x)^{q-1}$, le signe moins devant l’intégrale disparaît. Ainsi,
 
 $$\boxed{I_{p,q}=\frac{q}{p+1}I_{p+1,q-1}}$$
 
@@ -183,6 +184,10 @@ $$4Q_2(x)=16(1-x^2+x^4-x^6)+x^8 R(x)$$
 
 $$R(x)=15+8x-43x^2+48x^3-27x^4+8x^5-x^6$$
 
+En divisant par 4, les coefficients de $Q_2$ sont :
+
+$$Q_2(x)=4-4x^2+4x^4-4x^6+\frac{15}{4}x^8+2x^9-\frac{43}{4}x^{10}+12x^{11}-\frac{27}{4}x^{12}+2x^{13}-\frac{1}{4}x^{14}$$
+
 Notons $a_k$ le coefficient de $x^k$ dans $Q_2$. Le terme correspondant apporte $a_k/(k+1)$ à l’intégrale sur $[0,1]$. On somme les contributions pour les degrés de zéro à quatorze.
 
 $$J_2=\sum_k\frac{a_k}{k+1}$$
@@ -213,7 +218,7 @@ $$J_2-\lambda_2 K_2=\frac{3849155}{1225224}$$
 
 Elle est supérieure à $3{,}1415927$. Les deux décimaux encadrent $\pi$, ce qui permet de vérifier l’inégalité par comparaison avec les fractions exactes.
 
-En substituant les arrondis au millionième, on obtient les bornes $3{,}141592625$ et $3{,}14159325$, qui encadrent bien $\pi$. Le seul arrondi de $J_2$ admet cependant une incertitude allant jusqu’à un demi-millionième sur chaque borne.
+En substituant les arrondis au millionième, on obtient les bornes $3{,}141592625$ et $3{,}14159325$, qui encadrent $\pi$ : sur ces valeurs, la vérification réussit. Mais ce n’est pas une certification : l’arrondi de $J_2$ peut s’écarter d’un demi-millionième, soit davantage que la marge $\pi-\left(J_2+\frac{K_2}{8}\right)\simeq 3{,}4\times10^{-7}$ (valeurs exactes) de la borne inférieure.
 
 Par exemple, $3{,}1415924$ s’arrondit aussi à $3{,}141592$. En l’ajoutant à la valeur exacte $K_2/8$, on obtient une borne inférieure supérieure à $3{,}1415929$, donc supérieure à $\pi$. **Les arrondis demandés sont insuffisants pour vérifier les inégalités exactes.**
 
