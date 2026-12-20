@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_histoire-geographie-emc_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -18,7 +19,7 @@ Une répartition possible du temps est de 40 minutes pour l’histoire, 45 pour 
 
 ## Exercice 1 — Analyser et comprendre des documents en histoire (20 points)
 
-Une circulaire transmet des instructions à des agents. Identifiez son signataire et ses destinataires. La carte fait ensuite passer de la région parisienne à l’échelle de l’Europe.
+Une circulaire transmet des instructions à des agents. Elle est signée par le directeur de la police municipale et adressée aux commissaires. La carte fait ensuite passer de la région parisienne à l’échelle de l’Europe.
 
 ### Q1
 
@@ -78,7 +79,7 @@ Pour établir la collaboration, associez chaque service français à une tâche 
 
 #### Solution
 
-La rafle des 16 et 17 juillet 1942 correspond à une étape d’arrestation et de rassemblement. Après les arrestations, des victimes sont internées dans des camps, notamment à Drancy. Le document 2 montre des trajets de camps d’internement français vers Drancy, puis des convois partis de France vers des centres de mise à mort. Auschwitz-Birkenau, en territoire polonais sous domination allemande, est à la fois un camp de concentration et un centre de mise à mort. Des itinéraires en provenance d’autres pays européens, dont la Belgique et les Pays-Bas, convergent aussi vers Auschwitz. **La rafle s’inscrit dans un processus de persécution qui se poursuit par l’internement, la déportation et l’assassinat de masse. Le génocide des Juifs d’Europe par le régime nazi est appelé la Shoah.**
+La rafle des 16 et 17 juillet 1942 correspond à une étape d’arrestation et de rassemblement. Après les arrestations, des victimes sont internées dans des camps, notamment à Drancy. Le document 2 montre des trajets de camps d’internement français vers Drancy, puis des convois partis de France vers des centres de mise à mort. Auschwitz-Birkenau, en territoire polonais sous domination allemande, est à la fois un camp de concentration et un centre de mise à mort. Des itinéraires en provenance d’autres pays européens, dont la Belgique et les Pays-Bas, convergent aussi vers Auschwitz. **La rafle s’inscrit dans un processus de persécution qui se poursuit par l’internement, la déportation et l’assassinat de masse, dans le cadre de la « solution finale » décidée par les dirigeants nazis. Le génocide des Juifs d’Europe par le régime nazi est appelé la Shoah.**
 
 > [!METHODE]
 Les consignes d’arrestation et les itinéraires permettent de reconstruire les étapes. La notion de génocide explique le but poursuivi par le régime nazi.
@@ -106,7 +107,7 @@ La concentration d’emplois qualifiés dans l’aéronautique et les services i
 **L’aire urbaine toulousaine s’étend donc autour d’un pôle attractif auquel la couronne reste liée par les emplois et les déplacements quotidiens.**
 
 > [!METHODE]
-> Dans le vocabulaire du sujet de 2019, l’aire urbaine comprend le pôle urbain et les communes de la couronne dont une part importante des actifs travaille dans le pôle ou dans des communes attirées par lui. La périurbanisation correspond à l’extension de l’urbanisation autour du pôle. La métropolisation est la concentration de la population, des activités et des fonctions de commandement dans les grandes villes. Dans une copie d’environ vingt lignes, les noms des communes et des activités servent à expliquer ces phénomènes.
+> Selon la définition de l’INSEE, l’aire urbaine comprend le pôle urbain et les communes de la couronne où au moins 40 % des actifs ayant un emploi travaillent dans le pôle ou dans des communes attirées par lui. La périurbanisation correspond à l’extension de l’urbanisation autour du pôle. La métropolisation est la concentration de la population, des activités et des fonctions de commandement dans les grandes villes. Dans une copie d’environ vingt lignes, les noms des communes et des activités servent à expliquer ces phénomènes.
 
 ### Q2a
 
