@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_francais-18-profrqgcme1_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -32,7 +33,7 @@ Le père du narrateur **serait mort des suites d’une chute**. Son fils évoque
 
 Le narrateur trouve le tunnel **« fascinant »** (l. 14). Les néons dévoilent un sol « défoncé et ruisselant d’eau boueuse » et des parois rocheuses qui donnent au tunnel « l’aspect d’une grotte » (l. 18-19). Ce décor l’inquiète et stimule son imagination. Lors de ses premières visites, il redoute de s’y faire « capturer, trucider, dévorer » par un ours ou des morts-vivants (l. 20-21).
 
-Pourtant, ce même tunnel devient pour lui **un refuge**. Ce lieu « calme, isolé, irréel » (l. 24) lui paraît même « l’endroit rêvé » (l. 22) pour croiser le fantôme de son père. Cette fois, l’idée d’une apparition le réconforte.
+Au début, il se disait aussi que c’était « l’endroit rêvé » (l. 22) pour croiser le fantôme de son père. Ce même tunnel devient pourtant pour lui **un refuge** : le lieu « calme, isolé, irréel » (l. 24) lui permet surtout d’imaginer que son père l’écoute, ce qui le réconforte.
 
 ### Q4
 

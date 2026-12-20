@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_francais-18-profrqgcme1_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -44,7 +45,7 @@ Une information explicite se lit directement dans le texte. Une information impl
 L’expression « le fantôme de mon père » (l. 22) laisse penser que le père est mort. Le fils voudrait l’interroger « sur sa chute » (l. 26). **Cette chute a donc pu lui être fatale.** À la ligne 11, les mots « aurait mieux fait » expriment le regret que le père n’ait pas choisi la voie PLM. La chute aurait eu lieu lors d’une promenade, peut-être du côté du second tracé.
 
 > [!PIEGE]
-> Rien ne permet de situer la chute dans le tunnel. Le conditionnel « aurait eu lieu » signale que l’on formule une hypothèse.
+> Rien ne permet de situer la chute dans le tunnel : le texte ne le dit pas. Il faut donc formuler la réponse comme une hypothèse, avec « pu » ou « peut-être ».
 
 ### Q3
 
@@ -58,7 +59,7 @@ L’expression « le fantôme de mon père » (l. 22) laisse penser que le père
 
 Dès la ligne 14, le narrateur qualifie le tunnel de **« fascinant »**. Son sol « défoncé et ruisselant d’eau boueuse » et ses parois rocheuses lui donnent « l’aspect d’une grotte » (l. 18-19). Ce décor sauvage l’inquiète. Il imagine qu’un ours ou des morts-vivants pourraient l’attaquer. Avec la succession des verbes « capturer, trucider, dévorer » (l. 20-21), la promenade prend des allures de récit d’épouvante.
 
-Le narrateur espère pourtant croiser le fantôme de son père. Le tunnel devient alors **un refuge**. Les adjectifs « calme, isolé, irréel » (l. 24) expriment l’apaisement et l’impression d’être à l’écart du monde ordinaire.
+Au début, il se disait aussi que c’était « l’endroit rêvé » (l. 22) pour croiser le fantôme de son père. Le tunnel devient alors **un refuge**. Les adjectifs « calme, isolé, irréel » (l. 24) expriment l’apaisement et l’impression d’être à l’écart du monde ordinaire.
 
 > [!METHODE]
 > Pour apprécier l’effet d’une énumération, relire la phrase en ne gardant qu’un terme. Avec le seul verbe « capturer », on perd la montée de la peur que font entendre les deux verbes suivants.
