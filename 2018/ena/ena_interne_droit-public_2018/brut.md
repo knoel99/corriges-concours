@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_interne_droit-public_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d34dcc91573fb3e60672bb2eaabedda54c6aba6#diff-bf517c40609c41ab9d2d9cf27adfb5b084f87538b5abd61e8ae81c4eb0a4c53b) |
 
 **Problématique** : À quel stade et sous quelles garanties l’administration peut-elle tenir compte d’un désavantage pour ouvrir l’accès aux emplois publics sans faire de l’appartenance à un groupe un titre à la nomination ?
 
