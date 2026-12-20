@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-L’épreuve d’allemand dure quatre heures. La synthèse, obligatoirement titrée, confronte trois articles et une photographie en 600 à 675 mots. Le texte d’opinion répond en 500 à 600 mots à l’éditorial de Kay-Alexander Scholz. Les deux productions sont rédigées en allemand.
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp_allemand_2020/brut.md) |
 
 ## Première partie (A) — Synthèse de documents
 
@@ -20,19 +17,19 @@ L’épreuve d’allemand dure quatre heures. La synthèse, obligatoirement titr
 
 **Was die Jahreszahlen im Pflaster offenlassen**
 
-Wo einst die Berliner Mauer stand, kann man heute über ihren Namen hinweggehen. Die Fotografie zeigt eine ins Pflaster eingelassene Platte mit der Aufschrift „BERLINER MAUER 1961 - 1989“. Wann die Mauer fiel, lässt sich auf der Straße ablesen. Was der eigene Vater damals beruflich machte, erfahren manche Kinder erst Jahrzehnte später. Wie wird aus der öffentlich dokumentierten Geschichte der deutschen Teilung ein Stück eigener Familiengeschichte?
+Wo einst die Berliner Mauer stand, kann man heute über ihren Namen hinweggehen. Die Fotografie zeigt eine ins Pflaster eingelassene Platte mit der Aufschrift „BERLINER MAUER 1961 - 1989“. Drei Artikel handeln dagegen von Familien, in denen Fragen offenbleiben: die *Deutsche Welle* (2019), das Magazin *Cicero* (2012) und Jeannette Otto in *Die Zeit* (2014). Wie wird aus der öffentlich dokumentierten Geschichte der deutschen Teilung ein Stück eigener Familiengeschichte? Zu klären ist zuerst, wer das Gespräch beginnt, dann, warum das Schweigen anhält, und schließlich, wie sich ein eigenes Urteil bildet.
 
 * * *
 
-In manchen Familien drängen die Kinder auf ein Gespräch, in anderen warten die Eltern darauf. Die „Nachwendekinder“, denen die *Deutsche Welle* 2019 einen Beitrag widmet, waren 1989 schon geboren, konnten den Umbruch aber noch nicht mitgestalten. Unterricht und Medien haben ihr Bild vom Osten geprägt. Doch wovon ihre Eltern als junge Leute träumten und ob sie an den Sozialismus glaubten, erfahren sie dort kaum. Hinter solchen Fragen erkennt der Beitrag vor allem das Bedürfnis, die eigene Herkunft zu verstehen. Mit Ostalgie hat diese Neugier wenig zu tun.
+In manchen Familien drängen die Kinder auf ein Gespräch, in anderen warten die Eltern darauf. Die „Nachwendekinder“, denen die *Deutsche Welle* einen Beitrag widmet, waren 1989 schon geboren, konnten die Zukunft aber noch nicht mitgestalten. Unterricht und Medien haben ihr Bild vom Osten geprägt. Doch wovon ihre Eltern träumten und ob sie an den Sozialismus glaubten, erfahren sie dort kaum. Hinter solchen Fragen erkennt der Beitrag vor allem das Bedürfnis, die eigene Herkunft zu verstehen. Mit Ostalgie hat diese Neugier wenig zu tun.
 
-Bei Jeannette Otto, die 2014 in der Wochenzeitung *Die Zeit* von ihren beiden in Hamburg geborenen Töchtern erzählt, ergreifen hingegen die Eltern die Initiative. Auf den Fahrten nach Thüringen zeigen sie den Mädchen immer wieder, wo früher die Grenze verlief. Ähnlich wie die Bodenplatte in Berlin macht dieser Hinweis die Teilung im Alltag sichtbar. Für die Mädchen hängt sogar die eigene Familiengeschichte von der Grenzöffnung ab. Ohne sie hätten sich die Thüringerin und ihr Mann aus Niedersachsen wohl nie kennengelernt. Dennoch bleiben die erhofften Fragen lange aus.
+Bei Otto, deren beide Töchter in Hamburg geboren wurden, ergreifen hingegen die Eltern die Initiative. Auf den Fahrten nach Thüringen zeigen sie den Mädchen immer wieder, wo früher die Grenze verlief. Ähnlich wie die Bodenplatte in Berlin macht dieser Hinweis die Teilung im Alltag sichtbar. Für die Mädchen hängt sogar die eigene Familiengeschichte von der Grenzöffnung ab. Ohne sie hätten sich die Thüringerin und ihr Mann aus Niedersachsen wohl nie kennengelernt. Dennoch bleiben die erhofften Fragen lange aus.
 
 * * *
 
 Gehen die Fragen von den Kindern aus, fällt den Eltern die Antwort oft schwer. Johannes Nichelmann, den die *Deutsche Welle* zu Wort kommen lässt, fand mit seinem Bruder im Keller eine Uniform. Erst dadurch erfuhr er, dass sein Vater an der Grenze gedient hatte. Dem Sohn zufolge müsste der Vater lügen, wollte er behaupten, er habe den Grenzdienst schon damals abgelehnt. Um zu erklären, weshalb er ihn für richtig hielt, fehlen ihm heute die Worte.
 
-In den Familien hauptamtlicher Mitarbeiter des Ministeriums für Staatssicherheit hatte das Schweigen, wie das Magazin *Cicero* 2012 berichtet, schon vor dem Mauerfall System. Vom Verhalten der Kinder konnte die berufliche Zukunft des Vaters abhängen. Selbst die Vorliebe eines Sohnes für einen bestimmten Fußballverein konnte aktenkundig werden. Der Sohn wiederum wusste kaum, für wen sein Vater arbeitete. So sollte Stefan Herbrich seinen Mitschülern das Innenministerium als Arbeitgeber des Vaters nennen, ohne selbst Auskunft zu bekommen.
+In den Familien hauptamtlicher Mitarbeiter des Ministeriums für Staatssicherheit hatte das Schweigen, wie *Cicero* berichtet, schon vor dem Mauerfall System. Vom Verhalten der Kinder konnte die berufliche Zukunft des Vaters abhängen. Selbst die Vorliebe eines Sohnes für einen bestimmten Fußballverein konnte aktenkundig werden. Der Sohn wiederum wusste kaum, für wen sein Vater arbeitete. So sollte Stefan Herbrich seinen Mitschülern das Innenministerium als Arbeitgeber des Vaters nennen, ohne selbst Auskunft zu bekommen.
 
 Wie lange solche Tabus nachwirken, zeigt Anna Warnkes Erfahrung. Erst während einer Therapie wagte sie es, im Internet nach ihrem Vater zu suchen. Dabei bestätigte sich ihr Verdacht, dass der Hochschullehrer zugleich Stasioffizier gewesen war. Ob er anderen bewusst geschadet hat, weiß sie bis heute nicht. Für viele der von *Cicero* beschriebenen Kinder wiegt die Weigerung der Eltern, darüber zu reden, noch schwerer als deren Tätigkeit.
 
@@ -44,9 +41,9 @@ Otto wünscht sich ausdrücklich, ihre Töchter würden sie einmal fragen, ob au
 
 * * *
 
-Die Spur im Pflaster kann also ebenso wie der Unterricht zu Fragen anregen. Was die Teilung für die eigene Familie bedeutete, erschließt sich im Gespräch zwischen den Generationen. Die Distanz der Jüngeren zur Vergangenheit hat bei Ottos Töchtern auch eine andere Seite. Ob jemand aus dem Osten oder dem Westen kommt, spielt für ihr Urteil über ihn keine Rolle.
+Die Platte im Pflaster liefert nur Eckdaten. Was die Teilung für die eigene Familie bedeutete, erschließt sich im Gespräch zwischen den Generationen, das sich nicht erzwingen lässt. Die Distanz der Jüngeren zur Vergangenheit hat bei Ottos Töchtern auch eine andere Seite. Ob jemand aus dem Osten oder dem Westen kommt, spielt für ihr Urteil über ihn keine Rolle.
 
-*(659 mots)*
+*(665 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -85,7 +82,3 @@ Was wäre, wenn zwei Berufsschulklassen aus Ost und West gemeinsam der Geschicht
 Wir Jüngeren können solche Gespräche anstoßen. Insofern hat Scholz recht. Solange wir aber die einen nur fragen, wie viel Hilfe sie geleistet haben, und die anderen, wie viel sie bekommen haben, schreiben wir die alten Rollen fort. Meine erste Frage an den Absender des Westpakets wäre deshalb eine andere. Wann haben Sie Ihren Bruder zuletzt um Rat gebeten?
 
 *(574 mots)*
-
-## Bilan
-
-La synthèse relie les dates inscrites dans le pavage aux questions que suscite la découverte d’un uniforme dans une cave. Le texte d’opinion accepte l’invitation de Scholz à ouvrir le dialogue et propose d’inverser les rôles en demandant conseil à celui qui recevait les colis.
