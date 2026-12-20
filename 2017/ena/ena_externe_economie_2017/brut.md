@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_externe_economie_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3d05266e51f45f51fc93decbc7e948ed74792c14#diff-650fe6b04ed0603660e585d24023a826ee895985a4c3641a90116f316ab8c513) |
 
 **Problématique** : À quelles conditions et à quelle échelle la puissance publique peut-elle construire des avantages industriels durables et protéger les travailleurs exposés sans sacrifier les gains de l’ouverture ?
 
