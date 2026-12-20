@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7939b5eb2e0d3eda902ad87c3f476f94de9b41be#diff-083e3eb9ec0a43a7edb4543dc46e3e511a35add03a77ad3a7300c533c6ea2fbd) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/bce/bce_bel_synthese-de-textes-escp-hec_2026/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6a51a78beced0bf23bb7dbb2f4b4b5f530838eaa#diff-083e3eb9ec0a43a7edb4543dc46e3e511a35add03a77ad3a7300c533c6ea2fbd) |
 
 **Problématique** : Comment la traduction peut-elle rapprocher les langues sans effacer leurs différences ?
 
