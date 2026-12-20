@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_professionnelle_mathematiques-decembre_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -125,7 +126,7 @@ $$
 p = \frac{155}{25{,}4}
 $$
 
-Le chiffre des dix-millièmes est 3. En gardant les trois premières décimales du quotient, on obtient **6,102 pouces au millième près**.
+Le chiffre des dix-millièmes est 3. En gardant les trois premières décimales du quotient, on obtient **6,102 pouces au millième près**. La conversion part de la mesure arrondie de 155 mm ; avec 155,206 mm non arrondi, on trouverait 6,110 pouces, ce qui ne change pas la réponse à la question 4.
 
 > [!METHODE]
 > Un pouce est plus long qu’un millimètre. Pour la même diagonale, le nombre de pouces est donc plus petit que le nombre de millimètres.
