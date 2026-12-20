@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-sujet_2015/guide.md) |
 
 ## Présentation du sujet
 
@@ -53,7 +54,7 @@ $$P_p=852\,\mathrm{N}$$
 $$\boxed{P_p=85{,}2\,\mathrm{daN}}$$
 
 > [!PIEGE]
-> La masse en kg et le poids en daN ont ici la même valeur numérique. Cette coïncidence vient de la valeur de $g$ choisie dans l’énoncé. Les deux grandeurs gardent des unités différentes.
+> La masse en kg et le poids en daN ont ici la même valeur numérique. Cette coïncidence tient à $g=10\,\mathrm{m/s^2}$ combiné à $1\,\mathrm{daN}=10\,\mathrm{N}$. Les deux grandeurs gardent des unités différentes.
 
 ### Q2
 
@@ -161,7 +162,7 @@ Le DT3.A présente des chevilles métalliques à expansion pour corps creux. Le 
 | HM 4 | 35 daN |
 | HM 5, HM 6, HM 8 | 65 daN |
 
-Les deux valeurs dépassent les 27,4 daN calculés, ainsi que les 27,9 daN repris en partie 3. Je propose la **HM 5**, de plus petit diamètre parmi les trois types donnés à 65 daN.
+Les deux valeurs dépassent les 27,4 daN calculés, ainsi que les 27,9 daN repris en partie 3. La HM 4 ne donne qu’un rapport d’environ 1,25 entre sa rupture moyenne (35 daN) et 27,9 daN, contre environ 2,3 pour la HM 5 (65 daN). Je propose la **HM 5**, de plus petit diamètre parmi les trois types donnés à 65 daN.
 
 Par exemple, la **HM 5 × 37 S** avec vis (article 62310) serre de 6 à 15 mm et accepte une pièce d’au plus 19 mm. Le DT3.B indique un perçage de diamètre 10 mm et de profondeur minimale 47 mm. Il faut vérifier ces cotes et le dégagement pour l’expansion au droit de la patte.
 
@@ -566,7 +567,7 @@ $$6{,}37\,\mathrm{mm}<8{,}33\,\mathrm{mm}$$
 
 À portée, appuis et charges identiques, la flèche d’une poutre de section constante en flexion élastique varie en raison inverse de sa rigidité $EI_{Gz}$. Pour un même acier, on peut donc augmenter le moment quadratique.
 
-Je propose de **doubler le montant M48 au droit de chaque fixation**, en assemblant deux profilés dos à dos sur leur hauteur. La fixation doit transmettre l’effort aux deux profilés afin qu’ils travaillent ensemble.
+Je propose de **doubler le montant M48 sur toute sa hauteur, de A à B**, en assemblant deux profilés dos à dos. Un renfort limité au droit de la fixation haute n’agirait guère sur la zone de flèche maximale, à 1,65 m de A. La fixation doit transmettre l’effort aux deux profilés afin qu’ils travaillent ensemble.
 
 Dans le modèle idéal de deux montants identiques se partageant également la charge, la rigidité totale double. À titre d’estimation dans ce modèle,
 
@@ -574,7 +575,7 @@ $$f_{\mathrm{double}}\simeq\frac{f_{\max}}{2}$$
 
 $$f_{\mathrm{double}}\simeq3{,}19\,\mathrm{mm}$$
 
-Cette estimation suppose une liaison et un partage des efforts efficaces. Le montant simple satisfait déjà au critère de Q14.
+Cette estimation suppose une liaison et un partage des efforts efficaces, sur toute la portée entre A et B. Le montant simple satisfait déjà au critère de Q14.
 
 ## Bilan
 
