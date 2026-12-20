@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_generale_mathematiques-septembre-metropole-la-reunion_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -234,7 +235,7 @@ On trouve environ 139,91 cm. **Chaque barre de maintien mesure donc environ 140 
 
 #### Solution
 
-La traverse de 384 cm tient dans une poutre de 4 m à 12,99 €. Chacun des quatre pieds de 342 cm tient dans une poutre de 3,5 m à 11,75 €. Toute poutre vendue mesure au plus 4 m, alors que deux pièces de cette catégorie demanderaient au moins 6,84 m. Il faut donc cinq poutres, choisies aux plus petits prix qui conviennent.
+La traverse de 384 cm tient dans une poutre de 4 m à 12,99 €. Chacun des quatre pieds de 342 cm tient dans une poutre de 3,5 m à 11,75 €. Toute poutre vendue mesure au plus 4 m. Or deux quelconques des cinq pièces (la traverse et les quatre pieds) mesurent chacune au moins 3,42 m, donc au total au moins 6,84 m : aucune poutre ne peut en porter deux. Il faut donc cinq poutres, choisies aux plus petits prix qui conviennent.
 
 Les deux renforts demandent ensemble environ 2,80 m. Une barre de 3 m à 6,99 € suffit. Si l’on achète deux barres, même le choix de deux barres de 1,5 m revient à 7,78 €. Les barres de 1,5 m et de 2 m permettent chacune une seule découpe d’environ 140 cm. Le prix d’une barre de 3 m est donc le plus bas pour les deux renforts.
 
