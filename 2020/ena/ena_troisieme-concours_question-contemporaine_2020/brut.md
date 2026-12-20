@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_troisieme-concours_question-contemporaine_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c42482e0725f7cef14e4b9f684e794fea4866a1c#diff-622b25826f473a8cdf9ed65380defd669180241b6ee1a6cebb86c56eb2ed20c8) |
 
 **Problématique** : Comment faire peser le savoir des experts sur la décision publique sans leur transférer le choix des fins communes ni permettre aux gouvernants de se dérober à leur responsabilité ?
 
