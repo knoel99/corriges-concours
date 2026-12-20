@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_francais-19-profrqgcme1_2019/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e52feba77cb3d878f3b9962c8a7d31d61caadd60#diff-feaa4573b5636c98dbe22fceee66dddcad75b965ea7b7e11ef837d38c311f137) |
 
 ## Présentation du sujet
 
