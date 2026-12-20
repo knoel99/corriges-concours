@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_externe_questions-sociales_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3565c8fd9c37bd7d0be823510dcd0e9a2cc27bb#diff-a4e19769cae0d63ff0e5b43c2403ad84e1a4f7f8ce852770060cb8d18123ecd1) |
 
 **Problématique** : Comment garantir, au titre de la solidarité nationale, un accompagnement conforme au projet de vie de la personne âgée, alors que les besoins, les ressources des familles et l’offre de services diffèrent selon les territoires ?
 
