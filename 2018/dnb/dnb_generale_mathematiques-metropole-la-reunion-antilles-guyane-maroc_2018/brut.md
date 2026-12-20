@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_mathematiques-metropole-la-reunion-antilles-guyane-maroc_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -17,7 +18,7 @@ Les repères Q1 à Q30 suivent l’ordre de l’énoncé. Chaque solution repren
 ### Q1
 #### Solution
 
-**1.** Sur la carte, Pyeongchang se situe à peu près à mi-chemin entre les parallèles de $30^\circ$ et $40^\circ$ nord. Les méridiens sont espacés de $15^\circ$ et le point est presque à mi-distance de ceux de $120^\circ$ et $135^\circ$ est. On lit une **latitude d’environ 35° nord** et une **longitude d’environ 128° est**.
+**1.** Sur la carte, Pyeongchang se situe entre les parallèles de $30^\circ$ et $40^\circ$ nord, plus près de $40^\circ$. Les méridiens sont espacés de $15^\circ$ et le point est presque à mi-distance de ceux de $120^\circ$ et $135^\circ$ est. On lit une **latitude d’environ 37° nord** et une **longitude d’environ 128° est**.
 
 ### Q2
 #### Solution
@@ -90,12 +91,12 @@ E_G &= 89-32 \\
 \end{aligned}
 $$
 
-**L’étendue est plus grande à Lyon.** L’écart entre la journée la plus chargée en PM10 et la moins chargée y est supérieur de $28\ \mu\mathrm{g}/\mathrm{m}^3$ à celui de Grenoble.
+**L’étendue est plus grande à Lyon.** L’écart entre la journée la plus chargée en PM10 et la moins chargée y est supérieur de $28\ \mu\mathrm{g}/\mathrm{m}^3$ à celui de Grenoble. Les concentrations de Lyon sont donc plus dispersées que celles de Grenoble : les niveaux journaliers y ont été plus contrastés.
 
 ### Q6
 #### Solution
 
-**3.** À Lyon, la médiane des dix relevés est de $83{,}5\ \mu\mathrm{g}/\mathrm{m}^3$. Au moins cinq relevés atteignent ou dépassent cette valeur, elle-même strictement supérieure à $80\ \mu\mathrm{g}/\mathrm{m}^3$.
+**3.** À Lyon, la médiane des dix relevés est de $83{,}5\ \mu\mathrm{g}/\mathrm{m}^3$. Elle est la demi-somme des 5e et 6e valeurs rangées par ordre croissant : la 6e valeur vaut donc au moins $83{,}5\ \mu\mathrm{g}/\mathrm{m}^3$, et les cinq plus grandes valeurs (rangs 6 à 10) sont toutes supérieures à $80\ \mu\mathrm{g}/\mathrm{m}^3$.
 
 **L’affirmation est exacte. Le seuil a été dépassé au moins cinq jours à Lyon.**
 
@@ -425,4 +426,4 @@ $$
 
 La boule occupe environ **90,7 %** du trophée. À Lyon, la moyenne et l’étendue sont supérieures à celles de Grenoble, et la médiane garantit au moins cinq dépassements du seuil. Théo a la plus grande probabilité d’écouter du rock.
 
-En géométrie, seul l’angle proposé par Sophie est droit. Le programme de calcul donne $8(x+2)$. Le tracé avec Scratch réduit les longueurs dans le rapport $2/3$ et les aires dans le rapport $4/9$. Pour la toupie, la durée de rotation est proportionnelle à la vitesse initiale.
+En géométrie, seul l’angle proposé par Sophie est droit. Le programme de calcul donne $8(x+2)$. Le tracé avec Scratch réduit les longueurs dans le rapport $2/3$ et les aires dans le rapport $4/9$. Pour la toupie, dans ce modèle, la durée de rotation est proportionnelle à la vitesse initiale.
