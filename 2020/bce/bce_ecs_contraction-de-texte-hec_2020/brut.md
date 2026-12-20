@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_ecs_contraction-de-texte-hec_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/60b700071ba115e3725d21cb46b711a43792acdf#diff-522876ec405b45b7b2aee91d78de97d70d83269a65f4454b0b3802d7c05ab2b1) |
 
 **Problématique** : Comment la littérature peut-elle encore éclairer et transformer l’existence quand les sciences lui disputent son autorité et que certains écrivains lui dénient tout pouvoir ?
 
