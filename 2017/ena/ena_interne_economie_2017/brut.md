@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_interne_economie_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/edecaf329faac87c9cd61a9dfdd0bfc89ba571b7#diff-35069e876e8c14b4408bde41c293ebc8defc1a07af09ecdf9fbd23f0201cb0fb) |
 
 **Problématique** : Quel soutien au coût du travail et à la recherche conserver pour modifier effectivement les décisions des entreprises sans accroître durablement la dépense publique ?
 
