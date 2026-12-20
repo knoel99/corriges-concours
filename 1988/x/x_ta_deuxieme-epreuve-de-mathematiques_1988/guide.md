@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_ta_deuxieme-epreuve-de-mathematiques_1988/guide.md) |
 
 ## Présentation du sujet
 
@@ -146,7 +147,7 @@ $$
 
 **I.1 d)** Par parité, la série de $u$ a pour coefficients de cosinus les $A_n$ et ses coefficients de sinus sont nuls. La série de $v$ a pour coefficients de sinus les $B_n$ et ses coefficients de cosinus sont nuls.
 
-Pour justifier la convergence, soit $w$ l'une des deux fonctions. Posons $m_t=(w(t+)+w(t-))/2$ et notons $S_Nw$ la somme de Fourier jusqu'à l'ordre $N$. La somme finie des exponentielles donne le noyau
+Pour justifier la convergence, soit $w$ l'une des deux fonctions, de classe $\mathcal C^1$ par morceaux (Q2). Posons $m_t=(w(t+)+w(t-))/2$ et notons $S_Nw$ la somme de Fourier jusqu'à l'ordre $N$. La somme finie des exponentielles donne le noyau
 
 $$
 D_N(s)=1+2\sum_{n=1}^N\cos(ns).
@@ -291,7 +292,7 @@ $$
 
 On fixe $x\in]-1,1[$. On note $F(x)$ et $G(x)$ les intégrales des fonctions introduites respectivement en Q8 et Q15. Dans les deux cas, le domaine d'intégration est $[0,+\infty[$.
 
-**Rappel de cours.** Pour une somme géométrique finie, le reste s'obtient en multipliant le premier terme omis par l'inverse de $1$ moins la raison. Avec une intégrale impropre, on peut intégrer la somme finie puis montrer que l'intégrale du reste tend vers zéro. La majoration porte alors directement sur l'erreur du calcul de l'intégrale.
+**Rappel de cours.** Pour une série géométrique de raison $q$, le reste après le terme d'indice $p$ s'obtient en multipliant le premier terme omis par l'inverse de $1$ moins la raison. Avec une intégrale impropre, on peut intégrer la somme finie puis montrer que l'intégrale du reste tend vers zéro. La majoration porte alors directement sur l'erreur du calcul de l'intégrale.
 
 ### Q8
 
@@ -311,7 +312,7 @@ L'exponentielle est intégrable, puisque $1-|x|>0$. **L'intégrale qui définit 
 ### Q9
 
 > [!INDICATION]
-> Choisir un changement de variable dont la dérivée fait apparaître le cosinus hyperbolique du numérateur.
+> Choisir un changement de variable dont la dérivée fait apparaître un cosinus hyperbolique : celui du dénominateur pour $F(0)$, celui du numérateur pour $F(1/2)$.
 
 > [!INDICATION]
 > Utiliser une identité hyperbolique pour obtenir une fraction rationnelle du type $1/(1+u^2)$ après un changement d'échelle.
@@ -554,7 +555,7 @@ $$
 B(x)=\int_0^\infty\frac{t\cosh(xt)}{\sinh t}\,dt.
 $$
 
-**Rappel de cours.** Pour une intégrale à paramètre, on peut commencer par dériver une intégrale sur un segment. Si les dérivées ainsi obtenues convergent uniformément sur un segment de paramètres, leurs intégrales en ce paramètre convergent aussi. Le théorème fondamental de l'analyse permet alors de retrouver la dérivée de la fonction limite.
+**Rappel de cours.** Pour une intégrale à paramètre, on peut commencer par dériver une intégrale sur un segment. Si les fonctions convergent en un point et si leurs dérivées convergent uniformément sur un segment de paramètres, la limite est dérivable sur ce segment, de dérivée la limite des dérivées. Le théorème fondamental de l'analyse permet alors de retrouver la dérivée de la fonction limite.
 
 ### Q18
 
@@ -563,7 +564,7 @@ $$
 
 #### Solution
 
-**III.1** En zéro, les deux intégrandes tendent respectivement vers $0$ et $1$, car $\sinh t/t\to1$ et les deux cosinus hyperboliques tendent vers l'unité.
+**III.1** En zéro, les deux intégrandes tendent respectivement vers $0$ et $1$ : pour $A$, $t\sinh(xt)/\cosh t\sim xt^2$ ; pour $B$, $t\cosh(xt)/\sinh t\to1$, car $\sinh t/t\to1$ et $\cosh(xt)\to1$.
 
 Pour $t\ge1$, les estimations de Q8 et Q15 sur les fonctions hyperboliques majorent leurs modules par $C t e^{-(1-|x|)t}$, où $C=2/(1-e^{-2})$ convient pour les deux. Cette fonction est intégrable puisque $|x|<1$. **Les deux intégrales convergent absolument.**
 
@@ -616,7 +617,7 @@ $$
 
 Les dérivées convergent donc uniformément sur $[-r,r]$, et les limites $A$ et $B$ y sont continues.
 
-Par convergence des intégrales, $F_n(x)\to F(x)$ et $G_n(x)\to G(x)$.
+Par convergence des intégrales, $F_n(x)\to F(x)$. Pour $G_n$, les morceaux omis vérifient $\left|\int_0^{1/n}\frac{\sinh(xt)}{\sinh t}\,dt\right|\le\frac1n$ (car $|g|\le1$ par Q17) et $\int_n^\infty$ tend vers zéro : $G_n(x)\to G(x)$.
 
 Par exemple, pour $F_n$, le contrôle du passage à la limite vaut pour les deux signes de $x$ puisque
 

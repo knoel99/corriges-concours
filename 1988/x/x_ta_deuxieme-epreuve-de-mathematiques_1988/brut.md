@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_ta_deuxieme-epreuve-de-mathematiques_1988/brut.md) |
 
 ## Présentation du sujet
 
@@ -109,7 +110,7 @@ $$
 
 **I.1 d)** Par parité, la série de $u$ a pour coefficients de cosinus les $A_n$ et ses coefficients de sinus sont nuls. La série de $v$ a pour coefficients de sinus les $B_n$ et ses coefficients de cosinus sont nuls.
 
-Pour justifier la convergence, soit $w$ l'une des deux fonctions. Posons $m_t=(w(t+)+w(t-))/2$ et notons $S_Nw$ la somme de Fourier jusqu'à l'ordre $N$. La somme finie des exponentielles donne le noyau
+Pour justifier la convergence, soit $w$ l'une des deux fonctions, de classe $\mathcal C^1$ par morceaux (Q2). Posons $m_t=(w(t+)+w(t-))/2$ et notons $S_Nw$ la somme de Fourier jusqu'à l'ordre $N$. La somme finie des exponentielles donne le noyau
 
 $$
 D_N(s)=1+2\sum_{n=1}^N\cos(ns).
@@ -415,7 +416,7 @@ $$
 
 #### Solution
 
-**III.1** En zéro, les deux intégrandes tendent respectivement vers $0$ et $1$, car $\sinh t/t\to1$ et les deux cosinus hyperboliques tendent vers l'unité.
+**III.1** En zéro, les deux intégrandes tendent respectivement vers $0$ et $1$ : pour $A$, $t\sinh(xt)/\cosh t\sim xt^2$ ; pour $B$, $t\cosh(xt)/\sinh t\to1$, car $\sinh t/t\to1$ et $\cosh(xt)\to1$.
 
 Pour $t\ge1$, les estimations de Q8 et Q15 sur les fonctions hyperboliques majorent leurs modules par $C t e^{-(1-|x|)t}$, où $C=2/(1-e^{-2})$ convient pour les deux. Cette fonction est intégrable puisque $|x|<1$. **Les deux intégrales convergent absolument.**
 
@@ -459,7 +460,7 @@ $$
 
 Les dérivées convergent donc uniformément sur $[-r,r]$, et les limites $A$ et $B$ y sont continues.
 
-Par convergence des intégrales, $F_n(x)\to F(x)$ et $G_n(x)\to G(x)$. Le passage à la limite dans les identités de calcul intégral pour $F_n(x)-F_n(0)$ et $G_n(x)-G_n(0)$ donne
+Par convergence des intégrales, $F_n(x)\to F(x)$. Pour $G_n$, les morceaux omis vérifient $\left|\int_0^{1/n}\frac{\sinh(xt)}{\sinh t}\,dt\right|\le\frac1n$ (car $|g|\le1$ par Q17) et $\int_n^\infty$ tend vers zéro : $G_n(x)\to G(x)$. Le passage à la limite dans les identités de calcul intégral pour $F_n(x)-F_n(0)$ et $G_n(x)-G_n(0)$ donne
 
 $$
 F(x)-F(0)=\int_0^x A(s)\,ds.
@@ -495,4 +496,4 @@ $$
 
 ## Bilan
 
-Les évaluations ponctuelles des séries de Fourier donnent les sommes rationnelles nécessaires au calcul de $F$ et $G$. La majoration intégrable des restes géométriques justifie ces calculs. Les bornes uniformes sur les segments en $x$ donnent ensuite les intégrales $A$ et $B$ par dérivation.
+Les évaluations ponctuelles des séries de Fourier donnent les sommes de fractions rationnelles en $x$ nécessaires au calcul de $F$ et $G$. La majoration intégrable des restes géométriques justifie ces calculs. Les bornes uniformes sur les segments en $x$ donnent ensuite les intégrales $A$ et $B$ par dérivation.
