@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bel/bel_bl_sociologie-oral-commun-14-juin-dossier-2_2024/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/37730bcd1ccab72b010a0249a95bd667ac09882c#diff-44e3a00a17a4542dc056992d7494d7e6f6b407e6215b2a3416de448eddc0dd77) |
 
 **Problématique** : Dans quelle mesure les rapports au temps, loin de tenir aux tempéraments individuels, sont-ils à la fois le produit des positions occupées dans l'espace social et un principe de classement qui contribue à reproduire ces positions ?
 

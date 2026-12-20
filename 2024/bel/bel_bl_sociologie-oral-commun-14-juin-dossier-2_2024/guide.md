@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bel/bel_bl_sociologie-oral-commun-14-juin-dossier-2_2024/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/37730bcd1ccab72b010a0249a95bd667ac09882c#diff-c297d69fd17833bef365eb9dd8df96b7bc967c437360802436c3a401200fb89b) |
 
 ## Présentation du sujet
 
