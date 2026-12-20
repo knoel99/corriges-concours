@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_sciences_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -36,7 +37,7 @@ L’azote mentionné ici peut être absorbé sous forme d’ions dissous, comme 
 ### Q2
 
 > [!INDICATION]
-> Repérer sur la photo la zone reconnue à ses poils et celle située près de l’extrémité. Chercher quelle partie de la racine touche l’eau dans chaque tube.
+> Repérer sur la photo la zone reconnaissable à ses poils absorbants et celle située près de l’extrémité. Chercher quelle partie de la racine touche l’eau dans chaque tube.
 
 > [!INDICATION]
 > Comparer les tubes 2 et 3. Lequel de ces montages donne accès à de l’eau minéralisée et quelle partie de la racine en profite ?
@@ -85,7 +86,7 @@ Au bout de quelques jours, comparer la survie et le développement dans les troi
 
 #### Solution
 
-Dans le document 4, la culture témoin produit en moyenne **environ 6 g de matière sèche par plant de pois chiche**. Un ajout d’engrais azoté porte cette production à **environ 12 g par plante**, et l’ajout de bactéries sans engrais à **environ 10 g par plante**. Les deux cultures produisent davantage que le témoin et le gain est plus important avec l’engrais. D’après le document 3, un apport d’engrais azoté fournit de l’azote aux céréales, mais le surplus peut être entraîné dans les cours d’eau et perturber les écosystèmes. L’autre pratique consiste à cultiver une légumineuse avant les céréales. Dans ses nodosités, les bactéries du genre *Rhizobium* transforment le diazote de l’air du sol en formes utilisables par les plantes. Après la récolte de la légumineuse, ses feuilles, racines et nodosités laissées dans le sol libèrent de l’azote en se décomposant. La céréale suivante utilise alors cet azote, ce qui **permet de réduire les apports d’engrais azoté**.
+Dans le document 4, la culture témoin produit en moyenne **environ 5,5 g de matière sèche par plant de pois chiche**. Un ajout d’engrais azoté porte cette production à **environ 11,5 g par plante**, et l’ajout de bactéries sans engrais à **environ 10 g par plante**. Les deux cultures produisent davantage que le témoin : l’engrais ajoute environ 6 g, les bactéries environ 4,5 g, soit les trois quarts de ce gain, sans engrais ajouté. D’après le document 3, un apport d’engrais azoté fournit de l’azote aux céréales, mais le surplus peut être entraîné dans les cours d’eau et perturber les écosystèmes. L’autre pratique consiste à cultiver une légumineuse avant les céréales. Dans ses nodosités, les bactéries du genre *Rhizobium* transforment le diazote de l’air du sol en formes utilisables par les plantes. Après la récolte de la légumineuse, ses feuilles, racines et nodosités laissées dans le sol libèrent de l’azote en se décomposant. La céréale suivante utilise alors cet azote, ce qui **permet de réduire les apports d’engrais azoté**.
 
 > [!METHODE]
 > La matière sèche est ce qui reste après retrait de l’eau. Elle permet ici de comparer la production des pois chiches dans les trois conditions. Les valeurs chiffrées concernent les pois chiches. Le texte sur la rotation explique comment les résidus de la légumineuse peuvent nourrir la céréale suivante.

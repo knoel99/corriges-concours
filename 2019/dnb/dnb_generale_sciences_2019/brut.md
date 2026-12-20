@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_sciences_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -52,7 +53,7 @@ Après quelques jours, comparer la survie et le développement des plantules. **
 
 #### Solution
 
-Dans le document 4, les pois chiches produisent en moyenne **environ 12 g de matière sèche par plante** avec l’engrais azoté, **10 g par plante** avec ajout de bactéries et sans engrais, et **environ 6 g par plante** dans la culture témoin, sans ajout d’engrais ni de bactéries. Les deux ajouts améliorent la production dans cet essai, avec un gain plus élevé pour l’engrais. Pour les céréales, le document 3 indique qu’un excès d’engrais azoté peut rejoindre les cours d’eau et perturber les écosystèmes. L’autre pratique consiste à cultiver une légumineuse avant la céréale. Les bactéries du genre *Rhizobium*, dans les nodosités de ses racines, transforment le diazote de l’air du sol en formes azotées utilisables par les végétaux. Après la récolte de la légumineuse, la décomposition de ses résidus rend de l’azote disponible pour la céréale suivante. **Cette rotation peut donc réduire les apports d’engrais azoté.**
+Dans le document 4, les pois chiches produisent en moyenne **environ 11,5 g de matière sèche par plante** avec l’engrais azoté, **10 g par plante** avec ajout de bactéries et sans engrais, et **environ 5,5 g par plante** dans la culture témoin, sans ajout d’engrais ni de bactéries. Les deux ajouts améliorent la production dans cet essai : l’engrais ajoute environ 6 g par rapport au témoin, les bactéries environ 4,5 g, soit les trois quarts de ce gain, sans engrais ajouté. Ces mesures portent sur le pois chiche lui-même : le bénéfice pour la céréale suivante n’est pas chiffré dans les documents. Pour les céréales, le document 3 indique qu’un excès d’engrais azoté peut rejoindre les cours d’eau et perturber les écosystèmes. L’autre pratique consiste à cultiver une légumineuse avant la céréale. Les bactéries du genre *Rhizobium*, dans les nodosités de ses racines, transforment le diazote de l’air du sol en formes azotées utilisables par les végétaux. Après la récolte de la légumineuse, la décomposition de ses résidus rend de l’azote disponible pour la céréale suivante. **Cette rotation peut donc réduire les apports d’engrais azoté.**
 
 ## Physique-chimie
 
@@ -74,7 +75,7 @@ Dans le document 4, les pois chiches produisent en moyenne **environ 12 g de mat
 
 **2c.** Entre 1810 et 1950, la teneur en CO₂ passe d’environ $0{,}0285\,\%$ à $0{,}031\,\%$. Entre 1950 et 2010, elle passe d’environ $0{,}031\,\%$ à $0{,}039\,\%$. La hausse est plus importante sur la seconde période, qui est plus courte. **Le pourcentage augmente donc plus rapidement après 1950.**
 
-**2d.** En prolongeant par une droite la tendance entre 2000 et 2010, on reporte une hausse d’environ $0{,}002$ point de pourcentage sur les dix années suivantes. On estime ainsi la teneur en CO₂ **à environ $0{,}041\,\%$ en 2020**. Cette extrapolation suppose que le rythme de hausse se maintient après 2010. Une variation de ce rythme modifierait la valeur obtenue.
+**2d.** En prolongeant par une droite la tendance entre 2000 et 2010, on reporte une hausse d’environ $0{,}002$ point de pourcentage sur les dix années suivantes. On estime ainsi la teneur en CO₂ **à environ $0{,}041\,\%$ en 2020**. Cette extrapolation suppose que le rythme de hausse se maintient après 2010 ; or la courbe accélère depuis 1950, si bien qu’un rythme constant risque de sous-estimer la valeur réelle. La hausse de $0{,}002$ point repose en outre sur deux lectures approchées, donc peu précises. Une variation de ce rythme modifierait la valeur obtenue.
 
 ### Q3
 
