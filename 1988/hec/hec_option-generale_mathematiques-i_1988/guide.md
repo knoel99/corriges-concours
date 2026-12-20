@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/hec/hec_option-generale_mathematiques-i_1988/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c91c78358ca2cb0c1160c8dd136f9b26132658f0#diff-6d9e4307cb501579b9fd5795efd72ece6f1708282bf9530900733a11f846b61d) |
 
 ## Présentation du sujet
 
