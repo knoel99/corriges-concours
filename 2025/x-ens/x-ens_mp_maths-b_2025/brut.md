@@ -6,13 +6,14 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/38d4ecb81a1bca4af525947dd16a7e72ddc46bb6#diff-8e536b58de1ff7190fc93aafe8f93117753fbfcc5450184b718806a4e2400075) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/x-ens/x-ens_mp_maths-b_2025/brut.md) |
 
 ## Première partie
 
 ### Q1
 #### Solution
 
-**1a.** Soient $c_1<\cdots<c_m$ les points d’annulation retenus pour $h$. Les ordres $k_i$ ont pour somme $N+1$. Considérons un nœud $c_i$ tel que $k_i\ge 2$. En ce point, les dérivées de $h'$ d’ordres $0$ à $k_i-2$ s’annulent. De plus, le théorème de Rolle donne un zéro de $h'$ dans chaque intervalle ouvert $]c_i,c_{i+1}[$. Ces nouveaux points sont distincts entre eux et des $c_i$. L’ordre total ainsi obtenu est
+**1a.** Soient $c_1<\cdots<c_m$ les points d’annulation retenus pour $h$. Les ordres $k_i$ ont pour somme $N+1$. Considérons un nœud $c_i$ tel que $k_i\ge 2$. En ce point, les dérivées de $h'$ d’ordres $0$ à $k_i-2$ s’annulent. De plus, comme $h(c_i)=h(c_{i+1})=0$, le théorème de Rolle donne un zéro de $h'$ dans chaque intervalle ouvert $]c_i,c_{i+1}[$. Ces nouveaux points sont distincts entre eux et des $c_i$. L’ordre total ainsi obtenu est
 
 $$\sum_{i=1}^m(k_i-1)+(m-1)=N.$$
 
@@ -20,7 +21,7 @@ $$\sum_{i=1}^m(k_i-1)+(m-1)=N.$$
 
 **1b.** On applique 1a successivement à $h$ puis à ses dérivées jusqu’à $h^{(N-1)}$. On obtient pour $h^{(N)}$ une annulation d’ordre un. Il existe donc $c\in[a,b]$ tel que
 
-$$\boxed{h^{(N)}(c)=0}$$
+$$\boxed{h^{(N)}(c)=0.}$$
 
 ### Q2
 #### Solution
@@ -280,7 +281,7 @@ Posons $(\lambda)_0=1$ et $(\lambda)_k=\lambda(\lambda+1)\cdots(\lambda+k-1)$ po
 
 $$(1-u)^{-\lambda}=\sum_{k=0}^\infty\frac{(\lambda)_k}{k!}u^k.$$
 
-Prenons $u=2xr-r^2$. Pour $|r|$ assez petit, $2|x||r|+|r|^2<1$. Après développement de chaque puissance de $u$, la somme des valeurs absolues des termes est majorée par la série précédente évaluée en $2|x||r|+|r|^2$. On peut donc regrouper les termes par puissances de $r$. **La fonction $r\mapsto F_\lambda(x,r)$ est développable en série entière au voisinage de zéro.**
+Prenons $u=2xr-r^2$. Pour $|r|$ assez petit, $2|x||r|+|r|^2<1$. Après développement de chaque puissance de $u$, la somme des valeurs absolues des termes est majorée par la série précédente évaluée en $2|x||r|+|r|^2$. La famille de ces termes est donc sommable et le théorème de sommation par paquets permet de les regrouper par puissances de $r$. **La fonction $r\mapsto F_\lambda(x,r)$ est développable en série entière au voisinage de zéro.**
 
 ### Q16
 #### Solution
@@ -457,7 +458,7 @@ D’après 16b et 17e, les polynômes $A_i^{(\lambda)}/d_i^{(\lambda)}$ constitu
 
 Pour tout $r\in{]-1,1[}$, le polynôme $X-r$ est $N$-conductif. En effet, l’interpolant $H(f,X-r)$ est la constante $f(r)\ge 0$. Pour une famille de $k$ points, notons $\mathbf 1$ la colonne de taille $k$ dont chaque composante vaut un. La matrice obtenue est $f(r)\mathbf 1\mathbf 1^T$, positive par 18a.
 
-Ainsi $P_{n-1}=X-r_n$ est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
+Ainsi $P_{n-1}=X-r_n$ est $N$-conductif. Soit $1\le j\le n-1$ tel que $P_j$ soit $N$-conductif. Son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
 
 $$P_{j-1}=P_j\cdot(X-r_j)$$
 
