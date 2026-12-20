@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/dnb/dnb_generale_francais-25-genfrdame1_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -200,7 +201,7 @@ On écrit **attendait**.
 
 - **Le sujet.** Qu’est-ce qui m’attendait ? Rien. Le sujet est le pronom indéfini « rien », accompagné de la négation « ne » : il commande la troisième personne du singulier.
 - **La terminaison.** À l’imparfait, la troisième personne du singulier se termine par « -ait ».
-- **Les autres propositions.** « Attendais » supposerait le sujet « je » ou « tu » : or « m’ » n’est pas le sujet, c’est le complément d’objet direct (rien n’attendait qui ? moi). « Attendaient » supposerait un sujet au pluriel, absent de la proposition.
+- **Les autres propositions.** « Attendais » supposerait le sujet « je » ou « tu » : or « m’ » n’est pas le sujet, c’est le complément d’objet direct (on attend quelqu’un : ici, « moi »). « Attendaient » supposerait un sujet au pluriel, absent de la proposition.
 
 > [!PIEGE]
 > Un pronom complément placé juste devant le verbe (« me », « te », « le », « les », « nous », « vous ») fait écran : on est tenté d’accorder avec lui. Dans « il les regarde » ou « tu me parles », le verbe s’accorde avec son sujet, jamais avec ce pronom.
@@ -220,7 +221,7 @@ Passage : « mais je trouvais de la douceur à cette …… ». Propositions : �
 On écrit **nostalgie**.
 
 - **Le genre.** « Cette » annonce un nom féminin singulier.
-- **La finale.** Les noms féminins terminés par le son « i » s’écrivent « -ie » : « la vie », « la pluie », « la mélancolie ». « Nostalgi » est donc incomplet.
+- **La finale.** Les noms féminins terminés par le son « i » s’écrivent presque toujours « -ie » : « la vie », « la pluie », « la mélancolie ». « Nostalgi » est donc incomplet.
 - **Le « g ».** Devant « i », la lettre « g » se prononce comme le « j » de « jour » : « magie », « énergie ». On la retrouve dans les noms en « -algie », formés sur un mot grec qui signifie « douleur » : « névralgie », « nostalgie ». « Nostaljie » est donc faux.
 - **Le sens.** La nostalgie est un regret mélancolique : le mot répond à l’adjectif « mélancoliques », imprimé un peu plus haut.
 
@@ -267,7 +268,7 @@ D’après Simone de Beauvoir, *La Force de l’âge*, 1960.
 
 - **Trouver le sujet avant d’écrire une terminaison verbale.** Le sujet peut suivre le verbe (Q3) ; un pronom complément peut s’intercaler entre le sujet et le verbe (Q8) ; « rien », « personne », « tout » et « chacun » commandent la troisième personne du singulier.
 - **Chercher l’auxiliaire devant un participe passé.** Sans auxiliaire, il s’accorde avec le nom qu’il complète (Q2) ; avec « avoir », il s’accorde avec le complément d’objet direct placé avant le verbe (Q10). Le remplacement par « pris, prise » fait entendre le féminin.
-- **Distinguer les homophones par leur classe grammaticale**, puis vérifier par un remplacement : « à » et « les » (Q5), « avec » (Q6), « en direction de » (Q7).
+- **Distinguer les homophones par leur classe grammaticale**, puis vérifier par un remplacement ou une décomposition : « à » et « les » (Q5), « avec » (Q6), « en direction de » (Q7).
 - **S’appuyer sur les régularités et sur les familles de mots** : noms masculins en « -ier », noms féminins en « -ie », « escalade » pour « escalier » (Q4, Q9).
 - **Éliminer d’abord les formes qui n’existent pas** : « battut », « aus », « escaliés » ou « nostalgi » ne sont pas des mots du français.
 
