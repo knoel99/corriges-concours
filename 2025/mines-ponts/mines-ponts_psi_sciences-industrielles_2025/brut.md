@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0937e5c0c4bed877aa9fb66566ec9b6ec91dfdfa#diff-d1b82636f8aff465810ded1ab3af652e2eb44bdc9d719cd612b444955d43ff68) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/mines-ponts/mines-ponts_psi_sciences-industrielles_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -78,6 +79,8 @@ $$
 Sur la figure 5, $E$ est à la hauteur de $C$, donc $v=0$ à cet instant.
 
 La fermeture de Q6 donne $\delta'=Y-X\tan\alpha>0$, car les deux composantes $X,Y$ de $\overrightarrow{CB}$ sont positives et $\tan\alpha<0$. Il faut cocher **$\dot\lambda_2<0$ et $\dot\lambda_4=0$** dans la position dessinée.
+
+Cet arrêt de 4 est instantané. Le point $E$ étant à droite de $C$, on a $g>0$. Avec $v'=g$, il vient $g''=-g<0$ : la projection $g$ est maximale dans la position dessinée. Lors d'une rotation finie, $\lambda_4=x_E-g$ n'augmente donc qu'au second ordre, alors que 2 recule au premier ordre.
 
 ### Q6
 #### Solution
