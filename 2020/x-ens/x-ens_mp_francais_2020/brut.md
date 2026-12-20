@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp_francais_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e37896634a90c192cd21901e12968b0a282a2b69#diff-2aa5a94513cbd9dc45705e6f2b5a158516e5ec35012464d98e0e5dcdbcb0eee1) |
 
 **Problématique** : Comment le partage de la parole peut-il rendre les citoyens maîtres de leurs décisions quand l’art de se faire écouter donne tant de pouvoir sur eux ?
 
