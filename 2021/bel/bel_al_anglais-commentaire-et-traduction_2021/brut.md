@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_anglais-commentaire-et-traduction_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -25,7 +26,7 @@ Her opening sentences give us a practical demonstration of her fitness for the t
 
 There is real loss in the breaking of this rhythm. The “broken slumbers” of adult life (l. 9) belong to a world whose economic uncertainty emerges in four abrupt words after a dash, “before papa was ruined” (l. 11). The homely “papa” briefly lets us hear the child in a voice given to such elaborate expressions of distress as “the uneasy pillow of care”. Two habits survive, duly sorted into “former” and “latter”. Folding clothes keeps the past dear to her. Keeping a diary makes the past available to someone willing to pay for it.
 
-The diary was meant to help her discipline “the fallen nature which we all inherit from Adam” (l. 12). It takes just one line for that universal “we” to give way to “poor Me” (l. 13), with its conspicuous capital. When the plural returns in “we are not infrequently forgotten” (l. 17), it lends the weight of a general law to a very particular complaint. The litotes suggests how often she has had occasion to reflect on her relatives’ neglect. There is some justice in her complaint. The letter that breaks their silence asks her for a service.
+The diary had hitherto served mainly to help her discipline “the fallen nature which we all inherit from Adam” (l. 12). It takes just one line for that universal “we” to give way to “poor Me” (l. 13), with its conspicuous capital. When the plural returns in “we are not infrequently forgotten” (l. 17), it lends the weight of a general law to a very particular complaint. The litotes suggests how often she has had occasion to reflect on her relatives’ neglect. There is some justice in her complaint. The letter that breaks their silence asks her for a service.
 
 Miss Clack also knows how to make exclusion a mark of distinction. The “select circle” of English friends in Brittany (l. 18) sounds agreeably exclusive. A town chosen for economy becomes “a Patmos” (l. 20), the island where John receives his vision in the Book of Revelation. Surrounded by a “howling ocean of popery”, our Protestant exile is about to receive a letter from England. The sentence holds up the arrival of that modest item of post until the full grandeur of the biblical scene has been established. The same bathos brings together “a Protestant clergyman and a cheap market” (l. 19). The “inestimable advantages” of the town include the very satisfying discovery of how little things cost.
 
@@ -50,7 +51,7 @@ Collins has made the distance between a diamond and a cap-ribbon a measure of wh
 ### Q2
 #### Solution
 
-Quand nous sommes isolés et pauvres, il n’est pas rare qu’on nous oublie. Je vis à présent, par économie, dans une petite ville de Bretagne où réside un cercle choisi d’amis anglais, tous gens fort sérieux, et qui a pour avantages inestimables un pasteur protestant et un marché où l’on se fournit à bon compte.
+Quand nous sommes isolés et pauvres, il n’est pas rare qu’on nous oublie. Je vis à présent, par économie, dans une petite ville de Bretagne, habitée par un cercle choisi d’amis anglais, tous gens sérieux, et dotée des avantages inestimables d’un pasteur protestant et d’un marché où l’on se fournit à bon compte.
 
 Dans cette retraite — une autre Patmos au milieu de l’océan mugissant du papisme qui nous environne —, une lettre d’Angleterre m’est enfin parvenue. Je m’aperçois que M. Franklin Blake s’est soudain souvenu de mon insignifiante existence. Mon riche parent — que ne puis-je ajouter « mon parent riche en biens spirituels » ! — m’écrit sans même tenter de dissimuler qu’il attend quelque chose de moi. Il lui a pris fantaisie de raviver le déplorable scandale de la Pierre de Lune, et je dois l’y aider en relatant par écrit ce dont j’ai moi-même été témoin lorsque j’étais en visite chez ma tante Verinder, à Londres. Une rémunération pécuniaire m’est offerte — avec cette insensibilité qui est le propre des riches. Je dois rouvrir des plaies que le Temps a tout juste refermées, je dois évoquer les souvenirs les plus douloureux qui soient — et, cela fait, je dois m’estimer dédommagée par une nouvelle déchirure, sous la forme du chèque de M. Blake. Ma nature est faible. Il me fallut livrer un rude combat avant que l’humilité chrétienne ne triomphât de l’orgueil coupable et que l’abnégation n’acceptât le chèque.
 
