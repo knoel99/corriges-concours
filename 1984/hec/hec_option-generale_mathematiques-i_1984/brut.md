@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1984/hec/hec_option-generale_mathematiques-i_1984/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/48f132ff3db0fc0f062fbd4836bbc03f1e560021#diff-5c9bcfc19e6462a72e83745fd082572a24e0aaeaced896adcd0e87a82804410e) |
 
 ## Présentation du sujet
 
