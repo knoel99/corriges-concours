@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bb780345ef89ac04abb3a3e791b2988705e4bcf9#diff-afee327149536a20f99be652a9667c7baf51b75ed1a4404d7a8644ed389384ac) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_mpi_informatique_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -494,7 +495,7 @@ done;
 
 Si `dmin` est finie, tout préfixe d'un plus court chemin augmentant réalise la distance de son dernier sommet. Sinon on pourrait raccourcir le trajet orienté jusqu'au blanc libre. Un tel chemin figure donc en entier dans $G_{\mathrm{HK}}$ et la recherche en trouve au moins un.
 
-Une recherche infructueuse a épuisé les prolongements utilisables ; retirer ensuite des sommets ne peut en créer. On obtient donc une famille **maximale pour l'inclusion**, ce qui suffit pour la suite. Le « plus grand ensemble » au sens du cardinal n'est pas garanti par la procédure prescrite : sur la chaîne $b_1-n_1-b_2-n_2$, couplage vide, choisir $n_1-b_2$ bloque les deux chemins disjoints $n_1-b_1$ et $n_2-b_2$.
+Une recherche infructueuse a épuisé les prolongements utilisables ; retirer ensuite des sommets ne peut en créer. On obtient donc une famille **maximale pour l'inclusion**, ce qui suffit pour la suite. Le « plus grand ensemble » au sens du cardinal n'est pas garanti par la procédure prescrite. Sur la chaîne $b_1-n_1-b_2-n_2$ avec couplage vide, choisir $n_1-b_2$ interdit tout second chemin. Les chemins $n_1-b_1$ et $n_2-b_2$ étaient pourtant disjoints.
 
 ### Q29
 #### Solution
@@ -575,9 +576,9 @@ Tout camion horizontal passe par le milieu de la barre de cinq cases ; le seul c
 ### Q34
 #### Solution
 
-Numérotons de 0 ($a$) à 6 ($b$). Si $a$ est bloquée, placer deux camions force les triples $[1,3]$ et $[4,6]$ : **$b$ est bloquée pour le récepteur**.
+Numérotons de 0 ($a$) à 6 ($b$). Si $a$ est bloquée, placer deux camions force les triples $[1,3]$ et $[4,6]$. **La case $b$ est alors bloquée pour le récepteur.**
 
-Si $a$ est libre, $[0,2]$ et $[3,5]$ laissent **$b$ libre pour le récepteur**.
+Si $a$ est libre, on place les triples $[0,2]$ et $[3,5]$. **La case $b$ reste libre pour le récepteur.**
 
 ### Q35
 #### Solution
@@ -640,7 +641,7 @@ On réduit **Planar 3SAT à 3CASSE**. On appelle port disponible en sortie un po
 Une ligne de quatre cases avec un camion laisse disponible au choix l'une ou l'autre extrémité, mais jamais les deux : c'est un sélecteur de polarité. Pour une variable à trois occurrences, il faut deux sorties de même signe et une de signe opposé. Voici une réalisation avec des ports bien séparés. Prolonger de trois cases la tige de Q36 au-delà de $a$, d'extrémité nouvelle $a'$. La capacité est au plus 6 (20 cases). Les deux configurations de Q36 donnent six camions :
 
 - sorties $b,c$ disponibles : utiliser le placement qui couvre $a$ et ajouter un camion sur les trois cases neuves ;
-- sortie $a'$ disponible : utiliser le placement qui évite $a$ et occupe $b,c$, puis un camion sur $a$ et les deux premières cases neuves.
+- sortie $a'$ disponible : utiliser le placement qui évite $a$ et occupe $b,c$. Ajouter un camion sur $a$ et les deux premières cases neuves.
 
 À six camions, $a'$ et $b$ ne peuvent être disponibles ensemble : les 18 autres cases devraient être couvertes ; le camion au bout de la tige serait forcé sur $a$ et les deux premières cases neuves. Il resterait le problème impossible de Q36 avec $a$ et $b$ interdits. Même preuve avec $c$.
 
@@ -654,7 +655,7 @@ Aux croisements, remplacer localement les deux fils par un carré logique planai
 
 La sortie à l'est vaut $s\oplus v=u$ et celle du sud vaut $s\oplus u=v$, par addition modulo 2.
 
-Ce carré s'exprime par des clauses planaires de taille constante. Pour réaliser un ou exclusif, disposer en losange quatre portes NAND (négation du « et »). Calculer $h=u\mathbin{\mathrm{NAND}}v$ au milieu, puis $u\mathbin{\mathrm{NAND}}h$ et $v\mathbin{\mathrm{NAND}}h$ à gauche et à droite. Leur NAND vaut $(u\lor v)\land h$, le ou exclusif voulu. Une porte $z=u\mathbin{\mathrm{NAND}}v$ s'écrit
+Ce carré s'exprime par des clauses planaires de taille constante. Pour réaliser un ou exclusif, disposer en losange quatre portes NAND (négation du « et »). Calculer $g=u\mathbin{\mathrm{NAND}}v$ au milieu, puis $u\mathbin{\mathrm{NAND}}g$ et $v\mathbin{\mathrm{NAND}}g$ à gauche et à droite. Leur NAND vaut $(u\lor v)\land g$, le ou exclusif voulu. Une porte $z=u\mathbin{\mathrm{NAND}}v$ s'écrit
 
 $$
 (\neg u\lor\neg v\lor\neg z)\land(u\lor z)\land(v\lor z).
