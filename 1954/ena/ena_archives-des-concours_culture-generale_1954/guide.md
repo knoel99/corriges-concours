@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1954/ena/ena_archives-des-concours_culture-generale_1954/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a43164605523463510db226352c06ff023c213a#diff-e39b0b42e22b923fbcaf581030157712b38b17b178d7c9673c7ba89bc1280f60) |
 
 ## Présentation du sujet
 

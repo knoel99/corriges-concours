@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1954/ena/ena_archives-des-concours_culture-generale_1954/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a43164605523463510db226352c06ff023c213a#diff-4922659c6e92750f317cdebdd6486641b464f506fe41f8a19c6156f340887751) |
 
 **Problématique** : *Premier et second concours — « Une nation matériellement affaiblie peut-elle continuer d’exercer une action spirituelle ? »* La puissance matérielle fonde-t-elle nécessairement l’action spirituelle d’une nation, ou celle-ci tire-t-elle sa force de ressources que la richesse et les armes ne produisent pas — et à quelles conditions une nation matériellement ruinée peut-elle encore agir sur le monde par l’esprit ?
 
