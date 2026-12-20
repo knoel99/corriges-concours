@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_psi_physique-psi_2020/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5980d994191c11e58fe76676af54881c8f04376c#diff-0cbe7dba3b4273bebfafb35156d078f971f0b3fb828a884c64bd93d85e3de3e4) |
 
 ## Présentation du sujet
 
