@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2021/brut.md) |
 
 ## Présentation du sujet
 
-**La ruée vers l’or** est une épreuve de 4 heures, calculatrice autorisée. Les 41 questions portent successivement sur l’oxydation catalytique de CO, le chauffage d’une nanoparticule dans un gel, le modèle de Drude de l’or massif et la résonance plasmon d’une sphère d’or. Les données tabulées de la figure 2 sont exploitables ; les pentes expérimentales de la figure 3 ne sont pas lisibles dans l’extrait.
+**La ruée vers l’or** est une épreuve de 4 heures, calculatrice autorisée. Les 41 questions portent successivement sur l’oxydation catalytique de CO, le chauffage d’une nanoparticule dans un gel, le modèle de Drude de l’or massif et la résonance plasmon d’une sphère d’or. Les données tabulées de la figure 2 sont exploitables ; les deux droites Au de la figure 3 se lisent à une dizaine de pourcents près.
 
 ## Partie I — Utilisation des nanoparticules d’or en catalyse hétérogène
 
@@ -61,7 +62,7 @@ La réaction est exothermique. D’après la loi de van ’t Hoff, $\mathrm d\ln
 
 $$F(\alpha)=\left(\frac{\alpha}{1-\alpha}\right)^2\left(1+\frac{1}{\sigma-\alpha/2}\right).$$
 
-Sur le domaine physique, $F$ croît avec $\alpha$ mais décroît avec $\sigma$ à $\alpha$ fixé. L’intersection se déplace donc vers les conversions plus élevées lorsqu’on **augmente la proportion initiale de dioxygène**. Un excès par rapport à la stœchiométrie correspond à $\sigma>1/2$ ; pour $\sigma<1/2$, la conversion est limitée par la borne $2\sigma$.
+Sur le domaine physique, $F$ croît avec $\alpha$ mais décroît avec $\sigma$ à $\alpha$ fixé. L’intersection se déplace donc vers les conversions plus élevées lorsqu’on **augmente la proportion initiale de dioxygène**. Un excès par rapport à la stœchiométrie correspond à $\sigma>1/2$ ; pour $\sigma<1/2$, la conversion est limitée par la borne $2\sigma$. Sur la figure 1, les courbes $\sigma=5$ et $\sigma=10$ sont presque confondues : le gain sature, car $F\to[\alpha/(1-\alpha)]^2$ quand $\sigma\to\infty$, et un excès de quelques fois la stœchiométrie suffit.
 
 **I.B – Modèle de Langmuir de l’adsorption**
 
@@ -119,7 +120,7 @@ $$\boxed{\langle n\rangle=\frac{1}{\varepsilon}\frac{\partial\ln Z}{\partial\bet
 ### Q11
 #### Solution
 
-La formule du binôme donne $Z=(1+e^{\beta\varepsilon})^N$. La dérivée de Q10, divisée par $N\varepsilon$ lorsqu’on part de $\partial_\beta\ln Z$, donne le taux d’occupation :
+La formule du binôme donne $Z=(1+e^{\beta\varepsilon})^N$, donc $\partial_\beta\ln Z=N\varepsilon\,e^{\beta\varepsilon}/(1+e^{\beta\varepsilon})$. Avec Q10, le taux d’occupation vaut :
 
 $$\theta=\frac{\langle n\rangle}{N}=\frac{e^{\beta\varepsilon}}{1+e^{\beta\varepsilon}}.$$
 
@@ -250,7 +251,7 @@ Une recombinaison en quadrature convertit cette variation de phase en variation 
 ### Q24
 #### Solution
 
-La force magnétique moyenne est $-e\,\vec v_1\times\vec B_1$ puisque la vitesse moyenne et le champ magnétique au repos sont nuls. **Elle est du second ordre** en la perturbation, contrairement à $-e\vec E_1$, et disparaît dans l’équation linéarisée.
+La force magnétique moyenne est $-e\,\vec v_1\times\vec B_1$ puisque la vitesse moyenne et le champ magnétique au repos sont nuls. **Elle est du second ordre** en la perturbation, contrairement à $-e\vec E_1$, et disparaît dans l’équation linéarisée. L’hypothèse non relativiste conduit au même constat : pour une onde plane, $\|\vec B_1\|$ est de l’ordre de $\|\vec E_1\|/c$ (au facteur d’indice près), donc la force magnétique vaut environ $\|\vec v_1\|/c\ll1$ fois la force électrique.
 
 ### Q25
 #### Solution
@@ -344,9 +345,17 @@ $$\boxed{n_{e0}=\frac{m_e\varepsilon_0}{e^2}(2\pi c)^2 A}$$
 
 $$\boxed{\tau=\frac{A}{2\pi c B}}$$
 
-**Les pentes ne sont pas lisibles dans l’extrait : les deux valeurs expérimentales et leur comparaison numérique ne peuvent être fournies.** On dispose en revanche d’une estimation indépendante. En comptant l’électron $6s$ de chaque atome comme libre, la maille cubique à faces centrées contient quatre électrons libres. Pour un rayon atomique $r_{\rm at}$, l’arête est $d=2\sqrt2\,r_{\rm at}$ par contact sur la diagonale d’une face. Ainsi,
+**Lecture de la figure 3 (droites Au).** Sur (a), la droite s’élève d’environ $185$ quand $\lambda^2$ passe de $0$ à $3{,}7\ \mu\mathrm m^2$ : $A\simeq50\ \mu\mathrm m^{-2}=5\times10^{13}\ \mathrm{m^{-2}}$. Sur (b), la droite passe près de l’origine et atteint $\varepsilon_2/\lambda\simeq13\ \mu\mathrm m^{-1}$ pour $\lambda^2\simeq3{,}7\ \mu\mathrm m^2$ : $B\simeq3{,}5\ \mu\mathrm m^{-3}=3{,}5\times10^{18}\ \mathrm{m^{-3}}$. Ces lectures valent à une dizaine de pourcents près. Il vient $\omega_p=2\pi c\sqrt A\simeq1{,}33\times10^{16}\ \mathrm{rad\,s^{-1}}$, puis
+
+$$\boxed{n_{e0}\simeq5{,}6\times10^{28}\ \mathrm{m^{-3}}\qquad\tau\simeq8\times10^{-15}\ \mathrm s}$$
+
+L’hypothèse $\omega\tau\gg1$ est cohérente : $\omega\tau\gtrsim7$ pour $\lambda\lesssim2\ \mu\mathrm m$.
+
+**Comparaison avec les données de l’énoncé.** En comptant l’électron $6s$ de chaque atome comme libre, la maille cubique à faces centrées contient quatre électrons libres. Pour un rayon atomique $r_{\rm at}$, l’arête est $d=2\sqrt2\,r_{\rm at}$ par contact sur la diagonale d’une face. Ainsi,
 
 $$\boxed{n_{e0}^{\rm crist}=\frac{4}{(2\sqrt2\,r_{\rm at})^3}\simeq7{,}2\times10^{28}\ \mathrm{m^{-3}}}$$
+
+Les deux densités sont du même ordre de grandeur (rapport d’environ $0{,}8$). L’écart d’environ 20 % reste compatible avec les approximations : un électron libre par atome, rayon atomique approché, électrons liés ignorés par le modèle de Drude.
 
 ## Partie IV — Résonance plasmon des nanoparticules d’or
 
@@ -426,7 +435,7 @@ Pour de faibles pertes non nulles, le pic se situe à proximité de $\varepsilon
 
 $$\boxed{\lambda_{\rm abs}\simeq\frac{2\pi c}{\omega_p}\sqrt{1+2n_0^2}}$$
 
-En utilisant **l’estimation cristallographique** de Q33, $\omega_p\simeq1{,}51\times10^{16}\ \mathrm{rad\,s^{-1}}$. Pour $n_0=1{,}5$, on obtient **$\lambda_{\rm abs}\simeq2{,}93\times10^{-7}\ \mathrm m$, dans l’ultraviolet**.
+Avec la valeur de Q33 lue sur la figure 3, $\omega_p\simeq1{,}33\times10^{16}\ \mathrm{rad\,s^{-1}}$. Pour $n_0=1{,}5$, $1+2n_0^2=5{,}5$ et on obtient **$\lambda_{\rm abs}\simeq3{,}3\times10^{-7}\ \mathrm m$, dans l’ultraviolet proche**. La densité de la maille ($\omega_p\simeq1{,}51\times10^{16}\ \mathrm{rad\,s^{-1}}$) donnerait $2{,}93\times10^{-7}\ \mathrm m$ : même conclusion. Les pertes sont négligeables, car $\omega_v\tau$ est de l’ordre de 40.
 
 **Le modèle d’électrons libres ainsi chiffré ne rend pas compte de la couleur rubis.** Le texte indique pour les nanoparticules réelles une bande vers 520–530 nm qui atténue le vert et une apparence rouge par transmission. Il faut distinguer cette observation de la prédiction de Drude, qui néglige notamment la réponse optique des électrons liés.
 

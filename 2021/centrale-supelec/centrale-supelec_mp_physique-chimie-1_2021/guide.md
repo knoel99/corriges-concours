@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_mp_physique-chimie-1_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -15,7 +16,7 @@
 - **III, Q24–Q33 :** linéariser le modèle de Drude, puis éliminer le courant entre la dynamique des électrons et les équations de Maxwell. Les deux pentes de la figure 3 ont des significations et des unités différentes.
 - **IV, Q34–Q41 :** calculer le champ de rappel, puis la réponse d’un oscillateur forcé. La question finale demande de confronter la prédiction aux propriétés observées, et non de supposer l’accord acquis.
 
-**Organisation possible :** 10 min de lecture, 60 min pour I, 45 min pour II, 60 min pour III, 50 min pour IV et 15 min de vérifications. Les questions de cinétique Q6–Q7 et les bilans Q13–Q19 sont accessibles indépendamment du calcul statistique. En cas de blocage sur l’équation de propagation, (III.3) permet de reprendre à Q31. Dans l’extrait fourni, seule la lecture numérique des droites de la figure 3 fait défaut ; la maille de l’or donne une estimation indépendante utilisable en IV.
+**Organisation possible :** 10 min de lecture, 60 min pour I, 45 min pour II, 60 min pour III, 50 min pour IV et 15 min de vérifications. Les questions de cinétique Q6–Q7 et les bilans Q13–Q19 sont accessibles indépendamment du calcul statistique. En cas de blocage sur l’équation de propagation, (III.3) permet de reprendre à Q31. La figure 3 se lit à une dizaine de pourcents près (une pente par graphe) ; la maille de l’or donne une estimation indépendante à comparer à cette lecture.
 
 ## Partie I — Utilisation des nanoparticules d’or en catalyse hétérogène
 
@@ -121,7 +122,7 @@ $$\frac{1+\sigma-\alpha/2}{\sigma-\alpha/2}=1+\frac{1}{\sigma-\alpha/2}.$$
 
 Il diminue lorsque $\sigma$ augmente. Or, à $\sigma$ fixé, ce facteur et le facteur $\alpha^2/(1-\alpha)^2$ sont tous deux croissants en $\alpha$ sur le domaine physique. Si l’on augmente $\sigma$, il faut donc aller **plus à droite** pour rejoindre l’horizontale : $\alpha_e$ augmente.
 
-Il faut **favoriser un excès de dioxygène**. Le seuil stœchiométrique est $\sigma=0{,}5$, non $\sigma=1$. En dessous de ce seuil, même la consommation de tout le dioxygène ne suffirait pas à convertir tout le CO.
+Il faut **favoriser un excès de dioxygène**. Le seuil stœchiométrique est $\sigma=0{,}5$, non $\sigma=1$. En dessous de ce seuil, même la consommation de tout le dioxygène ne suffirait pas à convertir tout le CO. Sur la figure 1, les courbes $\sigma=5$ et $\sigma=10$ sont presque confondues : au-delà de quelques fois le seuil, augmenter $\sigma$ n’apporte plus grand-chose, car $F\to[\alpha/(1-\alpha)]^2$ quand $\sigma\to\infty$.
 
 **I.B – Modèle de Langmuir de l’adsorption**
 
@@ -452,7 +453,7 @@ On passe d’un modèle mécanique de la vitesse moyenne à un modèle électrom
 
 #### Solution
 
-La force de Lorentz est $-e(\vec E+\vec v\times\vec B)$. Dans le modèle de vitesse moyenne, $\vec v_0=\vec 0$ malgré l’agitation microscopique, et $\vec B_0=\vec 0$. Le seul produit magnétique restant est alors $\vec v_1\times\vec B_1$, d’ordre deux. **Aucun terme magnétique ne subsiste au premier ordre.**
+La force de Lorentz est $-e(\vec E+\vec v\times\vec B)$. Dans le modèle de vitesse moyenne, $\vec v_0=\vec 0$ malgré l’agitation microscopique, et $\vec B_0=\vec 0$. Le seul produit magnétique restant est alors $\vec v_1\times\vec B_1$, d’ordre deux. **Aucun terme magnétique ne subsiste au premier ordre.** L’hypothèse non relativiste conduit au même constat : pour une onde plane, $\|\vec B_1\|$ est de l’ordre de $\|\vec E_1\|/c$ (au facteur d’indice près), donc la force magnétique vaut environ $\|\vec v_1\|/c\ll1$ fois la force électrique.
 
 Cet argument tient à l’absence de champ magnétique statique. En présence d’un tel champ, le produit de la vitesse perturbée par le champ statique devrait être conservé.
 
@@ -609,7 +610,7 @@ $$\begin{aligned}
 \frac{\varepsilon_2}{\lambda}&\simeq\frac{\omega_p^2}{(2\pi c)^3\tau}\lambda^2.
 \end{aligned}$$
 
-Soient $A$ et $B$ les pentes respectives des droites Au. On lirait deux points éloignés sur chaque droite, puis on formerait la différence des ordonnées divisée par celle des abscisses. Il faut convertir **les deux axes** en unités SI : $A$ est en $\mathrm{m^{-2}}$, $B$ en $\mathrm{m^{-3}}$. Le décalage vertical arbitraire du premier tracé est sans effet sur $A$. La première pente donne $\omega_p=2\pi c\sqrt A$, puis
+Soient $A$ et $B$ les pentes respectives des droites Au. On lit deux points éloignés sur chaque droite, puis on forme la différence des ordonnées divisée par celle des abscisses. Il faut convertir **les deux axes** en unités SI : $A$ est en $\mathrm{m^{-2}}$, $B$ en $\mathrm{m^{-3}}$. Le décalage vertical arbitraire du premier tracé est sans effet sur $A$. La première pente donne $\omega_p=2\pi c\sqrt A$, puis
 
 $$\boxed{n_{e0}=\frac{m_e\varepsilon_0(2\pi c)^2}{e^2}A}$$
 
@@ -617,13 +618,17 @@ Le rapport des pentes élimine $\omega_p^2$ :
 
 $$\boxed{\tau=\frac{A}{2\pi c B}}$$
 
-**Lecture expérimentale indisponible :** la figure 3 de l’extrait ne contient pas de couples de coordonnées lisibles. On ne peut donc pas attribuer de valeurs mesurées à $n_{e0}$ et $\tau$.
+**Lecture de la figure 3 (droites Au).** Sur (a), la droite s’élève d’environ $185$ quand $\lambda^2$ passe de $0$ à $3{,}7\ \mu\mathrm m^2$ : $A\simeq50\ \mu\mathrm m^{-2}=5\times10^{13}\ \mathrm{m^{-2}}$. Sur (b), la droite passe près de l’origine et atteint $\varepsilon_2/\lambda\simeq13\ \mu\mathrm m^{-1}$ pour $\lambda^2\simeq3{,}7\ \mu\mathrm m^2$ : $B\simeq3{,}5\ \mu\mathrm m^{-3}=3{,}5\times10^{18}\ \mathrm{m^{-3}}$. Ces lectures valent à une dizaine de pourcents près. On en tire $\omega_p=2\pi c\sqrt A\simeq1{,}33\times10^{16}\ \mathrm{rad\,s^{-1}}$ et
 
-**Vérification cristallographique possible.** Avec un électron libre $6s$ par atome, le nombre d’électrons libres par maille est le nombre d’atomes. Les huit sommets contribuent chacun pour $1/8$ et les six faces pour $1/2$, soit quatre atomes. Le contact sur la diagonale d’une face donne $\sqrt2\,d=4r_{\rm at}$ pour l’arête $d$. Avec $r_{\rm at}=135\ \mathrm{pm}$, il vient
+$$\boxed{n_{e0}\simeq5{,}6\times10^{28}\ \mathrm{m^{-3}}\qquad\tau\simeq8\times10^{-15}\ \mathrm s}$$
+
+Le temps $\tau$ est de l’ordre de la dizaine de femtosecondes, et l’hypothèse $\omega\tau\gg1$ est cohérente avec la plage du graphe : $\omega\tau\gtrsim7$ pour $\lambda\lesssim2\ \mu\mathrm m$.
+
+**Comparaison avec les données de l’énoncé.** Avec un électron libre $6s$ par atome, le nombre d’électrons libres par maille est le nombre d’atomes. Les huit sommets contribuent chacun pour $1/8$ et les six faces pour $1/2$, soit quatre atomes. Le contact sur la diagonale d’une face donne $\sqrt2\,d=4r_{\rm at}$ pour l’arête $d$. Avec $r_{\rm at}=135\ \mathrm{pm}$, il vient
 
 $$\boxed{n_{e0}^{\rm crist}=\frac{4}{(2\sqrt2\,r_{\rm at})^3}\simeq7{,}2\times10^{28}\ \mathrm{m^{-3}}}$$
 
-C’est à ce nombre qu’il faudrait comparer la densité issue du graphe. Inversement, il correspondrait à une pente $A$ d’environ $6{,}4\times10^{13}\ \mathrm{m^{-2}}$ ; cette dernière valeur est une **prévision de la maille**, pas une lecture de la figure. La géométrie de la maille ne renseigne pas le temps de relaxation.
+Les deux densités sont du même ordre de grandeur (rapport d’environ $0{,}8$) : l’écart d’environ 20 % est compatible avec les approximations (un électron libre par atome, rayon atomique approché, électrons liés ignorés par le modèle de Drude). Inversement, la maille prévoirait une pente $A$ d’environ $6{,}4\times10^{13}\ \mathrm{m^{-2}}$, soit $64\ \mu\mathrm m^{-2}$, à comparer aux $50\ \mu\mathrm m^{-2}$ lus ; cette valeur est une **prévision de la maille**, pas une lecture de la figure. La géométrie de la maille ne renseigne pas le temps de relaxation.
 
 ## Partie IV — Résonance plasmon des nanoparticules d’or
 
@@ -750,7 +755,7 @@ Après multiplication par $4\pi R^3$, on retrouve **exactement le résultat de Q
 > Repérer dans (IV.1) la condition qui rend le dénominateur petit, en conservant une perte non nulle pour parler d’absorption.
 
 > [!INDICATION]
-> Pour chiffrer le résultat sans lecture de la figure 3, reprendre la densité obtenue à partir de la maille. Comparer le domaine spectral calculé, et non seulement la formule, à l’observation citée.
+> Pour chiffrer le résultat, reprendre la densité d’électrons lue sur la figure 3 en Q33 ; la densité de la maille sert de contrôle. Comparer le domaine spectral calculé, et non seulement la formule, à l’observation citée.
 
 #### Solution
 
@@ -760,19 +765,13 @@ $$|\operatorname{Im}\alpha|=4\pi R^3\frac{3h\varepsilon_2}{(\varepsilon_1+2h)^2+
 
 Pour de faibles pertes, la bande d’absorption est centrée approximativement là où $\varepsilon_1+2h$ s’annule. Avec $\varepsilon_1\simeq1-\omega_p^2/\omega^2$, cette condition donne $\omega_v=\omega_p/\sqrt{1+2h}$. Le verre décale donc le pic vers les grandes longueurs d’onde par rapport au vide.
 
-**Précision sur le maximum.** L’annulation de la partie réelle n’est pas une condition exacte d’extremum à pertes finies. En insérant l’expression complète de Drude et en posant $\gamma=1/\tau$, la dépendance spectrale devient
+**Précision sur le maximum.** L’annulation de la partie réelle n’est pas une condition exacte d’extremum à pertes finies. Avec les expressions complètes de $\varepsilon_1$ et $\varepsilon_2$ (Q31), un développement au voisinage de $\omega_v$ montre que le maximum de $|\operatorname{Im}\alpha|$ s’écarte de $\omega_v$ d’une quantité relative de l’ordre de $(\omega_v\tau)^{-2}$, soit moins de $10^{-3}$ ici, puisque $\omega_v\tau$ est de l’ordre de 40 d’après Q33. Le temps de relaxation n’intervient donc pas dans l’estimation au premier ordre en faibles pertes.
 
-$$|\operatorname{Im}\alpha|\ \propto\ \frac{\gamma\omega}{(\omega_v^2-\omega^2)^2+\gamma^2\omega^2}.$$
+**Application.** La lecture de la figure 3 en Q33 donne $\omega_p=2\pi c\sqrt A\simeq1{,}33\times10^{16}\ \mathrm{rad\,s^{-1}}$. La couleur se repère par la fréquence, ou par la longueur d’onde correspondante **dans le vide**. Pour $n_0=1{,}5$, $1+2n_0^2=5{,}5$ et
 
-En dérivant ce rapport, on trouve pour la pulsation du maximum l’équation $3\omega^4+(\gamma^2-2\omega_v^2)\omega^2-\omega_v^4=0$. Sa racine positive tend bien vers $\omega_v$ quand $\gamma/\omega_v$ tend vers zéro. Le temps de relaxation manquant dans l’extrait n’est donc pas nécessaire pour l’estimation au premier ordre en faibles pertes.
+$$\boxed{\lambda_{\rm abs}\simeq\frac{2\pi c}{\omega_p}\sqrt{1+2n_0^2}\simeq330\ \mathrm{nm}}$$
 
-**Application.** La densité cristallographique de Q33 donne
-
-$$\omega_p=\sqrt{\frac{n_{e0}^{\rm crist} e^2}{m_e\varepsilon_0}}\simeq1{,}51\times10^{16}\ \mathrm{rad\,s^{-1}}.$$
-
-La couleur se repère par la fréquence, ou par la longueur d’onde correspondante **dans le vide**. Pour $n_0=1{,}5$ :
-
-$$\boxed{\lambda_{\rm abs}\simeq\frac{2\pi c}{\omega_p}\sqrt{1+2n_0^2}\simeq293\ \mathrm{nm}}$$
+La densité de la maille, $\omega_p=\sqrt{n_{e0}^{\rm crist} e^2/(m_e\varepsilon_0)}\simeq1{,}51\times10^{16}\ \mathrm{rad\,s^{-1}}$, donnerait $293\ \mathrm{nm}$ : la conclusion est la même.
 
 **Interprétation.** Ce pic calculé est ultraviolet : le résultat n’explique pas la sélection d’une couleur rouge dans la lumière visible transmise. Le texte indique en revanche une bande expérimentale vers 520–530 nm pour des particules d’or de 20 nm, une atténuation dans le vert et une apparence rouge. C’est l’extinction sélective réelle qui explique la teinte rubis des vitraux. L’oscillateur de Drude montre pourquoi une résonance existe et comment le milieu la déplace ; la permittivité de l’or dans le visible ne se réduit pas à celle de son seul gaz d’électrons libres.
 
