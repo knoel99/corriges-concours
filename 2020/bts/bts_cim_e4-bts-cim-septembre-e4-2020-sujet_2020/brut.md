@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bts/bts_cim_e4-bts-cim-septembre-e4-2020-sujet_2020/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b75ab201598fbe88d379c78e82544db6148dbda4#diff-b83e2122715a96dcf3053be03f8478b92717d46205f2c9ce5e15705f3279312d) |
 
 ## Présentation du sujet
 
