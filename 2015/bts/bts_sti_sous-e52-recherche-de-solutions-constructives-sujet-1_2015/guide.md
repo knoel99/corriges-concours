@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e52-recherche-de-solutions-constructives-sujet-1_2015/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/566098147b9997d43bf02ab04399e0479e390d58#diff-c0da011a5b12bb11a1f34cc57adeebf21dd4f2ccbf915607456a87ce46b631a0) |
 
 ## Présentation du sujet
 
