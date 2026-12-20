@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e4-bts-cim-juin-e4-corrige-2019_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ L’épreuve dure **4 heures**, coefficient **2**, avec calculatrice autorisée.
 
 - **Lecture, 15 min.** Repérer les exigences de DT3 et DT4 et les quatre documents réponses.
 - **Activités 1 et 2, 15 min chacune.** Lire la courbe et comparer les trois solutions sur DR1.
-- **Activité 3, 30 min.** Compter les entrées-sorties et traduire le chronogramme sur DR2.
+- **Activité 3, 30 min.** Compter les entrées-sorties et traduire le chronogramme du DT8 dans l'algorigramme du DR2.
 - **Activité 4, 1 h.** Déterminer l’effort, le couple et la durée d’armement.
 - **Activités 5, 6 et 7, 30 min chacune.** Distinguer sur DR3 la commande, la mesure et la signalisation.
 - **Activité 8, 15 min.** Implanter les quatre composants sur DR4.
@@ -518,7 +519,7 @@ $$
 \boxed{I_{\max}\simeq200\,\mathrm{mA}}
 $$
 
-Il s’agit du courant au couple maximal de l’étude. La valeur tout à droite du graphe correspond à un autre couple.
+Il s’agit du courant au couple donné pour l’étude. La valeur tout à droite du graphe correspond à un autre couple.
 
 ### Q5.2
 
@@ -719,7 +720,7 @@ Le TD5 demande l’allumage au niveau logique 0. La sortie Lr doit alors absorbe
 
 **L’anode est au potentiel d’alimentation, la cathode rejoint Lr par R30.** Lorsque Lr est à 0 V, la branche dispose de la tension d’alimentation. Lorsque Lr est à 3,7 V, les deux extrémités de la branche sont au même potentiel et la DEL s’éteint.
 
-Le clignotement de fréquence $f=10\,\mathrm{Hz}$ a pour période $T=1/f$, soit 100 ms. L’énoncé fixe la période sans préciser la durée de l’état bas.
+Le clignotement de fréquence $f=10\,\mathrm{Hz}$ a pour période $T=1/f$, soit 100 ms. L’énoncé fixe la fréquence, sans préciser la durée de l’état bas.
 
 ### Q7.2
 
