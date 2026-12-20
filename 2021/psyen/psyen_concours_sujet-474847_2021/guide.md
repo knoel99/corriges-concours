@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/psyen/psyen_concours_sujet-474847_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3cd8398e669972b3144a57c60c39691b51bb9d97#diff-469fc56b9d4bd4fb2ac7d72f27488dbc88fd39417b35370fe2ae62b0a2248312) |
 
 ## Présentation du sujet
 
