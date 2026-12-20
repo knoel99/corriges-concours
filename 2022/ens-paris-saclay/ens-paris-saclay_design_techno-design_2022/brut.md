@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2022/ens-paris-saclay/ens-paris-saclay_design_techno-design_2022/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/776009c4ba8837cecd2b33bec983d42d5b375b59#diff-f692194e9f26ff6870275c555ff471441f198176cd6b8eaa95750995bf7d7df1) |
 
 ## Présentation du sujet
 
