@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1880cb8611731e72434a47328d456f4d4ecc59db#diff-a49b6ce42930ea388e0ef38245aa220bd87672e49a4ec144151d07ed0f980481) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/bce/bce_bel_dissertation-litteraire-ou-philosophique-essec-hec_2026/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c1b0c4279943fe89fcded9961081fe1cfb78aa81#diff-a49b6ce42930ea388e0ef38245aa220bd87672e49a4ec144151d07ed0f980481) |
 
 Ce corrigé propose **une copie modèle complète pour chacun des deux sujets**. Le candidat n'en traite qu'un seul et indique son numéro en en-tête.
 
