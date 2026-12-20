@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_generale_mathematiques-septembre-centres-etrangers_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -64,8 +65,8 @@ Deux et trois n’ont que 1 comme diviseur commun. La fraction obtenue est irré
 > Entourez les facteurs premiers présents dans les deux décompositions.
 
 > [!INDICATION]
-> Pour chaque facteur commun, prenez le plus grand exposant que permettent simultanément
-> les deux décompositions.
+> Pour chaque facteur commun, prenez le plus petit des deux exposants avec lequel il figure
+> dans les deux décompositions.
 
 #### Solution
 
@@ -172,7 +173,7 @@ L’urne contient **4 boules jaunes**.
 
 #### Solution
 
-La roue est divisée en 12 secteurs équiprobables. Le PDF du sujet indique six secteurs
+La roue est divisée en 12 secteurs équiprobables. La roue du sujet compte six secteurs
 gris. Parmi leurs nombres, 2, 5, 13 et 23 sont premiers. Le nombre 8 est divisible par 2
 et 15 est divisible par 3, ce qui laisse quatre secteurs favorables sur toute la roue.
 
@@ -280,8 +281,8 @@ et de 7,05 à 8 cm, bornes comprises.
 - Les masses 620 g, 626 g et 633 g sont trop faibles. Ces colonnes regroupent
   $1+2+4$ boules, soit 7 boules. La première colonne contient déjà la boule de 7 cm.
 - Les diamètres 8,1 cm et 8,2 cm sont trop grands. Ces colonnes regroupent $2+2+1$
-  boules, soit 5 autres boules. Ce groupe comprend les boules de 805 g et de 813 g,
-  dont la masse dépasse aussi la limite.
+  boules, soit 5 autres boules. Ce groupe comprend les deux boules de 800 g, les deux de 805 g
+  et la boule de 813 g. Les boules de 805 g et de 813 g dépassent aussi la masse maximale de 800 g.
 
 Les 12 boules ainsi comptées sont toutes celles qui échouent à au moins un critère.
 Le tiers de 30 vaut 10. Comme 12 est supérieur à 10, **au moins un tiers des boules

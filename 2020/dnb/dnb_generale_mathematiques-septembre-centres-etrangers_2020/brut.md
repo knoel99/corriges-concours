@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_generale_mathematiques-septembre-centres-etrangers_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -149,7 +150,7 @@ Toutes les boules sont en acier. Les masses de 620 g, 626 g et 633 g sont infér
 650 g et concernent $1+2+4$, soit 7 boules. Les diamètres de 8,1 cm ou de 8,2 cm sont
 supérieurs à 8 cm et concernent $2+2+1$, soit 5 autres boules, de masses 800 g, 805 g
 ou 813 g. Le premier groupe comprend la boule de diamètre 7 cm, et le second les boules
-de masse supérieure à 800 g. Les autres boules respectent les limites de masse et de diamètre.
+de diamètre supérieur à 8 cm. Les autres boules respectent les limites de masse et de diamètre.
 
 Il y a donc 12 boules non conformes. Un tiers de l’effectif total vaut $\frac{30}{3}$,
 soit 10 boules. **Oui, au moins un tiers des boules seraient refusées.**
