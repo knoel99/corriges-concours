@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-sti2d-de-polynesie-juin-2015-au-format-pdf_2015/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/21d9d2e3613f9dc03e95e5762dc3863685bb1c9c#diff-4f458b836eda7c92981ed9e81d9bef487025b99afb560a9ae11b1ed447fed40b) |
 
 ## Présentation du sujet
 
