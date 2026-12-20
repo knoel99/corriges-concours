@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_troisieme-concours_droit-public_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4aae91f6cda6844761a2b7bd5ad4af3deb754952#diff-524843b9aac64082a31aca408d936ec9b80a406498e15fc0f15cb16d8da3be81) |
 
 **Problématique** : À qui un agent public peut-il ou doit-il signaler des faits graves, et comment son administration peut-elle le protéger sans méconnaître les secrets du service ni les droits de la personne mise en cause ?
 
