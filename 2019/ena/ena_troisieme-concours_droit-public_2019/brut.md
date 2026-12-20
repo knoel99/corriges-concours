@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_troisieme-concours_droit-public_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/04590355ce1c4a715bff772f39b03f2967aa4da5#diff-af5b0f5183332e09c247edca4e74f02e24336b5cdec53e9b1456bd5f95e25003) |
 
 **Problématique** : Comment traiter plus rapidement ce que les requêtes ont en commun sans priver chaque justiciable de l’examen de ce qui lui est propre ?
 
