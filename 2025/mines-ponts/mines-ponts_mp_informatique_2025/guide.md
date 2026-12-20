@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3ccf7b0280f31c3efec4f37ddac31c03ec503691#diff-dce84a5f495a621ebbf83f5a83d6c240655d78b53082e03aa73249e03d8cbfc2) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/mines-ponts/mines-ponts_mp_informatique_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ L’épreuve dure **3 heures**, sans calculatrice. Ses 28 questions traitent un 
 
 **Gestion possible du temps :** 35 minutes pour la première partie, 25 pour la deuxième, 45 pour la troisième, 65 pour la quatrième et 10 pour la relecture. Les fonctions de Q8–Q10 et Q16 sont courtes ; les preuves de Q18–Q21 utilisent surtout les définitions. Il vaut la peine de les traiter même si un programme antérieur reste inachevé.
 
-La difficulté de la fin est de distinguer **cribler tout un préfixe** et **lire ce préfixe, lettre après lettre, dans l’automate proposé**. Le texte fourni comporte aussi une difficulté de fond : la coupure annoncée après Q24 ne garantit pas le raffinement demandé. On donnera d’abord la réponse sous les admissions, puis une coupure qui rend l’algorithme d’apprentissage correct.
+La difficulté de la fin est de distinguer **cribler tout un préfixe** et **lire ce préfixe, lettre après lettre, dans l’automate proposé**. L’énoncé comporte aussi une difficulté de fond : la coupure annoncée après Q24 ne garantit pas le raffinement demandé. On donnera d’abord la réponse sous les admissions, puis une coupure qui rend l’algorithme d’apprentissage correct.
 
 ## Partie I — Alphabets, mots et automates
 
@@ -123,7 +124,9 @@ Le second appel à `add` reçoit le dictionnaire construit par le premier. Aucun
 
 #### Solution
 
-Dans la lecture de l’exemple avec état initial $\varepsilon$, on démarre dans l’état non final. Les $b$ ne changent rien et chaque $a$ change d’état. On se trouve donc dans l’état final $a$ exactement lorsque le nombre de $a$ déjà lus est impair.
+Sur la figure, la flèche entrante désigne $\varepsilon$ comme état initial et la flèche sortante désigne $a$ comme seul état final.
+
+On démarre donc dans l’état non final. Les $b$ ne changent rien et chaque $a$ change d’état. On se trouve donc dans l’état final $a$ exactement lorsque le nombre de $a$ déjà lus est impair.
 
 Le langage est **celui des mots ayant un nombre impair de $a$**. On autorise des $b$ en tête, on écrit un $a$ suivi de $b$ en nombre quelconque, puis on ajoute autant de paires de $a$ que nécessaire. Chaque lettre de ces paires peut elle aussi être suivie de $b$ :
 
@@ -137,7 +140,7 @@ En sens inverse, dans tout mot accepté, on peut isoler le premier $a$ et groupe
 
 #### Solution
 
-**Il n’existe pas une telle expression.** Dans l’automate des positions de Glushkov, chaque transition arrive à une position de lettre de l’expression. L’état initial, ajouté à ces positions, n’est l’arrivée d’aucune transition. Or l’état initial de l’exemple possède au moins sa boucle sur $b$.
+**Il n’existe pas de telle expression.** Dans l’automate des positions de Glushkov, chaque transition arrive à une position de lettre de l’expression. L’état initial, ajouté à ces positions, n’est l’arrivée d’aucune transition. Or l’état initial de l’exemple possède au moins sa boucle sur $b$.
 
 On peut aussi examiner l’état $a$ : il reçoit une transition sur $a$ et une sur $b$, alors que toutes les transitions entrant dans une même position de lettre portent cette lettre.
 
@@ -397,7 +400,7 @@ Dans un arbre démêlant, la question à la racine est l’appartenance de $u\va
 
 ## Partie IV — Automate tiré d’un arbre discriminant
 
-Pour définir une transition, on part d’un état-étiquette, on lui ajoute une lettre, puis on crible ce nouveau mot. Reste à savoir si l’automate construit de cette façon reconnaît tout le langage : c’est précisément ce que vérifie la requête d’équivalence.
+Pour définir une transition, on part d’un état-étiquette, on lui ajoute une lettre, puis on crible ce nouveau mot. Reste à savoir si l’automate construit de cette façon reconnaît exactement $L$ : c’est précisément ce que vérifie la requête d’équivalence.
 
 ### Q22
 > [!INDICATION]
@@ -567,7 +570,7 @@ Sur l’arbre de Q25, prendre cette fois $c=aa$ illustre le problème même avec
 
 ### Q27
 > [!INDICATION]
-> Distinguer trois décisions : le langage est-il constant ? L’hypothèse courante est-elle bonne ? Sinon, quelle feuille peut-on réellement scinder ?
+> Distinguer trois décisions : le langage est-il vide ou plein ? L’hypothèse courante est-elle bonne ? Sinon, quelle feuille peut-on réellement scinder ?
 
 > [!INDICATION]
 > Pour trouver une coupure valide, lire un préfixe dans l’automate, puis soumettre à l’oracle son état-étiquette suivi du reste du mot. Comparer cette expérience avant et après la lecture d’une lettre de plus.
@@ -580,7 +583,7 @@ Sous les admissions, la boucle suggérée par le sujet proposerait `automaton_of
 
 $$B_i=1_L(\widehat p_i\rho_i),$$
 
-où $\rho_i$ est le reste à lire. Au début, l’état-étiquette est $\varepsilon$ et le reste est $c$, donc $B_0=1_L(c)$. À la fin, le reste est vide et Q24 donne $B_\gamma=1_{L_A}(c)$. Ces valeurs sont différentes : il existe un indice où deux termes consécutifs diffèrent, sans qu’il soit nécessaire de supposer la suite monotone.
+où $\rho_i$ est le reste à lire. Au début, l’état-étiquette est $\varepsilon$ et le reste est $c$, donc $B_0=1_L(c)$. À la fin, le reste est vide et Q24 donne $B_\gamma=1_{L_A}(c)$. Ces valeurs sont différentes, puisque le mot fourni par l’oracle est un contre-exemple : il existe un indice où deux termes consécutifs diffèrent, sans qu’il soit nécessaire de supposer la suite monotone.
 
 À cet indice, notons `q` l’état $\widehat p_i$, `x` la lettre $c_i$ et `s` le suffixe $\sigma_i$. L’expérience qui définit $B_i$ interroge le mot `(q @ [x]) @ s`. Celle qui définit $B_{i+1}$ interroge `p @ s`, où `p` est la destination de la transition depuis `q` sur `x`. On peut donc employer directement Q10 :
 
@@ -642,7 +645,7 @@ Deux mots appartenant à deux classes d’inséparabilité différentes ne peuve
 
 À l’inverse, le crible final a **au plus $N_L$ feuilles** par Q20, et l’automate construit a un état par feuille. Or il reconnaît $L$, si bien que la borne inférieure lui est aussi applicable. Son nombre d’états est exactement $N_L$ : **il est minimal**.
 
-Dans le cas d’un langage constant, on s’est arrêté avant de construire un crible. L’automate renvoyé n’a qu’un état et il en faut au moins un pour disposer d’un état initial.
+Dans le cas du langage vide ou du langage plein, on s’est arrêté avant de construire un crible. L’automate renvoyé n’a qu’un état et il en faut au moins un pour disposer d’un état initial.
 
 ## Bilan
 
