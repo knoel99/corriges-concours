@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_mathematiques-pondichery_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ L’épreuve dure **2 h** et vaut **100 points**. La calculatrice est autorisée
 | 2 | Q5 à Q7 | Reconnaître une transformation et calculer une aire sur quadrillage |
 | 3 | Q8 à Q10 | QCM sur les puissances de 10, la latitude et les fractions |
 | 4 | Q11 à Q16 | Passer de deux programmes de calcul à une formule de tableur et à une équation |
-| 5 | Q17 à Q23 | Calculer une distance, compléter un programme Scratch et comparer fréquence et probabilité |
+| 5 | Q17 à Q23 | Calculer une distance, compléter un programme et comparer fréquence et probabilité |
 | 6 | Q24 à Q28 | Lire une courbe, convertir une durée et calculer des pourcentages |
 | 7 | Q29 à Q32 | Construire un triangle, utiliser le sinus et reconnaître des triangles semblables |
 
@@ -79,7 +80,7 @@ $$
 **Non, le 9 a exactement autant de chances de sortir que le 7.**
 
 > [!PIEGE]
-> Les deux premiers résultats sont connus. Multiplier trois probabilités reviendrait à étudier une série de trois lancers avant même le premier.
+> Les deux premiers résultats sont déjà connus. Multiplier les probabilités des trois lancers reviendrait à calculer la probabilité d’une série entière, alors que la question ne porte que sur le prochain lancer.
 
 ## Exercice 2 (9 points)
 
@@ -303,7 +304,7 @@ $$
 
 ## Exercice 5 (20 points)
 
-**Rappel de cours.** Dans un triangle rectangle, le carré de la longueur de l’hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Scratch applique ce théorème à chaque position tirée au hasard.
+**Rappel de cours.** Dans un triangle rectangle, le carré de la longueur de l’hypoténuse est égal à la somme des carrés des longueurs des deux autres côtés. Le programme applique ce théorème à chaque position tirée au hasard.
 
 ### Q17
 > [!INDICATION]
@@ -333,6 +334,8 @@ $$\boxed{OF=90\,\text{mm}}$$
 **2.** Le rayon vaut 100 mm. Une pointe à cette distance du centre touche le bord et le lancer est manqué. L’inégalité doit donc être stricte.
 
 $$\boxed{OF<100\,\text{mm}}$$
+
+Le nombre cherché est donc **100 mm**, le rayon de la cible.
 
 ### Q19
 > [!INDICATION]
