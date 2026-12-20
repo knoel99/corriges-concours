@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_m-prime_deuxieme-composition-de-mathematiques_1986/guide.md) |
 
 ## Présentation du sujet
 
@@ -112,7 +113,7 @@ $$\dim\operatorname{Im}A=\dim(\operatorname{Im}A\cap\ker A)+\operatorname{rg}A^2
 
 L'égalité des rangs équivaut ainsi à $\operatorname{Im}A\cap\ker A=\{0\}$. Comme les dimensions de $\operatorname{Im}A$ et de $\ker A$ ont pour somme $n$, cela équivaut à (v).
 
-Enfin, sous (v), $A$ est un automorphisme de son image $U$ et s'annule sur son noyau $K$. Le groupe des endomorphismes agissant par un automorphisme sur $U$ et par zéro sur $K$ contient donc $A$.
+Enfin, sous (v), $A$ est un automorphisme de son image $U$ et s'annule sur son noyau $K$. Le groupe des endomorphismes agissant par un automorphisme sur $U$ et par zéro sur $K$ contient donc $A$. Son neutre est le projecteur $p$ sur $U$ parallèlement à $K$, et ses éléments sont les $g\circ p$ avec $g$ automorphisme de $U$, d'inverse $g^{-1}\circ p$. Comme $A\neq 0$, $U\neq\{0\}$ : ce groupe n'est pas réduit à $\{0\}$.
 
 On obtient (v) $\Rightarrow$ (i), ce qui établit **l'équivalence des cinq propriétés**.
 
@@ -145,7 +146,7 @@ est de rang $1$, et $J^2=0$ est de rang $0$. Par Q5, **$J$ n'appartient à aucun
 
 #### Solution
 
-**I.3.c.** Si $A\in\mathcal G$, prenons $X=A'$. Les deux produits $AX$ et $XA$ valent $E$.
+**I.3.c.** Par Q5, les cinq propriétés reviennent à dire que $A$ appartient à un groupe $\mathcal G$ : supposons-le et prenons $X=A'$. Les deux produits $AX$ et $XA$ valent $E$.
 
 Par associativité et par la propriété du neutre, on obtient $X^2A=XE$, puis $X^2A=X$. De même, $A^2X=AE$ donne $A^2X=A$.
 
@@ -167,7 +168,7 @@ Si $u=Av$ appartient à cette image, on a
 
 $$AXu=A^2Xv$$
 
-Or $A^2Xv=Av$, par hypothèse. La restriction de $X$ à $\operatorname{Im}A$ est donc l'inverse de la restriction de $A$ à ce sous-espace. **Ces deux restrictions déterminent $X$ sur la somme directe $\operatorname{Im}A\oplus\ker A$.**
+Or $A^2Xv=Av$, par hypothèse. Comme $A$ est injective sur $\operatorname{Im}A$ (car $\operatorname{Im}A\cap\ker A=\{0\}$ par (v)), $Xu$ est l'unique antécédent de $u$ dans $\operatorname{Im}A$ : la restriction de $X$ à $\operatorname{Im}A$ est donc l'inverse de la restriction de $A$ à ce sous-espace. **Ces deux restrictions déterminent $X$ sur la somme directe $\operatorname{Im}A\oplus\ker A$.**
 
 > [!METHODE]
 > Une identité sur le noyau et une identité sur l’image donnent une unicité globale dès que ces espaces sont supplémentaires. Sur l’image, le bon objet à inverser est la restriction de $A$.
@@ -296,7 +297,7 @@ En échangeant les rôles de $X$ et de $Y$, le produit dans l’ordre direct don
 L’identité de Q12 utilisée après multiplication par $A$ revient à dire que toutes les puissances strictement positives de $XA$ valent $XA$. On peut aussi le constater par $(XA)^2=X^2A^2$ et $X^2A=X$. C’est le même mécanisme d’idempotence que dans la partie I.
 
 > [!PIEGE]
-> La commutation avec $A$ est donnée pour chacun des deux candidats. Pour inverser l’ordre du produit demandé, faites d’abord glisser les puissances de $A$ vers $Y$. La commutation de $X$ avec $Y$ découlera de leur égalité.
+> La commutation avec $A$ est donnée pour chacun des deux candidats. Pour inverser l’ordre du produit demandé, faites d’abord glisser les puissances de $A$ vers $Y$. La commutation de $X$ avec $Y$ n'est pas utilisée : seule compte l'égalité des deux ordres du produit.
 
 ### Q14
 
@@ -392,9 +393,9 @@ Elles valent $U$.
 
 $$C'=R\begin{pmatrix}C_1^{-1}&0\\0&0\end{pmatrix}R^{-1}$$
 
-La multiplication par blocs donne $AC'=C'A$ et $(C')^2A=C'$. Les matrices $A^{k+1}C'$ et $A^k$ ont le même bloc $C_1^k$ sur l’image stabilisée. Elles s’annulent toutes deux sur le noyau stabilisé puisque $N_1^k=0$.
+La multiplication par blocs donne $AC'=C'A$ et $(C')^2A=C'$. Les matrices $A^{k+1}C'$ et $A^k$ ont le même bloc $C_1^k$ sur l’image stabilisée. Elles s’annulent toutes deux sur le noyau stabilisé : $A^k$ parce que $N_1^k=0$, et $A^{k+1}C'$ parce que $C'$ s’annule sur ce noyau.
 
-Ainsi $C'$ vérifie la dernière condition avec $i=k$. Par unicité,
+Ainsi $C'$ vérifie la dernière condition avec $i=k$. Par unicité, la matrice $X$ de la partie II vaut $C'$ ; on la note $A''$ :
 
 $$\boxed{A''=C'}$$
 
@@ -414,7 +415,7 @@ Celles de $A''$ sont celles de $C_1^{-1}$ auxquelles s’ajoute zéro avec la m�
 
 $$\det(tI_s-C_1^{-1})=(-1)^s t^s\det(C_1)^{-1}\det(t^{-1}I_s-C_1)$$
 
-Cette comparaison vaut sur $\mathbb C$ et se restreint aux valeurs propres réelles.
+Cette identité vaut pour tout $t\in\mathbb C$ non nul, valeurs propres complexes comprises.
 
 > [!PIEGE]
 > Traitez la valeur propre zéro séparément. Elle a la même multiplicité algébrique, car les blocs sur le noyau stabilisé ont le même polynôme caractéristique. La comparaison ne suppose aucune diagonalisation.
@@ -432,7 +433,7 @@ $$\boxed{p(C_1)=C_1^{-1}}$$
 
 $$\boxed{p(N_1)=0}$$
 
-Pour voir l’effet du terme constant, appliquez l’évaluation par blocs au polynôme constant $1$. On obtient l’identité sur chacun des deux blocs. Dans l’argument de Q21, la divisibilité par $\xi^k$ est un moyen suffisant d’obtenir zéro sur le bloc nilpotent.
+Le terme constant de $p$ est nul : en écrivant $p(\xi)=p(0)+\xi q(\xi)$, $p(N_1)=0$ donne $p(0)I=-N_1q(N_1)$, matrice nilpotente, donc $p(0)=0$. Dans l’argument de Q21, la divisibilité par $\xi^k$ est un moyen suffisant d’obtenir zéro sur le bloc nilpotent.
 
 ### Q21
 
@@ -561,7 +562,7 @@ $$N_1^j y=(N_1^{j+1}y)'$$
 La fonction $N_1^hy$ est identiquement nulle. En descendant de $j=h-1$ jusqu’à zéro, on obtient $y=0$, donc $x=0$. **La solution nulle, qui vérifie l’équation, est l’unique solution du cas (i).**
 
 > [!METHODE]
-> La descente ne demande que la dérivabilité de $y$. À chaque étape on dérive une fonction matriciellement pondérée qui vient d’être reconnue identiquement nulle.
+> La descente ne demande que la dérivabilité de $y$. À chaque étape, on dérive une fonction vectorielle, $N_1^{j+1}y$, déjà reconnue identiquement nulle (au départ, $N_1^hy=0$).
 
 ### Q25
 
@@ -653,7 +654,7 @@ Le choix $x_i=c_i v_i$ satisfait les conditions. L’indépendance des exponenti
 
 **III.3.b.** Si une matrice $\alpha L+M$ était inversible, Q27 donnerait l’unicité pour la donnée $(0,0)$ dans le cas où $M$ est singulière. Si $M$ est inversible, Q26 donne directement cette unicité. Cela contredit Q28. **Aucun réel $\alpha$ ne rend $\alpha L+M$ inversible.**
 
-On peut aussi le démontrer algébriquement. Par multilinéarité du déterminant en ses colonnes, $\det(\xi L+M)$ est un polynôme en $\xi$ de degré au plus $n$. Comme il a $n+1$ racines distinctes, il est identiquement nul.
+La réponse à la seconde question est oui : on peut aussi le démontrer algébriquement, sans faire intervenir $\mathcal E$. Par multilinéarité du déterminant en ses colonnes, $\det(\xi L+M)$ est un polynôme en $\xi$ de degré au plus $n$. Comme il a $n+1$ racines distinctes, il est identiquement nul.
 
 > [!METHODE]
 > La preuve différentielle s’appuie sur le contraste entre unicité et non-unicité du problème de Cauchy. La preuve algébrique est un argument de degré. Le nombre de valeurs testées suffit à déterminer que le déterminant est identiquement nul.

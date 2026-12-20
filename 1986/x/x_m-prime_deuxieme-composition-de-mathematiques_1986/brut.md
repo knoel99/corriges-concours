@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_m-prime_deuxieme-composition-de-mathematiques_1986/brut.md) |
 
 ## Présentation du sujet
 
@@ -69,7 +70,7 @@ $$\dim\operatorname{Im}A=\dim(\operatorname{Im}A\cap\ker A)+\operatorname{rg}A^2
 
 L'égalité des rangs équivaut ainsi à $\operatorname{Im}A\cap\ker A=\{0\}$. Comme les dimensions de $\operatorname{Im}A$ et de $\ker A$ ont pour somme $n$, cela équivaut à (v).
 
-Enfin, sous (v), $A$ est un automorphisme de son image $U$ et s'annule sur son noyau $K$. Le groupe des endomorphismes agissant par un automorphisme sur $U$ et par zéro sur $K$ contient donc $A$.
+Enfin, sous (v), $A$ est un automorphisme de son image $U$ et s'annule sur son noyau $K$. Le groupe des endomorphismes agissant par un automorphisme sur $U$ et par zéro sur $K$ contient donc $A$. Son neutre est le projecteur $p$ sur $U$ parallèlement à $K$, et ses éléments sont les $g\circ p$ avec $g$ automorphisme de $U$, d'inverse $g^{-1}\circ p$. Comme $A\neq 0$, $U\neq\{0\}$ : ce groupe n'est pas réduit à $\{0\}$.
 
 On obtient (v) $\Rightarrow$ (i), ce qui établit **l'équivalence des cinq propriétés**.
 
@@ -85,7 +86,7 @@ est de rang $1$, et $J^2=0$ est de rang $0$. Par Q5, **$J$ n'appartient à aucun
 ### Q7
 #### Solution
 
-**I.3.c.** Si $A\in\mathcal G$, prenons $X=A'$. Les deux produits $AX$ et $XA$ valent $E$.
+**I.3.c.** Par Q5, les cinq propriétés reviennent à dire que $A$ appartient à un groupe $\mathcal G$ : supposons-le et prenons $X=A'$. Les deux produits $AX$ et $XA$ valent $E$.
 
 Par associativité et par la propriété du neutre, on obtient $X^2A=XE$, puis $X^2A=X$. De même, $A^2X=AE$ donne $A^2X=A$.
 
@@ -100,7 +101,7 @@ Si $u=Av$ appartient à cette image, on a
 
 $$AXu=A^2Xv$$
 
-Or $A^2Xv=Av$, par hypothèse. La restriction de $X$ à $\operatorname{Im}A$ est donc l'inverse de la restriction de $A$ à ce sous-espace. **Ces deux restrictions déterminent $X$ sur la somme directe $\operatorname{Im}A\oplus\ker A$.**
+Or $A^2Xv=Av$, par hypothèse. Comme $A$ est injective sur $\operatorname{Im}A$ (car $\operatorname{Im}A\cap\ker A=\{0\}$ par (v)), $Xu$ est l'unique antécédent de $u$ dans $\operatorname{Im}A$ : la restriction de $X$ à $\operatorname{Im}A$ est donc l'inverse de la restriction de $A$ à ce sous-espace. **Ces deux restrictions déterminent $X$ sur la somme directe $\operatorname{Im}A\oplus\ker A$.**
 
 ### Q9
 #### Solution
@@ -238,9 +239,9 @@ Elles valent $U$.
 
 $$C'=R\begin{pmatrix}C_1^{-1}&0\\0&0\end{pmatrix}R^{-1}$$
 
-La multiplication par blocs donne $AC'=C'A$ et $(C')^2A=C'$. Les matrices $A^{k+1}C'$ et $A^k$ ont le même bloc $C_1^k$ sur l’image stabilisée. Elles s’annulent toutes deux sur le noyau stabilisé puisque $N_1^k=0$.
+La multiplication par blocs donne $AC'=C'A$ et $(C')^2A=C'$. Les matrices $A^{k+1}C'$ et $A^k$ ont le même bloc $C_1^k$ sur l’image stabilisée. Elles s’annulent toutes deux sur le noyau stabilisé : $A^k$ parce que $N_1^k=0$, et $A^{k+1}C'$ parce que $C'$ s’annule sur ce noyau.
 
-Ainsi $C'$ vérifie la dernière condition avec $i=k$. Par unicité,
+Ainsi $C'$ vérifie la dernière condition avec $i=k$. Par unicité, la matrice $X$ de la partie II vaut $C'$ ; on la note $A''$ :
 
 $$\boxed{A''=C'}$$
 
@@ -253,7 +254,7 @@ Celles de $A''$ sont celles de $C_1^{-1}$ auxquelles s’ajoute zéro avec la m�
 
 $$\det(tI_s-C_1^{-1})=(-1)^s t^s\det(C_1)^{-1}\det(t^{-1}I_s-C_1)$$
 
-Cette comparaison vaut sur $\mathbb C$ et se restreint aux valeurs propres réelles.
+Cette identité vaut pour tout $t\in\mathbb C$ non nul, valeurs propres complexes comprises.
 
 ### Q20
 #### Solution
@@ -393,7 +394,7 @@ Le choix $x_i=c_i v_i$ satisfait les conditions. L’indépendance des exponenti
 
 **III.3.b.** Si une matrice $\alpha L+M$ était inversible, Q27 donnerait l’unicité pour la donnée $(0,0)$ dans le cas où $M$ est singulière. Si $M$ est inversible, Q26 donne directement cette unicité. Cela contredit Q28. **Aucun réel $\alpha$ ne rend $\alpha L+M$ inversible.**
 
-On peut aussi le démontrer algébriquement. Par multilinéarité du déterminant en ses colonnes, $\det(\xi L+M)$ est un polynôme en $\xi$ de degré au plus $n$. Comme il a $n+1$ racines distinctes, il est identiquement nul.
+La réponse à la seconde question est oui : on peut aussi le démontrer algébriquement, sans faire intervenir $\mathcal E$. Par multilinéarité du déterminant en ses colonnes, $\det(\xi L+M)$ est un polynôme en $\xi$ de degré au plus $n$. Comme il a $n+1$ racines distinctes, il est identiquement nul.
 
 ## Bilan
 
