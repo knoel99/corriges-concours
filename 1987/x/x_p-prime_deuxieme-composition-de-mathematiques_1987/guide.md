@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_p-prime_deuxieme-composition-de-mathematiques_1987/guide.md) |
 
 ## Présentation du sujet
 
@@ -469,7 +470,7 @@ L'égalité donne $d_r=d_s$ pour tout couple. Les matrices scalaires commutent r
 
 #### Solution
 
-Les quatre matrices du sujet s'écrivent sous deux formes. Pour $p$ de $2$ à $4$,
+Les quatre matrices du sujet s'écrivent sous deux formes, l'une pour $H_1$, l'autre pour $p$ de $2$ à $4$ :
 
 $$
 \begin{aligned}
@@ -621,7 +622,7 @@ $$
 $$
 
 > [!PIEGE]
-> L'ordre inverse est essentiel. Dans l'exemple de Q13, $A_5A_8=iA_6$, tandis que $A_8A_5=-iA_6$. Le produit des deux coefficients vaut bien un, alors que le carré du premier vaut moins un.
+> L'ordre inverse est essentiel. Dans l'exemple de Q13, $A_5A_8=iA_6$, tandis que $A_8A_5=-iA_6$. Le produit des deux coefficients vaut bien un, alors que le carré du premier coefficient, $i$, vaut $-1$.
 
 ### Q20
 

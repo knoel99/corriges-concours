@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_p-prime_deuxieme-composition-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -157,7 +158,7 @@ Soient $A_1,\ldots,A_4$ quatre matrices de carré $I$ qui anticommutent deux à 
 
 #### Solution
 
-**II.1.a.** Les matrices $A_5,\ldots,A_{10}$ sont les produits $iA_pA_{p'}$ associés aux couples d'indices strictement croissants. Leur ordre est $(1,2), (1,3), (1,4), (2,3), (2,4), (3,4)$. Les résultats de Q3 à Q5 s'appliquent à chaque couple. Ainsi **les dix matrices sont de carré $I$ et de trace nulle, avec $1$ et $-1$ comme valeurs propres doubles**.
+**II.1.a.** Les matrices $A_5,\ldots,A_{10}$ sont les produits $iA_pA_{p'}$ associés aux couples d'indices strictement croissants. Leur ordre est $(1,2), (1,3), (1,4), (2,3), (2,4), (3,4)$. Les résultats de Q3 à Q5 s'appliquent à chaque couple. Chaque $A_p$, avec $p\le 4$, appartient aussi à un couple de générateurs anticommutants, auquel Q3 et Q4 s'appliquent. Ainsi **les dix matrices sont de carré $I$ et de trace nulle, avec $1$ et $-1$ comme valeurs propres doubles**.
 
 ### Q11
 
@@ -218,7 +219,7 @@ La commutation avec $E_{rr}$ assure que $D$ préserve la droite engendrée par l
 
 #### Solution
 
-**II.3 — Option P′.** Découpons les matrices données en blocs d'ordre deux. Pour $p$ de $2$ à $4$, on lit
+**II.3 — Option P′.** Découpons les matrices données en blocs d'ordre deux. On lit $H_1$ et, pour $p$ de $2$ à $4$, $H_p$ :
 
 $$
 \begin{aligned}
