@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_nsi-specialite-jour-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -136,7 +137,7 @@ La condition sur le titre couvre les lignes de `Livres` qui portent ce titre, qu
 
 **a.** Un processus **élu** détient le processeur et ses instructions sont en cours d’exécution.
 
-**b.** Le graphe ci-dessous représente les changements d’état possibles. Le retour d’« élu » à « prêt » peut se produire, par exemple, à la fin d’un quantum de temps dans un système préemptif.
+**b.** Le schéma se lit ligne par ligne : chaque ligne ci-dessous est une flèche, c’est-à-dire un passage possible d’un état à un autre. Le retour d’« élu » à « prêt » peut se produire, par exemple, à la fin d’un quantum de temps dans un système préemptif.
 
 ```text
 prêt    → élu       choix par l’ordonnanceur
