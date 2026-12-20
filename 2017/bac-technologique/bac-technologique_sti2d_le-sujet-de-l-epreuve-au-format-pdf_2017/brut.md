@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_le-sujet-de-l-epreuve-au-format-pdf_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -269,8 +270,8 @@ $$N_{\mathrm{utilisables}}=254$$
 
 Le plan du DT13 laisse donc $254-31$, soit **223 adresses libres avant ajout des points d’accès**. Un point d’accès recevant une adresse de gestion sur le LAN laisse au plus **222 tablettes**. Avec plusieurs points d’accès, on retire autant d’adresses que de points d’accès ainsi adressés. C’est une borne d’adressage.
 
-Un accès Wi-Fi pour les visiteurs, sur un réseau distinct de la supervision, pourrait donner accès à un parcours multimédia avec des fiches d’espèces et des explications sur la biodiversité. Le public disposerait ainsi d’informations liées aux bassins pendant la visite.
+Un accès Wi-Fi pour les visiteurs, sur un réseau distinct de la supervision, pourrait donner accès à un parcours multimédia avec des fiches d’espèces et des explications sur la biodiversité. Le public disposerait ainsi d’informations liées aux bassins pendant la visite, ce qui renforcerait l’attractivité de l’aquarium.
 
 ## Bilan
 
-Le simulateur produit un tangage et son vérin est dimensionné à partir de l’effort maximal en position haute. Pour le bassin A3, le traitement et le brassage de l’eau, l’éclairage et la supervision concourent à l’observation des poissons dans des conditions proches de leur milieu. Le volume net filtré en environ 96,92 minutes vérifie le seuil demandé. Dans la comparaison de transports du sujet, l’implantation retenue réduit les émissions étudiées.
+Le simulateur produit un tangage et son vérin est dimensionné à partir de l’effort maximal en position haute. Pour le bassin A3, le traitement et le brassage de l’eau, l’éclairage et la supervision concourent à l’observation des poissons dans des conditions proches de leur milieu. Le temps de filtration du volume net, soit environ 96,92 minutes, vérifie le seuil de 97 minutes. Dans la comparaison de transports du sujet, l’implantation retenue réduit les émissions étudiées.
