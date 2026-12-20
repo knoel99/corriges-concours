@@ -5,16 +5,17 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_francais-18-profrdme1_2018/guide.md) |
 
 ## Présentation du sujet
 
-Cette dictée de **20 minutes** vaut **10 points**. Dans ce passage adapté de *L’Homme des bois*, le narrateur décrit l’entrée d’un tunnel près du lieu où son père est tombé. La première phrase est longue. Pour réussir les accords, il faut suivre les changements de sujet d’un verbe à l’autre.
+Cette dictée de **20 minutes** vaut **10 points**. Dans ce passage adapté de *L’Homme des bois*, le narrateur décrit l’entrée d’un tunnel près du lieu où son père est tombé. La première phrase est longue. Pour réussir les accords, il faut suivre les changements de sujet d’un verbe à l’autre. Les notions mobilisées sont l’accord du participe passé (avec *être*, avec *avoir*), l’accord dans le groupe nominal, et la distinction entre *a* et *à*, entre *où* et *ou*.
 
 - **Première lecture.** Écouter la lecture lente et articulée pour se représenter les lieux.
-- **Dictée.** Écrire une ligne sur deux, sur la copie de grammaire et de compréhension. La personne qui dicte précise la ponctuation et marque les liaisons.
+- **Dictée.** Écrire une ligne sur deux, sur la même copie que l’épreuve de grammaire et compétence linguistique – compréhension et compétence d’interprétation. La personne qui dicte précise la ponctuation et marque les liaisons.
 - **Relecture.** Les liaisons restent marquées. La ponctuation n’est plus annoncée. Vérifier les accords et les limites des phrases. Après cette lecture, la personne qui dicte ne répondra plus aux questions.
 
-La référence de l’extrait est inscrite au tableau. Le dictionnaire et la calculatrice sont interdits.
+La référence de l’extrait est inscrite au tableau. Le dictionnaire et la calculatrice sont interdits. Les vingt minutes couvrent les trois étapes : lecture préalable, dictée, relecture.
 
 ## Dictée
 
@@ -42,7 +43,7 @@ D’après Pierric Bailly, L’Homme des bois, 2017.
 - **Accords dans le groupe nominal.** En retirant « en pierre de taille », on retrouve « un immense tunnel creusé dans la pente ». Le masculin singulier de *tunnel* explique la terminaison de *creusé*. Plus loin, *quelques*, *dizaines* et *mètres* prennent chacun la marque du pluriel. Puis *noire* qualifie *porte*, et *monstrueuse*, *silencieuse* et *monumentale* qualifient *bouche*.
 
 > [!METHODE]
-> Comparer le début et la fin. Le gérondif « en rejoignant » indique ce que fait le narrateur et reste invariable. Dans « une vision hallucinante », on peut remplacer *hallucinante* par *étonnante*. C’est un adjectif qui s’accorde avec *vision*.
+> Pour accorder un adjectif ou un participe, retrouver d’abord le mot auquel il se rapporte : le nom qualifié, le sujet ou le complément d’objet direct. Dans « une vision hallucinante », *hallucinante* s’accorde avec *vision* ; on peut remplacer *hallucinante* par *étonnante* pour vérifier la finale *-ante*. Le gérondif « en rejoignant » reste invariable : il ne s’accorde ni avec le sujet ni avec un nom.
 
 > [!PIEGE]
 > Les deux « où » indiquent un lieu. Le remplacement par « ou bien » est impossible. Dans « a été prise », on peut remplacer *a* par *avait*. Ce test échoue dans « À quelques dizaines ». La préposition *à* garde son accent sur la majuscule.
