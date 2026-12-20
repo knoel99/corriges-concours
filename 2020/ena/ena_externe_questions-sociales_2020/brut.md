@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_externe_questions-sociales_2020/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dc1674f9b82ac14e6e5bd9ce895faeb65b37d975#diff-bd1af1f2dfe55dd90fbcc0837843bad0484e78953c0a1cc5679620c8554a307f) |
 
 **Problématique** : Comment rendre la solidarité nationale effective dans les conditions de vie et les parcours, alors que la redistribution réduit déjà fortement les écarts de revenus sans garantir à chacun les mêmes possibilités de se protéger, de progresser et de participer aux décisions ?
 
