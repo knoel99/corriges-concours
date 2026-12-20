@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6216d752aacd4ac86bb5d0847dbf0a71c5ecc8c1#diff-4d038a562a75c6dc5b629e5988ef92628904f3ae5db6f545787b67bfd03adfaf) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bce/bce_ecg_esh-essec-hec_2024/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/86e1086bd7a02b3b6a1b7df347b81645e2828f8b#diff-4d038a562a75c6dc5b629e5988ef92628904f3ae5db6f545787b67bfd03adfaf) |
 
 **Problématique** : Comment l’évaluation peut-elle guider l’emploi des ressources publiques et permettre aux citoyens d’en juger lorsque les effets d’une politique sont difficiles à isoler et ses objectifs parfois concurrents ?
 
