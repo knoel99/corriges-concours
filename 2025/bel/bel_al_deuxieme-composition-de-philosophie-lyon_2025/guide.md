@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4e75451b3f1bef30c69706c04da1793135d36dac#diff-5c8d4e2bc34c077e4e139076ce5e52982919162ddf1d5dbe110a8cd9868bde80) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@
 
 Cette dissertation de spécialité de l’ENS de Lyon, série Sciences humaines, dure six heures. L’usage de la calculatrice est interdit. L’énoncé tient en une ligne. [Sujet officiel, p. 3](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=3)
 
-Le sujet relève de la notion de vérité, au programme en 2025 avec la société. Le parcours proposé prend le témoignage judiciaire comme fil conducteur. [Rapport du jury, p. 11](https://www.ens-lyon.fr/sites/default/files/2025-11/Philosophie%202025%20OK%20Lyon%20RELU.pdf#page=11)
+Le sujet relève de la notion de vérité, au programme en 2025 avec la société. Le parcours proposé est un plan possible parmi d’autres ; il prend le témoignage judiciaire comme fil conducteur. [Rapport du jury, p. 11](https://www.ens-lyon.fr/sites/default/files/2025-11/Philosophie%202025%20OK%20Lyon%20RELU.pdf#page=11)
 
 ## Analyse du sujet
 
@@ -22,7 +23,7 @@ Le sujet relève de la notion de vérité, au programme en 2025 avec la sociét�
 
 #### Solution
 
-Au tribunal, la demande de dire la vérité engage à rapporter fidèlement ce qu’on sait des faits en cause. L’article défini désigne ici la vérité sur une affaire déterminée. L’infinitif invite à examiner l’acte dans son ensemble, depuis ce qui autorise le témoin à affirmer jusqu’à ce que sa parole permet à d’autres de connaître. Demander la couleur du feu, par exemple, ouvre une enquête. Affirmer que le feu était rouge à l’instant de l’accident, c’est prendre position sur ce qui s’est passé et donner à son interlocuteur une information sur laquelle il pourra s’appuyer.
+Au tribunal, la demande de dire la vérité engage à rapporter fidèlement ce qu’on sait des faits en cause. L’article défini désigne ici la vérité sur une affaire déterminée. L’infinitif invite à examiner l’acte dans son ensemble, depuis ce qui autorise le témoin à affirmer jusqu’à ce que sa parole permet à d’autres de connaître. Après un accident de la circulation, par exemple, demander la couleur du feu ouvre une enquête. Affirmer que le feu était rouge à l’instant de l’accident, c’est prendre position sur ce qui s’est passé et donner à son interlocuteur une information sur laquelle il pourra s’appuyer.
 
 Pour un énoncé de fait, l’exactitude tient à ce qui s’est passé. La sincérité concerne la fidélité de la parole à la conviction du locuteur. Un témoin de bonne foi peut se tromper et une supposition sans fondement peut tomber juste. L’expression courante lie donc la vérité de ce qu’on dit à la manière dont on en répond devant quelqu’un. Le témoignage donne à cette difficulté une forme nette, tandis que les moyens d’établir ce qu’on avance varient avec les types de vérité.
 
@@ -49,7 +50,7 @@ Le plan part de la différence entre tomber juste et rapporter des faits en conn
 #### Solution
 
 - **I.1 — Distinguer exactitude, sincérité et hasard.** La bonne foi du témoin renseigne sur son intention. Pour évaluer ce qu’il affirme, il faut aussi demander où il se trouvait, ce qu’il a observé et ce qu’il en a seulement déduit. Une supposition exacte par hasard satisfait à la condition d’exactitude, mais les raisons de l’avancer comme un fait établi font défaut.
-- **I.2 — Distinguer persuasion et savoir.** Dans le *Théétète* (201a–c), des juges peuvent être persuadés par un orateur et avoir une opinion vraie sans acquérir le savoir correspondant. La justesse d’une conviction et la force du discours qui l’a suscitée laissent ouverte la question de ce qui permet de la justifier. Une démonstration géométrique permet de comprendre pourquoi une conclusion suit de ses prémisses. Pour justifier un énoncé de fait, tel que la couleur du feu lors d’un accident, il faut des indices de ce qui s’est produit. [Platon, *Théétète*, début du passage](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/156) · [Fin de l’argument](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/157)
+- **I.2 — Distinguer persuasion et savoir.** Dans le *Théétète* (201a–c), des juges peuvent être persuadés par un orateur et avoir une opinion vraie sans acquérir le savoir correspondant. La justesse d’une conviction et la force du discours qui l’a suscitée laissent ouverte la question de ce qui permet de la justifier. Une démonstration géométrique permet de comprendre pourquoi une conclusion suit de ses prémisses. Pour justifier un énoncé de fait, par exemple sur la couleur du feu lors d’un accident, il faut des indices de ce qui s’est produit. [Platon, *Théétète*, début du passage](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/156) · [Fin de l’argument](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/157)
 - *Transition.* Même bien informé, un témoin peut choisir de déformer ce qu’il sait. Il faut examiner ce qu’il doit à ceux auxquels sa parole est adressée.
 
 ### Partie II — Assumer la portée de la parole adressée
@@ -60,7 +61,7 @@ Le plan part de la différence entre tomber juste et rapporter des faits en conn
 #### Solution
 
 - **II.1 — Comprendre ce que la véracité rend possible.** Dans *D’un prétendu droit de mentir par humanité* (1797), Kant défend la véracité dans les déclarations qu’on ne peut éluder. Autoriser le mensonge selon l’effet qu’on espère compromet la confiance dont les déclarations et les engagements ont besoin. Le cas du meurtrier qui exige de savoir où se cache la personne qu’il poursuit met l’exigence à l’épreuve. Pour Kant, même l’intention de protéger quelqu’un ne suffit pas à justifier le mensonge. Le serment du témoin engage sa véracité, laquelle reste compatible avec une erreur de bonne foi. [Kant, *D’un prétendu droit de mentir par humanité*, traduction de Jules Barni](https://fr.wikisource.org/wiki/D%E2%80%99un_pr%C3%A9tendu_droit_de_mentir_par_humanit%C3%A9)
-- **II.2 — Examiner la portée de ce qu’on tait.** Le devoir de véracité dans une déclaration porte sur ce qu’on affirme. La question de ce qu’il convient de communiquer demande un examen distinct, selon ce que le destinataire est légitimement en droit d’attendre. Un témoin peut induire le tribunal en erreur en ne rapportant que les faits qui servent une version, même si chacune de ses phrases est exacte.
+- **II.2 — Examiner la portée de ce qu’on tait.** Le devoir de véracité dans une déclaration porte sur ce qu’on affirme. La question de ce qu’il convient de communiquer demande un examen distinct, selon ce que le destinataire est en droit d’attendre. Un témoin peut induire le tribunal en erreur en ne rapportant que les faits qui servent une version, même si chacune de ses phrases est exacte.
 - *Transition.* La confiance rend le témoignage utilisable. Pour établir ce qu’il permet de tenir pour vrai, il faut encore examiner les raisons de le croire.
 
 ### Partie III — Soumettre ce qu’on avance à la vérification
@@ -70,8 +71,9 @@ Le plan part de la différence entre tomber juste et rapporter des faits en conn
 
 #### Solution
 
-- **III.1 — Rendre les raisons accessibles à l’examen.** La déposition gagne en précision si le témoin distingue perception, souvenir et déduction. D’autres peuvent comparer les conditions d’observation et confronter son récit à des témoignages indépendants ou à des traces. On peut faire appel à une expertise sur les traces d’un freinage, puis interroger la portée de ses conclusions. Une pièce nouvelle peut justifier une rectification même quand la première déclaration était raisonnable au vu des éléments alors disponibles.
+- **III.1 — Rendre les raisons accessibles à l’examen.** La déposition gagne en précision si le témoin distingue perception, souvenir et déduction. D’autres peuvent comparer les conditions d’observation et confronter son récit à des témoignages indépendants ou à des traces. On peut faire appel à une expertise sur les traces d’un freinage, puis interroger la portée de ses conclusions.
 - **III.2 — Préserver les conditions publiques du débat.** Dans « Vérité et politique » (1967), Arendt distingue les vérités de fait des opinions qui portent sur leur signification. Les témoignages et les archives permettent d’établir et de transmettre les faits, dont la connaissance publique reste vulnérable à la disparition des traces et au mensonge organisé. On peut débattre des responsabilités dans le déclenchement de la Première Guerre mondiale à partir du fait établi que les troupes allemandes ont envahi la Belgique en 1914. La vérité de ce qu’on affirme tient aux faits eux-mêmes, indépendamment de l’accord qui se forme à leur sujet. [Hannah Arendt, *Truth and Politics*](https://www.newyorker.com/magazine/1967/02/25/truth-and-politics)
+- **III.3 — Rectifier ce qu’on n’est plus fondé à affirmer.** Ces moyens de contrôle laissent un écart entre ce qui est vrai et ce qu’on est fondé à affirmer à un moment donné. Une pièce nouvelle peut justifier une rectification même quand la première déclaration était raisonnable au vu des éléments alors disponibles. Le témoin qui apprend qu’il regardait le feu de la voie voisine doit retirer sa déclaration, même si la voiture est en réalité passée au rouge.
 
 ## Références et exemples
 
