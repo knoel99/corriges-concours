@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_ta_epreuve-pratique-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -31,6 +32,8 @@ $$g(x)=\frac{x}{\sqrt{1-x^2}}-2\arcsin x$$
 Cette expression vaut $0$ en $0$ et prolonge $g$ continûment. Pour $0<x<1$,
 
 $$g'(x)=\frac{2x^2-1}{(1-x^2)^{3/2}}$$
+
+En dérivant, $x(1-x^2)^{-1/2}$ a pour dérivée $(1-x^2)^{-3/2}$ et $-2\arcsin x$ a pour dérivée $-2(1-x^2)^{-1/2}$ ; au dénominateur commun $(1-x^2)^{3/2}$, le numérateur vaut $1-2(1-x^2)=2x^2-1$.
 
 En posant $c=\sqrt{2}/2$, on obtient que $g$ décroît strictement sur $[0,c]$ et croît strictement sur $[c,1[$. Son minimum vaut $1-\pi/2$ et sa limite en $1^-$ vaut $+\infty$.
 
@@ -59,7 +62,7 @@ $$\boxed{f''(x)=\frac{1}{x(1-x^2)^{3/2}}-\frac{4}{x^3\sqrt{1-x^2}}+\frac{6\arcsi
 
 $$h(x)=\frac{x^3}{(1-x^2)^{3/2}}-\frac{4x}{\sqrt{1-x^2}}+6\arcsin x$$
 
-Cette expression est continue en $0$ et y vaut $0$. En dérivant et en réduisant au même dénominateur, on trouve
+Cette expression est continue en $0$ et y vaut $0$. En dérivant, le premier terme donne $3x^2(1-x^2)^{-5/2}$, le deuxième $-4(1-x^2)^{-3/2}$ et le troisième $6(1-x^2)^{-1/2}$ ; au dénominateur commun $(1-x^2)^{5/2}$, le numérateur vaut $3x^2-4(1-x^2)+6(1-x^2)^2=6x^4-5x^2+2$, d'où :
 
 $$h'(x)=\frac{6x^4-5x^2+2}{(1-x^2)^{5/2}}$$
 
@@ -83,7 +86,7 @@ $$\beta\in\left]1{,}15\,;1{,}2\right[$$
 
 $$S'(\beta)=\frac{1+4\beta^2}{2}$$
 
-Elle est supérieure à $1$. Le point fixe est répulsif et la simple proximité de $u_0$ avec $\beta$ ne suffit pas à faire converger l'itération vers $\beta$. En particulier, si $0<u_0<\beta$, alors $0<S(u)<u$ sur $]0,\beta[$ d'après le signe de $g(\sin u)$. La suite décroît alors vers $0$, seul point fixe possible entre $0$ et $u_0$.
+Elle est supérieure à $1$. Le point fixe est répulsif et la simple proximité de $u_0$ avec $\beta$ ne suffit pas à faire converger l'itération vers $\beta$. En particulier, si $0<u_0<\beta$, alors $0<S(u)<u$ sur $]0,\beta[$ d'après le signe de $g(\sin u)$. La suite décroît alors vers $0$, seul point fixe possible entre $0$ et $u_0$. Si $\beta<u_0<\pi/2$, alors $S(u)>u$ sur $]\beta,\pi/2[$ : la suite croît et s'éloigne de $\beta$. Elle ne peut converger ni vers un point fixe supérieur à $\beta$ (il n'y en a pas dans $]\beta,\pi/2[$), ni vers $\pi/2$, où $S$ tend vers $+\infty$ : elle quitte donc $]\beta,\pi/2[$, et la méthode ne donne pas $\beta$.
 
 **c)** Posons $T(t)=\arctan(2t)$. Comme $T$ est croissante, $T(\beta)=\beta$ et $T(2)<\pi/2<2$, l'intervalle $[\beta,2]$ est stable et contient $v_0$. Pour $t\in[1{,}15\,;2]$,
 
@@ -138,12 +141,12 @@ Vue d'ensemble. Le trait vertical figure l'axe des ordonnées et l'asymptote. Le
 
 ```text
  3,25                               │        ↑
-                                    │        ·  ·
+                                    │         ·
+                                    │          ·
                                     │           ·
-                                    │           ·
-                                    │           ·  ·
-    2                               │              ·  ·
-                                    │                 ·  ·
+                                    │             ·
+    2                               │              ·
+                                    │                 ·
                                     │                    ·  ·  M  A
                                     │
                                     │
@@ -253,7 +256,7 @@ $$\boxed{I=\frac{\beta}{\sin\beta}-\frac{\pi}{2}-\ln\tan\left(\frac{\beta}{2}\ri
 
 $$J'(y)=-\frac{y\cos y}{\sin^2 y}$$
 
-On en déduit $|J'(y)|<1$. En remplaçant $\beta$ par l'approximation de Q6d, l'erreur introduite est donc inférieure à $10^{-8}$. On calcule le logarithme sous la forme $\ln q$ avec $q=(1+\cos y)/\sin y$. Si $r=(q-1)/(q+1)$, alors $|r|<1/4$. Les onze premiers termes de $2\sum_{j\ge0}r^{2j+1}/(2j+1)$ donnent $\ln q$ avec un reste inférieur à $2\times10^{-15}$. Les séries alternées du sinus et du cosinus à douze termes donnent chacune un reste inférieur à $10^{-20}$ sur l'intervalle considéré. On obtient $J(1{,}16556118520)\simeq0{,}114287529659$. Après arrondi,
+On en déduit $|J'(y)|<1$. En remplaçant $\beta$ par l'approximation de Q6d, l'erreur introduite est donc inférieure à $10^{-8}$. On calcule le logarithme sous la forme $\ln q$ avec $q=(1+\cos y)/\sin y$ : comme $\tan(y/2)=\sin y/(1+\cos y)=1/q$, on a $-\ln\tan(y/2)=\ln q$. Sur $[1{,}15\,;1{,}2]$, $1{,}46<q<1{,}55$ ; si $r=(q-1)/(q+1)$, alors $|r|<0{,}22<1/4$. Les onze premiers termes de $2\sum_{j\ge0}r^{2j+1}/(2j+1)$ donnent $\ln q$ avec un reste inférieur à $2\times10^{-15}$. Les séries alternées du sinus et du cosinus à douze termes donnent chacune un reste inférieur à $10^{-20}$ sur l'intervalle considéré. On obtient $J(1{,}16556118520)\simeq0{,}114287529659$. Après arrondi,
 
 $$\boxed{I\simeq0{,}11428753}$$
 
