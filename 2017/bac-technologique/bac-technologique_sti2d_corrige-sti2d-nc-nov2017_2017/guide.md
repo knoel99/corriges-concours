@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc-nov2017_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -106,7 +107,7 @@ Les relevés et la publication des indices ou des messages mettent en jeu les mi
 
 #### Solution
 
-Le **mode 1** applique une charge horizontale répartie de $300\,\mathrm{N\,m^{-1}}$ sur la lisse supérieure, qui sert de main courante. Le mode 2 applique une force ponctuelle de $300\,\mathrm N$, alors que la résultante de la charge répartie sur 3 m vaut $300\times 3=900\,\mathrm N$. Le mode 3 charge la lisse intermédiaire et le mode 4 un élément vertical.
+**On retient le mode 1** : il applique une charge horizontale répartie de $300\,\mathrm{N\,m^{-1}}$ sur la lisse supérieure, qui sert de main courante. Le mode 2 applique une force ponctuelle de $300\,\mathrm N$, alors que la résultante de la charge répartie sur 3 m vaut $300\times 3=900\,\mathrm N$. Le mode 3 charge la lisse intermédiaire et le mode 4 un élément vertical : les modes 2, 3 et 4 sont donc écartés.
 
 ### Q1.7
 
@@ -200,7 +201,7 @@ $$\boxed{S_{\text{murs}}=24\,\mathrm{m^2}}$$
 
 $$\boxed{S_{\text{plafond}}=6\,\mathrm{m^2}}$$
 
-Avec la résistance surfacique imposée de $1{,}2\,\mathrm{m^2\,K\,W^{-1}}$, on reporte $\Delta T=31\,\mathrm K$ jusqu'à la droite de résistance, puis on remonte verticalement jusqu'à la droite de la surface considérée. On lit le flux en watts sur l'axe vertical en reportant le point horizontalement. On retrouve les lectures de l'abaque avec $\phi=S\Delta T/R_{\mathrm{mp}}$.
+Avec la résistance surfacique imposée de $1{,}2\,\mathrm{m^2\,K\,W^{-1}}$, on reporte $\Delta T=31\,\mathrm K$ jusqu'à la droite de résistance, puis on remonte verticalement jusqu'à la droite de la surface considérée. On lit le flux en watts sur l'axe vertical en reportant le point horizontalement. On retrouve les lectures de l'abaque avec $\phi=S\Delta T/R$, où $R=1{,}2\,\mathrm{m^2\,K\,W^{-1}}$ est la valeur imposée, et non le $R_{\mathrm{mp}}\approx 1{,}184$ calculé à la question précédente.
 
 $$\boxed{\phi_{\text{murs}}=620\,\mathrm W}$$
 
@@ -288,14 +289,14 @@ Sur DR5, le parcours de l'échantillon passe de B vers AB dans V3, puis de A ver
 
 #### Solution
 
-Le chronogramme et le tableau des procédures donnent les états suivants.
+Sur le chronogramme, pendant l'injection d'air zéro, V2, V3 et V4 sont à 1 et V1 reste à 0 ; pendant l'injection du gaz étalon, toutes les vannes sont à 0. Ces états sont ceux de la procédure automatique :
 
 | Phase | V1 | V2 | V3 | V4 |
 | --- | ---: | ---: | ---: | ---: |
 | Injection d'air zéro | 0 | 1 | 1 | 1 |
 | Injection du gaz étalon | 0 | 0 | 0 | 0 |
 
-Ce sont les deux lignes de la procédure de **calibrage automatique**.
+Le calibrage a donc été **automatique**. La procédure manuelle ne convient pas : elle impose V1 = 1 pendant le gaz étalon et V4 = 0 pendant l'air zéro.
 
 ### Q1.19
 
