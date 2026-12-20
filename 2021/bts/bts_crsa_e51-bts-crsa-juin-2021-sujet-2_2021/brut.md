@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e51-bts-crsa-juin-2021-sujet-2_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5558b5e3f667e968bd555761ed116f595c2454db#diff-e884ddffeaec9f07d6188abf3cfbb36611734213facf2fbd9bae95a674d1a310) |
 
 ## Présentation du sujet
 
