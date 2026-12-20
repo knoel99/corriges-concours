@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_anglais_2020/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d0a7ddb7297dc3e0ddece5935d3cd08cf195e487#diff-c9dc3c0320e259f2723636a724e6a6e139eb3b37470e4b13c28ba16e59d2a18e) |
 
 ## Présentation du sujet
 

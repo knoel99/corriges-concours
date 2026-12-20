@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_anglais_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d0a7ddb7297dc3e0ddece5935d3cd08cf195e487#diff-9c7cc0c2fd4f188c11041136d18e5fe129e5436ef746c5795b3fed5200133683) |
 
 **Problématique** : How far do employment prospects explain the retreat from the humanities, and what does that retreat put at stake in North American universities?
 
