@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_physique-chimie-specialite-jour-1_2021/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/12c3559914c76c1006b6758e986d7008753a0964#diff-ab5c91531026849d836a4f0776c9b0d0bcfc43c0b6e26a57e050c3082db982b3) |
 
 ## Présentation du sujet
 
