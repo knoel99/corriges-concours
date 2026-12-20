@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_anglais-commentaire-et-traduction_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7871ac74a98f72b2c6b2992de24afb3026d31c9c#diff-fa9d8e1ae6cf7773fc0d2d415252e0b51d290715f639c45de80def82783a33fa) |
 
 ## Présentation du sujet
 
