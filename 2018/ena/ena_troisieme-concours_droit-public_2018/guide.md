@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_troisieme-concours_droit-public_2018/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8f5657302d707480d1bd1b1f927d1861ad0f3200#diff-4ab4d482e562705d9c7b9894e341a2c08fd67c5c4fa31e70f9b4e262c89b8a27) |
 
 ## Présentation du sujet
 

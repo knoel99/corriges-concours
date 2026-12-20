@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_troisieme-concours_droit-public_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8f5657302d707480d1bd1b1f927d1861ad0f3200#diff-b40ccef45d940cbc85b2306abb25b725a78c10995c3948814d2672a1dc9f15ff) |
 
 **Problématique** : Comment la France peut-elle garantir la continuité, l’égalité et l’accessibilité de ses services publics sans accorder à leurs exploitants une protection qui excède les besoins des usagers ?
 
