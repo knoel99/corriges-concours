@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_histoire-geographie-emc_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -17,7 +18,7 @@ L’épreuve comporte **11 questions en 2 heures** et vaut **50 points**. La num
 | Enseignement moral et civique, 10 points | Étudier un témoignage et une infographie, puis expliquer l’utilité du vote en cinq lignes environ | 25 min |
 | Relecture | Vérifier les deux tableaux et joindre l’annexe de la page 8 sans signe distinctif | 10 min |
 
-La Q3 de géographie et la Q1 d’EMC demandent un simple relevé. Réserver du temps au développement d’histoire, qui vaut **15 points**. La difficulté est de décrire le quotidien des soldats sans raconter toute la guerre.
+La Q3 de géographie demande de choisir une proposition, et la Q1 d’EMC un simple relevé. Réserver du temps au développement d’histoire, qui vaut **15 points**. La difficulté est de décrire le quotidien des soldats sans raconter toute la guerre.
 
 ## Exercice 1 — Analyser et comprendre des documents en histoire et en géographie (20 points)
 
@@ -55,7 +56,7 @@ La photographie montre **une épaisse couche de neige**, qui peut rendre les dé
 
 **Le territoire de Névache est une zone Natura 2000 parce qu’il possède une flore et une faune exceptionnelles.**
 
-La note précise que le réseau européen Natura 2000 protège des espaces remarquables pour les espèces animales et végétales qu’ils abritent.
+La note précise que le réseau européen Natura 2000 comprend les espaces naturels les plus remarquables de l’Union européenne, en raison de la faune et de la flore qu’ils contiennent.
 
 ### Q4
 > [!INDICATION]
@@ -198,8 +199,7 @@ L’article du 3 janvier 2017 donne un effectif approximatif pour 2016 et mesure
 
 En démocratie, **voter est un droit et un devoir civique**. Chaque électeur
 a une voix pour choisir ses représentants. S’il s’abstient, il laisse
-les autres choisir. Pour Gilbert, voter permet aux jeunes d’améliorer
-leur quotidien. Une fois inscrits, par exemple en ligne, ils peuvent
+les autres choisir. Pour Gilbert, c’est en allant voter que les jeunes peuvent faire bouger les choses. Une fois inscrits, par exemple en ligne, ils peuvent
 soutenir une liste qui propose de desservir leur quartier en bus.
 
 > [!METHODE]
