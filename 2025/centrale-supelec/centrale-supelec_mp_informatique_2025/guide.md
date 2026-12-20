@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a798a806cd1adbbe46bbc5e25d69dc0f58182a03#diff-5778756fda751ad73e003f415b5c9d5f48a9560e160589f747c25b6ec770bbca) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_mp_informatique_2025/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e027e9682205f1ed30fcade5c7fcc646162561d4#diff-5778756fda751ad73e003f415b5c9d5f48a9560e160589f747c25b6ec770bbca) |
 
 ## Présentation du sujet
 
