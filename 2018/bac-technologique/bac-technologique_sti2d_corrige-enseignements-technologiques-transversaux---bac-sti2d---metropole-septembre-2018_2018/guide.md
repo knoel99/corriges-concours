@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -52,7 +53,7 @@ Voici le DR1 complété, avec la planche standard comme point de comparaison.
 
 #### Solution
 
-La courbe en pointillés du lin reste plus près du centre sur **huit axes sur neuf**. Cela concerne la perte de biodiversité, le réchauffement, la destruction de la couche d’ozone, la toxicité humaine, l’écotoxicité aquatique et terrestre, l’oxydation photochimique et l’acidification. **Le lin présente donc le profil le plus favorable pour les fibres de la peau.**
+La courbe en pointillés du lin reste plus près du centre sur **huit axes sur neuf**. Cela concerne la perte de biodiversité, le réchauffement, la destruction de la couche d’ozone, la toxicité humaine, l’écotoxicité aquatique et terrestre, l’oxydation photochimique et l’acidification. **Le lin présente donc le profil le plus favorable pour les fibres de la peau : la Glazboard est le produit le moins impactant sur ces critères.**
 
 Sur l’axe de **l’eutrophisation**, la courbe du lin s’étend plus loin que celle du verre. Le lin provient d’une culture agricole. Les engrais apportent de l’azote dont une fraction peut être entraînée vers les eaux par ruissellement ou lessivage. Or la disponibilité de l’azote limite habituellement la croissance des algues. Un excès favorise leur prolifération et perturbe le milieu aquatique, comme dans l’exemple des algues vertes du DT2.
 
@@ -374,7 +375,7 @@ Office de tourisme  192.168.150.203  Proposée
 
 **La borne, l’écran et les postes en réseau répondent aux contraintes de fréquentation.** Le numéro lu par la borne rattache le billet à sa séance. Le comptage automatique accélère le contrôle, renseigne les trois postes et permet d’afficher les places libres pour chaque horaire.
 
-Le portail peut s’ouvrir sur présentation d’un billet valide dans les cinq minutes qui précèdent la séance, tant que le groupe compte moins de 20 personnes. Il reste fermé dès que la séance commence. L’accueil conserve une commande manuelle prioritaire. On peut ainsi enchaîner les groupes à 20 minutes d’intervalle en contrôlant leur effectif.
+Le portail peut s’ouvrir sur présentation d’un billet valide dans les cinq minutes qui précèdent la séance, tant que le groupe ne dépasse pas 20 personnes. Il reste fermé dès que la séance commence. L’accueil conserve une commande manuelle prioritaire. On peut ainsi enchaîner les groupes à 20 minutes d’intervalle en contrôlant leur effectif.
 
 > [!METHODE]
 > Si 20 visiteurs passent à la même borne en cinq minutes, chacun dispose en moyenne de 15 secondes. Une seconde lecture du ticket empiète sur ce temps.
@@ -629,7 +630,7 @@ Solution 2          200 kW   4 800 h   130 kW  1 000 h + 300 h
 Les propositions 4 et 5 émettent moins de CO₂, avec 8,6 t par an chacune. La proposition 4 laisse toutefois les faibles demandes sans appoint dans le modèle du DT11. Pour la proposition 5, le temps de retour dépasse 100 ans. **La proposition 2 concilie couverture des besoins, baisse des émissions par rapport aux propositions 1 et 3 et retour rapide sur l’investissement.**
 
 > [!METHODE]
-> Le DT12 affiche 22 545 € HT par an pour la proposition 2 et 26 373 € pour la 1. En ajoutant les 7 500 € de frais annuels aux combustibles, on trouve respectivement 25 545 € et 29 373 €. L’écart reste de 3 828 € par an en faveur de la proposition 2.
+> Le DT12 imprime 22 545 € HT par an pour la proposition 2 et 26 373 € pour la 1, mais ces totaux ne sont pas la somme des postes. En ajoutant les 7 500 € de frais annuels aux combustibles, on trouve respectivement 25 545 € et 29 373 €. L’écart reste de 3 828 € par an en faveur de la proposition 2, et le classement ne change pas.
 
 ### Q2.18
 
@@ -797,6 +798,8 @@ Au-dessus de l’accueil, le plancher doit rester dans une hauteur totale de 60 
 3. **Treillis avec post-tension.** La contre-flèche initiale compense le déplacement sous la charge prévue. On retient ce cas pour sa faible flèche finale et sa hauteur compatible avec le projet.
 
 **Réponse à porter sur le DR9.** La triangulation permet d’obtenir une ossature légère dont les barres travaillent surtout en traction ou en compression. La mise en tension des ridoirs après réalisation du plancher fait remonter son milieu à vide. La charge prévue ramène le plancher presque à l’horizontale. On limite ainsi la flèche finale tout en respectant les 60 cm disponibles et en préservant le volume de l’accueil.
+
+La structure peut aussi apporter un gain esthétique à la pièce.
 
 > [!METHODE]
 > La contre-flèche est un déplacement initial vers le haut. Elle peut compenser la descente prévue pour une charge donnée. Une variation ultérieure de charge peut encore faire fléchir le plancher.

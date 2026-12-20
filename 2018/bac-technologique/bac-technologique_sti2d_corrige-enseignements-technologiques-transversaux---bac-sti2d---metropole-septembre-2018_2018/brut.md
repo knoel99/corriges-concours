@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -28,7 +29,7 @@ Pour compléter le DR1, on relève sur le DT1 les matériaux de la **Glazboard**
 
 #### Solution
 
-Sur le diagramme d’analyse du cycle de vie (ACV), la courbe du lin est à l’intérieur de celle du verre pour **huit des neuf indicateurs**. Le lin a donc le profil environnemental le plus favorable pour la peau de la planche. **L’eutrophisation est l’exception** et son indicateur est plus élevé pour le lin.
+Sur le diagramme d’analyse du cycle de vie (ACV), la courbe du lin est à l’intérieur de celle du verre pour **huit des neuf indicateurs**. Le lin a donc le profil environnemental le plus favorable pour la peau : la Glazboard, dont la peau est en fibre de lin, est le produit le moins impactant sur ces critères. **L’eutrophisation est l’exception** et son indicateur est plus élevé pour le lin.
 
 Les fibres proviennent de la tige d’une plante cultivée. Une partie de l’azote apporté par les engrais peut être entraînée vers les eaux. Cet excès de nutriments favorise la prolifération d’algues et la dégradation des milieux aquatiques.
 
@@ -395,7 +396,7 @@ Je retiens la **proposition 2 du DT12**, qui associe une chaudière à plaquette
 - Les deux combustibles coûtent annuellement 14 758 € HT pour le bois et 3 287 € HT pour le fioul, soit 18 045 € HT au total, contre 21 873 € pour la proposition 1.
 - Les émissions annuelles s’élèvent à 21,7 t de CO₂, dont 8 t pour le bois et 13,7 t pour le fioul, contre 44,6 t pour la proposition 1 et 50,1 t pour la proposition 3.
 
-Les dépenses annuelles annoncées sont plus faibles pour la proposition 2 que pour la 1 (22 545 € contre 26 373 € HT). En additionnant les combustibles et les frais annuels de 7 500 € HT, on obtient respectivement 25 545 € et 29 373 € HT. L’écart favorable de 3 828 € par an reste le même.
+Les dépenses annuelles totales imprimées dans le DT12 sont plus faibles pour la proposition 2 que pour la 1, mais ces totaux ne sont pas la somme de leurs postes (22 545 € contre 26 373 € HT). En additionnant les combustibles et les frais annuels de 7 500 € HT, on obtient respectivement 25 545 € et 29 373 € HT. L’écart favorable de 3 828 € par an reste le même : le classement ne change pas.
 
 La proposition 4 émet moins de CO₂, mais sa chaudière de 350 kW sans appoint ne couvre pas les faibles demandes dans les conditions du DT11.
 
@@ -490,7 +491,7 @@ Une telle barre peut être sollicitée en **traction ou en compression** suivant
 
 Au-dessus de l’accueil, les solives seules résistent mais fléchissent trop (cas 1 du DR9). La sous-tension simple limite la flèche, mais dépasse les 60 cm disponibles (cas 2).
 
-**On retient le treillis avec post-tension des ridoirs (cas 3).** La triangulation sollicite les barres principalement dans leur direction axiale. Après réalisation du plancher, la mise en tension des ridoirs crée une contre-flèche vers le haut à vide. Elle compense la déformation vers le bas sous la charge prévue. La flèche finale est alors pratiquement nulle. Cette ossature légère et peu encombrante respecte la hauteur de 60 cm et préserve le volume de la pièce.
+**On retient le treillis avec post-tension des ridoirs (cas 3).** La triangulation sollicite les barres principalement dans leur direction axiale. Après réalisation du plancher, la mise en tension des ridoirs crée une contre-flèche vers le haut à vide. Elle compense la déformation vers le bas sous la charge prévue. La flèche finale est alors pratiquement nulle. Cette ossature légère et peu encombrante respecte la hauteur de 60 cm et préserve le volume de la pièce. Elle peut aussi apporter un gain esthétique à la pièce.
 
 ## Bilan
 
