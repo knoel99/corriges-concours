@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_mathematiques-specialite-centres-etrangers-jour-1_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -72,7 +73,7 @@ $$\boxed{N=220}$$
 
 #### Solution
 
-La courbe de la page 2 du PDF représente $f'$. Elle coupe l’axe des abscisses en $2$ et en $5$. On lit son signe sur les trois intervalles.
+La courbe de la page 2 du sujet représente $f'$. Elle coupe l’axe des abscisses en $2$ et en $5$. On lit son signe sur les trois intervalles.
 
 - Sur $[0\,;2[$, la courbe est sous l’axe. La dérivée est négative et $f$ décroît sur $[0\,;2]$.
 - Sur $]2\,;5[$, la courbe est au-dessus de l’axe. La dérivée est positive et $f$ croît sur $[2\,;5]$.
@@ -81,7 +82,7 @@ La courbe de la page 2 du PDF représente $f'$. Elle coupe l’axe des abscisses
 **Réponse b.**
 
 > [!PIEGE]
-> Pour lire les variations de $f$ sur la courbe de $f'$, regarde la position de la courbe par rapport à l’axe. Le sommet de la courbe de $f'$ décrit une variation de $f'$.
+> Pour lire les variations de $f$ sur la courbe de $f'$, regarde la position de la courbe par rapport à l’axe. Le sommet de la courbe de $f'$ n’est pas un extremum de $f$ : $f'$ y est maximale, mais $f$ reste croissante sur $]2\,;5[$, ce qui écarte la proposition a.
 
 ### Q4
 
@@ -113,7 +114,7 @@ $$\boxed{P(A\cap B)=0{,}004}$$
 
 #### Solution
 
-Sur le tableau de la page 3 du PDF, la flèche monte jusqu’à l’abscisse $-1$, puis descend. Sur l’intervalle ouvert à gauche de $-1$, $f$ est croissante, donc sa dérivée y est positive ou nulle. Sur l’intervalle ouvert à droite de $-1$, $f$ est décroissante, donc sa dérivée y est négative ou nulle.
+Sur le tableau de la page 3 du sujet, la flèche monte jusqu’à l’abscisse $-1$, puis descend. Sur l’intervalle ouvert à gauche de $-1$, $f$ est croissante, donc sa dérivée y est positive ou nulle. Sur l’intervalle ouvert à droite de $-1$, $f$ est décroissante, donc sa dérivée y est négative ou nulle.
 
 À l’abscisse $-1$, $f$ atteint un maximum en un point intérieur de son domaine et elle est dérivable. Il vient
 
