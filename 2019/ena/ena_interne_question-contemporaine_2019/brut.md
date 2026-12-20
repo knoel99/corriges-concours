@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_interne_question-contemporaine_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/49b7416a92550ebd34dccf303e8393d2f2dc16b3#diff-03d8b24f0163632316ea940879c7b0cfb90cd570e1ab58d38c497d90bf974446) |
 
 **Problématique** : Si aucun groupe organisé n’a, à ce seul titre, autorité pour décider au nom de tous, de quelles médiations collectives les citoyens ont-ils besoin pour peser en égaux sur la décision commune ?
 
