@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_stl_mathematiques-metropole-la-reunion-candidats-libres-sti2d-stl_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/322ec7a6391bfeffbe53afdd969fc74a12a7e219#diff-70cd083e9f23989dad7358857cf73fb1b977f7ef7cc3b24b0d7012c5761d32dd) |
 
 ## Présentation du sujet
 
