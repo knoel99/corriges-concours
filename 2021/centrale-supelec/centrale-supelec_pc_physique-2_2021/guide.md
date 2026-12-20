@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_physique-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Comment reconnaître la lumière émise par une seule molécule au milieu de cel
 
 **Gestion du temps.** Un découpage possible est 2 h 30 pour I, 35 min pour II, 40 min pour III et 15 min de vérification. La difficulté de I vient surtout des changements de grandeur : distance algébrique ou distance physique, taux ou nombre de coups, intensité ou puissance. Les bilans Q12–Q13, les développements Q30–Q34 et la dynamique Q40–Q41 sont abordables indépendamment d'une lecture de figure.
 
-Dans l'extrait fourni, la figure 3 conserve ses légendes mais pas ses données graphiques exploitables. On peut néanmoins préparer les conversions **par pixel**, **par tache** et **par coup mesuré** : elles indiquent exactement comment terminer les applications avec la figure originale.
+Les questions Q22 à Q25 et Q27 s'appuient sur la figure 3 : profil de comptage de l'image c (maximum voisin de 250 coups, largeur à mi-hauteur voisine de 0,3 µm) et dénombrement des taches de l'image b (une dizaine). Ces valeurs sont des lectures graphiques, approchées à 15 % près environ. On établit donc chaque résultat sous forme littérale, avec les conversions **par pixel**, **par tache** et **par coup mesuré**, puis on le chiffre avec ces lectures.
 
 ## Partie I — Détection du signal de fluorescence de molécules individuelles à température ambiante
 
@@ -200,7 +201,7 @@ Cette condition sera indispensable en régime stationnaire : annuler les dériv�
 
 Une molécule stable donne une tache dont on enregistre successivement les différentes parties au passage du foyer. Si elle cesse d'émettre au milieu de ce passage, les pixels déjà acquis restent lumineux mais les suivants ne contiennent plus que le fond. **On recherche sur b une tache incomplète, brusquement coupée suivant l'avancement du balayage.** Une molécule présente sur une première image peut également disparaître d'un balayage ultérieur de la même région.
 
-L'extrait ne permet pas de désigner une tache ou une ligne précise. Une coupure sur un seul passage signale une extinction ; l'absence de retour du signal lors de passages ultérieurs distingue le photoblanchiment définitif d'une interruption temporaire.
+À la résolution de la figure, on ne peut pas désigner avec certitude une tache ou une ligne précise. Une coupure sur un seul passage signale une extinction ; l'absence de retour du signal lors de passages ultérieurs distingue le photoblanchiment définitif d'une interruption temporaire.
 
 ### Q15
 > [!INDICATION]
@@ -296,7 +297,7 @@ La conversion importante est $1\ \mathrm{L\,cm^{-1}}=10^{-3}\ \mathrm{m^3}/(10^{
 
 $$\boxed{\sigma\simeq1{,}7\times10^{-20}\ \mathrm{m^2}}$$
 
-La racine carrée de cette aire vaut environ $1{,}3\times10^{-10}\ \mathrm m$ : c'est une longueur d'échelle atomique. Une molécule organique peut être plus étendue ; tous les photons traversant sa surface géométrique ne sont pas pour autant absorbés.
+La racine carrée de cette aire vaut environ $1{,}3\times10^{-10}\ \mathrm m$ ; l'aire est de $0{,}017\ \mathrm{nm^2}$, soit environ un centième de la section géométrique d'une molécule organique ($\sim1\ \mathrm{nm^2}$) : tous les photons traversant cette surface géométrique ne sont pas absorbés. Pour les ions permanganate ($\varepsilon_{\max}\simeq2\times10^3\ \mathrm{mol^{-1}\,L\,cm^{-1}}$), la section serait cinquante fois plus petite.
 
 > [!PIEGE]
 > Employer la relation $\sigma=\varepsilon_{\max}/N_A$ imposée dans l'énoncé. Il n'y a pas ici de conversion supplémentaire entre une absorbance décimale et une profondeur optique.
@@ -336,7 +337,13 @@ Comme $\omega_r=\lambda/(2\sin\theta)$ et que le modèle pose $q=\mathrm{ON}=\si
 
 $$\boxed{q=\frac{\lambda\sqrt{2\ln 2}}{2L}}$$
 
-Pour l'image c, chaque pixel représente environ $7{,}81\ \mathrm{nm}$ dans l'objet. Si les deux intersections du profil avec la demi-hauteur sont séparées de $m$ pixels, on trouve **$q\simeq40{,}1/m$**. Le nombre $m$ n'est pas fourni par l'extraction. L'ouverture de l'objectif classique de I.A n'est pas une lecture de cette largeur.
+Pour l'image c, chaque pixel représente environ $7{,}81\ \mathrm{nm}$ dans l'objet. Si les deux intersections du profil avec la demi-hauteur sont séparées de $m$ pixels, on trouve $q\simeq40{,}1/m$.
+
+**Lecture de la figure 3.** Le fond du profil est d'une dizaine de coups et son maximum voisin de $250$ coups. La mi-hauteur, vers $130$ coups, est atteinte aux abscisses $0{,}7\ \mu\mathrm m$ et $1{,}0\ \mu\mathrm m$ environ : $L\simeq0{,}3\ \mu\mathrm m$, soit $m\simeq38$ pixels, et $\omega_r\simeq0{,}25\ \mu\mathrm m$. D'où
+
+$$\boxed{\mathrm{ON}=q\simeq\frac{40{,}1}{38}\simeq1}$$
+
+à 15 % près : la lecture ne distingue pas $0{,}9$ de $1{,}1$. Cette ouverture est bien supérieure à celle de l'objectif ×40 à sec de I.A ($0{,}65$, qui donnerait $L\simeq0{,}5\ \mu\mathrm m$). Une valeur voisine de $1$ est le maximum permis par $\mathrm{ON}=\sin\theta$ dans l'air ; en pratique, elle est atteinte par des objectifs à immersion, pour lesquels $\mathrm{ON}=n\sin\alpha$.
 
 Une ouverture élevée agit à l'aller et au retour. À l'aller, les largeurs transversale et axiale du foyer diminuent : l'éclairement maximal augmente et le volume sondé diminue. Au retour, l'objectif accepte davantage de directions d'émission, donc collecte plus de fluorescence.
 
@@ -357,7 +364,7 @@ Avec la variable $2r^2/\omega_r^2$, l'intégrale radiale vaut $\omega_r^2/4$. L'
 
 $$\boxed{P_s=\frac{\pi I_s\omega_r^2}{2}\simeq\frac{50}{q^2}\ \mu\mathrm W}$$
 
-Cela situe la puissance **vers $10^{-4}\ \mathrm W$** pour une grande ouverture. À titre de comparaison, si l'on reprenait l'ouverture $0{,}65$ de I.A, on trouverait environ $0{,}12\ \mathrm{mW}$, bien en dessous du milliwatt évoqué en Q21.
+Avec $q\simeq1$ (Q22), $P_s\simeq50\ \mu\mathrm W$ : cela situe la puissance **vers $10^{-4}\ \mathrm W$**. À titre de comparaison, si l'on reprenait l'ouverture $0{,}65$ de I.A, on trouverait environ $0{,}12\ \mathrm{mW}$ ; dans les deux cas, on reste en dessous du milliwatt évoqué en Q21.
 
 ### Q24
 > [!INDICATION]
@@ -377,7 +384,7 @@ $$\boxed{V_{\mathrm{exc}}=\frac{4\pi}{3}\omega_r^2\omega_z}$$
 
 $$V_{\mathrm{exc}}\simeq\frac{0{,}126\ \mu\mathrm m^3}{q^2(1-\sqrt{1-q^2})}.$$
 
-Pour fixer l'échelle sans supposer connue la lecture de Q22 : à la limite $q=1$, ce volume vaut $0{,}13\ \mu\mathrm m^3$ ; à $q=0{,}65$, il vaudrait $1{,}2\ \mu\mathrm m^3$. **Cela correspond à des volumes de l'ordre de $10^{-19}$ à $10^{-18}\ \mathrm m^3$ pour ces ouvertures.**
+Avec $q\simeq1$ lu en Q22 ($\theta\simeq90^\circ$, donc $\omega_r\simeq0{,}27\ \mu\mathrm m$ et $\omega_z\simeq0{,}43\ \mu\mathrm m$), ce volume vaut $0{,}13\ \mu\mathrm m^3$ ; à $q=0{,}65$ (objectif de I.A), il vaudrait $1{,}2\ \mu\mathrm m^3$. **Le volume excité est donc de l'ordre de $10^{-19}\ \mathrm m^3$, soit environ $0{,}1$ femtolitre**, et jusqu'à $10^{-18}\ \mathrm m^3$ pour un objectif moins ouvert.
 
 > [!METHODE]
 > Pour un ordre de grandeur, le choix du seuil n'est pas essentiel : intégrer $I/I_0$ sur l'espace plutôt que prendre un ellipsoïde de niveau changerait le coefficient numérique, mais conserverait la dépendance en $\omega_r^2\omega_z$.
@@ -401,7 +408,9 @@ Une concentration de l'ordre du nanomolaire est compatible avec cette condition 
 
 $$\boxed{C_b\simeq (1{,}66\times10^{-10}\ \mathrm{mol\,L^{-1}})\,N_b}$$
 
-À titre de repère, une densité d'une molécule pour la surface du champ c correspondrait à $4{,}2\times10^{-9}\ \mathrm{mol\,L^{-1}}$. Mais c est un zoom sur une tache sélectionnée. On préférerait une moyenne sur le champ a ou b ; le comptage n'est pas lisible ici. Ces estimations portent sur le dépôt : les attribuer à la solution initiale suppose qu'il n'y a pas d'enrichissement ni d'appauvrissement lors de la formation du film.
+**Lecture de la figure 3.** L'image b montre une dizaine de taches : $N_b\simeq10$, d'où $C\simeq1{,}7\times10^{-9}\ \mathrm{mol\,L^{-1}}$. **La concentration est de l'ordre du nanomolaire**, très inférieure à la borne d'isolement ($7{,}5\times10^{-8}\ \mathrm{mol\,L^{-1}}$ pour $q\simeq1$) : les taches sont bien séparées.
+
+À titre de repère, une densité d'une molécule pour la surface du champ c correspondrait à $4{,}2\times10^{-9}\ \mathrm{mol\,L^{-1}}$. Mais c est un zoom sur une tache sélectionnée : le comptage se fait sur b (ou sur a), non sur c. Ces estimations portent sur le dépôt : les attribuer à la solution initiale suppose qu'il n'y a pas d'enrichissement ni d'appauvrissement lors de la formation du film.
 
 ### I.F – Rapport signal sur bruit
 
@@ -436,7 +445,11 @@ Le microscope passe ce même temps sur les pixels sombres comme sur les pixels b
 
 $$\boxed{\tau_i=256^2\tau_a\simeq(1{,}80\ \mathrm s)\,S_{\mathrm{pic}}}$$
 
-Il faudrait lire la hauteur nette du pic en coups, par exemple sur le profil de c si la durée par pixel est commune aux deux images. Le nombre de pixels et la puissance d'excitation ne fixent pas à eux seuls la durée choisie par l'expérimentateur.
+**Lecture de la figure 3.** Le profil de c donne $S_{\mathrm{pic}}\simeq250$ coups au-dessus d'un fond d'une dizaine de coups, si la durée par pixel de c est celle de b (zooms successifs d'une même zone). Alors $\tau_a\simeq7\ \mathrm{ms}$ par pixel et
+
+$$\boxed{\tau_i\simeq1{,}8\times250\ \mathrm s\simeq4{,}5\times10^{2}\ \mathrm s\simeq7{,}5\ \mathrm{min}}$$
+
+Le nombre de pixels et la puissance d'excitation ne fixent pas à eux seuls cette durée : elle dépend aussi du signal que l'on veut obtenir par pixel.
 
 ### Q28
 > [!INDICATION]

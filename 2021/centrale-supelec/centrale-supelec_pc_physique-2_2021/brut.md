@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_physique-2_2021/brut.md) |
 
 ## Présentation du sujet
 
 L'épreuve dure 4 h, calculatrice autorisée. Elle comporte 44 questions sur la détection optique d'une molécule individuelle. La partie I étudie la formation de l'image, la sélection de la fluorescence et le comptage des photons. La partie II relie la trajectoire d'une molécule à son coefficient de diffusion. La partie III explique comment une nanoparticule métallique peut amplifier le signal Raman d'une molécule adsorbée.
 
-Les dimensions des champs de la figure 3 sont données, mais ni les pixels des images ni les graduations du profil de comptage ne sont lisibles dans l'extrait. Les résultats qui dépendent de ces lectures sont exprimés en fonction des mesures à effectuer.
+Les questions Q22, Q23, Q24, Q25 et Q27 s'appuient sur la figure 3 : profil de comptage de l'image c (maximum voisin de 250 coups, largeur à mi-hauteur voisine de 0,3 µm) et dénombrement des taches de l'image b (une dizaine). Ces valeurs sont des lectures graphiques, approchées à 15 % près environ : chaque résultat est établi sous forme littérale, puis chiffré avec ces lectures.
 
 ## Partie I — Détection du signal de fluorescence de molécules individuelles à température ambiante
 
@@ -118,7 +119,7 @@ $$\boxed{P_1+P_2+P_3=1}$$
 ### Q14
 #### Solution
 
-L'image b est acquise séquentiellement. Si une molécule photoblanchit pendant l'acquisition de sa tache, **la tache est tronquée** : les pixels acquis avant l'extinction portent le signal, les suivants reviennent brusquement au fond. Une molécule éteinte entre deux balayages peut aussi manquer sur le second. Les pixels de b ne permettent pas ici de localiser une tache particulière.
+L'image b est acquise séquentiellement. Si une molécule photoblanchit pendant l'acquisition de sa tache, **la tache est tronquée** : les pixels acquis avant l'extinction portent le signal, les suivants reviennent brusquement au fond. Une molécule éteinte entre deux balayages peut aussi manquer sur le second. À la résolution de la figure, on ne peut pas désigner avec certitude une tache tronquée.
 
 ### Q15
 #### Solution
@@ -172,7 +173,7 @@ Comme $1\ \mathrm{L\,cm^{-1}}=0{,}1\ \mathrm{m^2}$, on a $\varepsilon_{\max}\sim
 
 $$\boxed{\sigma=\frac{\varepsilon_{\max}}{N_A}\simeq 1{,}7\times10^{-20}\ \mathrm{m^2}}$$
 
-C'est l'aire d'un carré de côté voisin de $0{,}13\ \mathrm{nm}$, une échelle atomique. Il s'agit d'une aire efficace, pas nécessairement de l'aire géométrique du fluorophore.
+C'est l'aire d'un carré de côté voisin de $0{,}13\ \mathrm{nm}$, soit $0{,}017\ \mathrm{nm^2}$ : environ un centième de la section géométrique d'une molécule organique ($\sim1\ \mathrm{nm^2}$). Il s'agit d'une aire efficace, pas de l'aire géométrique du fluorophore ; pour les ions permanganate ($\varepsilon_{\max}\simeq2\times10^3\ \mathrm{mol^{-1}\,L\,cm^{-1}}$), elle serait cinquante fois plus petite.
 
 ### Q21
 #### Solution
@@ -192,7 +193,13 @@ Pour l'estimation, on assimile le profil d'une tache ponctuelle, fond soustrait 
 
 $$\boxed{q=\frac{\lambda\sqrt{2\ln 2}}{2L}}$$
 
-Sur l'image c, le pas est $2\ \mu\mathrm m/256\simeq7{,}81\ \mathrm{nm}$. Pour une largeur à mi-hauteur de $m$ pixels, **$q\simeq40{,}1/m$**. La largeur manque dans l'extrait ; la valeur $0{,}65$ de I.A n'est pas une mesure sur la figure 3.
+Sur l'image c, le pas est $2\ \mu\mathrm m/256\simeq7{,}81\ \mathrm{nm}$. Pour une largeur à mi-hauteur de $m$ pixels, $q\simeq40{,}1/m$.
+
+Lecture du profil de la figure 3 : le fond est d'une dizaine de coups et le maximum voisin de $250$ coups. La mi-hauteur ($\simeq130$ coups) est atteinte vers $0{,}7\ \mu\mathrm m$ et $1{,}0\ \mu\mathrm m$, d'où $L\simeq0{,}3\ \mu\mathrm m$ ($m\simeq38$ pixels) et $\omega_r\simeq0{,}25\ \mu\mathrm m$. Ainsi
+
+$$\boxed{\mathrm{ON}=q\simeq\frac{40{,}1}{38}\simeq1}$$
+
+à 15 % près : la lecture ne distingue pas $0{,}9$ de $1{,}1$. Cette ouverture est bien supérieure à celle de l'objectif ×40 à sec de I.A ($0{,}65$, qui donnerait $L\simeq0{,}5\ \mu\mathrm m$). Une valeur voisine de $1$ est le maximum permis par $\mathrm{ON}=\sin\theta$ dans l'air ; en pratique, elle est atteinte par des objectifs à immersion, pour lesquels $\mathrm{ON}=n\sin\alpha$.
 
 Une grande ouverture réduit les dimensions du foyer, accroît l'intensité à puissance donnée et augmente l'angle solide de collecte des photons.
 
@@ -207,7 +214,7 @@ On trouve
 
 $$\boxed{P_s=\frac{\pi}{2}I_s\omega_r^2\simeq\frac{5{,}0\times10^{-5}}{q^2}\ \mathrm W}$$
 
-Pour une ouverture de l'ordre de l'unité, **l'échelle de puissance est $10^{-4}\ \mathrm W$**.
+Avec $q\simeq1$ (Q22), $P_s\simeq5\times10^{-5}\ \mathrm W$ : **l'ordre de grandeur est $10^{-4}\ \mathrm W$**, quelques dizaines de microwatts, soit moins que le milliwatt d'un laser He-Ne de travaux pratiques.
 
 ### Q24
 #### Solution
@@ -220,7 +227,7 @@ Avec les expressions du sujet dans l'air, cela donne
 
 $$V_{\mathrm{exc}}\simeq\frac{0{,}126}{q^2(1-\sqrt{1-q^2})}\ \mu\mathrm m^3.$$
 
-À titre de repères, on obtient $0{,}13\ \mu\mathrm m^3$ à la limite $q=1$, et $1{,}2\ \mu\mathrm m^3$ si l'on utilise $q=0{,}65$. **L'échelle est donc une fraction de femtolitre à environ un femtolitre pour ces grandes ouvertures.** La valeur propre à la figure 3 dépend de Q22.
+Avec $q\simeq1$ (Q22), donc $\theta\simeq90^\circ$, on a $\omega_r\simeq0{,}27\ \mu\mathrm m$ et $\omega_z\simeq0{,}43\ \mu\mathrm m$, d'où $V_{\mathrm{exc}}\simeq0{,}13\ \mu\mathrm m^3$ : **un volume de l'ordre de $10^{-19}\ \mathrm m^3$, soit environ $0{,}1$ femtolitre.** Pour mémoire, l'ouverture $0{,}65$ de I.A donnerait $1{,}2\ \mu\mathrm m^3$.
 
 ### Q25
 #### Solution
@@ -229,9 +236,11 @@ Pour $N_b$ taches de molécules distinctes dans le champ b de surface $S_b$, la 
 
 $$\boxed{C\simeq 1{,}66\times10^{-10}N_b\ \mathrm{mol\,L^{-1}}}$$
 
+Sur l'image b, on dénombre une dizaine de taches : $N_b\simeq10$, d'où $C\simeq1{,}7\times10^{-9}\ \mathrm{mol\,L^{-1}}$. **La concentration est de l'ordre du nanomolaire.**
+
 Pour isoler les molécules, le nombre moyen dans l'aire d'une tache multipliée par $e=100\ \mathrm{nm}$ doit être petit devant un. Avec une aire de l'ordre de $\pi\omega_r^2$, cela exige **$C\ll 7{,}5\times10^{-8}q^2\ \mathrm{mol\,L^{-1}}$**. Une concentration nanomolaire convient pour une grande ouverture. À titre d'échelle, une molécule pour $2\ \mu\mathrm m\times2\ \mu\mathrm m$ correspondrait à $4{,}2\times10^{-9}\ \mathrm{mol\,L^{-1}}$.
 
-Le zoom c est centré sur une tache ; il ne remplace pas un comptage représentatif sur a ou b, impossible dans l'extrait. L'identification à la concentration de la solution suppose que le dépôt conserve cette concentration.
+Le zoom c est centré sur une tache : il ne sert pas au comptage, qui se fait sur b (ou sur a). L'identification à la concentration de la solution suppose que le dépôt conserve cette concentration.
 
 ### I.F – Rapport signal sur bruit
 
@@ -249,7 +258,9 @@ $$\boxed{S_f=\eta_D R_f\tau_a}$$
 
 $$\boxed{\tau_i=\frac{256^2 S_{\mathrm{pic}}}{\eta_D R_f}\simeq (1{,}80\ \mathrm s)\,S_{\mathrm{pic}}}$$
 
-La hauteur du pic n'est pas lisible ; le profil de c serait exploitable si le temps de pose par pixel est celui de b.
+Le profil de la figure 3 (image c) donne $S_{\mathrm{pic}}\simeq250$ coups au-dessus d'un fond d'une dizaine de coups, si le temps de pose par pixel de c est celui de b (zooms successifs d'une même zone). Alors $\tau_a\simeq7\ \mathrm{ms}$ par pixel et
+
+$$\boxed{\tau_i\simeq1{,}8\times250\ \mathrm s\simeq4{,}5\times10^{2}\ \mathrm s\simeq7{,}5\ \mathrm{min}}$$
 
 ### Q28
 #### Solution
