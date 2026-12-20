@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_maths-1_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -135,7 +136,7 @@ $$\boxed{G_T(t)=\mathbb P(T=0)+g(at^2)}$$
 ### Q11
 #### Solution
 
-Si $p\ne1/2$, alors $a<1/4$. La série en Q10 converge absolument pour $|t|<1/(2\sqrt a)$, car $at^2<1/4$. Son rayon est donc strictement supérieur à $1$. La série dérivée converge en $1$, ce qui donne
+Si $p\ne1/2$, alors $a<1/4$. Par Q9, $\sum C_nx^n$ converge absolument pour $|x|\le1/4$. La série en $t$ de Q10 converge donc absolument dès que $at^2\le1/4$, soit pour $|t|\le1/(2\sqrt a)$. Son rayon est donc strictement supérieur à $1$. La série dérivée converge en $1$, ce qui donne
 
 $$\sum_{k\ge1}k\mathbb P(T=k)<\infty.$$
 
