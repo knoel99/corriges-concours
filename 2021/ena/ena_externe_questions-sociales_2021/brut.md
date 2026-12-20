@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ena/ena_externe_questions-sociales_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1bd398be319e9183328063fd9d2417f50e953399#diff-72e23eb67b974b27d2b4b5caf31bb9145196b4b62421e4a02723964df087ca4f) |
 
 **Problématique** : Comment reprendre la hausse de la fiscalité du tabac dès 2022 pour faire reculer la consommation, sans pénaliser les fumeurs dépendants faute d’aide à l’arrêt ni faire dépendre le financement de l’assurance maladie du maintien des ventes ?
 
