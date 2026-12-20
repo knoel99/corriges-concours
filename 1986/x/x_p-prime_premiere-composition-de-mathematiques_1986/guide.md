@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_p-prime_premiere-composition-de-mathematiques_1986/guide.md) |
 
 ## Présentation du sujet
 
@@ -91,16 +92,16 @@ $$D(x)=x_0^2\bigl(\varphi_2'(x_0)-\varphi_1'(x_0)\bigr)+\int_{x_0}^x t^2\frac{\v
 
 L'intégrale est positive ou nulle. On obtient $\varphi_2'(x)>\varphi_1'(x)$ sur $[x_0,x_1]$, puis $\varphi_2(x)>\varphi_1(x)$ pour $x_0<x\le x_1$. **L'hypothèse $H$ est donc impossible.**
 
-Les deux courbes ont ainsi au plus un point commun. Avec les pentes ordonnées comme ci-dessus, $w$ est négative sur tout l'intervalle commun à gauche de $x_0$, puisqu'elle l'est près de $x_0$. Sur cet intervalle, $D'=x^2w/(\varphi_1\varphi_2)<0$ et $D(x)>D(x_0)>0$.
+Les deux courbes n'ont donc aucun autre point commun à droite de $x_0$. À gauche, $w'(x_0)>0$ donne $w<0$ près de $x_0$. Si $w$ s'annulait encore à gauche de $x_0$, l'ensemble de ses zéros, fermé et éloigné de $x_0$, aurait un plus grand élément $x_2$. Sur $]x_2,x_0[$, $w$ serait négative, donc $D'=x^2w/(\varphi_1\varphi_2)<0$ et $D(x)>D(x_0)>0$ : $w'=D/x^2>0$, et $w$ croîtrait sur $[x_2,x_0]$. Alors $w(x)>w(x_2)=0$ sur $]x_2,x_0[$, ce qui contredit $w<0$ sur cet intervalle. Ainsi $w$ ne s'annule pas à gauche de $x_0$ : elle y est négative, et $D'<0$, $D(x)>D(x_0)>0$ sur tout l'intervalle commun.
 
 > [!METHODE]
 > Le premier contact transforme une information locale sur les pentes en un ordre global. Jusqu'à ce contact, les courbes sont ordonnées. Ce signe détermine celui de l'intégrande, qui renforce la comparaison des pentes.
 
-Pour appliquer le même réflexe à gauche, prenez comme référence le point de rencontre $x_0$. Lorsque $w'(x_0)>0$, on a $w(x)<0$ près de $x_0$ à gauche. Une fois tout autre contact exclu, la formule intégrée devient
+Pour le côté gauche, gardez le point de rencontre $x_0$ comme référence : $w'(x_0)>0$ donne $w(x)<0$ près de $x_0$, et le raisonnement précédent montre que $w$ reste négative sur tout l'intervalle commun à gauche de $x_0$. La formule intégrée devient alors
 
 $$D(x)=D(x_0)-\int_x^{x_0}\frac{t^2w(t)}{\varphi_1(t)\varphi_2(t)}\,dt.$$
 
-L'intégrande est négatif. Le signe moins devant l'intégrale explique pourquoi $D$ est plus grand à gauche qu'au point de rencontre, alors que $w$ y est négative.
+L'intégrande est négative. Le signe moins devant l'intégrale explique pourquoi $D$ est plus grand à gauche qu'au point de rencontre, alors que $w$ y est négative.
 
 Dans la preuve de l'existence locale, le choix d'un intervalle court sert deux fois. Il garde les itérées à distance de $v=0$, puis rend les écarts sommables. Pour estimer la différence des intégrales, utilisez $|1/v-1/w|\le 4|v-w|/A^2$ lorsque $v,w\ge A/2$. La borne reste valable à gauche du point initial, en prenant la valeur absolue de l'intégrale orientée.
 
