@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_troisieme-concours_droit-public_2020/brut.md) |
 
 **Problématique** : Comment permettre au Gouvernement d’agir sans délai tout en maintenant, dans les deux assemblées, une capacité effective de légiférer, de contrôler son action et d’en évaluer les résultats ?
 
