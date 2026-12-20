@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_ta_premiere-epreuve-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -330,6 +331,12 @@ $$
 \boxed{\Theta(t)\le A(t)+\frac{10^{-5}}{\sqrt t}}.
 $$
 
+Comme $A(t)-t^{-1/2}=2e^{-\pi/t}/\sqrt t$, on en déduit l'encadrement de $\Theta(t)-t^{-1/2}$ :
+
+$$
+\boxed{\frac{2e^{-\pi/t}}{\sqrt t}\le \Theta(t)-\frac{1}{\sqrt t}\le \frac{2e^{-\pi/t}+10^{-5}}{\sqrt t}}.
+$$
+
 ### Q17
 
 **I.5 b)**
@@ -541,7 +548,7 @@ $$
 
 #### Solution
 
-Supposons $f$ continue sur $\mathbb R$. Ses restrictions aux demi-droites fermées d'origine $0$ sont de classe $C^2$. Les trois intégrales absolues sont toujours supposées finies. On prend les dérivées sous les intégrales sur les deux demi-droites ouvertes et on pose $J=f'(0^+)-f'(0^-)$.
+Supposons $f$ continue sur $\mathbb R$. Ses restrictions aux demi-droites fermées d'origine $0$ sont de classe $C^2$. Les trois intégrales absolues sont toujours supposées finies. On intègre par parties sur chacune des deux demi-droites ouvertes, et on pose $J=f'(0^+)-f'(0^-)$.
 
 **II.1 a).** La preuve de Q19 n'utilise que l'intégrabilité absolue de $f$ pour majorer les queues et contrôler $N_\infty(\widehat f)$. Elle s'applique.
 
