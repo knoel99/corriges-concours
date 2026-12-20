@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_externe_droit-public_2020/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1d0bf38b8e71ca6df5cd721c912399b9493db982#diff-bf832ac69ec4bbca484f21d187ad585bd06c84a8d493e00176b1cc5008001632) |
 
 ## Présentation du sujet
 
