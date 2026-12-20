@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_m-prime_premiere-composition-de-mathematiques_1986/brut.md) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ La partie I établit les symétries de l'équation. La partie II compare les sol
 
 #### Solution
 
-Soit $\varphi$ définie sur un intervalle positif $I$. Posons $h(x)=\varphi(-x)$ sur $-I$. Pour $x\in-I$, on a
+Soit $\varphi$ définie sur un intervalle $I\subset\,]0,+\infty[$. Posons $h(x)=\varphi(-x)$ sur $-I$. Pour $x\in-I$, on a
 
 $$xh''(x)+2h'(x)+\frac{x}{h(x)}=-\left((-x)\varphi''(-x)+2\varphi'(-x)+\frac{-x}{\varphi(-x)}\right).$$
 
@@ -148,7 +149,7 @@ Il s'ensuivrait, sur ce même intervalle,
 
 $$P_\varphi(x)\le P_\varphi(x_0)-\frac{x_0^2}{C}\log\!\left(\frac{b-x_0}{b-x}\right).$$
 
-Le second membre tend vers $-\infty$, alors que $P_\varphi$ aurait une limite finie sous l'hypothèse. Or $P_\varphi$ est décroissante, donc sa seule limite possible en $b$ est $-\infty$. Comme $b>0$,
+Le second membre tend vers $-\infty$, alors que $P_\varphi$ aurait une limite finie sous l'hypothèse : celle-ci est donc fausse. Comme $P_\varphi$ décroît et n'a pas de limite finie en $b$, elle tend vers $-\infty$. Comme $b>0$,
 
 $$\boxed{\lim_{x\to b^-}\varphi'(x)=-\infty.}$$
 
@@ -184,7 +185,7 @@ Comme $\psi(x)\ge m$, le membre de droite est minoré sur $]0,c]$ par $\min(cm,-
 
 $$w''(x)=-\frac{x}{\psi_1(x)}.$$
 
-Par concavité, $w(x)\le w(c)+w'(c)(x-c)$ sur $]0,b_1[$. Cette tangente est bornée supérieurement puisque $b_1$ est fini. Sur $]0,c]$, le majorant $x/m$ de $|w''(x)|$ est intégrable.
+Le signe est donc négatif : $w''<0$ sur $]0,b_1[$, $w$ est concave, et $w(x)\le w(c)+w'(c)(x-c)$ sur $]0,b_1[$. Cette tangente est bornée supérieurement puisque $b_1$ est fini. Sur $]0,c]$, le majorant $x/m$ de $|w''(x)|$ est intégrable.
 
 La dérivée $w'$ a donc une limite finie en $0$. Comme $P_{\psi_1}=xw'-w$, on trouve
 
@@ -226,7 +227,7 @@ Au point $P=(1,\psi(1))$, chaque pente réelle donne une solution maximale du qu
 
 À gauche de $P$, $\psi_1>\psi$ et $\psi_2<\psi$ sur les domaines communs. À droite, $\psi_1<\psi$ et $\psi_2>\psi$. Dans chacun des deux couples ordonnés à droite, l'écart est strictement croissant par Q2b. Dès un point fixé après $1$, l'écart est donc minoré par une constante positive.
 
-Comme chaque courbe tend vers $0$ à son bord droit, **$b_1<d<b_2$**. En effet, si la courbe inférieure persistait jusqu'au bord de la supérieure, elle resterait positive alors que l'autre tend vers $0$.
+Comme chaque courbe tend vers $0$ à son bord droit, **$b_1<d<b_2$**. En effet, à partir d'un point fixé après $1$, l'écart $\psi-\psi_1$ (resp. $\psi_2-\psi$) est croissant et minoré par $\kappa>0$ ; si $b_1\ge d$, on aurait $0<\psi_1\le\psi-\kappa$ près de $d$, alors que $\psi\to0$ en $d$ ; si $b_2\le d$, on aurait $\psi_2>\kappa$ près de $b_2$, alors que $\psi_2\to0$ en $b_2$.
 
 La courbe $\psi_1$ est strictement décroissante. À gauche, $\psi_1'<\psi'<0$, et à droite $P_{\psi_1}$ reste négative. La courbe $\psi$ part de $(0,\psi(0))$ avec une tangente horizontale, puis décroît.
 
@@ -372,7 +373,7 @@ Les limites sont continues et minorées par $\eta$. Ainsi $1/g$ et $1/G$ sont co
 
 #### Solution
 
-**a.** Posons $u(x)=x(G(x)-g(x))$. On a $u(0)=0$ et $u(1)=0$, puisque $g(1)=G(1)=\eta$. La dérivée à droite en $0$ vaut
+**a.** Posons $u(x)=x(G(x)-g(x))$. On a $u(0)=0$ et $u(1)=0$, puisque $g(1)=G(1)=\eta$. La dérivée à droite en $0$ vaut (elle sera nulle, car $u\equiv0$ en III.5c)
 
 $$\boxed{u'(0)=G(0)-g(0).}$$
 
