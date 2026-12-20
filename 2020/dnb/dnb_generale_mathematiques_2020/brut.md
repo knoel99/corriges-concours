@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/dnb/dnb_generale_mathematiques_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -334,7 +335,7 @@ $$
 18\pi+3\pi=21\pi.
 $$
 
-Le volume total de la case est **d’environ 66 m³**.
+Comme $21\pi \approx 65{,}97$, le volume total de la case est **d’environ 66 m³**.
 
 ## Exercice 7 — L’habitation · Partie 2
 
