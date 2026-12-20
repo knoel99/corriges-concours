@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_troisieme-concours_economie_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cee84bcbd79f9f3469af391731bd38f7f3df0659#diff-1be082449b312af213871d8d8f1c6b24fb77e61f6bcbe72bc0cbead962322a1b) |
 
 **Problématique** : Que préserver de la Zone franc pour le développement de ses quinze membres africains, et à quelles conditions accompagner le projet ouest-africain d’éco ?
 
