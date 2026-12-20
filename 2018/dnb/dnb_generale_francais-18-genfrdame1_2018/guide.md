@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_francais-18-genfrdame1_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -38,7 +39,7 @@ Un verbe conjugué prend la personne et le nombre de son sujet. Pour un particip
 
 #### Solution
 
-**ce**. Le pronom démonstratif « ce » reprend les horaires mentionnés et les présente comme des heures creuses. Dans la tournure « ce + être », le verbe peut prendre le pluriel devant un attribut pluriel. Le sujet donne ici la forme « n’étaient », avec « des heures creuses » comme attribut.
+**ce**. Le pronom démonstratif « ce » reprend les horaires mentionnés et les présente comme des heures creuses. Dans la tournure « ce + être », le verbe peut prendre le pluriel devant un attribut pluriel. Ici, le verbe s’accorde avec l’attribut pluriel « des heures creuses » et prend la forme « n’étaient ».
 
 > [!METHODE]
 > Enlever momentanément la restriction « ne… que » aide à reconnaître la tournure « c’étaient des heures creuses ».
