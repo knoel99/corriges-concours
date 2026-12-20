@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_troisieme-concours_question-contemporaine_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5b21ff01f404ba5e89fe0d431b7d2f3e63159108#diff-9f4cdcc571cac7bbcc166fabd79edca60ba197178f43ee094a4904212365a61e) |
 
 **Problématique** : Comment l’État peut-il donner aux citoyens engagés une prise réelle sur l’action publique sans confondre leur capacité d’initiative avec le droit de décider pour tous ?
 
