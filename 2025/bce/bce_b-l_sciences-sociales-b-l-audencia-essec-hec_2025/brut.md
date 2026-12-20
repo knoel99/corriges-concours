@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2df9fcafcfaaae3d562e17d8560b45e5e7aa22ae#diff-8acc7b3e11b4db1f5d8862a1ef9b680760e08b952f3ddfa4301305602514ec51) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2025/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/82f9344bae859741d5a8fa9dad458fb44d740767#diff-8acc7b3e11b4db1f5d8862a1ef9b680760e08b952f3ddfa4301305602514ec51) |
 
 **Sujet** · Les politiques économiques face à la soutenabilité des dettes.
 
