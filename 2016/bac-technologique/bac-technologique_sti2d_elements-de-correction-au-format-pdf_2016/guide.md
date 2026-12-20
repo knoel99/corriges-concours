@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Éléments de correction au format PDF 2016 · Corrigé guidé
+# Bac technologique STI2D — Enseignements technologiques transversaux 2016 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2016/bac-technologique/bac-technologique_sti2d_elements-de-correction-au-format-pdf_2016/guide.md) |
 
 ## Présentation du sujet
 
@@ -14,6 +15,8 @@ L’épreuve 16ET2D d’enseignements technologiques transversaux porte sur le t
 - **Partie 2 · 3 h dans l’énoncé.** Trois études successives mobilisent la photométrie et la transmission numérique, la réverbération et la chaîne d’information, puis la statique et la chaîne d’énergie d’une plateforme élévatrice. La synthèse reprend les résultats concrets de ces trois études.
 
 Les deux parties sont indépendantes. Les questions de lecture et de conversion donnent des résultats rapidement. Pour les questions de dimensionnement, dessiner au brouillon les étapes entre la plateforme et les moteurs évite de confondre les vitesses et les puissances. En cas de blocage, lire une indication, reprendre le calcul, puis consulter la solution.
+
+Le sujet compte 32 questions. Q1.1, Q1.3, Q1.5, Q2.1.7, Q2.2.4, Q2.3.6 et Q2.3.10 sont à ne pas laisser passer : elles se résolvent en une ou deux lignes de lecture ou de calcul. La difficulté est modérée, mais la Partie 2 enchaîne les conversions d’unités (lux, lumens, daN, tr/min), où se trouvent la plupart des pièges.
 
 ## Partie 1 — Impacts environnementaux de la construction du centre culturel
 
@@ -296,7 +299,7 @@ $$
 D_b=\frac{1}{4\times10^{-6}}\ \mathrm{bit/s}
 $$
 
-On obtient **250 000 bit/s**, le débit prescrit par le DT4 pour le DMX 512.
+On obtient **250 000 bit/s**, le débit prescrit par le DT4 pour le DMX 512 : la vitesse de transmission est **conforme au protocole**.
 
 ### Q2.1.8
 
@@ -461,7 +464,7 @@ $$
 La plateforme et son public exercent un poids total de **22 278,51 daN**.
 
 > [!PIEGE]
-> Le DT10 exprime la masse de la structure en kilogrammes. Son poids en daN est obtenu en multipliant d’abord par 9,81 puis en divisant par 10. Les 13 350 kg correspondent ainsi à 13 096,35 daN.
+> Le DT10 exprime la masse de la structure en kilogrammes. Son poids en daN est obtenu en multipliant d’abord par 9,81 puis en divisant par 10. Les 13 350 kg correspondent ainsi à 13 096,35 daN. Les éléments de correction officiels écrivent 13 350 et l’additionnent directement à 9 182,16 daN pour obtenir 22 532,16 daN : cette somme mélange une masse et un poids. Traitée comme en Q2.3.8, la masse de 13 350 kg donne 22 278,51 daN.
 
 ### Q2.3.3
 
@@ -530,7 +533,7 @@ $$
 **La montée dure 119 s**, soit 1 min 59 s. Le maximum de 3 min du DT10 est respecté.
 
 > [!PIEGE]
-> Les 770 mm concernent le local de rangement du mécanisme. Pour la course de la plateforme, on additionne uniquement les cotes comprises entre le niveau scène et le niveau RP2.
+> Les 770 mm correspondent à l’emplacement du système de levée, sous le niveau RP2 : ils ne font pas partie de la course. Pour la course de la plateforme, on additionne uniquement les cotes comprises entre le niveau scène et le niveau RP2.
 
 ### Q2.3.7
 
@@ -679,7 +682,7 @@ La vitesse requise est d’environ **145,8 tr/min**.
 > Faire les deux comparaisons au même endroit de la chaîne, à la sortie du réducteur. Appliquer son rendement à la puissance moteur avant de comparer.
 
 > [!INDICATION]
-> L’alimentation est directe. Utiliser la vitesse nominale du DT10 et le rapport global en aval pour examiner la vitesse du plateau et le temps de levée.
+> L’alimentation est directe. Utiliser la vitesse nominale du DT10 et le rapport pignons-chaîne du DR3 pour examiner la vitesse du plateau et le temps de levée.
 
 #### Solution
 
