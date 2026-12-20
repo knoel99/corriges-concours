@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_russe-theme-lyon_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -47,7 +48,7 @@ On peut consacrer trente minutes à identifier les voix et les repères temporel
 
 Devant le portillon, chaque geste est unique. Le présent de narration russe demande pourtant l’imperfectif. *Снимает* montre l’oncle qui enlève son gant sous nos yeux. Le perfectif *снимет* serait une forme de futur. Dans *перезастёгивает*, le préfixe *пере-* rend le geste refait.
 
-**Du manteau au regard.** Dans *воротник моего длинного серого пальто*, les accords du possessif et des adjectifs rendent visible le génitif de *пальто*, nom neutre indéclinable. La pèlerine fait partie du vêtement, d’où *с пелериной* à l’instrumental. La reprise de *ласковее* par *ласка* prolonge « plus doux » dans « une douceur tendre », et *льётся на меня* garde le mouvement de « coule sur moi ».
+**Du manteau au regard.** Dans *воротник моего длинного серого пальто*, les accords du possessif et des adjectifs rendent visible le génitif de *пальто*, nom neutre indéclinable. La pèlerine fait partie du vêtement, d’où *с пелериной* à l’instrumental. La reprise de *ласковее* par *ласка* prolonge « plus doux » dans « une douceur tendre », et *на меня льётся* garde le mouvement de « coule sur moi ».
 
 **Les deux sens de « devoir ».** Dans le premier paragraphe, l’incise *должно быть* marque une conjecture de la narratrice sur son passé. Dans le dernier, le père a été contraint de partir. Avec l’impersonnel *пришлось* suivi de l’infinitif *покинуть*, la personne qui subit cette contrainte se met au datif, *отцу*.
 
