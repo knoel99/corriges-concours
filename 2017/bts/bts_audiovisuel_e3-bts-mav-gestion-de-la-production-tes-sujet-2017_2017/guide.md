@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-tes-sujet-2017_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -13,8 +14,7 @@ L’épreuve U3 du BTS Métiers de l’audiovisuel, option gestion de la product
 - **Partie 1, économie et droit** — analyser un plan de financement, contrôler son éligibilité d’après les critères fournis, puis sécuriser les droits sur l’œuvre architecturale, l’accès au lieu et l’utilisation des interviews.
 - **Partie 2, technologie** — suivre l’énergie jusqu’au plateau, identifier les fonctions de la chaîne multicaméra et traduire les formats vidéo et audio en débits ou en capacités. Les annexes techniques donnent des caractéristiques à relever et à interpréter.
 
-Les questions sont courtes, mais les deux parties réutilisent les mêmes numéros. Repérer le dossier et l’annexe avant de rédiger. Dans la première copie, réserver du temps pour écrire la clause de cession et justifier les seuils du financement. Dans la seconde, noter les valeurs relevées avant d’effectuer les trois calculs de puissance, de débit vidéo et de capacité audio. Les références techniques, la juridiction et les critères du CNC sont ceux du dossier de session. Les annexes techniques ont été lues dans le PDF local, où figurent leurs tableaux et illustrations.
-
+Les questions sont courtes, mais les deux parties réutilisent les mêmes numéros. Repérer le dossier et l’annexe avant de rédiger. Dans la première copie, réserver du temps pour écrire la clause de cession et justifier les seuils du financement. Dans la seconde, noter les valeurs relevées avant d’effectuer les trois calculs de puissance, de débit vidéo et de capacité audio. Les références techniques, la juridiction et les critères du CNC sont ceux du dossier de session.
 ## Partie 1 — Environnement économique et juridique
 
 Dans les trois dossiers, repérer qui paie, qui détient un droit et qui peut autoriser un acte. L’analyse juridique relie une règle, un fait du sujet et la conséquence pour FR-COM PRODUCTIONS.
@@ -61,7 +61,7 @@ Sa part s’obtient en divisant son apport par le financement total.
 
 $$p_{\mathrm{FTV}}=\frac{33\,000}{107\,424}\times100\ \%$$
 
-**France Télévisions finance 30,72 % du projet.** La seule contribution en numéraire atteint 30 000 €, soit 27,93 % du plan.
+**France Télévisions finance 30,72 % du projet.** Hors apport en industrie de 3 000 €, sa contribution atteint 30 000 € en numéraire, soit 27,93 % du plan. L’annexe 1 ne qualifie ni la part antenne ni le préachat : ils sont comptés ici en numéraire, hypothèse qui conditionne le contrôle du seuil de 12 000 € par heure (Q1.3).
 
 > [!PIEGE]
 > Le devis figure déjà au total de l’annexe 1 et le préachat national figure déjà dans les 33 000 €. Réutiliser les mêmes lignes dans un autre calcul implique de changer de périmètre explicitement, comme pour le contrôle du seul numéraire.
@@ -84,7 +84,7 @@ $$p_{\mathrm{FTV}}=\frac{33\,000}{107\,424}\times100\ \%$$
 | Financement des diffuseurs français d’au moins 25 % de la part française | Le seuil est de 26 856 € sur une part française de 107 424 €. Les 33 000 € de France Télévisions le dépassent, y compris si l’on retient les seuls 30 000 € en numéraire. |
 | Numéraire du diffuseur strictement supérieur à 12 000 € par heure pour ce documentaire | Le minimum à dépasser pour 52 minutes est de 10 400 €. Les 30 000 € en numéraire correspondent à environ 34 615 € par heure. |
 
-**Le plan satisfait les critères chiffrés de l’aide automatique à la production sur la base du devis.** Il reste à confirmer les apports prévus, la situation du producteur au regard du compte automatique et les conditions qui s’apprécient sur le coût définitif.
+**Le plan satisfait les critères chiffrés de l’aide automatique à la production sur la base du devis**, à condition que la part antenne et le préachat soient versés en numéraire ; sinon, le numéraire de France Télévisions se réduirait à 3 000 €, très en deçà du seuil de 10 400 €. Il reste à confirmer les apports prévus, la situation du producteur au regard du compte automatique et les conditions qui s’apprécient sur le coût définitif.
 
 > [!METHODE]
 > Pour contrôler un plan, écrire en face de chaque seuil son dénominateur et son unité. Le seuil de numéraire s’apprécie sur une durée convertie en heures. Le mécanisme sélectif mentionné dans l’annexe vise les sociétés dépourvues de compte automatique et passe par une commission.
@@ -195,7 +195,7 @@ Selon l’article L. 131-4 du CPI, la cession donne en principe à l’auteur un
 
 #### Solution
 
-Une justification possible du forfait de **2 000 € HT** est la difficulté pratique d’isoler des recettes liées à l’exploitation télévisuelle et multimédia concernée, par exemple si une diffusion gratuite ne donne lieu à aucune recette individualisable pour le documentaire. Cette impossibilité doit pouvoir être justifiée au regard de l’article L. 131-4 du CPI. Le prix de préachat de 14 000 € figurant au contrat national est, lui, connu.
+Une justification possible du forfait de **2 000 € HT** est la difficulté pratique d’isoler des recettes liées à l’exploitation télévisuelle et multimédia concernée, par exemple si une diffusion gratuite ne donne lieu à aucune recette individualisable pour le documentaire. Cette impossibilité doit pouvoir être justifiée au regard de l’article L. 131-4 du CPI. Le montant de 2 000 € est fixé d’avance, sans lien avec des recettes qu’il n’est pas possible d’isoler.
 
 > [!PIEGE]
 > Une autorisation de diffusion peut être acquise pour un prix connu alors que les recettes de certaines exploitations ultérieures sont difficiles à individualiser. Justifier la base de rémunération retenue en examinant l’exploitation rémunérée.
@@ -261,7 +261,7 @@ Le salarié invoque **son droit à l’image**, droit de la personnalité proté
 
 Si l’utilisation de l’interview porte atteinte au droit à l’image du salarié, le juge civil peut **ordonner le retrait, l’occultation ou l’anonymisation des extraits, interdire leur diffusion et accorder des dommages-intérêts** en réparation du préjudice. La cessation peut être ordonnée en urgence, éventuellement sous astreinte.
 
-Une responsabilité pénale suppose des faits supplémentaires correspondant aux articles 226-1 et 226-2 du code pénal, par exemple l’utilisation d’un enregistrement d’image obtenu sans consentement dans un lieu privé. En 2017, ces délits sont punis, pour une personne physique, au maximum d’un an d’emprisonnement et de 45 000 € d’amende. Le seul maintien au montage d’une interview dont la captation a été consentie ne suffit pas à caractériser ces délits.
+Une responsabilité pénale suppose des faits supplémentaires correspondant aux articles 226-1 et 226-2 du code pénal, par exemple l’utilisation d’un enregistrement d’image obtenu sans consentement dans un lieu privé. En 2017, ces délits sont punis, pour une personne physique, au maximum d’un an d’emprisonnement et de 45 000 € d’amende. FR-COM PRODUCTIONS, SARL et donc personne morale, encourt une amende pouvant atteindre le quintuple, soit 225 000 € (article 131-38 du code pénal). Le seul maintien au montage d’une interview dont la captation a été consentie ne suffit pas à caractériser ces délits.
 
 > [!METHODE]
 > Une mesure de retrait empêche la continuation de l’atteinte. Des dommages-intérêts compensent le préjudice déjà causé. Une sanction pénale présuppose la réunion des éléments d’une infraction.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-tes-sujet-2017_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -43,7 +44,7 @@ Sa part s’obtient en divisant son apport par le financement total.
 
 $$p_{\mathrm{FTV}}=\frac{33\,000}{107\,424}\times100\ \%$$
 
-**France Télévisions finance 30,72 % du projet.** La seule contribution en numéraire atteint 30 000 €, soit 27,93 % du plan.
+**France Télévisions finance 30,72 % du projet.** Hors apport en industrie de 3 000 €, sa contribution atteint 30 000 € en numéraire, soit 27,93 % du plan. L’annexe 1 ne qualifie ni la part antenne ni le préachat : ils sont comptés ici en numéraire, hypothèse qui conditionne le contrôle du seuil de 12 000 € par heure (Q1.3).
 
 ### Q1.3
 
@@ -57,7 +58,7 @@ $$p_{\mathrm{FTV}}=\frac{33\,000}{107\,424}\times100\ \%$$
 | Financement des diffuseurs français d’au moins 25 % de la part française | Le seuil est de 26 856 € sur une part française de 107 424 €. Les 33 000 € de France Télévisions le dépassent, y compris si l’on retient les seuls 30 000 € en numéraire. |
 | Numéraire du diffuseur strictement supérieur à 12 000 € par heure pour ce documentaire | Le minimum à dépasser pour 52 minutes est de 10 400 €. Les 30 000 € en numéraire correspondent à environ 34 615 € par heure. |
 
-**Le plan satisfait les critères chiffrés de l’aide automatique à la production sur la base du devis.** Il reste à confirmer les apports prévus, la situation du producteur au regard du compte automatique et les conditions qui s’apprécient sur le coût définitif.
+**Le plan satisfait les critères chiffrés de l’aide automatique à la production sur la base du devis**, à condition que la part antenne et le préachat soient versés en numéraire ; sinon, le numéraire de France Télévisions se réduirait à 3 000 €, très en deçà du seuil de 10 400 €. Il reste à confirmer les apports prévus, la situation du producteur au regard du compte automatique et les conditions qui s’apprécient sur le coût définitif.
 
 ### Q1.4
 
@@ -118,7 +119,7 @@ Selon l’article L. 131-4 du CPI, la cession donne en principe à l’auteur un
 
 #### Solution
 
-Une justification possible du forfait de **2 000 € HT** est la difficulté pratique d’isoler des recettes liées à l’exploitation télévisuelle et multimédia concernée, par exemple si une diffusion gratuite ne donne lieu à aucune recette individualisable pour le documentaire. Cette impossibilité doit pouvoir être justifiée au regard de l’article L. 131-4 du CPI. Le prix de préachat de 14 000 € figurant au contrat national est, lui, connu.
+Une justification possible du forfait de **2 000 € HT** est la difficulté pratique d’isoler des recettes liées à l’exploitation télévisuelle et multimédia concernée, par exemple si une diffusion gratuite ne donne lieu à aucune recette individualisable pour le documentaire. Cette impossibilité doit pouvoir être justifiée au regard de l’article L. 131-4 du CPI. Le montant de 2 000 € est fixé d’avance, sans lien avec des recettes qu’il n’est pas possible d’isoler.
 
 ### Dossier 3 — Le droit à l’image
 
@@ -152,7 +153,7 @@ Le salarié invoque **son droit à l’image**, droit de la personnalité proté
 
 Si l’utilisation de l’interview porte atteinte au droit à l’image du salarié, le juge civil peut **ordonner le retrait, l’occultation ou l’anonymisation des extraits, interdire leur diffusion et accorder des dommages-intérêts** en réparation du préjudice. La cessation peut être ordonnée en urgence, éventuellement sous astreinte.
 
-Une responsabilité pénale suppose des faits supplémentaires correspondant aux articles 226-1 et 226-2 du code pénal, par exemple l’utilisation d’un enregistrement d’image obtenu sans consentement dans un lieu privé. En 2017, ces délits sont punis, pour une personne physique, au maximum d’un an d’emprisonnement et de 45 000 € d’amende. Le seul maintien au montage d’une interview dont la captation a été consentie ne suffit pas à caractériser ces délits.
+Une responsabilité pénale suppose des faits supplémentaires correspondant aux articles 226-1 et 226-2 du code pénal, par exemple l’utilisation d’un enregistrement d’image obtenu sans consentement dans un lieu privé. En 2017, ces délits sont punis, pour une personne physique, au maximum d’un an d’emprisonnement et de 45 000 € d’amende. FR-COM PRODUCTIONS, SARL et donc personne morale, encourt une amende pouvant atteindre le quintuple, soit 225 000 € (article 131-38 du code pénal). Le seul maintien au montage d’une interview dont la captation a été consentie ne suffit pas à caractériser ces délits.
 
 ## Partie 2 — Technologie des équipements et supports
 
@@ -475,4 +476,4 @@ Il faut **898,56 Mo**, soit environ **856,93 Mio**, hors en-tête et métadonné
 
 ## Bilan
 
-Le financement est compatible avec les seuils CNC fournis sur la base du devis. La production du documentaire engage trois autorisations distinctes, qui concernent l’œuvre de l’architecte, l’accès au site et la diffusion des personnes identifiables. Les calculs techniques donnent 34,6 kVA sur les deux sorties du car, 1,0368 Gbit/s utiles pour la vidéo en 1080/50i et 898,56 Mo pour la voix off mono.
+Le financement est compatible avec les seuils CNC fournis sur la base du devis, sous réserve que la part antenne et le préachat soient versés en numéraire. La production du documentaire engage trois autorisations distinctes, qui concernent l’œuvre de l’architecte, l’accès au site et la diffusion des personnes identifiables. Les calculs techniques donnent 34,6 kVA sur les deux sorties du car, 1,0368 Gbit/s utiles pour la vidéo en 1080/50i et 898,56 Mo pour la voix off mono.
