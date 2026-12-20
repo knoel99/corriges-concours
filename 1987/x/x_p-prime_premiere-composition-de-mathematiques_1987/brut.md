@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_p-prime_premiere-composition-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -55,7 +56,7 @@ S_N(F)(t)-m_t
 \sin\bigl((N+\tfrac12)u\bigr)\,du.
 $$
 
-Le quotient est borné et continu par morceaux, y compris au voisinage de $u=0$ grâce à la régularité latérale. On peut l'approcher dans l'intégrale à une précision arbitraire par une fonction en escalier. Sur chaque marche, l'intégrale du sinus tend vers zéro par calcul d'une primitive. Cela prouve la convergence annoncée. La somme coïncide donc avec $A$ en tout point où $A$ est continue. Comme la somme est elle-même continue, les deux limites latérales de $A$ lui sont en fait égales en tout point. Les éventuels écarts portent sur les valeurs aux points de découpe. **Si $A$ est continue sur $\mathbb R$, elle est unique.**
+Le quotient est borné et continu par morceaux, y compris au voisinage de $u=0$ grâce à la régularité latérale. On peut l'approcher dans l'intégrale à une précision arbitraire par une fonction en escalier. Sur chaque marche, l'intégrale du sinus tend vers zéro par calcul d'une primitive. Cela prouve la convergence annoncée. La somme coïncide donc avec $A$ en tout point où $A$ est continue. Comme $A$ et sa somme ont les mêmes coefficients de Fourier, elles sont égales presque partout ; la somme étant continue, les deux limites latérales de $A$ valent alors la valeur de la somme en tout point. Les éventuels écarts portent sur les valeurs aux points de découpe. **Si $A$ est continue sur $\mathbb R$, elle est unique.**
 
 ### Q3
 
@@ -495,7 +496,7 @@ $$
 \frac{2}{\alpha^2}\bigl(3-f'(a_n)\bigr).
 $$
 
-L'intégrale tend donc vers zéro. Par intégration de $f'''$, avec Q20 si nécessaire,
+Pour cette majoration : $\frac{\alpha^2}{2}\le w$ sur $[-b,b]$ et $24+f'''\ge0$, donc l'intégrale sur $[-b,b]$ est majorée par $\frac{2}{\alpha^2}\int_{-1/2}^{1/2}w(t)\,[24+f'''(a_n+t)]\,dt$ ; cette dernière intégrale est au plus $3-f'(a_n)$, car le terme $2-\Delta_{a_n}$ de l'identité de Q26 est positif. L'intégrale tend donc vers zéro. Par intégration de $f'''$, avec Q20 si nécessaire,
 
 $$
 f''(a_n+b)-f''(a_n-b)\longrightarrow -24(1-2\alpha).
