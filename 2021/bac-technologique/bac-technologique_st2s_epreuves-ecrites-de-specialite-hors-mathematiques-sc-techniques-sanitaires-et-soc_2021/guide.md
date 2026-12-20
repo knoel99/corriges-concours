@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_st2s_epreuves-ecrites-de-specialite-hors-mathematiques-sc-techniques-sanitaires-et-soc_2021/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c13d2dd32ff8e32a9a0debb3da67041eb983f04a#diff-601d5e84d1498c2cd7f1f2235dd957fe92e90f85b7ce338e6f7bb5103ebdc1dd) |
 
 ## Présentation du sujet
 
