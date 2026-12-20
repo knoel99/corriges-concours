@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5c2da2f34852fc77867b60bd60024451f936211e#diff-54948759fc8434fe1ee17adfec3e8f24d785cfb4d2ccfed4aebfd8b0b15403b4) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-microeconomique_2025/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ff2d7fbac5532f20e5af4d2608ef4d8c31be4ba4#diff-54948759fc8434fe1ee17adfec3e8f24d785cfb4d2ccfed4aebfd8b0b15403b4) |
 
 ## Présentation du sujet
 
