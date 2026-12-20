@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_m-prime_deuxieme-composition-de-mathematiques_1987/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/767d99d88f269b0e9b1fc7fd8dbc5b2c9181fe32#diff-9f355736c0234fa96133ea37c76437271e4585d70a9cf67c42e65675277a9975) |
 
 ## Présentation du sujet
 
