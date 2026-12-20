@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-Dans cet extrait de son autobiographie *Als wär’s ein Stück von mir. Horen der Freundschaft* (1966), Carl Zuckmayer revient sur la création de sa première pièce au Théâtre d’État de Prusse, à Berlin, en 1920. L’épreuve dure six heures. Le commentaire en allemand porte sur tout l’extrait (l. 1 à 61). La version française va de « Gerade der Mißerfolg » à « nicht weiter zu unterstützen. » (l. 31 à 47).
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_allemand-commentaire-et-traduction_2021/brut.md) |
 
 **Problématique** — Comment Zuckmayer fait-il entendre sa vocation de dramaturge dans le récit même de son échec à la scène ?
 
@@ -41,7 +38,7 @@ Ein junger Schriftsteller hätte nun auch noch den „Vater-Sohn-Konflikt“ (Z.
 
 „Aber auf Mainzerisch klang das weniger herb, als es gemeint war.“ (Z. 61) Wieder klaffen Absicht und Wirkung auseinander wie damals, als im Theater an den falschen Stellen gelacht wurde. Diesmal hört der Sohn selbst den Unterschied. Er lässt dem Vater die ganze Strenge seines Urteils und bewahrt zugleich den vertrauten Klang seiner Stimme. So gewinnt das Wort *Stück* im Titel der Autobiographie einen doppelten Sinn. Ein Stück eigener Vergangenheit lässt sich wie ein kleines Theaterstück lesen. Darin liegt die Antwort auf Kerr. Der erste Theaterabend bleibt ein Fiasko. Doch der Mann, dem nie ein sprechbarer Satz gelingen sollte, hat so genau hingehört, dass am Ende dieses Auszugs ein einziger Satz genügt, um den Vater leibhaftig vor uns stehen zu lassen.
 
-## Traduction en français
+## Traduction en français des lignes 31 à 47
 
 ### Q2
 #### Solution
@@ -55,7 +52,3 @@ Impossible d’énumérer tout ce que j’ai tenté, au cours des années qui su
 J’appris à connaître Berlin vu d’en bas, vu du fond des caves, vu des hideux immeubles de rapport et des sombres arrière-cours.
 
 C’en était fini du mandat que je recevais de chez moi pour mes études. Des études, je ne voulais plus en faire. C’était à mes yeux une perte de temps. Je ne voulais rien faire, absolument rien, de tout ce que mon père aurait souhaité pour moi ou aurait considéré comme une occupation raisonnable. Je ne pouvais donc pas non plus rester à sa charge. Cela me paraissait aller de soi, d’autant que je savais que, depuis son départ de l’usine, c’eût été pour lui un sacrifice. Pour sa part, il jugeait de son devoir d’éducateur de ne plus encourager ma légèreté, ou ce qu’il devait bien prendre pour de la légèreté.
-
-## Bilan
-
-**La première pièce disparaît de l’affiche après trois représentations. La voix du père, elle, reste dans l’oreille du lecteur.** En faisant de la table familiale une scène, Zuckmayer répond au critique qui le jugeait incapable d’écrire une réplique. Entre ces deux scènes, le récit mesure ce que coûte la décision de rester à Berlin.
