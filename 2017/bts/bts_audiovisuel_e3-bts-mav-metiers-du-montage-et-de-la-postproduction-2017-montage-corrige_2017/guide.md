@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-2017-montage-corrige_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -42,7 +43,7 @@ Les deux modèles disposent d’une roue de filtres neutres ND (clair, 1/4, 1/16
 
 #### Solution
 
-L’AJ-PX5000G utilise trois capteurs MOS de type 2/3 de pouce, de 2,2 mégapixels chacun. L’AG-HPX610 utilise un seul capteur MOS de type 2/3 de pouce, donné pour 2,2 mégapixels dans le corrigé de référence.
+L’AJ-PX5000G utilise trois capteurs MOS de type 2/3 de pouce, de 2,2 mégapixels chacun. L’AG-HPX610 utilise un seul capteur MOS de type 2/3 de pouce. Son nombre de pixels n’est pas indiqué à l’annexe 2 : la valeur de 2,2 mégapixels retenue ici ne se lit pas dans le sujet.
 
 Une image HD de la chaîne contient le nombre suivant de pixels actifs.
 
@@ -179,7 +180,7 @@ $$V = \frac{104\,608\,000 \times 64 \times 60}{8}$$
 
 $$\boxed{V = 50\,211\,840\,000\ \mathrm{octets}}$$
 
-L’estimation des seuls flux utiles est de **50,21 Go** en unités décimales. Le constructeur annonce environ 64 minutes d’AVC-Intra 100 pour une carte de capacité nominale 64 Go. Le temps annoncé tient compte du format d’enregistrement et de sa gestion (encapsulation, métadonnées, timecode, données de gestion et de protection, éventuels proxys), ainsi que de la capacité effectivement utilisable. Les données fournies n’en détaillent pas le surcoût.
+L’estimation des seuls flux utiles est de **50,21 Go** en unités décimales, ce qui ne correspond pas à l’annonce : le constructeur donne environ 64 minutes d’AVC-Intra 100 pour une carte de capacité nominale 64 Go. Le temps annoncé tient compte du format d’enregistrement et de sa gestion (encapsulation, métadonnées, timecode, données de gestion et de protection, éventuels proxys), ainsi que de la capacité effectivement utilisable. Les données fournies n’en détaillent pas le surcoût.
 
 > [!PIEGE]
 > La durée doit multiplier la somme des débits. Multiplier seulement le débit vidéo par la durée puis lui ajouter le débit audio mélange des bits et des bits par seconde.
@@ -285,6 +286,8 @@ Deux châssis fourniraient 800 Mo/s. Trois châssis fournissent 1 200 Mo/s.
 
 - **Mirrored (miroir)** — chaque bloc est stocké en deux exemplaires sur des éléments de stockage distincts. Une panne d’élément est tolérée. La seconde copie mobilise la moitié de la capacité brute.
 - **RAID 6** — les données et deux informations de parité sont réparties sur le groupe. Ce mode tolère deux pannes d’éléments dans le groupe, au prix du calcul et de l’écriture des parités. Pour $n$ éléments de même capacité, l’espace utile équivaut à $n-2$ éléments. Par exemple, un groupe de six conserve l’équivalent de quatre, contre trois en miroir.
+
+**Avantages et inconvénients.** Le miroir ne demande aucun calcul de parité et tolère une panne, mais il divise la capacité utile par deux. Le RAID 6 tolère deux pannes et conserve davantage de capacité que le miroir, mais il impose le calcul et l’écriture des parités.
 
 > [!METHODE]
 > Le miroir récupère les données à partir de leur seconde copie. Avec la double parité, le système reconstitue les données à partir des éléments restants et des informations de redondance. La parité consomme l’équivalent de deux éléments quelle que soit la taille du groupe.
@@ -542,7 +545,7 @@ Parmi les systèmes identifiés pour cette station, les versions qualifiées dan
 La version la plus récente du système qui permet d’exploiter **Media Composer 8.2.0** avec cette configuration qualifiée est **Windows 8.1 Pro 64 bits**.
 
 > [!METHODE]
-> Pour un exercice de qualification, la version la plus récente se trouve dans la matrice historique de l’épreuve. La mention de Windows 10 dans la fiche HP établit uniquement la prise en charge par la station.
+> Pour un exercice de qualification, la version la plus récente se trouve dans le tableau de qualification de l’annexe 15. La mention de Windows 10 dans la fiche HP établit uniquement la prise en charge par la station.
 
 ## Deuxième partie — Physique
 
