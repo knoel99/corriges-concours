@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-bac-sti2d-ett-metropole-septembre-2019_2019/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/73dae5cc98a630d1f8d92ce89d476fcd15687392#diff-f84075e5e97fbbc4f72c80db56fb34b35cfe62591297ded981ba5dc32f87e4f7) |
 
 ## Présentation du sujet
 
