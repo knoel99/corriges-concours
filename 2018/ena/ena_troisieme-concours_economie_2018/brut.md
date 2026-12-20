@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_troisieme-concours_economie_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f0001271bf8b1184ee3d7bb62746965c7c9f3077#diff-26bd822b4c6faea2d2383fbaae3defb9662246445d56d70c3f56eb0631e6bf9c) |
 
 **Problématique** : À quelles conditions les moyens temporaires du Grand Plan d’investissement peuvent-ils relever durablement l’emploi et la productivité, accélérer la décarbonation et améliorer le service public sans créer de charges injustifiées ?
 
