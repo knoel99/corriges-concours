@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/86f848714c5825b9abf47f288109046d5125b312#diff-ce7930d0702f1e87f207de49781436b07b98039f82033c06f6a83025bba308c6) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/mines-ponts/mines-ponts_mpi_informatique-1_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -357,6 +358,8 @@ Mais, à la lettre, la fonction fournie se termine par `rm->premierElement = obj
 > Organiser la boucle autour de deux listes : ce qui reste à examiner et les survivants déjà examinés.
 
 #### Solution
+
+Le code imprimé démarque le nœud, note son maillon dans `a_garder` et avance, mais n’ajoute jamais ce maillon à `objets_conserves`. Cette variable vaut donc encore `NULL` lors de l’affectation finale : **le registre est vidé alors que des nœuds vivent encore**, comme constaté en Q17. Leurs maillons deviennent inatteignables et aucune collecte ultérieure ne pourra libérer ces nœuds quand ils ne serviront plus.
 
 La partie B doit déplacer un maillon d’une liste à l’autre. Le lien qui conduit au reste du travail est aussi le champ que l’on va modifier pour fabriquer la liste des survivants : l’ordre des opérations est donc essentiel.
 
