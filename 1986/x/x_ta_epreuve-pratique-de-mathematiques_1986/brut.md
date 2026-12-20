@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_ta_epreuve-pratique-de-mathematiques_1986/brut.md) |
 
 ## Présentation du sujet
 
@@ -21,6 +22,8 @@ $$\frac{\sin x}{x}=1-\frac{x^2}{6}+\frac{x^4}{120}+O(x^6).$$
 On inverse au voisinage de zéro, puis on soustrait les inverses dans la définition de $f$.
 
 $$\frac{x}{\sin x}=1+\frac{x^2}{6}+\frac{7x^4}{360}+O(x^6).$$
+
+Comme $f(x)=\frac1x\left(1-\frac{x}{\sin x}\right)$, la division par $x$ fait passer le reste de $O(x^6)$ à $O(x^5)$ :
 
 $$f(x)=-\frac{x}{6}-\frac{7x^3}{360}+O(x^5).$$
 
@@ -72,7 +75,7 @@ $$\phi(x)=x-\frac{\sin x}{\sqrt{\cos x}},$$
 
 $$\psi(x)=x+\frac{\sin x}{\sqrt{\cos x}},$$
 
-on a
+Comme $\sin^2 x=\cos x\left(\frac{\sin x}{\sqrt{\cos x}}\right)^2$, le numérateur $x^2\cos x-\sin^2 x$ vaut $\cos x\left(x^2-\left(\frac{\sin x}{\sqrt{\cos x}}\right)^2\right)=\cos x\,\phi(x)\psi(x)$, d'où
 
 $$f'(x)=\frac{\cos x}{x^2\sin^2 x}\,\phi(x)\psi(x).$$
 
