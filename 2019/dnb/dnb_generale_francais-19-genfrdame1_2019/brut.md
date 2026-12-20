@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_francais-19-genfrdame1_2019/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/da5c26ff31a935c837a06cdae1569d9672a25598#diff-4c849227677d52f9492f0acb0661cdc509ae68642afdd30f01d2792668edc3e7) |
 
 ## Présentation du sujet
 
