@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_sti2d-polynesie-juin-2017_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -363,7 +364,7 @@ Le tracé alterne segments tangents et arcs de contact. La face dentée porte su
 - Faire le tour de la motrice par l’extérieur, revenir vers le galet inférieur droit, puis contourner la poulie 4 jusqu’en bas.
 - Tracer le brin horizontal inférieur jusqu’au bas de la poulie 3. Contourner cette poulie par la gauche, passer à droite des deux galets de gauche et refermer la boucle sur la poulie 1.
 
-Sur la poulie 3, le premier rayon est vertical vers le bas, au repère $0^\circ$. Le second est dirigé en haut à gauche, entre les repères $135^\circ$ et $180^\circ$, plus près du premier. La tangente commune passe entre la poulie 3 et le galet situé juste au-dessus.
+Sur la poulie 3, le premier rayon est vertical vers le bas, au repère $0^\circ$. Le second est dirigé en haut à gauche, entre les repères $135^\circ$ et $180^\circ$, plus près de $135^\circ$ que de $180^\circ$. La tangente commune passe entre la poulie 3 et le galet situé juste au-dessus.
 
 $$\boxed{\alpha\approx145^\circ}$$
 

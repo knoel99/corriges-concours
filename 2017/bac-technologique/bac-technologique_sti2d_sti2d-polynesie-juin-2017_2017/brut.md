@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_sti2d-polynesie-juin-2017_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -233,6 +234,8 @@ On retient **12 dents entières en prise**. À 55 N par dent,
 $$F_{\mathrm{mc}}=z_p\,F_{\mathrm{dmax}}$$
 
 $$\boxed{F_{\mathrm{mc}}=660\ \mathrm{N}}$$
+
+La valeur de α est une lecture graphique, faite à quelques degrés près. Si le tracé donne plutôt 135°, on compte 11 dents : F = 605 N et, à la question suivante, un couple de 14,5 N·m. La conclusion de Q1.15 reste la même.
 
 ### Q1.14
 
