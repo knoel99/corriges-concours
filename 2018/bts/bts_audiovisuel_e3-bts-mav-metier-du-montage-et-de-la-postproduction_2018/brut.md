@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bts/bts_audiovisuel_e3-bts-mav-metier-du-montage-et-de-la-postproduction_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -46,12 +47,13 @@ Le microphone électrostatique et son préamplificateur en ligne nécessitent un
 
 #### Solution
 
-Les DT 03 et 01 font apparaître deux liaisons audio dédiées communes au rack et à la caméra.
+Les DT 01 et 03 font apparaître trois liaisons audio possibles entre le rack et la caméra.
 
 - **Analogique symétrique au niveau ligne** entre une carte de sorties analogiques et l’entrée XLR de la caméra en mode LINE.
 - **Numérique AES/EBU (AES3)** entre une carte de sorties AES/EBU et l’entrée audio compatible AES3 du PXW-X400.
+- **Numérique SDI à audio embarqué** entre la carte HD-SDI du rack et l’entrée SDI du PXW-X400 (normes SMPTE ST 292 et ST 259, 4 canaux audio).
 
-**L’AES/EBU est préférable pour la caméra spécifiée.** Le signal issu de la console et transporté en MADI jusqu’au rack reste numérique, ce qui évite une conversion numérique-analogique puis analogique-numérique. Le HD-SDI avec audio embarqué demanderait une sortie du rack capable d’insérer le son dans un flux SDI compatible. Le DT 03 mentionne une carte HD-SDI sans en préciser ici cette fonction.
+**L’AES/EBU est préférable pour la caméra spécifiée.** Le signal issu de la console et transporté en MADI jusqu’au rack reste numérique, ce qui évite une conversion numérique-analogique puis analogique-numérique. La liaison SDI supposerait d’insérer le son dans un flux vidéo SDI, que le synoptique du DT 04 ne montre pas : elle est écartée.
 
 ### Q1.5
 
@@ -63,7 +65,7 @@ $$
 N_{\mathrm{modules}}=\left\lceil\frac{10}{8}\right\rceil.
 $$
 
-**Deux modules** à huit départs offrent 16 liaisons, dont dix sont nécessaires. Deux cartes de sorties analogiques à huit prises permettent ce câblage pour des caméscopes qui attendent un signal ligne.
+**Deux modules** à huit départs offrent 16 liaisons, dont dix sont nécessaires. Deux cartes de sorties AES/EBU à huit prises permettent ce câblage, en cohérence avec le choix numérique de Q1.4 ; deux cartes analogiques conviendraient aussi pour une liaison en niveau ligne.
 
 ### Q1.6
 
@@ -81,7 +83,7 @@ La caméra utilise **trois capteurs CMOS Exmor**. Un capteur CMOS comporte une �
 
 #### Solution
 
-La caractéristique est le **temps de pose**, ou temps d’exposition. L’obturateur électronique (*shutter*) règle la durée pendant laquelle le capteur accumule les charges dues à la lumière pour former une trame ou une image. Une pose courte réduit le flou de mouvement et la quantité de lumière reçue. Les mouvements ordinaires d’un orateur ne justifient pas un obturateur rapide. Un temps de pose normal en 50i, de l’ordre de **1/50 s**, préserve la sensibilité et un rendu naturel des gestes.
+La caractéristique est le **temps de pose**, ou temps d’exposition. L’obturateur électronique (*shutter*) règle la durée pendant laquelle le capteur accumule les charges dues à la lumière pour former une trame ou une image. Une pose courte réduit le flou de mouvement et la quantité de lumière reçue. Les mouvements ordinaires d’un orateur ne justifient pas un obturateur rapide. En 50i, le DT 01 propose des vitesses de **1/60 s à 1/2000 s** : la plus lente, **1/60 s**, laisse entrer le plus de lumière et suffit aux gestes d’un intervenant ; une vitesse rapide ne se justifie pas ici.
 
 ### Q1.9
 
