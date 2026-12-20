@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2016/bac-technologique/bac-technologique_sti2d_le-sujet-de-l-epreuve-au-format-pdf_2016/brut.md) |
 
 ## Présentation du sujet
 
@@ -74,7 +75,7 @@ Le DT4 impose le passage des poissons du canal vers la Moselle. On compare les m
 | Turbine | Motif d'élimination ou de choix |
 |---|---|
 | Pelton | Il faut au moins 200 m de chute et 4 m³/s. Le rendement de 90 % est insuffisant et la turbine ne permet pas le passage des poissons. |
-| Kaplan | La chute et le débit conviennent, mais la turbine présente un risque de mortalité pour les poissons. |
+| Kaplan | La chute et le débit conviennent, mais la turbine n'est pas ichtyocompatible : le DT3 annonce une mortalité directe de 70 % et une mortalité indirecte. |
 | Francis | Il faut au moins 10 m et 4 m³/s. Elle est également incompatible avec le passage des poissons. |
 | Banki | Son rendement de 82 % est insuffisant et elle est incompatible avec le passage des poissons. |
 | VLH | Elle laisse passer les poissons, mais la chute maximale est de 4,5 m et le débit minimal de 10 m³/s. |
