@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-sujet_2015/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fd86f6e4e561f76fefa6884402cdf83c7898c95a#diff-68e9935c78759ce44e4dde93d029152b4ff1fca6c99916f7d9273de52be5c574) |
 
 ## Présentation du sujet
 
