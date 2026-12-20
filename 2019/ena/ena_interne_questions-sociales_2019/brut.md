@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_interne_questions-sociales_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/18eb2b59e7d88a05beb11284bafcf685cf2ed149#diff-0899d5acc0b0f9a3660973469f5ef3c4fb022a9617848ca505adc6c05b53099b) |
 
 **Problématique** : Comment préserver l’effet protecteur de la redistribution tout en réduisant la durée et la transmission de la pauvreté, notamment pour les personnes que les dispositifs existants atteignent mal ?
 
