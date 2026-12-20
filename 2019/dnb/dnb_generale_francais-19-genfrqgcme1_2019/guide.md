@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_francais-19-genfrqgcme1_2019/guide.md) |
 
 ## Présentation du sujet
 
-Dans cet extrait du *Premier Homme* (1994), Albert Camus évoque son enfance en Algérie dans les années 1920 à travers Jacques et ses camarades. La photographie *La voiture fondue* de Robert Doisneau (1944), reproduite à la page 3 du PDF, permet de rapprocher deux scènes de jeux d’enfants.
+Dans cet extrait du *Premier Homme* (1994), Albert Camus évoque son enfance en Algérie dans les années 1920 à travers Jacques et ses camarades. La photographie *La voiture fondue* de Robert Doisneau (1944), reproduite à la page 3 du sujet, permet de rapprocher deux scènes de jeux d’enfants.
 
-Sur les 50 points, 18 portent sur la grammaire et la réécriture et 32 sur la compréhension et l’interprétation. Le dictionnaire et la calculatrice sont interdits. Sur les 70 minutes, on peut consacrer 10 minutes à la lecture, 20 minutes à la langue, 35 minutes à la compréhension et 5 minutes à la relecture. Les Q1a, Q4a et Q7 appellent des réponses courtes. Gardez du temps pour expliquer les citations en Q5, Q6 et Q8.
+Sur les 50 points, 18 portent sur la grammaire et la réécriture et 32 sur la compréhension et l’interprétation. Le dictionnaire et la calculatrice sont interdits. Sur les 70 minutes, on peut consacrer 10 minutes à la lecture, 20 minutes à la langue, 35 minutes à la compréhension et 5 minutes à la relecture. Les Q1a, Q4a et Q7 appellent des réponses courtes. Gardez du temps pour expliquer les citations en Q5, Q6 et Q8. Difficulté moyenne : la réécriture de la question 3 (10 points) est la plus technique, car elle oblige à reprendre tous les accords après « deux d’entre eux ». Notions mobilisées : nature et fonction, COD, expansions du nom, subordonnées relative et de temps, accords du verbe et du participe.
 
 ## Grammaire et compétences linguistiques (18 points)
 
@@ -153,7 +154,7 @@ Elle leur donne aussi **un sentiment de puissance et de richesse**. La phrase «
 **Les enfants semblent maîtres de leur espace de jeu.** Au premier plan de la photographie, le garçon perché sur le toit se découpe sur le ciel au-dessus de ses camarades. Dans le récit, « Ils régnaient sur la vie et sur la mer » (l. 20) prête aux baigneurs le pouvoir de souverains. La composition et le vocabulaire suggèrent la liberté avec laquelle les enfants occupent les lieux.
 
 > [!METHODE]
-> Avec la seule transcription, le titre permet de rapprocher l’état de la voiture de celui des objets du récit. La page 3 du PDF permet d’étayer les liens entre les enfants et leur décor.
+> Le titre de la photographie permet de rapprocher l’état de la voiture de celui des objets du récit. L’image permet ensuite d’étayer les liens entre les enfants et leur décor.
 
 ## Bilan
 
