@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_llcer-anglais-specialite_2021/brut.md) |
 
 **Présentation du sujet**
 
@@ -26,13 +27,13 @@ In Lee’s extract, adjustment happens almost imperceptibly over more than thirt
 
 * * *
 
-Belonging also depends on how people respond to newcomers. Hata expects exclusion in 1963, having observed what he takes to be patterns of racial separation elsewhere. He suspects the town saw newcomers as good for its population and tax revenues. Being told that he “wasn't unwelcome” strikes him as odd, suggesting a degree of reserve behind that initial reception. In Cisneros, the man takes their new home to be permanent, while Mamacita keeps asking when they might go back. His demand that she speak English sharpens the conflict. The child’s song makes the divide within the family audible. The figure at the threshold in *Homesick*, poised between shelter and turbulent waters, gives visible form to such precariousness.
+Belonging also depends on how people respond to newcomers. In 1963, Hata expected exclusion, having observed what he takes to be patterns of racial separation elsewhere. He suspects the town saw newcomers as good for its population and tax revenues. Being told that he “wasn't unwelcome” strikes him as odd, suggesting a degree of reserve behind that initial reception. In Cisneros, the man takes their new home to be permanent, while Mamacita keeps asking when they might go back. His demand that she speak English sharpens the conflict. The child’s song makes the divide within the family audible. The figure at the threshold in *Homesick*, poised between shelter and turbulent waters, gives visible form to such precariousness.
 
 * * *
 
 Together, the three documents show how slowly or unevenly a new place can become home. Everyday exchanges can turn a stranger into a familiar presence, while the memory of a former home can sustain a person through the very changes that make it harder to feel at home again.
 
-*(494 mots)*
+*(490 mots)*
 
 * * *
 
