@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/dnb/dnb_professionnelle_mathematiques_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -160,7 +161,7 @@ $$
 
 #### Solution
 
-Sur l’annexe 2, suivre l’horizontale de niveau 320 € jusqu’au croisement des droites. Marquer le point et y tracer la verticale jusqu’à l’axe du nombre de séances pour lire son abscisse.
+Sur l’annexe 2, suivre l’horizontale de niveau 320 € jusqu’au croisement des droites. Marquer le point et y tracer la verticale jusqu’à l’axe du nombre de séances pour lire son abscisse. Laisser ce trait apparent sur l’annexe 2.
 
 **Les deux tarifs sont égaux pour 38 séances.**
 
