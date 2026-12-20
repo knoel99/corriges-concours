@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/982509b22cd1466ec9d4f5c9ac9a9cedb38de315#diff-af13e6c8ed41dac06cfddfb787fe4d70103ffb49b0ca6370e2ae7db557c7f8d7) |
 
 ## Présentation du sujet
 
-**Matériel de calcul** · JavaScript, avec arithmétique rationnelle et arrondis décimaux vers l'extérieur.
+**Matériel de calcul** · calculatrice et tables ; encadrements arrondis vers l'extérieur.
 
 Cette épreuve de deux heures étudie, pour $x>0$ et $p$ entier strictement positif, les fonctions
 
@@ -172,7 +173,7 @@ $$
 
 On peut donc prendre **$A=1/2$ et $B=3$.**
 
-Le minorant normalisé vaut $1-exe^{-x}$, qui tend vers $1$. Le majorant normalisé vaut $2+x\ln x\,e^{-x/2}$, qui tend vers $2$. Chacun des deux côtés de l'encadrement s'obtient dès que le terme qui tend vers zéro est assez petit.
+Le minorant normalisé vaut $1-e\,x\,e^{-x}$, qui tend vers $1$. Le majorant normalisé vaut $2+x\ln x\,e^{-x/2}$, qui tend vers $2$. Chacun des deux côtés de l'encadrement s'obtient dès que le terme qui tend vers zéro est assez petit.
 
 ### Q7
 
@@ -250,7 +251,7 @@ $$
 \boxed{f_1(x)\sim\frac{e^x}{x}}.
 $$
 
-La division de (1) par $e^x/x$ donne le terme principal $1$, la correction $-exe^{-x}$ et un terme positif de taille au plus proportionnelle à $1/x$. Les deux corrections tendent vers zéro.
+La division de (1) par $e^x/x$ donne le terme principal $1$, la correction $-e\,x\,e^{-x}$ et un terme positif de taille au plus proportionnelle à $1/x$. Les deux corrections tendent vers zéro.
 
 ### Q11
 
@@ -570,7 +571,7 @@ $$
 
 Ainsi, **$g(\alpha)\simeq0{,}427185$ à $4\cdot10^{-7}$ près.**
 
-Les deux dernières abscisses peuvent être obtenues en resserrant l'intervalle par dichotomie. Pour certifier l'ordonnée, on inverse les bornes positives de $\alpha$, ce qui en renverse l'ordre. Il suffit donc de calculer des valeurs de $f_2$ en des points d'abscisse connue.
+Les deux dernières abscisses peuvent être obtenues en resserrant l'intervalle par dichotomie. Pour certifier l'ordonnée, on inverse les bornes positives de $\alpha$, ce qui en renverse l'ordre.
 
 > [!METHODE]
 > Pour une équation définie par une intégrale approchée, le signe d'une différence est certifié seulement si son intervalle est entièrement d'un côté de zéro. Si l'intervalle contient zéro, augmenter le rang d'approximation ou choisir un autre point.
@@ -648,6 +649,8 @@ $$
 \boxed{b_n=-e\sum_{p=1}^n(p-1)!}.
 $$
 
+Ces formules valent pour $p\ge1$ ; on prend $a_0=b_0=0$, valeurs sans emploi puisque les sommes commencent à $p=1$.
+
 Explicitement, pour $x>0$,
 
 $$
@@ -696,7 +699,7 @@ Le quotient de deux termes consécutifs du minorant est $(n+1)/x$, donc il est s
 
 #### Solution
 
-Pour $n\ge2$, la relation de Q7 donne
+Pour $n\ge1$, la relation de Q7 donne
 
 $$
 \frac{r_n}{r_{n-1}}-1=\frac{e-e^x/x^n}{f_n(x)}.
@@ -710,7 +713,7 @@ $$
 
 L'inégalité $\ln x<x-1$ assure que $\lambda_x>1$. Si $\lambda_x$ est non entier, la suite décroît jusqu'au rang $\lfloor\lambda_x\rfloor$ et croît ensuite. Si $\lambda_x=m$ est entier, les rangs $m-1$ et $m$ donnent la même valeur minimale. **Dans les deux cas, on peut prendre $n_x=\lfloor\lambda_x\rfloor$.**
 
-Le signe du numérateur est celui de la différence entre $1$ et $e^{x-1}/x^n$. Le logarithme du quotient $e^{x-1}/x^n$ vaut $x-1-n\ln x$. L'égalité du quotient à $1$ donne donc deux termes consécutifs égaux, comme l'impose l'étude aux indices entiers.
+Le signe du numérateur est celui de la différence entre $1$ et $e^{x-1}/x^n$. Le logarithme du quotient $e^{x-1}/x^n$ vaut $x-1-n\ln x$. Si $\lambda_x=m$ est entier, le quotient vaut $1$ exactement pour $n=m$, et alors $r_m=r_{m-1}$.
 
 > [!PIEGE]
 > Si le signe change entre les indices $k$ et $k+1$, c'est $r_k$ qui est minimal. Le quotient d'indice $k+1$ compare $r_{k+1}$ à $r_k$.

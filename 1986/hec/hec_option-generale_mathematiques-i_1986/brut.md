@@ -5,13 +5,14 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cb59b3cd2296d39e799e34670a1d6e2093b83142#diff-3e90294a4950b39f43acd975c6ec469c19c6efff289186f7ef8a48a331a02118) |
 
 ## Présentation du sujet
 
 Épreuve de Mathématiques I du concours d'admission HEC, option générale, session 1986 (4 pages, sans document ni calculatrice). Le sujet étudie la fonction réciproque $g$ de $f(t) = t^3 + t$ sous trois angles :
 
 - **Partie I — Étude de g** : variations, dérivabilité, développement limité en 0, comportement asymptotique en $+\infty$, allure graphique, et une primitive $G$ de $g$ ;
-- **Partie II — Approximation rationnelle de g** : sur $[0,1[$, méthode de Newton appliquée à l'équation $t^3 + t = x$, c'est-à-dire la suite $u_{n+1}(x) = \frac{2u_n(x)^3 + x}{3u_n(x)^2 + 1}$ avec $u_0(x) = x$ ; étude de la stabilité, de la convergence et de la vitesse (linéaire puis quadratique) ;
+- **Partie II — Approximation rationnelle de g** : sur $[0,+\infty[$, méthode de Newton appliquée à l'équation $t^3 + t = x$, c'est-à-dire la suite $u_{n+1}(x) = \frac{2u_n(x)^3 + x}{3u_n(x)^2 + 1}$ avec $u_0(x) = x$ ; étude de la stabilité, de la convergence et de la vitesse (linéaire puis quadratique) ;
 - **Partie III — Approximation polynomiale par moindres carrés** : produit scalaire discret sur $E_n$ associé à des nœuds $x_0,\dots,x_n$ de $[0,a]$, base de Lagrange orthonormée, interpolation $P_g$, puis projection orthogonale $H_g$ de $P_g$ sur $E_p$ ($p < n$) et équations normales.
 
 Notions mobilisées : fonction réciproque et théorème d'inversion, développements limités, équivalents, intégration par substitution, méthode de Newton et accroissements finis, produit scalaire et projection orthogonale en dimension finie, interpolation polynomiale.
@@ -83,8 +84,6 @@ $$\boxed{\lim_{x \to +\infty} x^{2/3} h(x) = -\frac{1}{3}}$$
   |  _/ _/
   |/_/
   +-------------------- x
-  |\  \_\n  |  \_\ (symétrique, convexe côté x < 0)
-  |
 ```
 
 ### Q7
@@ -113,7 +112,7 @@ $$\boxed{G(x) \sim \frac{3}{4}\,x^{4/3} \quad (x \to +\infty)}$$
 
 ## Partie II — Approximation rationnelle de g
 
-Dans cette partie, on fixe $x \in [0,1[$. On note $\varphi(t) = \dfrac{2t^3 + x}{3t^2 + 1}$ et $u_{n+1}(x) = \varphi(u_n(x))$ avec $u_0(x) = x$.
+Dans cette partie, on fixe $x \in [0,+\infty[$. On note $\varphi(t) = \dfrac{2t^3 + x}{3t^2 + 1}$ et $u_{n+1}(x) = \varphi(u_n(x))$ avec $u_0(x) = x$.
 
 ### Q9
 #### Solution
@@ -153,11 +152,11 @@ $$g(x) = \varphi(g(x)) \leq \varphi(t) \leq \varphi(x) \leq x$$
 
 la dernière inégalité venant de $x - \varphi(x) = \dfrac{x^3}{3x^2+1} \geq 0$ (Q10). **L'intervalle $[g(x), x]$ est donc stable par $\varphi$.**
 
-Pour $t \in [g(x), x]$ avec $x \in [0,1[$ : on a $t \leq x < 1$, donc $t^3 \leq x^3 \leq x$, et $t \geq g(x)$ donne $t^3 + t \geq x$. D'où l'encadrement $0 \leq t^3 \leq x \leq t^3 + t$, qui livre $0 \leq t^3 + t - x \leq t$. Alors, d'après Q11 :
+Pour $t \in [g(x), x]$ : $t \geq g(x)$ donne $t^3 + t - x \geq 0$, et $t \leq x$ donne $t^3 + t - x \leq t^3$ (encadrement du sujet, valable pour tout $x \geq 0$). Alors, d'après Q11 :
 
-$$0 \leq \varphi'(t) = \frac{6t(t^3+t-x)}{(3t^2+1)^2} \leq \frac{6t^2}{(3t^2+1)^2}$$
+$$0 \leq \varphi'(t) = \frac{6t(t^3+t-x)}{(3t^2+1)^2} \leq \frac{6t^4}{(3t^2+1)^2}$$
 
-Or $\dfrac{6t^2}{(3t^2+1)^2} \leq \dfrac{2}{3}$ équivaut à $9t^2 \leq (3t^2+1)^2$, soit $3t \leq 3t^2 + 1$ (les deux membres sont positifs), c'est-à-dire $3t^2 - 3t + 1 \geq 0$, toujours vrai (discriminant $-3 < 0$). Finalement :
+Or $\dfrac{6t^4}{(3t^2+1)^2} \leq \dfrac{2}{3}$ équivaut à $18t^4 \leq 2(3t^2+1)^2 = 18t^4 + 12t^2 + 2$, toujours vrai. Finalement :
 
 $$\boxed{0 \leq \varphi'(t) \leq \frac{2}{3} \quad \text{pour tout } t \in [g(x), x]}$$
 
@@ -183,13 +182,13 @@ $$\boxed{0 \leq u_{n+1}(x) - g(x) \leq \frac{2}{3}\,\bigl(u_n(x) - g(x)\bigr)}$$
 
 ### Q15
 #### Solution
-**(II.3.c)** Posons $\varepsilon_n = \sup_{x \in [0,a]} \bigl(u_n(x) - g(x)\bigr)$ (positif d'après Q13). Pour $n = 0$ : $u_0(x) - g(x) = x - g(x) \leq x \leq a$ car $g(x) \geq 0$ sur $[0,a]$, donc $\varepsilon_0 \leq a$. Si $\varepsilon_n \leq (2/3)^n a$, alors pour tout $x \in [0,a]$, d'après Q14 :
+**(II.3.c)** Posons $\beta_n = \sup_{x \in [0,a]} \bigl(u_n(x) - g(x)\bigr)$ (positif d'après Q13). Pour $n = 0$ : $u_0(x) - g(x) = x - g(x) \leq x \leq a$ car $g(x) \geq 0$ sur $[0,a]$, donc $\beta_0 \leq a$. Si $\beta_n \leq (2/3)^n a$, alors pour tout $x \in [0,a]$, d'après Q14 :
 
-$$u_{n+1}(x) - g(x) \leq \frac{2}{3}\bigl(u_n(x) - g(x)\bigr) \leq \frac{2}{3}\,\varepsilon_n \leq \left(\frac{2}{3}\right)^{n+1} a$$
+$$u_{n+1}(x) - g(x) \leq \frac{2}{3}\bigl(u_n(x) - g(x)\bigr) \leq \frac{2}{3}\,\beta_n \leq \left(\frac{2}{3}\right)^{n+1} a$$
 
-donc $\varepsilon_{n+1} \leq (2/3)^{n+1} a$. Par récurrence :
+donc $\beta_{n+1} \leq (2/3)^{n+1} a$. Par récurrence :
 
-$$\boxed{\varepsilon_n \leq \left(\frac{2}{3}\right)^n a \quad \text{pour tout } n \in \mathbb{N}}$$
+$$\boxed{\beta_n \leq \left(\frac{2}{3}\right)^n a \quad \text{pour tout } n \in \mathbb{N}}$$
 
 ### Q16
 #### Solution
@@ -213,7 +212,7 @@ $$u_2(1) = \frac{2\left(\frac{3}{4}\right)^3 + 1}{3\left(\frac{3}{4}\right)^2 + 
 
 $$\boxed{u_2(1) = \frac{59}{86} \approx 0{,}6860}$$
 
-Par ailleurs $g(1)$ est l'unique solution de $t^3 + t = 1$, soit $g(1) \approx 0{,}6823$. L'erreur commise vaut $|u_2(1) - g(1)| \approx 3{,}7 \times 10^{-3}$. **En deux itérations, $u_2(1) = 59/86$ fournit une valeur approchée de $g(1)$ à mieux que $4 \times 10^{-3}$ près** — précision remarquable, cohérente avec la convergence quadratique mise en évidence en Q16.
+Par ailleurs $g(1)$ est l'unique solution de $t^3 + t = 1$, soit $g(1) \approx 0{,}6823$. L'erreur commise vaut $|u_2(1) - g(1)| \approx 3{,}7 \times 10^{-3}$. **Sans calculatrice, la précision se démontre par Q16** : $0{,}68^3 + 0{,}68 < 1 < 0{,}69^3 + 0{,}69$ donne $0{,}68 < g(1) < 0{,}69$, donc $u_1(1) - g(1) < 0{,}07$, et par Q16 avec $t = u_1(1)$, $0 \leq u_2(1) - g(1) \leq \frac{\sqrt{3}}{2}(0{,}07)^2 < 4{,}3 \times 10^{-3}$. **En deux itérations, $u_2(1) = 59/86$ fournit donc une valeur approchée de $g(1)$ à mieux que $4{,}3 \times 10^{-3}$ près** — précision remarquable, cohérente avec la convergence quadratique mise en évidence en Q16.
 
 ## Partie III — Approximation polynomiale de g par la méthode des moindres carrés
 
@@ -255,7 +254,7 @@ où $\|\cdot\|$ est la norme euclidienne associée au produit scalaire de $E_n$.
 
 ### Q24
 #### Solution
-**(III.2.c)** $H_g$ est la projection orthogonale de $P_g$ sur $E_p$ si et seulement si le résidu $P_g - H_g$ est orthogonale à $E_p$, c'est-à-dire $(P_g - H_g \mid A) = 0$ pour tout $A \in E_p$. La famille $(X^i)_{0 \leq i \leq p}$ engendrant $E_p$, cela équivaut à :
+**(III.2.c)** $H_g$ est la projection orthogonale de $P_g$ sur $E_p$ si et seulement si le résidu $P_g - H_g$ est orthogonal à $E_p$, c'est-à-dire $(P_g - H_g \mid A) = 0$ pour tout $A \in E_p$. La famille $(X^i)_{0 \leq i \leq p}$ engendrant $E_p$, cela équivaut à :
 
 $$\boxed{(H_g \mid X^i) = (P_g \mid X^i) \quad \text{pour tout } 0 \leq i \leq p}$$
 
@@ -286,20 +285,20 @@ $$
 \end{pmatrix}
 $$
 
-C'est un système de $p+1$ équations à $p+1$ inconnues. Sa matrice est la matrice de Gram de la famille $(1, X, \dots, X^p)$, libre dans $E_n$ ; pour un produit scalaire défini, une matrice de Gram est inversible. **Le système admet donc une unique solution $(\lambda_0, \lambda_1, \dots, \lambda_p)$.**
+C'est un système de $p+1$ équations à $p+1$ inconnues. Sa matrice est la matrice de Gram de la famille $(1, X, \dots, X^p)$, libre dans $E_n$ ; pour un produit scalaire défini, une matrice de Gram est inversible. **Le système admet donc une unique solution $(\lambda_0, \lambda_1, \dots, \lambda_p)$** (la question écrit $(\lambda_1, \dots, \lambda_p)$ ; la somme de Q25 commence à $j = 0$).
 
 ### Q26
 #### Solution
 **(III.2.e)** Les étapes d'un algorithme de calcul de $H_g$ :
 
 1. **Choix des données** : fixer $a > 0$, un entier $n \geq 1$, des nœuds distincts $x_0, x_1, \dots, x_n$ dans $[0,a]$, et $p < n$.
-2. **Calcul approché des $g(x_k)$ par la partie II** : pour chaque nœud $x_k$, itérer $u_0 = x_k$, $u_{m+1} = \dfrac{2u_m^3 + x_k}{3u_m^2 + 1}$. La suite est décroissante, minorée par $g(x_k)$, et converge vers $g(x_k)$ (Q13 ; la stabilité de $[g(x_k), x_k]$ par $\varphi$ vaut pour tout $x_k \geq 0$). Pour $x_k \in [0,1[$, l'erreur est même majorée par $(2/3)^m x_k$ (Q15), et l'identité quadratique de Q16 accélère la convergence au voisinage de la racine. On retient une valeur approchée $\hat g_k \approx g(x_k)$ à la précision voulue.
+2. **Calcul approché des $g(x_k)$ par la partie II** : pour chaque nœud $x_k$, itérer $u_0 = x_k$, $u_{m+1} = \dfrac{2u_m^3 + x_k}{3u_m^2 + 1}$. La suite est décroissante, minorée par $g(x_k)$, et converge vers $g(x_k)$ (Q13 ; la stabilité de $[g(x_k), x_k]$ par $\varphi$ vaut pour tout $x_k \geq 0$). Pour tout $x_k \geq 0$, l'erreur est majorée par $(2/3)^m x_k$ (Q15 avec $a = x_k$), et l'identité quadratique de Q16 accélère la convergence au voisinage de la racine. On retient une valeur approchée $\hat g_k \approx g(x_k)$ à la précision voulue.
 3. **Assemblage des équations normales** (Q25) : calculer $M_{ij} = \sum_{k=0}^n x_k^{i+j}$ et $b_i = \sum_{k=0}^n \hat g_k\,x_k^i$ pour $0 \leq i, j \leq p$.
 4. **Résolution** du système $M\lambda = b$ : $M$ est symétrique définie positive, on peut utiliser la méthode de Cholesky ou le pivot de Gauss ; on obtient $(\lambda_0, \dots, \lambda_p)$.
-5. **Résultat** : $H_g(X) = \sum_{j=0}^p \lambda_j X^j$ est l'unique élément de $E_p$ minimisant $\sum_{k=0}^n (g(x_k) - A(x_k))^2$ sur $A \in E_p$.
+5. **Résultat** : $H_g(X) = \sum_{j=0}^p \lambda_j X^j$ est l'unique élément de $E_p$ minimisant $\sum_{k=0}^n (g(x_k) - A(x_k))^2$ sur $A \in E_p$ (avec les $\hat g_k$ du point 2, on obtient une approximation de $H_g$).
 
 ## Bilan
 
 - **Partie I** : pour $f(t) = t^3 + t$, la réciproque $g$ est impaire, strictement croissante, $C^\infty$, avec $g'(x) = \frac{1}{3g(x)^2+1}$ (paire, maximale en 0 où elle vaut 1, décroissante sur $[0,+\infty[$) ; $g(x) = x - x^3 + o(x^3)$ en 0 ; $g(x) \sim x^{1/3}$ en $+\infty$, et avec $g = x^{1/3}(1+h)$, $\lim x^{2/3}h = -1/3$ ; primitive $G(x) = \frac{3}{4}g(x)^4 + \frac{1}{2}g(x)^2$, paire, minimale en 0, avec $G(x) = \frac{x^2}{2} - \frac{x^4}{4} + o(x^4)$ en 0 et $G(x) \sim \frac{3}{4}x^{4/3}$ en $+\infty$.
-- **Partie II** : méthode de Newton pour $t^3 + t = x$ : $\varphi(t) = \frac{2t^3+x}{3t^2+1}$, $t - \varphi(t) = \frac{t^3+t-x}{3t^2+1}$, $\varphi'(t) = \frac{6t(t^3+t-x)}{(3t^2+1)^2}$ ; pour $x \in [0,1[$ et $t \in [g(x),x]$ : stabilité, $0 \leq \varphi' \leq \frac{2}{3}$ ; $u_n(x)$ décroît vers $g(x)$ avec $0 \leq u_{n+1} - g \leq \frac{2}{3}(u_n - g)$ et $\varepsilon_n \leq (2/3)^n a$ ; identité quadratique $\varphi(t) - g = \frac{(t-g)^2(2t+g)}{3t^2+1} \leq \frac{\sqrt{3}}{2}(t-g)^2$ ; $u_2(1) = 59/86 \approx 0{,}686$ contre $g(1) \approx 0{,}682$.
+- **Partie II** : méthode de Newton pour $t^3 + t = x$ : $\varphi(t) = \frac{2t^3+x}{3t^2+1}$, $t - \varphi(t) = \frac{t^3+t-x}{3t^2+1}$, $\varphi'(t) = \frac{6t(t^3+t-x)}{(3t^2+1)^2}$ ; pour $x \geq 0$ et $t \in [g(x),x]$ : stabilité, $0 \leq \varphi' \leq \frac{2}{3}$ ; $u_n(x)$ décroît vers $g(x)$ avec $0 \leq u_{n+1} - g \leq \frac{2}{3}(u_n - g)$ et $\beta_n \leq (2/3)^n a$ ; identité quadratique $\varphi(t) - g = \frac{(t-g)^2(2t+g)}{3t^2+1} \leq \frac{\sqrt{3}}{2}(t-g)^2$ ; $u_2(1) = 59/86 \approx 0{,}686$ contre $g(1) \approx 0{,}682$.
 - **Partie III** : produit scalaire discret $(P|Q) = \sum_k P(x_k)Q(x_k)$ sur $E_n$ ; base de Lagrange orthonormée $B = (L_0,\dots,L_n)$ ; interpolateur $P_g = \sum_i g(x_i)L_i$ ; $N(A) = \|P_g - A\|^2$ ; $H_g$ = projection orthogonale de $P_g$ sur $E_p$, caractérisée par $(H_g|X^i) = (P_g|X^i)$ pour $0 \leq i \leq p$ ; équations normales $M\lambda = b$ avec $M_{ij} = \sum_k x_k^{i+j}$, $b_i = \sum_k g(x_k)x_k^i$ (matrice de Gram inversible) ; algorithme final = valeurs de $g$ approchées par Newton (partie II) puis résolution du système.

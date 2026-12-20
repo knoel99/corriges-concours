@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2bf23c5dc58754d5877aef1f070c25e9b9663115#diff-6f6e1bb2202bbdc9b391f5a3ff09fed78db48961343437f858a4dda0221428bd) |
 
 ## Présentation du sujet
 
@@ -117,7 +118,7 @@ $$
 
 #### Solution
 
-Écrivons $S_r=S_{4,r}(n)$ pour cette question. Les évaluations en $1$ et $-1$ donnent
+Écrivons $S_r=S_{4,r}(n)$ pour cette question. Pour $n\ge1$, les évaluations en $1$ et $-1$ donnent
 
 $$
 S_0+S_1+S_2+S_3=2^n
@@ -205,7 +206,7 @@ $$
 (A_p\overline{A_p})_{u,v}=\sum_{m=1}^{p}\alpha^{(u-v)(m-1)}
 $$
 
-La différence $u-v$ est un multiple de $p$ seulement si $u=v$, car sa valeur absolue est strictement inférieure au module. La question précédente donne donc
+La différence $u-v$ est un multiple de $p$ seulement si $u=v$, car $|u-v|\le p-1<p$. La question précédente donne donc
 
 $$
 \boxed{A_p\overline{A_p}=pI_p}
@@ -265,7 +266,7 @@ $$
 Pour $p=2$, on retrouve la valeur exacte de la partie I. Pour $p=3$, le terme $k=1$ donne une correction de la forme $\tfrac23\cos(n\pi/3-2\pi q/3)$, qui redonne les trois expressions de I.2 en développant le cosinus. Pour $p=4$, la correction est $2^{n/2-1}\cos(n\pi/4-\pi q/2)$. Les quatre déphasages donnent les cosinus et sinus signés de I.3.
 
 > [!PIEGE]
-> En appariant les indices $k$ et $p-k$, traiter le rang zéro à part. Pour un module pair, vérifier aussi le rang $p/2$. La borne servant à l’équivalent utilise un module $p$ fixé. C’est cette hypothèse qui assure que $\cos(\pi/p)$ est une constante strictement inférieure à $1$ pour $p\ge3$.
+> En appariant les indices $k$ et $p-k$, traiter le rang zéro à part. Pour un module pair, vérifier aussi le rang $p/2$. La borne servant à l’équivalent utilise un module $p$ fixé : $\cos(\pi/p)$ est alors une constante indépendante de $n$, strictement inférieure à $1$ parce que $\pi/p$ n’est pas multiple de $2\pi$.
 
 ## Problème n° 1 — Partie III
 
@@ -383,11 +384,11 @@ L’intégrale de la fonction constante $1$ sur une période vaut $2\pi$. Pour u
 > Intégrer deux fois par parties. Avant de calculer les termes de bord, relever les valeurs de $\sin(nt)$ et de $\cos(nt)$ aux extrémités.
 
 > [!INDICATION]
-> Déterminer la valeur de la série au saut avant d’utiliser $x=0$. Chercher un autre point où tous les sinus s’annulent et où les cosinus alternent.
+> En $x=0$, qui est un point de saut de $f$, rappeler quelle valeur la série de Fourier prend en un saut. Chercher un autre point où tous les sinus s’annulent et où les cosinus alternent.
 
 #### Solution
 
-Dans la convention de l’énoncé, $a_0$ est la moyenne de $f$. L’intégrale de $t^2$ sur une période donne
+Dans la convention de l’énoncé, $a_0$ est la moyenne de $f$. Avec $\frac{1}{2\pi}\int_0^{2\pi}t^2\,dt=\frac{1}{2\pi}\cdot\frac{8\pi^3}{3}$, on obtient
 
 $$
 \boxed{a_0=\frac{4\pi^2}{3}}
@@ -403,7 +404,7 @@ $$
 \int_0^{2\pi}t\cos(nt)\,dt=0
 $$
 
-Une autre intégration par parties, puis l’emploi de ces deux intégrales, donnent
+Une autre intégration par parties sur $t^2$ donne des termes de bord nuls pour $a_n$ (car $\sin(2n\pi)=0$) et égaux à $-4\pi^2/n$ pour $b_n$ (car $\cos(2n\pi)=1$). Avec ces deux intégrales, on obtient
 
 $$
 a_n=-\frac{2}{n\pi}\int_0^{2\pi}t\sin(nt)\,dt

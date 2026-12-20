@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/94978b4346fd900d502a356e23397ddf5d14cb56#diff-083189069ef9b68246712f1bacfcccf38c8a93cd4271046baba651da59be609f) |
 
 ## Présentation du sujet
 
@@ -38,7 +39,7 @@ On peut réserver **2 h 15** à la synthèse, dont 45 minutes pour croiser les d
 
 En uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, cuando el Senado aprobó la congelación de las tarifas del transporte público, Alvarado captó desde lo alto la multitud que ocupaba las calles de la capital. ¿Por qué seguía creciendo la protesta si el Gobierno había cedido en la cuestión del pasaje?
 
-La pintada cobra sentido a la luz del relato de *Actualidad RT*. El 6 de octubre, la tarifa del metro en hora punta había pasado de 800 a 830 pesos. Los estudiantes se organizaron para saltar los torniquetes sin pagar. Al refuerzo policial en las estaciones siguieron los primeros enfrentamientos. En pocos días, los disturbios obligaron a cerrar toda la red y muchos santiaguinos tuvieron que desplazarse a pie. Mientras en la capital resonaban las cacerolas, la movilización se extendía a otras regiones.
+La pintada cobra sentido a la luz del relato de *Actualidad RT*. El 6 de octubre, la tarifa del metro en hora punta había pasado de 800 a 830 pesos. Los estudiantes iniciaron la «evasión masiva»: saltar barreras sin pagar. Al refuerzo policial en las estaciones siguieron los primeros enfrentamientos. En pocos días, los disturbios obligaron a cerrar toda la red y muchos santiaguinos tuvieron que desplazarse a pie. Mientras en la capital resonaban las cacerolas, la movilización se extendía a otras regiones.
 
 Otra consigna, recogida por RT, contrapone los treinta pesos del alza a treinta años de agravios. En esas décadas, Chile se convirtió en un referente económico regional, un «oasis» en palabras del presidente Sebastián Piñera. Ana María Rouro explica en *BBC News Mundo* que, tras el retorno a la democracia en 1990, los sucesivos gobiernos mantuvieron el rumbo económico trazado por los *Chicago boys* durante la dictadura de Augusto Pinochet. A la apertura al capital extranjero y a la privatización de servicios básicos se añadieron reformas de la enseñanza pública y seguros de salud y desempleo que contribuyeron a reducir la pobreza.
 
@@ -72,7 +73,7 @@ Si les trente pesos expliquaient à eux seuls le mouvement, le gel du tarif devr
 **Plan détaillé**
 
 - **I — Pourquoi la contestation se poursuit-elle ?** Partir des deux clichés, puis revenir à la hausse du tarif pour expliquer l’inscription sur l’autobus. Les deux premiers paragraphes comptent 153 mots.
-- **II — Que recouvrent les trente ans du slogan ?** Passer du PIB par habitant à la répartition du patrimoine, puis au budget des ménages pour les études, les soins et la retraite. Les quatre paragraphes suivants comptent 279 mots.
+- **II — Que recouvrent les trente ans du slogan ?** Rappeler l’histoire du modèle (privatisations de la dictature, réformes sociales après 1990), passer du PIB par habitant à la répartition du patrimoine, puis au budget des ménages pour les études, les soins et la retraite. Les quatre paragraphes suivants comptent 279 mots.
 - **III — Comment la crise devient-elle politique ?** Rapprocher le mot *guerra* de la chanson de Víctor Jara et de la pancarte du 25 octobre. Examiner ensuite la portée des concessions présidentielles. Les trois derniers paragraphes comptent 208 mots.
 
 > [!METHODE]
@@ -136,7 +137,7 @@ L’incise « —o el fracaso— » suggère une question que l’auteur laisse 
 **Plan détaillé**
 
 - **I — Mettre un principe à l’épreuve.** Partir du mot *fracaso* pour construire le cas des deux étudiants en 146 mots.
-- **II — Discuter la généralisation.** Dans les 254 mots suivants, examiner les observations du voyageur, la comparaison avec la France et la référence au Venezuela.
+- **II — Discuter la généralisation.** Dans les 254 mots suivants, examiner les observations du voyageur, la comparaison avec la France, l’affirmation *nadie está excluido* et la référence au Venezuela.
 - **III — Défendre un choix.** En 177 mots, proposer une aide à la réorientation, en discuter le coût et interroger les limites du mérite. La dernière phrase revient au voyage et aux deux étudiants.
 
 > [!METHODE]

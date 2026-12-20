@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/69d29eb828915748ef8cfd816781a44788be4541#diff-f6fdfb4b4bae8fc604071cbe63ec7f3333cf8725e36a9ee329c086ea8382e023) |
 
 ## Présentation du sujet
 
@@ -121,12 +122,12 @@ On note $\alpha_n$ la suite des exposants et $S_N(x)$ la somme pondérée jusqu'
 La positivité donne $S_N(x)\le S(x)$ pour tout $N$. Quand $x\to0^+$, cette inégalité donne à $N$ fixé
 
 $$
-S_N(0)\le \ell.
+S_N(0)\le \beta.
 $$
 
-La série de terme $u_n$ converge donc, et sa somme $S$ vérifie $S\le\ell$.
+La série de terme $u_n$ converge donc, et sa somme $S$ vérifie $S\le\beta$.
 
-Comme $\alpha_n\ge 0$, on a $S(x)\le S$ pour tout $x>0$. En passant à la limite, on obtient $\ell\le S$. **La somme vaut donc $\ell$.**
+Comme $\alpha_n\ge 0$, on a $S(x)\le S$ pour tout $x>0$. En passant à la limite, on obtient $\beta\le S$. **La somme vaut donc $\beta$.**
 
 ## Partie II
 
@@ -230,7 +231,7 @@ $$
 
 Le membre de droite est fini, d'où la convergence absolue. Pour $x\le0$, le poids vaut au moins $1$ sur les intervalles $J_n$ de II.3.a, et la même minoration par $\pi/6$ exclut la convergence. **On a $E=]0,+\infty[$.**
 
-**b)** Pour $x>0$, on intègre par parties sur $[\delta,R]$ avec $0<\delta<R$. Le terme $\sin t\,e^{-x\sqrt t}$ tend vers zéro aux deux extrémités impropres, et la dérivée du poids est intégrable près de zéro en valeur absolue, étant majorée par $x/(2\sqrt t)$. On obtient
+**b)** Ici $\lambda'(t)=1/(2\sqrt t)$ n'a pas de limite finie en $0$ : l'hypothèse de continuité de $\lambda'$ de la partie II n'est pas vérifiée à cet endroit. Pour $x>0$, on intègre donc par parties sur $[\delta,R]$ avec $0<\delta<R$, puis on fait tendre $\delta$ vers $0$. Le terme $\sin t\,e^{-x\sqrt t}$ tend vers zéro aux deux extrémités impropres, et la dérivée du poids est intégrable près de zéro en valeur absolue, étant majorée par $x/(2\sqrt t)$. On obtient
 
 $$
 \varphi(x)=x\int_0^{+\infty}\sin t\,\frac{e^{-x\sqrt t}}{2\sqrt t}\,dt.

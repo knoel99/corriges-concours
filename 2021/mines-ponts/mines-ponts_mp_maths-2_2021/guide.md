@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a48c6b39c7d5151371da658813b0577bf1bfee55#diff-f03d3dc3eaf375ae181b1ea9d4a7d260209ed9b382c39a2c6f686a9af3aded4e) |
 
 ## Présentation du sujet
 
@@ -128,7 +129,9 @@ $$\begin{aligned}
 P(S)&=\Omega^\top P(D(s))\Omega\\
 &=\Omega^\top D(f(s))\Omega.
 \end{aligned}$$
-Avec $\Omega'$ et $s'$, on calcule encore $P(S)$. Les deux expressions demandées sont donc égales. Enfin, la transposée de $\Omega^\top D(f(s))\Omega$ est cette matrice elle-même, car sa diagonale centrale est réelle et symétrique. **Le résultat est indépendant de la diagonalisation et appartient à $S_n(\mathbb R)$.**
+Avec $\Omega'$ et $s'$, on calcule encore $P(S)$. Les deux expressions demandées sont donc égales.
+
+Enfin, la transposée de $\Omega^\top D(f(s))\Omega$ est $\Omega^\top D(f(s))^\top\Omega$, c'est-à-dire cette matrice elle-même, car le facteur central $D(f(s))$ est une matrice diagonale réelle, donc symétrique. **Le résultat est indépendant de la diagonalisation et appartient à $S_n(\mathbb R)$.**
 
 > [!PIEGE]
 > Q4 ne règle pas à elle seule la question. Dans un espace propre de dimension supérieure à un, on peut changer de base orthonormée autrement qu'en permutant les vecteurs. Le passage par $P(S)$ couvre aussi ces changements de base.
@@ -238,7 +241,7 @@ Soient maintenant $A,B\in S_n(I)$. Pour $0\le t\le1$ et $C=(1-t)A+tB$,
 $$q_C(X)=(1-t)q_A(X)+tq_B(X).$$
 Le membre de droite est dans $I$ pour tout $X$ unitaire, par convexité de l'intervalle. Comme $C$ est symétrique, le critère précédent garantit $C\in S_n(I)$. Ce raisonnement ne suppose pas que les bornes de $I$ lui appartiennent.
 
-**Propriétés de la norme.** Q12 montre que le plus grand module d'une valeur propre vaut
+**Propriétés de la norme.** D'après Q12, $q_S$ reste compris sur $\Sigma$ entre la plus petite et la plus grande valeur propre de $S$, et atteint ces deux valeurs. Le maximum de $|q_S|$ est donc le plus grand module d'une valeur propre extrême, qui est aussi le plus grand module d'une valeur propre quelconque :
 $$\rho(S)=\max_{X\in\Sigma}|q_S(X)|.$$
 La positivité est immédiate ; l'homogénéité absolue découle de $q_{aS}(X)=a q_S(X)$. Pour la somme, on a pour tout $X\in\Sigma$,
 $$|q_{A+B}(X)|\le \rho(A)+\rho(B).$$
@@ -365,7 +368,7 @@ $$\begin{aligned}
 &=\sum_{i=1}^n f(s_i).
 \end{aligned}$$
 La somme finale vaut $v(f)(S)$. Pour montrer qu'il s'agit d'un maximum et non d'un simple majorant, choisissons $\Omega=R^\top$. Alors $U=D(s)$ et la somme des images des coefficients diagonaux est exactement celle des $f(s_i)$. On a prouvé
-$$\boxed{\max_{U\in U_S}\sum_{k=1}^n f([U]_{kk})=v(f)(S)}$$
+$$\boxed{\max_{U\in\mathcal U_S}\sum_{k=1}^n f([U]_{kk})=v(f)(S)}$$
 
 > [!PIEGE]
 > Nul besoin d'affirmer que $f$ est continue sur tout $I$ pour obtenir le maximum. La convexité n'assure pas nécessairement la continuité à une extrémité incluse de l'intervalle. Ici, une matrice qui réalise le maximum est explicitement connue.

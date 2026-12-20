@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c91c78358ca2cb0c1160c8dd136f9b26132658f0#diff-d3aa4966962340d51eaf7c7fd7df31caae9e63cee11b9f8cb3c54309cc91ffb3) |
 
 ## Présentation du sujet
 
-La partie I établit la formule d’interpolation de Lagrange. La partie II l’applique à deux fonctions rationnelles liées par un changement de variable. La partie III détermine pour quelles valeurs d’un paramètre positif, noté $\alpha$, les polynômes d’interpolation de $x\mapsto 1/(x+\alpha^2)$ convergent vers la valeur de la fonction en $1$.
+La partie I établit la formule d’interpolation de Lagrange. La partie II l’applique à deux fonctions rationnelles liées par un changement de variable. La partie III détermine pour quelles valeurs d’un paramètre positif, noté $\alpha$, la suite des valeurs en $1$ des polynômes d’interpolation de $x\mapsto 1/(x+\alpha^2)$ converge vers la valeur de la fonction en $1$.
 
 ## Partie I — Interpolation d’une fonction par un polynôme
 
@@ -168,7 +169,7 @@ Par $\ln(1+s)\le s$ pour $s\ge0$, cette différence est strictement positive et 
 
 ### Q18
 #### Solution
-**III.3(a), i.** On lit $a+t$ pour la borne supérieure de l’intégrale définissant $G$, conformément à l’intervalle de longueur $t$. La dérivation de l’intégrale puis du produit $tF(a+t/2)$ donne
+**III.3(a), i.** L’énoncé imprime $a+1$ comme borne supérieure ; c’est une coquille, car avec cette borne $F$ sortirait de $[0,1]$ dès que $a>0$, et $G(0)$ ne vaudrait pas $0$ en général. On lit donc $a+t$ pour la borne supérieure de l’intégrale définissant $G$, conformément à l’intervalle de longueur $t$. La dérivation de l’intégrale puis du produit $tF(a+t/2)$ donne
 $$\boxed{G'(t)=F(a+t)-F(a+t/2)-\frac{t}{2}F'(a+t/2)}$$
 
 ### Q19

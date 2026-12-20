@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/776009c4ba8837cecd2b33bec983d42d5b375b59#diff-f692194e9f26ff6870275c555ff471441f198176cd6b8eaa95750995bf7d7df1) |
 
 ## Présentation du sujet
 
@@ -85,7 +86,7 @@ Coulage en creux : coupe verticale du moule fermé
   #################################
 ```
 
-*Contexte.* Historique : le coulage est un procédé de manufacture, répandu depuis le XIXe siècle, qui a rendu possibles les pièces creuses et minces en série. Technique et économique : l'outillage est en plâtre, donc peu coûteux et fabriqué sur place, sans commune mesure avec un moule métallique d'injection ; en contrepartie, un moule ne donne que quelques pièces par jour, le temps de sécher, et s'use en quelques dizaines de tirages. C'est l'économie de la **petite série**, celle d'un atelier de céramique installé en ville en 2018. Les facettes du pichet sont celles du modèle, un plâtre taillé en plans : la forme garde la marque du modeleur, non celle de la coulée. La photographie expose d'ailleurs l'outillage à côté du produit : le procédé fait partie de ce qui est montré.
+*Contexte.* Historique : le coulage est un procédé de manufacture, répandu depuis le XIXe siècle, qui a rendu possibles les pièces creuses et minces en série. Technique et économique : l'outillage est en plâtre, donc peu coûteux et fabriqué sur place, sans commune mesure avec un moule métallique d'injection ; en contrepartie, un moule ne donne que quelques pièces par jour, le temps de sécher, et s'use en quelques dizaines de tirages. C'est l'économie de la **petite série**, celle d'un atelier de céramique parisien (la pièce est datée de 2018). Les facettes du pichet sont celles du modèle, un plâtre taillé en plans : la forme garde la marque du modeleur, non celle de la coulée. La photographie expose d'ailleurs l'outillage à côté du produit : le procédé fait partie de ce qui est montré.
 
 **Document 2 — Alterfact Studio, *One of a Kind* (2014).**
 
@@ -139,7 +140,7 @@ Une mousse vingt à trente fois moins dense que le mélange occupe vingt à tren
 
 *Lecture.* Un logo est un signe stable, plat, dessiné pour être identique sur tous les supports. La coulure lui rend un poids, une durée, un exemplaire unique ; la lecture horizontale du nom est barrée de verticales. Le titre joue sur *liquider* : rendre liquide, solder, éliminer. La légende parle de *dripping* : chez Jackson Pollock, à partir de 1947, la toile est au sol et la peinture égouttée ou projetée ; ici la paroi est verticale et la peinture file seule. Un geste d'atelier devient, dans la rue, un outil de critique du signe marchand.
 
-*Contexte.* Historique : l'art urbain des années 2000 et la critique de la publicité (*No Logo*, de Naomi Klein, paraît au tournant de l'an 2000) ; après la crise financière de 2008, « liquidation » prend un sens très concret. Économique : la valeur d'une marque tient à l'intégrité de son signe, que quelques litres de peinture suffisent à atteindre ; l'intervention, illégale, est vouée à l'effacement, et la photographie en devient la forme durable. La scène de gauche correspond vraisemblablement à l'action menée à Hong Kong en 2009, qui valut à l'artiste d'être arrêté.
+*Contexte.* Historique : l'art urbain des années 2000 et la critique de la publicité (*No Logo*, de Naomi Klein, paraît au tournant de l'an 2000) ; après la crise financière de 2008, « liquidation » prend un sens très concret. Économique : la valeur d'une marque tient à l'intégrité de son signe, que quelques litres de peinture suffisent à atteindre ; l'intervention, le plus souvent sans autorisation, est vouée à l'effacement, et la photographie en devient la forme durable. La scène de gauche correspond vraisemblablement à l'action menée à Hong Kong en 2009, qui valut à l'artiste d'être arrêté.
 
 **Document 5 — Gaetano Pesce, sol en résine (Milan, 2016).**
 
@@ -155,7 +156,7 @@ $$
 
 soit 3 litres par mètre carré pour 3 mm. La quantité de matière est le premier réglage du dessin, qui n'est pas tracé mais obtenu par des frontières entre flaques ; la figure, une main, est à l'échelle du corps qui la parcourt.
 
-*Contexte.* Pesce (1939-2024) fait de la résine coulée, depuis les années 1970-1980, l'outil d'une **série diversifiée** : des objets produits en nombre mais tous différents, où le « mal fait » est accepté. Les chaises *Pratt* (1984) sont coulées avec une résine de plus en plus rigide d'un exemplaire à l'autre ; *Nobody's Perfect* (2002) fait de l'imperfection un titre. Les moules sont ouverts et bon marché, la couleur se décide au moment de verser : la variation, qui serait un rebut dans l'industrie, devient la valeur. En 2016, la coulée a lieu dans les salles d'un palais milanais, pour une exposition : une matière qui ne se refond pas y sert le temps d'un événement.
+*Contexte.* Pesce (1939-2024) fait de la résine coulée, depuis les années 1970-1980, l'outil d'une **série diversifiée** : des objets produits en nombre mais tous différents, où le « mal fait » est accepté. Les chaises *Pratt* (1984) sont coulées en résine dont la rigidité et la teinte varient, chaque exemplaire différant des autres ; *Nobody's Perfect* (2002) fait de l'imperfection un titre. Les moules sont ouverts et bon marché, la couleur se décide au moment de verser : la variation, qui serait un rebut dans l'industrie, devient la valeur. En 2016, la coulée a lieu dans les salles d'un palais milanais, pour une exposition : une matière qui ne se refond pas y sert le temps d'un événement.
 
 **Croisement des documents 3, 4 et 5.** Trois écoulements libres sur trois supports : la table (César), le mur (ZEVS), le sol (Pesce). Dans les trois, l'auteur règle des conditions (quantité, fluidité, point de départ, pente) et laisse la pesanteur dessiner. Dans les trois, un défaut d'atelier (débordement, coulure, bavure) devient le sujet. Lynda Benglis l'avait fait en peinture avec *Contraband* (1969), un latex pigmenté versé à même le sol : plus de toile ni de châssis, la flaque est l'œuvre. Le sol de Pesce en est la version habitable.
 
@@ -191,13 +192,15 @@ Deux écoulements libres
 
 - **Contenir ou laisser faire.** Du moule (1) au parcours (2), à la quantité versée (3, 5), au point de départ (4), à la simple exposition aux intempéries (6) : le concepteur dessine de moins en moins la forme et de plus en plus les **conditions** d'un écoulement.
 - **L'identique ou l'unique.** Le moule donne la série identique ; l'édition 109/150, un accident en série ; *One of a Kind*, une série d'exemplaires uniques ; Pesce, une série diversifiée ; la coulure et la patine ne se répètent jamais. Chaque procédé porte une économie : amortir un outillage, ou vendre une différence.
-- **Le réversible ou l'irréversible.** Chaque écoulement est arrêté par une opération sans retour : cuisson (1, 2), réaction chimique (3, 5), séchage (4). Seuls deux états du dossier restent réversibles : le cuivre, qui se refond, et la porcelaine tant qu'elle est crue, qui se redélaie dans l'eau. Or deux de ces usages sont brefs : une intervention de rue vouée à l'effacement (4), une exposition (5). Le dossier montre ainsi des matières figées sans retour jusque dans des usages éphémères.
+- **Le réversible ou l'irréversible.** Chaque écoulement est arrêté par une opération sans retour : cuisson (1, 2), réaction chimique (3, 5), séchage d'un film de peinture (4). Seuls deux états du dossier restent réversibles : le cuivre, qui se refond, et la porcelaine tant qu'elle est crue, qui se redélaie dans l'eau. Or deux des usages du dossier sont brefs : une intervention de rue vouée à l'effacement (4), une exposition (5). Le dossier montre ainsi des matières figées sans retour jusque dans des usages éphémères.
+
+**Contraintes et enjeux dégagés.** Technologiques : tenir une matière qui coule puis prend (fluidité, retrait, dévers). Usuels : des usages brefs (une exposition, une intervention de rue) auxquels la matière n'est pas accordée. Économiques : amortir un outillage ou vendre une différence. Environnementaux : des matières figées sans retour jusque dans des usages éphémères, et un écoulement invisible à compter (les ions cuivre du document 6).
 
 **Trois pistes, une retenue.** La *tolérance* : concevoir des séries qui acceptent la coulure au lieu de la mettre au rebut. Le *temps* : dessiner des surfaces pour leur vieillissement. La *prise réversible* : couler pour un temps. La troisième est retenue. Elle répond à une question contemporaine, celle des déchets que laissent les aménagements éphémères et de la sobriété en matière (loi anti-gaspillage pour une économie circulaire, 2020), et elle interroge le point aveugle commun à tous les procédés du dossier.
 
-**Opportunité de recherche spéculative — « Prises réversibles ».** **Et si l'on ne coulait plus que pour un temps ?** À quoi ressembleraient les sols, les signes et les supports de nos expositions et de nos événements si leur matière n'était que prêtée : coulée, figée le temps de l'usage, puis rendue à l'état liquide et recoulée ailleurs ? La recherche relève du design d'espace et d'objet. Elle part de la matière la plus proche du dossier, une barbotine de terre **crue**, que l'on s'interdit de cuire. Elle est spéculative en ce qu'elle ne répond pas à une commande : elle cherche jusqu'où une matière non figée peut servir un public, et quelles formes, quels gestes d'entretien et quelle économie elle ferait naître.
+**Opportunité de recherche spéculative — « Prises réversibles ».** **Et si l'on ne coulait plus que pour un temps ?** À quoi ressembleraient les sols, les signes et les supports de nos expositions et de nos événements si leur matière n'était que prêtée : coulée, figée le temps de l'usage, puis rendue à l'état liquide et recoulée ailleurs ? La recherche relève du design d'espace et d'objet. Elle part de la matière la plus proche du dossier, une barbotine de terre **crue**, que l'on s'interdit de cuire tant qu'elle circule. Elle est spéculative en ce qu'elle ne répond pas à une commande : elle cherche jusqu'où une matière non figée peut servir un public, et quelles formes, quels gestes d'entretien et quelle économie elle ferait naître.
 
-*Croquis de la planche : une coupe du bardage en écailles avec le trajet de l'eau ; un tableau à trois axes où les six documents sont placés ; l'opportunité encadrée, en toutes lettres.*
+*Croquis de la planche : une coupe du bardage en écailles avec le trajet de l'eau ; un tableau à trois axes où les six documents sont placés ; les quatre familles d'enjeux notées en marge ; l'opportunité encadrée, en toutes lettres.*
 
 ### Q2 — Esquisse (4 h, 6 formats A3 maximum)
 
@@ -209,7 +212,7 @@ Deux écoulements libres
 
 **Terrain.** Une exposition temporaire de trois mois dans un lieu existant, dont le sol et les murs doivent être rendus intacts. Trois supports d'essai reprennent les écoulements de l'analyse : le **sol** (une nappe coulée en place), le **mur** (une signalétique qui coule), les **pièces rapportées** (plaques et petits supports coulés en atelier).
 
-**Ce qui est fixé.** Trois règles tiennent lieu de cadre, sans préjuger des formes. Rien d'irréversible n'est ajouté à la matière : ni cuisson, ni liant qui durcit sans retour. Tout élément doit pouvoir retourner au seau. La trace du procédé (fissure, coulure, empreinte) est observée, non corrigée.
+**Ce qui est fixé.** Trois règles tiennent lieu de cadre, sans préjuger des formes. Rien d'irréversible n'est ajouté à la matière en circulation : ni cuisson, ni liant qui durcit sans retour (seul un petit échantillon, prélevé hors du cycle pour archive, est cuit : planche 5). Tout élément doit pouvoir retourner au seau. La trace du procédé (fissure, coulure, empreinte) est observée, non corrigée.
 
 **Ce qui reste ouvert.** Les recettes, les outils, les formes, et jusqu'au périmètre : une hypothèse contredite réduit ou déplace le terrain.
 
@@ -315,7 +318,7 @@ Le cordon comme digue : coupe du sol
 
 **Contraintes d'usage à vérifier.** La nappe reste hors des circulations et son bord est aminci, pour ne créer ni obstacle ni ressaut. Son contraste avec le sol doit suffire aux personnes malvoyantes. La terre sèche produit une poussière siliceuse, à mesurer et à limiter par un nettoyage humide. La matière est minérale et ne brûle pas, ce qui cesse d'être acquis si l'on ajoute des fibres ou de la cire.
 
-**Le témoin cuit.** À la fin de chaque exposition, un petit échantillon de la nappe est cuit, daté et numéroté, comme un multiple de César. C'est le seul geste irréversible du cycle, et l'archive d'une matière dont la teinte dérive à mesure que les couleurs des coulées successives se mélangent.
+**Le témoin cuit.** À la fin de chaque exposition, un petit échantillon de la nappe est cuit, daté et numéroté, comme un multiple de César. C'est le seul geste irréversible, et il porte sur un prélèvement sorti du cycle : l'archive d'une matière dont la teinte dérive à mesure que les couleurs des coulées successives se mélangent.
 
 **Décision.** Si les empreintes sont trop nombreuses pour rester lisibles, ou la poussière inacceptable, la nappe est réservée aux zones hors d'atteinte (socles, estrades). Une protection à la cire est alors essayée, en mesurant ce qu'elle fait perdre en réversibilité.
 

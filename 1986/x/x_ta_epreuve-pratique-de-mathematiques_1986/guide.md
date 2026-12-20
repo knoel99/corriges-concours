@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/011072148a8fd5af680a59ec098021844db422aa#diff-77b06da7f000b58f1276407efb469a99808afd0c6308cea7ac2941357abab8e6) |
 
 ## Présentation du sujet
 
@@ -38,6 +39,8 @@ $$\beta=\frac{1}{36}-\frac{1}{120}.$$
 On obtient ainsi
 
 $$\frac{x}{\sin x}=1+\frac{x^2}{6}+\frac{7x^4}{360}+O(x^6).$$
+
+Comme $f(x)=\frac1x\left(1-\frac{x}{\sin x}\right)$, la division par $x$ fait passer le reste de $O(x^6)$ à $O(x^5)$ :
 
 $$f(x)=-\frac{x}{6}-\frac{7x^3}{360}+O(x^5).$$
 
@@ -105,7 +108,7 @@ $$\phi(x)=x-\frac{\sin x}{\sqrt{\cos x}},$$
 
 $$\psi(x)=x+\frac{\sin x}{\sqrt{\cos x}},$$
 
-on a
+Comme $\sin^2 x=\cos x\left(\frac{\sin x}{\sqrt{\cos x}}\right)^2$, le numérateur $x^2\cos x-\sin^2 x$ vaut $\cos x\left(x^2-\left(\frac{\sin x}{\sqrt{\cos x}}\right)^2\right)=\cos x\,\phi(x)\psi(x)$, d'où
 
 $$f'(x)=\frac{\cos x}{x^2\sin^2 x}\,\phi(x)\psi(x).$$
 
@@ -306,7 +309,7 @@ $$\boxed{f''(x)>0}$$
 
 Sur $]\pi,2\pi[$, la courbe est au-dessus de l'axe des abscisses, puisque $1/x>0$ et $-1/\sin x>0$. De part et d'autre de son minimum, elle se rapproche des asymptotes verticales $x=\pi$ et $x=2\pi$. En effet, le sinus tend vers zéro par valeurs négatives aux deux extrémités de l'intervalle, donc $f$ tend vers $+\infty$ à chacune d'elles.
 
-L'arc est **strictement convexe, décroissant jusqu'au minimum puis croissant**, avec une tangente horizontale au point $(x_0,f(x_0))$. Les points suivants permettent le tracé à deux centimètres par unité sur les deux axes. Placer d'abord le minimum, légèrement à droite de $3\pi/2$, puis les points de part et d'autre. En partant du minimum, chaque portion remonte vers son asymptote. Le raccourcissement de l'écart horizontal aux asymptotes se poursuit quand l'ordonnée dépasse le cadre du dessin.
+L'arc est **strictement convexe, décroissant jusqu'au minimum puis croissant**, avec une tangente horizontale au point $(x_0,f(x_0))$. Les points suivants permettent le tracé à deux centimètres par unité sur les deux axes. Placer d'abord le minimum, légèrement à droite de $3\pi/2$, puis les points de part et d'autre. En partant du minimum, chaque portion remonte vers son asymptote. Au-delà du cadre du dessin, la courbe se rapproche de plus en plus de son asymptote verticale.
 
 | $x$ | $7\pi/6$ | $5\pi/4$ | $3\pi/2$ | $x_0$ | $5\pi/3$ | $7\pi/4$ | $11\pi/6$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -340,4 +343,4 @@ Les pointillés verticaux repèrent $\pi$ et $2\pi$ dans le schéma.
 - **Étude de signe.** Isoler les zones où une transformation est licite. Dans Q2, factoriser une différence de carrés lorsque le cosinus est positif. Dans Q3, comparer des cubes et chercher les facteurs imposés par les annulations d'un polynôme.
 - **Calcul et tracé.** Prouver l'unicité du zéro avant de l'encadrer par dichotomie. Pour un arc, les limites indiquent les extrémités, les dérivées fixent les variations et la convexité, et les points numériques permettent de respecter l'échelle.
 
-Pour refaire le sujet, retrouver d'abord les signes de $f'$ et de $f''$ sur chacun des intervalles, puis dessiner les arcs avant de comparer les points de contrôle. Les notions à revoir en priorité sont l'inversion d'un développement limité et le lien entre dérivée seconde et convexité.
+Pour refaire le sujet, retrouver d'abord les signes de $f'$ et de $f''$ sur chacun des intervalles, puis dessiner les arcs avant de comparer le tracé aux valeurs du tableau. Les notions à revoir en priorité sont l'inversion d'un développement limité et le lien entre dérivée seconde et convexité.

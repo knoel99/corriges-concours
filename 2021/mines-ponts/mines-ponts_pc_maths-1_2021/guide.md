@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63938170cc985217a7596d463538ec9df03cc5b6#diff-d688328733c4f4b34e90da4a5034d40060f7f4f0c885a96848105248259b0089) |
 
 ## Présentation du sujet
 
@@ -416,6 +417,7 @@ Chaque point de $]-\pi,\pi[$ appartient à un tel intervalle. Ainsi **$F$ est de
 $$
 \begin{aligned}
 F'(t)&=\left[\frac{-i}{1+ue^{it}}\right]_0^1\\
+&=i-\frac{i}{1+e^{it}}\\
 &=\frac{i e^{it}}{1+e^{it}}\\
 &=\frac{i e^{it/2}}{e^{-it/2}+e^{it/2}}\\
 &=\frac{i\cos(t/2)-\sin(t/2)}{2\cos(t/2)}.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f7bbe75f430984aa92f7c35b54947b055f281e49#diff-5d8ba30877b773e972963510106fc60beaf6f989670af4eceea36d89c2dfc8fc) |
 
 ## Présentation du sujet
 
@@ -46,9 +47,9 @@ By age forty, however, the latter group has caught up, even as earnings in techn
 
 A chart from the 2018 survey by the National Association of Colleges and Employers compares what employers seek with how they rate recent graduates. Every respondent considered critical thinking and problem solving essential, yet only about 57 percent judged recent graduates very or extremely proficient in that area. For oral and written communication, the corresponding figures were just over 90 percent and just under 45 percent. Teamwork, almost universally required, drew high marks from seven employers in ten. For digital skills, the gap was less than three percentage points. The chart supports the emphasis Deming places on transferable skills, though it provides no breakdown by major.
 
-For Kilgour, the value of learning to question assumptions extends beyond employment. Her students also want to understand poverty, human rights and environmental change. Encountering unfamiliar ways of thinking gives them the distance to examine their own. Schmidt raises a related question about whose experience counts as culture. In the 1960s, a common core of English and history sustained a shared American culture while making some students feel excluded from it. Ethnic, gender and cultural studies have held their ground, as have the humanities at historically Black colleges and universities. Schmidt sees signs of continuing demand for perspectives outside the dominant tradition.
+For Kilgour, the value of learning to question assumptions extends beyond employment. Her students also want to understand poverty, human rights and environmental change. She calls exploring ways of thinking unlike theirs a necessity, not a luxury. Schmidt raises a related question about whose experience counts as culture. In the 1960s, a common core of English and history sustained a shared American culture while making some students feel excluded from it. Ethnic, gender and cultural studies have held their ground, as have the humanities at historically Black colleges and universities. Schmidt sees signs of continuing demand for perspectives outside the dominant tradition.
 
-A first paycheck thus says little about the forty years of work for which Deming believes college should prepare students. It says even less about the intellectual freedom that Kilgour considers essential. Schmidt wonders how much room universities will retain for that freedom under current pressures.
+A first paycheck thus says little about the forty years of work for which Deming believes college should prepare students. It says even less about the intellectual freedom that Kilgour considers essential. Schmidt asks how much space the humanities can occupy while dominant views deter students.
 
 *(654 mots)*
 

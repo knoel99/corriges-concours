@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93729269aef6f6e96a6c70344a9d808ca617be3f#diff-a07e4734e61a48e396d00e1b3204625b627591cb6b75b58ca68bc4a64763aa92) |
 
 ## Présentation du sujet
 
@@ -260,7 +261,7 @@ En appliquant successivement $L_\beta$ puis $L_\alpha$, on en déduit
 
 $$L_\alpha L_\beta\bigl(gH(s)\bigr)=g\bigl(H''(s)+(2\gamma-\alpha-\beta)H'(s)+(\gamma-\alpha)(\gamma-\beta)H(s)\bigr)$$
 
-Il suffit de rendre la parenthèse égale à $1$. On choisit un polynôme constant, de degré un ou de degré deux selon la multiplicité de $\gamma$ comme racine de $(X-\alpha)(X-\beta)$.
+Il suffit de rendre la parenthèse égale à $1$. On choisit pour $H$ un polynôme en $s$ dont le degré est la multiplicité de $\gamma$ comme racine de $(X-\alpha)(X-\beta)$, soit $0$, $1$ ou $2$.
 
 | Condition | Solution particulière $f_0$ |
 | --- | --- |

@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/95ab0cae2da518b429592840528cfd3729a5d260#diff-004b73d4fe2f7d6df3edd3e56d83fa53a292677ce798b909e82d1f2f43b88c78) |
 
 ## Présentation du sujet
 
-Cette épreuve de quatre heures relie l'étude d'une somme de gaussiennes au calcul de séries trigonométriques. La partie I suit la fonction $\Theta$ de $+\infty$ vers $0^+$ par une équation fonctionnelle. La partie II reprend le calcul de Fourier pour une fonction générale et examine ce qui change si la dérivée a un saut en zéro.
+Cette épreuve de quatre heures relie l'étude d'une somme de gaussiennes au calcul de séries trigonométriques. La partie I suit la fonction $\Theta$ de $+\infty$ vers $0^+$ par une équation fonctionnelle. La partie II reprend le calcul de Fourier pour une fonction générale et examine ce qui change si la dérivée a un saut en zéro. Notions mobilisées : séries de fonctions (convergence normale, dérivation terme à terme), transformée de Fourier d'une fonction intégrable, séries de Fourier et équations différentielles linéaires d'ordre 1. Le sujet compte 18 questions en partie I et 10 en partie II ; sa difficulté tient surtout à la justification des convergences et au traitement des termes de bord.
 
 Les premières questions de chaque partie offrent des points d'appui, en particulier les comparaisons géométriques et les estimations par des intégrales de longueur $1$. Si la représentation en série de Fourier bloque en I.4 b), le calcul du coefficient en I.4 c) se travaille dès que la convergence normale est obtenue. Garder du temps pour II.3 b), où il faut reprendre avec précision les intégrations par parties et la dérivation de la somme. Lire une indication après une première tentative, puis reprendre le calcul avant de dérouler la solution.
 
@@ -464,8 +465,14 @@ $$
 \boxed{\Theta(t)\le A(t)+\frac{10^{-5}}{\sqrt t}}.
 $$
 
+Comme $A(t)-t^{-1/2}=2e^{-\pi/t}/\sqrt t$, on en déduit l'encadrement de $\Theta(t)-t^{-1/2}$ :
+
+$$
+\boxed{\frac{2e^{-\pi/t}}{\sqrt t}\le \Theta(t)-\frac{1}{\sqrt t}\le \frac{2e^{-\pi/t}+10^{-5}}{\sqrt t}}.
+$$
+
 > [!PIEGE]
-> Après multiplication par $t^{-1/2}$, une erreur constante de taille $10^{-5}$ est majorée par une quantité qui diverge au voisinage de zéro. Pour la limite absolue de la différence, le facteur $e^{-\pi/t}$ de Q5 l'emporte sur la puissance $t^{-1/2}$.
+> Après multiplication par $t^{-1/2}$, une erreur constante de taille $10^{-5}$ est majorée par une quantité qui diverge au voisinage de zéro. Pour la limite de la différence, le facteur $e^{-\pi/t}$ de Q5 l'emporte sur la puissance $t^{-1/2}$.
 
 ### Q17
 
@@ -579,7 +586,7 @@ $$
 
 Pour la continuité, les intégrales tronquées sont continues en $u$. Elles convergent uniformément vers $\widehat f$ car l'erreur est majorée par $\int_{|x|>p}|f(x)|\,dx$, qui tend vers zéro. **$\widehat f$ est continue et bornée.**
 
-L'estimation porte uniformément sur le module de $\widehat f(u)$ pour tout $u$. La même estimation appliquée aux seules queues garantit que les approximations sur $[-p,p]$ convergent uniformément. Sur ce segment, la continuité de l'intégrande en $u$ est uniforme lorsque $u$ parcourt un compact.
+La majoration des queues ne dépend pas de $u$ : appliquée aux seules queues, elle garantit que les intégrales tronquées $\varphi_p$ convergent uniformément sur $\mathbb R$ vers $\widehat f$. Chaque $\varphi_p$ est continue en $u$ par convergence dominée, car l'intégrande est dominé par $|f|$ sur $[-p,p]$.
 
 ### Q20
 
@@ -641,7 +648,7 @@ Le carré de $2i\pi n$ explique la vitesse de décroissance en $n^{-2}$. Cette e
 > Sur $[x+p,x+p+1]$, écrivez la différence entre la valeur à gauche et la valeur en un point quelconque sous forme d'intégrale.
 
 > [!INDICATION]
-> Moyennez sur l'intervalle, appliquez l'inégalité triangulaire et examinez le recouvrement quand $p$ varie.
+> Moyennez sur l'intervalle, appliquez l'inégalité triangulaire, puis sommez en $p$ : pour $x$ fixé, les intervalles $[x+p,x+p+1]$ recouvrent $\mathbb R$ sans chevauchement, sauf aux extrémités.
 
 #### Solution
 
@@ -755,7 +762,7 @@ La formule (3) identifie deux objets. La somme des translatées est contrôlée 
 
 #### Solution
 
-Supposons $f$ continue sur $\mathbb R$. Ses restrictions aux demi-droites fermées d'origine $0$ sont de classe $C^2$. Les trois intégrales absolues sont toujours supposées finies. On prend les dérivées sous les intégrales sur les deux demi-droites ouvertes et on pose $J=f'(0^+)-f'(0^-)$.
+Supposons $f$ continue sur $\mathbb R$. Ses restrictions aux demi-droites fermées d'origine $0$ sont de classe $C^2$. Les trois intégrales absolues sont toujours supposées finies. On intègre par parties sur chacune des deux demi-droites ouvertes, et on pose $J=f'(0^+)-f'(0^-)$.
 
 **II.1 a).** La preuve de Q19 n'utilise que l'intégrabilité absolue de $f$ pour majorer les queues et contrôler $N_\infty(\widehat f)$. Elle s'applique.
 

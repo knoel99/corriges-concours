@@ -5,30 +5,31 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/af5389d1945507ae453bb9be7e0d72370146a5c2#diff-617b7e85e4c415e6e5a25f0309887cba9127ac5f90e00f95713de7a4cf8d901b) |
 
 ## Présentation du sujet
 
-Problème de Mathématiques I du concours HEC, filière Option générale, session 1985 (durée non rappelée dans l'extrait du sujet). L'objet est la **résolution approchée d'une équation différentielle linéaire du second ordre à conditions aux limites** : on dispose de $a, b$ continues sur $[0,1]$ avec $a(t) > 0$, et de $f$ de classe $C^4$ sur $[0,1]$ telle que
+Problème de Mathématiques I du concours HEC, filière Option générale, session 1985 (durée non indiquée sur le sujet). L'objet est la **résolution approchée d'une équation différentielle linéaire du second ordre à conditions aux limites** : on dispose de $a, b$ continues sur $[0,1]$ avec $a(t) \ge 0$, et de $f$ de classe $C^4$ sur $[0,1]$ telle que
 
-$$f''(t) + a(t)f(t) = b(t),$$
+$$f''(t) - a(t)f(t) = b(t),$$
 
-$$f(0) = \alpha,$$
+$$f(0) = \lambda,$$
 
-$$f(1) = \beta,$$
+$$f(1) = \mu,$$
 
-les deux valeurs aux limites étant notées $\alpha$ et $\beta$. On maille $[0,1]$ par $t_k = kh$, $h = \frac{1}{n+1}$, $n > 2$, et on note $M_p(g) = \sup_{[0,1]}\lvert g^{(p)}\rvert$.
+les deux valeurs aux limites étant notées $\lambda$ et $\mu$, comme dans l'énoncé. On maille $[0,1]$ par $t_k = kh$, $h = \frac{1}{n+1}$, $n > 2$, et on note $M_p(g) = \sup_{[0,1]}\lvert g^{(p)}\rvert$.
 
 **Découpage et notions mobilisées** — trois parties, les parties I et II étant indépendantes :
 
 - **Partie I (Q1–Q3)** : analyse (lemme d'interpolation pour une fonction $C^2$ nulle en deux points, Taylor avec reste intégral, accroissements finis) ; application à l'interpolation affine par morceaux et à la propagation d'une erreur sur les nœuds. Notions : régularité $C^p$, $M_p(g)$, fonction affine par morceaux.
-- **Partie II (Q4–Q8)** : algèbre linéaire numérique — système tridiagonal à diagonale strictement dominante ($a_k > 2$), algorithme de Thomas (factorisation sans pivot), équivalence avec un système triangulaire, principe de positivité/comparaison. Notions : récurrence, substitution rétrograde, linéarité.
+- **Partie II (Q4–Q8)** : algèbre linéaire numérique — système tridiagonal à diagonale dominante ($a_k \ge 2$), algorithme de Thomas (factorisation sans pivot), équivalence avec un système triangulaire, principe de positivité/comparaison. Notions : récurrence, substitution rétrograde, linéarité.
 - **Partie III (Q9–Q12)** : schémas aux différences finies — formule de Taylor intégrale à l'ordre 3, erreur de troncature locale en $h^4$, puis erreur globale par propagation via la partie II. Notion centrale : convergence en $O(h^2)$ du schéma.
 
 **Difficulté et gestion du temps.** Douze questions de longueur inégale : Q1 et Q5 sont les seules vraiment techniques ; Q6–Q8 sont des récurrences courtes ; Q9 est un calcul de routine si l'on suit l'indication de l'énoncé (fonction auxiliaire $F$) ; Q12 ne tient que parce que $(n+1)h = 1$. **Questions abordables à ne pas laisser passer** : Q2, Q3 (conséquences directes de Q1), Q4, Q6, Q10, Q11 (mise en œuvre mécanique de la partie II). La partie II étant indépendante, on peut y prendre des points même si la partie I bloque.
 
 ## Partie I — Approximation de f par une fonction affine par morceaux
 
-Cette partie établit un **lemme d'interpolation** (Q1) qui sert deux fois : pour borner l'écart entre $f$ et son interpolée affine par morceaux $\varphi_h$ (Q2), puis pour propager une erreur $\varepsilon$ sur les valeurs nodales (Q3).
+Cette partie établit un **lemme d'interpolation** (Q1) qui sert deux fois : pour borner l'écart entre $f$ et son interpolée affine par morceaux $\varphi_h$ (Q2), puis pour propager une erreur $\delta_h$ sur les valeurs nodales (Q3). Notations : $\xi = \alpha$ et $\eta = \beta$ désignent les points de l'énoncé où $g$ s'annule ; $\varphi_h$ est l'interpolée affine de $f$ aux nœuds (notée $\psi_h$ dans l'énoncé), et $\widetilde\varphi_h$ celle des $u_k$ (notée $\varphi_h$ dans l'énoncé).
 
 **Rappel de cours.** Formule de Taylor avec reste intégral : si $g$ est $C^2$ sur un segment contenant $\xi$ et $t$, alors $g(t) = g(\xi) + g'(\xi)(t-\xi) + \int_\xi^t (t-s)g''(s)\,\mathrm{d}s$. Théorème des accroissements finis : si $G$ est continue sur $[u,v]$ et dérivable sur $]u,v[$, il existe $c \in ]u,v[$ tel que $G(v)-G(u) = G'(c)(v-u)$.
 
@@ -119,20 +120,22 @@ $$\boxed{\lvert f(t) - \varphi_h(t)\rvert \le \frac{h^2}{8}\,M_2(f)}.$$
 
 #### Solution
 
-Sur $[t_k, t_{k+1}]$, $\widetilde\varphi_h - \varphi_h$ est affine, égale à $u_k - f(t_k)$ en $t_k$ et à $u_{k+1} - f(t_{k+1})$ en $t_{k+1}$ ; donc pour tout $t$ de ce segment, avec $\varepsilon = \sup_{0\le k\le n+1}\lvert f(t_k) - u_k\rvert$,
+Sur $[t_k, t_{k+1}]$, $\widetilde\varphi_h - \varphi_h$ est affine, égale à $u_k - f(t_k)$ en $t_k$ et à $u_{k+1} - f(t_{k+1})$ en $t_{k+1}$ ; donc pour tout $t$ de ce segment, avec $\delta_h = \sup_{0\le k\le n+1}\lvert f(t_k) - u_k\rvert$,
 
-$$\lvert \widetilde\varphi_h(t) - \varphi_h(t)\rvert \le \varepsilon.$$
+$$\lvert \widetilde\varphi_h(t) - \varphi_h(t)\rvert \le \delta_h.$$
 
 Avec Q2 :
 
-$$\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{8}M_2(f) + \varepsilon \le \frac{h^2}{2}M_2(f) + \varepsilon,$$
+$$\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{8}M_2(f) + \delta_h \le \frac{h^2}{2}M_2(f) + \delta_h,$$
 
 d'où
 
-$$\boxed{\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{2}\,M_2(f) + \varepsilon}.$$
+$$\boxed{\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{2}\,M_2(f) + \delta_h}.$$
+
+L'énoncé imprime cette borne sans le terme $\delta_h$ dans l'inégalité : sans lui, elle serait fausse dès que les $u_k$ s'écartent des $f(t_k)$ ; on la démontre donc avec $+\delta_h$.
 
 > [!METHODE]
-> **Stabilité de l'interpolation affine par morceaux** : une erreur $\varepsilon$ sur les nœuds ne cause qu'une erreur $\varepsilon$ (au plus) sur toute la fonction — c'est ce qui rend exploitable le calcul approché des $u_k$ en partie III.
+> **Stabilité de l'interpolation affine par morceaux** : une erreur $\delta_h$ sur les nœuds ne cause qu'une erreur $\delta_h$ (au plus) sur toute la fonction — c'est ce qui rend exploitable le calcul approché des $u_k$ en partie III.
 
 ## Partie II — Algorithme de résolution d'un système linéaire
 
@@ -147,19 +150,19 @@ a_1 u_1 - u_2 = b_1 \\
 -u_{n-1} + a_n u_n = b_n
 \end{cases}$$
 
-avec $a_k > 2$ (convention $u_0 = u_{n+1} = 0$), et en établit le **principe de comparaison** qui servira en III.4.
+avec $a_k \ge 2$ (convention $u_0 = u_{n+1} = 0$), et en établit le **principe de comparaison** qui servira en III.4.
 
-**Rappel de cours.** Élimination de Gauss sans pivot sur une matrice tridiagonale = algorithme de Thomas : on cherche à transformer (1) en un système triangulaire $u_k - c_k u_{k+1} = d_k$ en substituant, dans l'équation $k$, l'expression de $u_{k-1}$ tirée de l'équation $k-1$. La diagonale strictement dominante ($a_k > 2$) garantit que les pivots $a_k - c_{k-1}$ restent $> 1$. Principe de comparaison : si la matrice est à diagonale positive et coefficients extra-diagonaux négatifs (M-matrice), un second membre positif donne une solution positive.
+**Rappel de cours.** Élimination de Gauss sans pivot sur une matrice tridiagonale = algorithme de Thomas : on cherche à transformer (1) en un système triangulaire $u_k - c_k u_{k+1} = d_k$ en substituant, dans l'équation $k$, l'expression de $u_{k-1}$ tirée de l'équation $k-1$. La diagonale dominante ($a_k \ge 2$) garantit que les pivots $a_k - c_{k-1}$ restent $\ge 1$. Principe de comparaison : si la matrice est à diagonale positive et coefficients extra-diagonaux négatifs (M-matrice), un second membre positif donne une solution positive.
 
 ### Q4
 > [!INDICATION]
-> Démontrer par récurrence que $c_k \in ]0,1]$ : l'initialisation $c_1 = 1/a_1$ est immédiate, et l'hérédité n'utilise que $a_{k+1} > 2$.
+> Démontrer par récurrence que $c_k \in ]0,1]$ : l'initialisation $c_1 = 1/a_1$ est immédiate, et l'hérédité n'utilise que $a_{k+1} \ge 2$.
 
 #### Solution
 
-Initialisation : $c_1 = \frac{1}{a_1} \in \left]0,\frac{1}{2}\right] \subset \left]0,1\right]$. Hérédité : si $c_k \in \left]0,1\right]$, alors $a_{k+1} - c_k > 2 - 1 = 1$, donc
+Initialisation : $c_1 = \frac{1}{a_1} \in \left]0,\frac{1}{2}\right] \subset \left]0,1\right]$. Hérédité : si $c_k \in \left]0,1\right]$, alors $a_{k+1} - c_k \ge 2 - 1 = 1$, donc
 
-$$c_{k+1} = \frac{1}{a_{k+1} - c_k} \in \left]0,1\right[.$$
+$$c_{k+1} = \frac{1}{a_{k+1} - c_k} \in \left]0,1\right].$$
 
 Par récurrence, la suite $(c_k)$ est bien définie et vérifie, pour tout $k \in [1,n]$,
 
@@ -222,7 +225,7 @@ $$\boxed{u_k = d_k + c_k u_{k+1} \ge 0}.$$
 
 #### Solution
 
-Montrons par récurrence que $d_k \le k$ : $d_1 = c_1 < \frac{1}{2} \le 1$, et si $d_k \le k$ alors, comme $c_{k+1} \le 1$,
+Montrons par récurrence que $d_k \le k$ : $d_1 = c_1 \le \frac{1}{2} \le 1$, et si $d_k \le k$ alors, comme $c_{k+1} \le 1$,
 
 $$d_{k+1} = (1 + d_k)c_{k+1} \le 1 + d_k \le k+1.$$
 
@@ -255,7 +258,7 @@ $$\boxed{\sup_{1\le k\le n}\lvert u_k\rvert \le \frac{(n+1)^2}{2}\sup_{1\le k\le
 
 ## Partie III — Obtention de valeurs approchées de f aux points t_k
 
-Cette partie met en œuvre le **schéma aux différences finies centrées** d'ordre 2 pour l'équation $f'' + af = b$ : on quantifie d'abord l'erreur de troncature locale (Q9, Q10), on construit les valeurs approchées $u_k$ par la partie II (Q11), puis on conclut à la convergence globale en $h^2$ (Q12).
+Cette partie met en œuvre le **schéma aux différences finies centrées** d'ordre 2 pour l'équation $f'' - af = b$ : on quantifie d'abord l'erreur de troncature locale (Q9, Q10), on construit les valeurs approchées $u_k$ par la partie II (Q11), puis on conclut à la convergence globale en $h^2$ (Q12).
 
 **Rappel de cours.** Différence finie centrée : $f(t+h) + f(t-h) - 2f(t) = h^2 f''(t) + \frac{h^4}{12}f^{(4)}(\theta)$. Taylor avec reste intégral à l'ordre 3 : si $F(0)=F'(0)=F''(0)=0$, alors $F(x) = \int_0^x \frac{(x-s)^2}{2}F'''(s)\,\mathrm{d}s$. Convergence d'un schéma : erreur globale = erreur d'interpolation + norme de l'inverse du système discret × erreur de troncature.
 
@@ -311,35 +314,35 @@ $$f(t_{k-1}) + f(t_{k+1}) - 2f(t_k) - h^2 f''(t_k) = \varepsilon_k,$$
 
 $$\lvert \varepsilon_k\rvert \le \frac{h^4}{12}M_4(f).$$
 
-Comme $f''(t_k) = b(t_k) - a(t_k)f(t_k)$ :
+Comme $f''(t_k) = a(t_k)f(t_k) + b(t_k)$ :
 
-$$\boxed{f(t_{k-1}) - \bigl(2 + h^2 a(t_k)\bigr)f(t_k) + f(t_{k+1}) = -h^2 b(t_k) + \varepsilon_k}.$$
+$$\boxed{f(t_{k-1}) - \bigl(2 + h^2 a(t_k)\bigr)f(t_k) + f(t_{k+1}) = h^2 b(t_k) + \varepsilon_k}.$$
 
 > [!PIEGE]
-> C'est la relation (2) de l'énoncé : le signe devant $h^2 b(t_k)$ dépend de la convention $f'' + af = b$ ; ne pas perdre le résidu $\varepsilon_k$, il sera le second membre de III.4.
+> C'est la relation (2) de l'énoncé multipliée par $-1$ : le signe devant $h^2 b(t_k)$ vient de $f'' - af = b$, et le résidu $\varepsilon_k$ est l'opposé de celui de (2), de même borne. Ne pas le perdre : il sera le second membre de III.4.
 
 ### Q11
 > [!INDICATION]
-> Remplacer (2) par le système discret $-u_{k-1} + (2+h^2a(t_k))u_k - u_{k+1} = h^2 b(t_k)$ avec $u_0 = \alpha$, $u_{n+1} = \beta$ ; vérifier que $a_k = 2 + h^2 a(t_k) > 2$ grâce à $a(t_k) > 0$.
+> Remplacer (2) par le système discret $-u_{k-1} + (2+h^2a(t_k))u_k - u_{k+1} = -h^2 b(t_k)$ avec $u_0 = \lambda$, $u_{n+1} = \mu$ ; vérifier que $a_k = 2 + h^2 a(t_k) \ge 2$ grâce à $a(t_k) \ge 0$.
 
 > [!INDICATION]
-> Passer les termes de bord au second membre ($b'_1 = h^2b(t_1)+\alpha$, $b'_n = h^2b(t_n)+\beta$) et dérouler l'algorithme de la partie II (Q4–Q5).
+> Passer les termes de bord au second membre ($b'_1 = \lambda - h^2b(t_1)$, $b'_n = \mu - h^2b(t_n)$) et dérouler l'algorithme de la partie II (Q4–Q5).
 
 #### Solution
 
-On pose $a_k = 2 + h^2 a(t_k) > 2$ (car $a(t_k) > 0$) et on approche (2), pour $1 \le k \le n$, par
+On pose $a_k = 2 + h^2 a(t_k) \ge 2$ (car $a(t_k) \ge 0$) et on approche (2), pour $1 \le k \le n$, par
 
-$$-u_{k-1} + a_k u_k - u_{k+1} = h^2 b(t_k),$$
+$$-u_{k-1} + a_k u_k - u_{k+1} = -h^2 b(t_k),$$
 
-avec $u_0 = \alpha$ et $u_{n+1} = \beta$ connus. Les inconnues $u_1,\ldots,u_n$ forment un système de la forme (1) de la partie II, de second membre
+avec $u_0 = \lambda$ et $u_{n+1} = \mu$ connus. Les inconnues $u_1,\ldots,u_n$ forment un système de la forme (1) de la partie II, de second membre
 
-$$b'_1 = h^2 b(t_1) + \alpha,$$
+$$b'_1 = \lambda - h^2 b(t_1),$$
 
-$$b'_k = h^2 b(t_k),$$
+$$b'_k = -h^2 b(t_k),$$
 
-$$b'_n = h^2 b(t_n) + \beta,$$
+$$b'_n = \mu - h^2 b(t_n),$$
 
-avec $b'_k = h^2 b(t_k)$ pour $2 \le k \le n-1$. On applique l'algorithme de Thomas : balayage avant
+avec $b'_k = -h^2 b(t_k)$ pour $2 \le k \le n-1$. On applique l'algorithme de Thomas : balayage avant
 
 $$c_1 = \frac{1}{a_1},$$
 
@@ -370,17 +373,17 @@ Posons $e_k = f(t_k) - u_k$. On a $e_0 = e_{n+1} = 0$ et, pour $1 \le k \le n$, 
 
 $$-e_{k-1} + a_k e_k - e_{k+1} = -\varepsilon_k.$$
 
-C'est un système de la forme (1), avec $a_k > 2$ et $\sup\lvert \varepsilon_k\rvert \le \frac{h^4}{12}M_4(f)$. Par Q8 :
+C'est un système de la forme (1), avec $a_k \ge 2$ et $\sup\lvert \varepsilon_k\rvert \le \frac{h^4}{12}M_4(f)$. Par Q8 :
 
 $$\sup_{1\le k\le n}\lvert e_k\rvert \le \frac{(n+1)^2}{2}\cdot\frac{h^4}{12}M_4(f) = \frac{h^2}{24}M_4(f),$$
 
 car $(n+1)h = 1$. Donc
 
-$$\boxed{\varepsilon = \sup_{0\le k\le n+1}\lvert f(t_k)-u_k\rvert \le \frac{h^2}{24}\,M_4(f)}.$$
+$$\boxed{\delta_h = \sup_{0\le k\le n+1}\lvert f(t_k)-u_k\rvert \le \frac{h^2}{24}\,M_4(f)}.$$
 
 Enfin, pour tout $t \in [0,1]$, avec Q2 et Q3 (borne fine) :
 
-$$\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{8}M_2(f) + \varepsilon \le h^2\left(\frac{M_2(f)}{8} + \frac{M_4(f)}{24}\right),$$
+$$\lvert f(t) - \widetilde\varphi_h(t)\rvert \le \frac{h^2}{8}M_2(f) + \delta_h \le h^2\left(\frac{M_2(f)}{8} + \frac{M_4(f)}{24}\right),$$
 
 d'où, avec $A = \frac{M_2(f)}{8} + \frac{M_4(f)}{24}$,
 
@@ -404,4 +407,4 @@ $$\boxed{\lvert f(t) - \widetilde\varphi_h(t)\rvert \le A\,h^2}.$$
 
 **Questions classiques transposables à d'autres sujets** : Q1 (lemme d'interpolation, très classique), Q5 (Thomas), Q6/Q8 (positivité et comparaison), Q9 (différence finie centrée à l'ordre 4), Q12 (propagation d'erreur et facteur $(n+1)^2h^4 = h^2$).
 
-**Notations** : les valeurs $f(0)$ et $f(1)$, dont les glyphes ont disparu dans l'extraction du sujet, sont notées $\alpha$ et $\beta$ ; elles n'interviennent que comme données de bord.
+**Notations** : $f(0) = \lambda$ et $f(1) = \mu$, comme dans l'énoncé ; $\alpha$ et $\beta$ sont les bornes de la partie I, notées $\xi$ et $\eta$ dans cette correction.

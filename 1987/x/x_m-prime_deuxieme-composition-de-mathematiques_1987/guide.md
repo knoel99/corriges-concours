@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/767d99d88f269b0e9b1fc7fd8dbc5b2c9181fe32#diff-16ce541dcca14968acc800a3a9348cc6c349dc42b70229d9230ef9c4e77a8dbe) |
 
 ## Présentation du sujet
 
@@ -195,7 +196,7 @@ La diagonalisation de Q4 montre que **les quatre sous-espaces sont des plans de 
 
 #### Solution
 
-Pour chacun des deux endomorphismes, on a $\mathbb C^4=P_u\oplus\Pi_u$. Écrivons $z=x+y$ selon cette décomposition. Comme $u(x)=x$ et $u(y)=-y$, il vient
+Pour chacun des deux endomorphismes, on a $\mathbb C^4=P_u\oplus\Pi_u$, car $1\neq-1$ donne $P_u\cap\Pi_u=\{0\}$ et $2+2=4$. Écrivons $z=x+y$ selon cette décomposition. Comme $u(x)=x$ et $u(y)=-y$, il vient
 
 $$
 u(z)=x-y.

@@ -5,18 +5,19 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cb59b3cd2296d39e799e34670a1d6e2093b83142#diff-e03ab4acbaeeb4ff793a16b1f0000c1d6ea1817e1ee2afce0f1440bcc8a03a91) |
 
 ## Présentation du sujet
 
 Épreuve de Mathématiques I du concours d'admission HEC, option générale, session 1986 (4 pages, épreuve sans document ni calculatrice électronique). Le sujet prend prétexte d'une fonction très simple, $f(t) = t^3 + t$, pour faire travailler trois outils fondamentaux sur sa réciproque $g$ :
 
 - **Partie I — Étude de g (Q1–Q8)** : variations et réciproque, dérivabilité et formule $g' = 1/f'\circ g$, développement limité en 0 obtenu par identification, équivalent en $+\infty$, allure graphique, primitive $G$ calculée par substitution. C'est de l'analyse de base, très directe si l'on connaît le théorème de la fonction réciproque.
-- **Partie II — Approximation rationnelle de g (Q9–Q17)** : sur $[0,1[$, la méthode de Newton appliquée à $t^3 + t = x$ produit la suite $u_{n+1}(x) = \frac{2u_n(x)^3+x}{3u_n(x)^2+1}$, $u_0(x) = x$. Il faut établir la stabilité de $[g(x),x]$, la borne $0 \leq \varphi' \leq 2/3$, la convergence monotone, le taux linéaire $\varepsilon_n \leq (2/3)^n a$, puis l'identité quadratique exacte, et terminer par le calcul de $u_2(1) = 59/86$.
+- **Partie II — Approximation rationnelle de g (Q9–Q17)** : sur $[0,+\infty[$, la méthode de Newton appliquée à $t^3 + t = x$ produit la suite $u_{n+1}(x) = \frac{2u_n(x)^3+x}{3u_n(x)^2+1}$, $u_0(x) = x$. Il faut établir la stabilité de $[g(x),x]$, la borne $0 \leq \varphi' \leq 2/3$, la convergence monotone, le taux linéaire $\beta_n \leq (2/3)^n a$, puis l'identité quadratique exacte, et terminer par le calcul de $u_2(1) = 59/86$.
 - **Partie III — Moindres carrés (Q18–Q26)** : produit scalaire discret sur $E_n$, polynômes de Lagrange (base orthonormée), interpolation $P_g$, puis projection orthogonale $H_g$ de $P_g$ sur $E_p$ et équations normales ; dernière question : un algorithme complet qui réutilise la partie II pour calculer les $g(x_k)$.
 
 **Notions du programme mobilisées** : fonction réciproque (théorème d'inversion, DL de la réciproque), équivalents et intégration, méthode de Newton et accroissements finis, produit scalaire en dimension finie, interpolation de Lagrange, projection orthogonale et équations normales.
 
-**Difficulté et gestion du temps** : 26 questions réparties en trois parties liées thématiquement mais indépendantes dans leurs questions ; les questions courtes (Q1, Q4, Q10, Q11, Q18–Q20, Q22) rapportent vite des points et ne doivent pas être laissées passer. Les questions un peu plus techniques sont Q5 (limite de $x^{2/3}h$), Q12 (borne $2/3$ sur $\varphi'$), Q16 (identité quadratique) et Q25 (système linéaire). Le graphe de Q6 se décrit en quelques lignes à partir des questions précédentes.
+**Difficulté et gestion du temps** : 26 questions réparties en trois parties liées thématiquement mais indépendantes entre elles (sauf Q26, qui réutilise la partie II) ; les questions courtes (Q1, Q4, Q10, Q11, Q18–Q20, Q22) rapportent vite des points et ne doivent pas être laissées passer. Les questions un peu plus techniques sont Q5 (limite de $x^{2/3}h$), Q12 (borne $2/3$ sur $\varphi'$), Q16 (identité quadratique) et Q25 (système linéaire). Le graphe de Q6 se décrit en quelques lignes à partir des questions précédentes.
 
 **Questions abordables à ne pas manquer** : Q1–Q3 (réciproque et DL), Q7 (substitution), Q9–Q11 (calculs directs), Q17 ($59/86$), Q18–Q21 (produit scalaire et Lagrange), Q23–Q24 (projection).
 
@@ -125,8 +126,6 @@ $$\boxed{\lim_{x \to +\infty} x^{2/3}h(x) = -\frac{1}{3}}$$
   |  _/ _/
   |/_/
   +-------------------- x
-  |\  \_\n  |  \_\ (symétrique, convexe côté x < 0)
-  |
 ```
 
 ### Q7
@@ -162,13 +161,13 @@ $$\boxed{G(x) \sim \frac{3}{4}x^{4/3} \quad (x \to +\infty)}$$
 
 **DL de la réciproque par identification.** Si $f(g(x)) = x$ et si $f$ a un DL connu, on pose le DL cherché de $g$ avec des coefficients inconnus et on identifie dans $f(g(x)) = x$ (Q3). Piège : ne pas oublier les puissances du DL de $g$ dans $f(g)$.
 
-**Équivalents et intégration.** Si $u(x) \sim v(x)$ en $+\infty$ avec $u, v$ positives et intégrables, alors $\int_a^x u \sim \int_a^x v$ (Q8). Pour trouver un équivalent de $g$, factoriser la relation $g^3 + g = x$ par le terme dominant $g^3$ (Q4), puis préciser avec $g = x^{1/3}(1+h)$ (Q5).
+**Équivalents et intégration.** Si $u(x) \sim v(x)$ en $+\infty$ avec $u, v$ positives et non intégrables en $+\infty$ (intégrales divergentes), alors $\int_a^x u \sim \int_a^x v$ (Q8). Pour trouver un équivalent de $g$, factoriser la relation $g^3 + g = x$ par le terme dominant $g^3$ (Q4), puis préciser avec $g = x^{1/3}(1+h)$ (Q5).
 
 **Primitivation par substitution.** $\int_0^x g(u)\,\mathrm{d}u$ se calcule en posant $u = f(t)$ : les bornes deviennent $g(0) = 0$ et $g(x)$, et $\mathrm{d}u = f'(t)\,\mathrm{d}t$ (Q7).
 
 ## Partie II — Approximation rationnelle de g
 
-Sur $[0,1[$, on approche $g(x)$ (unique solution de $t^3 + t = x$) par la méthode de Newton : $u_0(x) = x$, $u_{n+1}(x) = \varphi(u_n(x))$ avec $\varphi(t) = \frac{2t^3+x}{3t^2+1}$. **Rappel de cours** : la méthode de Newton pour $F(t) = 0$ itère $t_{n+1} = t_n - F(t_n)/F'(t_n)$ ; ici $F(t) = t^3 + t - x$ et $t - F(t)/F'(t) = \frac{2t^3+x}{3t^2+1}$. Le théorème des accroissements finis donne $F(t) - F(s) = F'(\xi)(t-s)$ : c'est l'outil des questions Q12–Q15.
+Sur $[0,+\infty[$, on approche $g(x)$ (unique solution de $t^3 + t = x$) par la méthode de Newton : $u_0(x) = x$, $u_{n+1}(x) = \varphi(u_n(x))$ avec $\varphi(t) = \frac{2t^3+x}{3t^2+1}$. **Rappel de cours** : la méthode de Newton pour $F(t) = 0$ itère $t_{n+1} = t_n - F(t_n)/F'(t_n)$ ; ici $F(t) = t^3 + t - x$ et $t - F(t)/F'(t) = \frac{2t^3+x}{3t^2+1}$. Le théorème des accroissements finis donne $F(t) - F(s) = F'(\xi)(t-s)$ : c'est l'outil des questions Q12–Q15.
 
 ### Q9
 > [!INDICATION]
@@ -213,21 +212,21 @@ Pour $t \geq 0$, $\varphi'(t) \geq 0 \iff t \geq g(x)$ ; en particulier $\varphi
 > Stabilité : $\varphi$ est croissante sur $[g(x),x]$ (Q11) et $g(x)$ est point fixe de $\varphi$ ; encadrer $\varphi(t)$ entre $\varphi(g(x))$ et $\varphi(x) \leq x$.
 
 > [!INDICATION]
-> Pour la borne $2/3$ : sur $[g(x),x]$ avec $x \in [0,1[$, on a $t \leq x < 1$ donc $t^3 \leq x$, et $t \geq g(x)$ donc $t^3+t \geq x$ : l'encadrement $0 \leq t^3 \leq x \leq t^3+t$ majore $t^3+t-x$ par $t$. Conclure que $6t^2/(3t^2+1)^2 \leq 2/3$.
+> Pour la borne $2/3$ : sur $[g(x),x]$, $t \geq g(x)$ donne $t^3+t-x \geq 0$, et $t \leq x$ donne $t^3+t-x \leq t^3$ (encadrement du sujet, valable pour tout $x \geq 0$). Conclure que $6t^4/(3t^2+1)^2 \leq 2/3$.
 
 #### Solution
 **(II.2.c)** Pour $t \in [g(x), x]$ : $\varphi' \geq 0$ (Q11) donc $\varphi$ croissante, et $\varphi(g(x)) = g(x)$ car $2g^3 + x = g(3g^2+1)$. Donc $g(x) = \varphi(g(x)) \leq \varphi(t) \leq \varphi(x) \leq x$ : **$[g(x),x]$ est stable par $\varphi$**.
 
-Avec $0 \leq t^3 \leq x \leq t^3+t$, on a $0 \leq t^3+t-x \leq t$, d'où :
+Pour $t \in [g(x), x]$ : $t^3+t-x \geq 0$ (car $t \geq g(x)$) et $t^3+t-x \leq t^3$ (car $t \leq x$), encadrement valable pour tout $x \geq 0$. D'où :
 
-$$0 \leq \varphi'(t) \leq \frac{6t^2}{(3t^2+1)^2} \leq \frac{2}{3}$$
+$$0 \leq \varphi'(t) \leq \frac{6t^4}{(3t^2+1)^2} \leq \frac{2}{3}$$
 
-car $\frac{6t^2}{(3t^2+1)^2} \leq \frac{2}{3} \iff 3t^2 - 3t + 1 \geq 0$, toujours vrai. Donc :
+car $\frac{6t^4}{(3t^2+1)^2} \leq \frac{2}{3} \iff 18t^4 \leq 2(3t^2+1)^2 = 18t^4 + 12t^2 + 2$, toujours vrai. Donc :
 
 $$\boxed{0 \leq \varphi'(t) \leq \frac{2}{3} \quad (t \in [g(x), x])}$$
 
 > [!PIEGE]
-> L'hypothèse $x \in [0,1[$ sert ici : c'est elle qui assure $t^3 \leq x$ pour $t \leq x$.
+> Le majorant utile est $t^3$, et non $t$ : $t \leq x$ suffit, sans hypothèse sur $x$.
 
 ### Q13
 > [!INDICATION]
@@ -258,16 +257,16 @@ $$\boxed{0 \leq u_{n+1}(x) - g(x) \leq \frac{2}{3}(u_n(x) - g(x))}$$
 
 ### Q15
 > [!INDICATION]
-> Récurrence sur $\varepsilon_n$ : pour $n=0$, $u_0(x) - g(x) = x - g(x) \leq x \leq a$ car $g \geq 0$. Puis propager l'inégalité de Q14 au sup.
+> Récurrence sur $\beta_n$ : pour $n=0$, $u_0(x) - g(x) = x - g(x) \leq x \leq a$ car $g \geq 0$. Puis propager l'inégalité de Q14 au sup.
 
 #### Solution
-**(II.3.c)** $\varepsilon_0 = \sup_{x \in [0,a]}(x - g(x)) \leq a$. Si $\varepsilon_n \leq (2/3)^n a$, alors pour tout $x \in [0,a]$ (Q14) :
+**(II.3.c)** $\beta_0 = \sup_{x \in [0,a]}(x - g(x)) \leq a$. Si $\beta_n \leq (2/3)^n a$, alors pour tout $x \in [0,a]$ (Q14) :
 
-$$u_{n+1}(x) - g(x) \leq \frac{2}{3}(u_n(x)-g(x)) \leq \frac{2}{3}\varepsilon_n \leq \left(\frac{2}{3}\right)^{n+1}a$$
+$$u_{n+1}(x) - g(x) \leq \frac{2}{3}(u_n(x)-g(x)) \leq \frac{2}{3}\beta_n \leq \left(\frac{2}{3}\right)^{n+1}a$$
 
-donc $\varepsilon_{n+1} \leq (2/3)^{n+1}a$, et par récurrence :
+donc $\beta_{n+1} \leq (2/3)^{n+1}a$, et par récurrence :
 
-$$\boxed{\varepsilon_n \leq \left(\frac{2}{3}\right)^n a}$$
+$$\boxed{\beta_n \leq \left(\frac{2}{3}\right)^n a}$$
 
 ### Q16
 > [!INDICATION]
@@ -292,7 +291,7 @@ $$\boxed{0 \leq \varphi(t) - g(x) \leq \frac{\sqrt{3}}{2}(t-g(x))^2}$$
 
 ### Q17
 > [!INDICATION]
-> Appliquer deux fois la récurrence en $x = 1$ en réduisant au même dénominateur ($u_1(1) = 3/4$). Pour la précision : comparer à la solution de $t^3+t=1$ (valeur approchée $g(1) \approx 0{,}6823$).
+> Appliquer deux fois la récurrence en $x = 1$ en réduisant au même dénominateur ($u_1(1) = 3/4$). Pour la précision : encadrer $g(1)$ entre $0{,}68$ et $0{,}69$, puis appliquer Q16 à $t = u_1(1) = 3/4$.
 
 #### Solution
 **(II.3.e)** $u_0(1) = 1$, $u_1(1) = \frac{3}{4}$, et :
@@ -301,17 +300,17 @@ $$u_2(1) = \frac{2(\frac{3}{4})^3 + 1}{3(\frac{3}{4})^2 + 1} = \frac{\frac{59}{3
 
 $$\boxed{u_2(1) = \frac{59}{86} \approx 0{,}6860}$$
 
-Comme $g(1) \approx 0{,}6823$ (solution de $t^3+t=1$), l'erreur est $\approx 3{,}7 \times 10^{-3}$ : **deux itérations suffisent à approcher $g(1)$ à mieux que $4 \times 10^{-3}$ près**, ce qui illustre la convergence quadratique de Q16.
+Sans calculatrice : $0{,}68^3 + 0{,}68 < 1 < 0{,}69^3 + 0{,}69$ donne $0{,}68 < g(1) < 0{,}69$, donc $u_1(1) - g(1) < 0{,}07$ ; par Q16 avec $t = u_1(1)$, $0 \leq u_2(1) - g(1) \leq \frac{\sqrt{3}}{2}(0{,}07)^2 < 4{,}3 \times 10^{-3}$. **Deux itérations suffisent donc à approcher $g(1)$ à mieux que $4{,}3 \times 10^{-3}$ près**, ce qui illustre la convergence quadratique de Q16. (Numériquement, $g(1) \approx 0{,}6823$ et l'erreur vaut $\approx 3{,}7 \times 10^{-3}$.)
 
 #### Compléments de cours — Partie II
 
-**Méthode de Newton.** Pour résoudre $F(t) = 0$ avec $F$ dérivable et $F' \neq 0$ au voisinage de la racine, on itère $t_{n+1} = t_n - \frac{F(t_n)}{F'(t_n)}$. Ici $F(t) = t^3+t-x$ et $t - \frac{F(t)}{F'(t)} = \frac{2t^3+x}{3t^2+1} = \varphi(t)$ (Q9). Si $F$ est croissante et convexe, la suite est monotone et converge vers la racine.
+**Méthode de Newton.** Pour résoudre $F(t) = 0$ avec $F$ dérivable et $F' \neq 0$ au voisinage de la racine, on itère $t_{n+1} = t_n - \frac{F(t_n)}{F'(t_n)}$. Ici $F(t) = t^3+t-x$ et $t - \frac{F(t)}{F'(t)} = \frac{2t^3+x}{3t^2+1} = \varphi(t)$ (Q9). Si $F$ est croissante et convexe et que $t_0$ est à droite de la racine, la suite est monotone et converge vers la racine (ici $u_0 = x \geq g(x)$).
 
 **Stabilité et point fixe.** Un intervalle $I$ est stable par $\varphi$ si $\varphi(I) \subset I$ ; alors toute suite $u_{n+1} = \varphi(u_n)$ à valeurs dans $I$ reste dans $I$, et si elle est monotone et bornée elle converge vers un point fixe de $\varphi$ (par continuité). Ici $\varphi(g(x)) = g(x)$ et $g(x)$ est l'unique point fixe (Q13).
 
-**Accroissements finis et taux de convergence.** Le théorème des accroissements finis, $\varphi(t) - \varphi(s) = \varphi'(\xi)(t-s)$, transforme une borne uniforme sur $\varphi'$ (ici $0 \leq \varphi' \leq 2/3$ sur $[g(x),x]$, Q12) en une contraction : $0 \leq u_{n+1} - g \leq \frac{2}{3}(u_n - g)$ (Q14), d'où $\varepsilon_n \leq (2/3)^n a$ (Q15). L'identité exacte $\varphi(t) - g = \frac{(t-g)^2(2t+g)}{3t^2+1}$ (Q16) donne en outre la convergence quadratique, avec constante $\frac{\sqrt{3}}{2}$.
+**Accroissements finis et taux de convergence.** Le théorème des accroissements finis, $\varphi(t) - \varphi(s) = \varphi'(\xi)(t-s)$, transforme une borne uniforme sur $\varphi'$ (ici $0 \leq \varphi' \leq 2/3$ sur $[g(x),x]$, Q12) en une contraction : $0 \leq u_{n+1} - g \leq \frac{2}{3}(u_n - g)$ (Q14), d'où $\beta_n \leq (2/3)^n a$ (Q15). L'identité exacte $\varphi(t) - g = \frac{(t-g)^2(2t+g)}{3t^2+1}$ (Q16) donne en outre la convergence quadratique, avec constante $\frac{\sqrt{3}}{2}$.
 
-**Lecture de l'énoncé.** La partie II porte sur $x \in [0,1[$ : c'est cette hypothèse qui rend $t^3 \leq x$ pour $t \leq x$ et fonde la borne $2/3$ ; sans elle, seule la convergence (monotone) resterait vraie.
+**Lecture de l'énoncé.** La partie II porte sur $x \in [0,+\infty[$. La stabilité, la borne $2/3$ et la convergence valent pour tout $x \geq 0$ : la borne $2/3$ n'utilise que $g(x) \leq t \leq x$ (Q12).
 
 ## Partie III — Approximation polynomiale de g par la méthode des moindres carrés
 
@@ -374,7 +373,7 @@ $$\boxed{N(A) = \|P_g - A\|^2}$$
 
 ### Q24
 > [!INDICATION]
-> Caractérisation de la projection : le résidu $P_g - H_g$ est orthogonale à $E_p$. Comme $(X^i)_{0\leq i\leq p}$ engendre $E_p$, il suffit d'écrire l'orthogonalité contre chaque $X^i$.
+> Caractérisation de la projection : le résidu $P_g - H_g$ est orthogonal à $E_p$. Comme $(X^i)_{0\leq i\leq p}$ engendre $E_p$, il suffit d'écrire l'orthogonalité contre chaque $X^i$.
 
 #### Solution
 **(III.2.c)** $H_g$ projetée orthogonale de $P_g$ sur $E_p$ équivaut à $(P_g - H_g \mid A) = 0$ pour tout $A \in E_p$, soit :
@@ -409,23 +408,23 @@ $$
 \end{pmatrix}
 $$
 
-Matrice de Gram d'une famille libre pour un produit scalaire défini : **inversible, donc unique solution** $(\lambda_0,\dots,\lambda_p)$.
+Matrice de Gram d'une famille libre pour un produit scalaire défini : **inversible, donc unique solution** $(\lambda_0,\dots,\lambda_p)$ (la question écrit $(\lambda_1,\dots,\lambda_p)$ ; la somme commence à $j = 0$).
 
 > [!PIEGE]
 > Les inconnues sont les $\lambda_j$ (coefficients de $H_g$), pas les valeurs aux nœuds ; le second membre fait intervenir les $g(x_k)$, pas $P_g$ évalué autrement.
 
 ### Q26
 > [!INDICATION]
-> Dérouler l'algorithme : (1) choisir les nœuds ; (2) calculer chaque $g(x_k)$ par l'itération de Newton de la partie II (suite décroissante vers $g(x_k)$, Q13, avec le taux $(2/3)^m x_k$ pour $x_k \in [0,1[$) ; (3) assembler les équations normales de Q25 avec les valeurs approchées ; (4) résoudre le système symétrique défini positif ; (5) $H_g = \sum \lambda_j X^j$.
+> Dérouler l'algorithme : (1) choisir les nœuds ; (2) calculer chaque $g(x_k)$ par l'itération de Newton de la partie II (suite décroissante vers $g(x_k)$, Q13, avec le taux $(2/3)^m x_k$, Q15) ; (3) assembler les équations normales de Q25 avec les valeurs approchées ; (4) résoudre le système symétrique défini positif ; (5) $H_g = \sum \lambda_j X^j$.
 
 #### Solution
 **(III.2.e)** Algorithme :
 
 1. Fixer $a > 0$, $n \geq 1$, des nœuds distincts $x_0,\dots,x_n \in [0,a]$, et $p < n$.
-2. Pour chaque $x_k$, itérer $u_0 = x_k$, $u_{m+1} = \frac{2u_m^3 + x_k}{3u_m^2+1}$ : la suite décroît vers $g(x_k)$ (Q13) ; pour $x_k \in [0,1[$ l'erreur est $\leq (2/3)^m x_k$ (Q15), et Q16 accélère la convergence. Retenir $\hat g_k \approx g(x_k)$.
+2. Pour chaque $x_k$, itérer $u_0 = x_k$, $u_{m+1} = \frac{2u_m^3 + x_k}{3u_m^2+1}$ : la suite décroît vers $g(x_k)$ (Q13) ; pour tout $x_k \geq 0$, l'erreur est $\leq (2/3)^m x_k$ (Q15 avec $a = x_k$), et Q16 accélère la convergence. Retenir $\hat g_k \approx g(x_k)$.
 3. Assembler $M_{ij} = \sum_{k=0}^n x_k^{i+j}$ et $b_i = \sum_{k=0}^n \hat g_k x_k^i$ ($0 \leq i,j \leq p$).
 4. Résoudre $M\lambda = b$ (Cholesky ou pivot de Gauss, $M$ symétrique définie positive).
-5. $H_g(X) = \sum_{j=0}^p \lambda_j X^j$ est l'unique minimiseur de $N$ sur $E_p$.
+5. $H_g(X) = \sum_{j=0}^p \lambda_j X^j$ est l'unique minimiseur de $N$ sur $E_p$ (avec les $\hat g_k$ du point 2, on obtient une approximation de $H_g$).
 
 #### Compléments de cours — Partie III
 
@@ -442,11 +441,11 @@ Matrice de Gram d'une famille libre pour un produit scalaire défini : **inversi
 **Méthodes à retenir** :
 
 - **Réciproque (Partie I)** : bijection par stricte monotonie + limites (Q1) ; $g' = 1/f'\circ g$ (Q2) ; DL de $g$ par identification dans $f\circ g = \mathrm{id}$ (Q3) ; équivalent en factorisant par le terme dominant (Q4–Q5) ; primitive de $g$ par substitution $u = f(t)$ (Q7).
-- **Newton (Partie II)** : itération explicite $\varphi(t) = t - F(t)/F'(t)$ (Q9) ; signe de $t - \varphi(t)$ et de $\varphi'$ via $F(t)$ (Q10–Q11) ; stabilité d'un intervalle et point fixe (Q12–Q13) ; contraction par accroissements finis, $0 \leq \varphi' \leq 2/3$ sur $[g(x),x]$ pour $x \in [0,1[$ (Q12, Q14–Q15) ; identité quadratique exacte et convergence quadratique (Q16) ; application numérique $u_2(1) = 59/86$ (Q17).
+- **Newton (Partie II)** : itération explicite $\varphi(t) = t - F(t)/F'(t)$ (Q9) ; signe de $t - \varphi(t)$ et de $\varphi'$ via $F(t)$ (Q10–Q11) ; stabilité d'un intervalle et point fixe (Q12–Q13) ; contraction par accroissements finis, $0 \leq \varphi' \leq 2/3$ sur $[g(x),x]$ pour $x \geq 0$ (Q12, Q14–Q15) ; identité quadratique exacte et convergence quadratique (Q16) ; application numérique $u_2(1) = 59/86$ (Q17).
 - **Moindres carrés (Partie III)** : produit scalaire discret et base de Lagrange orthonormée (Q18–Q21) ; $N(A) = \|P_g - A\|^2$, le minimiseur est la projection orthogonale $H_g$ (Q22–Q23), caractérisée par $(H_g|X^i) = (P_g|X^i)$ (Q24) ; équations normales à matrice de Gram inversible (Q25) ; algorithme complet valeurs de $g$ par Newton + résolution (Q26).
 
 **Pré-requis à revoir** : théorème de la fonction réciproque et DL, équivalents et intégration, théorème des accroissements finis, méthode de Newton, produit scalaire en dimension finie, interpolation de Lagrange, projection orthogonale et équations normales.
 
 **Questions classiques transposables à d'autres sujets** : Q3 (DL d'une réciproque par identification), Q5 (équivalent + terme correctif d'une racine), Q7 (primitive par substitution $u = f(t)$), Q12–Q15 (stabilité, contraction, taux de convergence d'une suite de Newton), Q16 (convergence quadratique avec constante explicite), Q17 (itération numérique exacte en fractions), Q18–Q21 (produit scalaire discret, Lagrange), Q23–Q25 (moindres carrés = projection, équations normales).
 
-**Limites de la source** : le texte extrait ne comporte aucune figure ; le graphe demandé en Q6 est donc décrit en texte (allure, tangente, concavité, position relative à $y = x^{1/3}$) sans inventer de tracé. La lecture de la partie II comme portant sur $x \in [0,1[$ et celle de II.3(b) comme l'inégalité linéaire $0 \leq u_{n+1}(x)-g(x) \leq \frac{2}{3}(u_n(x)-g(x))$ (cohérente avec II.2(c) et II.3(c)) sont détaillées dans la revue.
+**Limites de la source** : le sujet ne comporte aucune figure ; le graphe demandé en Q6 est donc décrit en texte (allure, tangente, concavité, position relative à $y = x^{1/3}$) sans inventer de tracé. En partie II, le sujet fixe $x \in [0,+\infty[$.

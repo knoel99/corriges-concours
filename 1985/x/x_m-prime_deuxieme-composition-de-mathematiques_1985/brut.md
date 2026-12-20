@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a37e00e1f9d661a205725628a6ccc318ebd37b6#diff-d99474d0f2b8c4d7c704b7c3ee8a27c50a7d23b15cc2fb84238ee6e754e2e51e) |
 
 ## Présentation du sujet
 
@@ -105,13 +106,13 @@ $$\boxed{\sum_n u_n=\ell}.$$
 
 #### Solution
 
-**a.** Pour $y>0$, posons $k_y(t)=y\lambda'(t)e^{-y\lambda(t)}$. Ce poids est positif ou nul. Il est l’opposé de la dérivée de $t\mapsto e^{-y\lambda(t)}$, d’où
+**a.** Pour $y>0$, posons $k_y(t)=y\lambda'(t)e^{-y\lambda(t)}$. Ce poids est positif ou nul, car $\lambda$ est croissante et donc $\lambda'\ge0$. Il est l’opposé de la dérivée de $t\mapsto e^{-y\lambda(t)}$, d’où
 
 $$\int_0^{+\infty} k_y(t)\,dt=e^{-y\lambda(0)}.$$
 
 Comme $|Gk_y|\le\|G\|_\infty k_y$, **$\psi(y)=\int_0^{+\infty}G(t)k_y(t)\,dt$ converge absolument**.
 
-**b.** Soit $x\in E$. La fonction $G_x(T)=F_T(x)$ est continûment dérivable, bornée et de limite $\varphi(x)$. Pour $y>0$, l’intégration par parties donne
+**b.** Soit $x\in E$. La fonction $G_x(T)=F_T(x)$ est continûment dérivable, bornée et de limite $\varphi(x)$. Pour $y>0$, l’intégration par parties donne (le terme en $t=0$ est nul, car $G_x(0)=F_0(x)=0$)
 
 $$F_A(x+y)=G_x(A)e^{-y\lambda(A)}+\int_0^A G_x(t)k_y(t)\,dt.$$
 
@@ -143,7 +144,7 @@ Cette quantité tend vers zéro lorsque $y\downarrow0$. Comme $e^{-y\lambda(0)}\
 
 **c.** Si $x_0$ est intérieur à $E$, choisissons $b\in E$ avec $b<x_0$. Écrivons $x=b+y$.
 
-Prenons $y$ dans un voisinage de $x_0-b$ où $y\ge\delta>0$. D’après II.1.b, $\varphi(b+y)$ est la limite des intégrales tronquées de $G_bk_y$, continues en $y$. Pour la queue, on dispose de l’estimation uniforme suivante.
+Prenons $y$ dans un voisinage de $x_0-b$ où $y\ge\delta>0$. D’après II.1.b, $\varphi(b+y)$ est la limite des intégrales tronquées de $G_bk_y$, continues en $y$ (le noyau dépend continûment du paramètre et reste borné sur les segments). Pour la queue, on dispose de l’estimation uniforme suivante.
 
 $$\left|\int_A^{+\infty}G_b(t)k_y(t)\,dt\right|\le\|G_b\|_\infty e^{-\delta\lambda(A)}.$$
 

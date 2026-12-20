@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3c91c14dd2db80ac6bf0943805f8bc08af0ed1ea#diff-9680fc096dc3f28f3a68c8f796e6f17750315341fa7106237bc973fef075188e) |
 
 ## Présentation du sujet
 
@@ -110,7 +111,7 @@ Le second membre est nul, donc $Lx\in X$. D’autre part, si $u=\sum_{j=0}^{p-1}
 
 $$(T^{p-1-j_0}e^*)(u)=a_{j_0}e^*(L^{p-1}e)$$
 
-Cette valeur est non nulle, donc $u\notin X$. Comme les dimensions de $\mathcal B$ et $X$ sont complémentaires, **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
+Cette valeur est non nulle, donc $u\notin X$. Ainsi $\mathcal B\cap X=\{0\}$, et $\dim\mathcal B+\dim X=p+(n-p)=n$ : **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
 
 ### Q4d
 

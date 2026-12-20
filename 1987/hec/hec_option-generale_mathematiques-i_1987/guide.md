@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0c678872da531838438185ac0ad273f0d6f9873b#diff-56d28f0be3b70ee7a6ae0e3e91333b6cb69481da109228237d5fd37230206f97) |
 
 ## Présentation du sujet
 
@@ -156,7 +157,7 @@ Les $B_k$ sont non nuls et leurs valeurs propres, notées $\lambda_k$, sont deux
 
 **I.2(e).** L’argument de liberté et de dimension de Q7 prouve que $\mathcal B'=(B_0,\ldots,B_N)$ est une base. Dans la décomposition de $f(B_k)$ sur cette base, le coefficient de $B_k$ est $\lambda_k$ et tous les autres sont nuls. D’où
 $$\boxed{M'=\operatorname{diag}(\lambda_0,\ldots,\lambda_N)}$$
-avec $\lambda_k=2k/N-1$. La première entrée diagonale est $-1$, correspondant à $(X-1)^N$, et la dernière est $1$, correspondant à $(X+1)^N$. Cet ordre déterminera le signe des limites aux temps impairs.
+avec $\lambda_k=2k/N-1$. La première entrée diagonale est $-1$, correspondant à $(X-1)^N$, et la dernière est $1$, correspondant à $(X+1)^N$. La valeur propre $-1$ produit l’alternance entre temps pairs et temps impairs ; l’ordre choisi ne sert qu’à placer les coefficients dans la matrice.
 
 **3. Calcul des limites des suites $(M^{2n})$ et $(M^{2n+1})$**
 
@@ -406,7 +407,7 @@ Pour $k>N$, les probabilités et leurs limites sont nulles. Les zéros de parit�
 
 **Vérification de la normalisation.** Les développements de $(1+1)^N$ et de $(1-1)^N$ montrent que la somme des coefficients binomiaux sur chaque parité est $2^{N-1}$. Sur la parité autorisée, les masses trouvées ont donc pour somme $1$. Chacune des lois limites est la loi binomiale de paramètres $N$ et $1/2$ conditionnée à la parité correspondante.
 
-**Complément : pourquoi les moments peuvent-ils converger ?** En regroupant les limites des coefficients, le polynôme générateur limite aux dates $2n+\varepsilon$ s’écrit
+**Complément : pourquoi deux lois limites distinctes ont-elles mêmes moments ?** En regroupant les limites des coefficients, le polynôme générateur limite aux dates $2n+\varepsilon$ s’écrit
 $$G_\varepsilon(X)=2^{-N}\bigl((1+X)^N+(-1)^{r+\varepsilon}(1-X)^N\bigr).$$
 La différence entre les deux polynômes limites est un multiple de $(1-X)^N$. Comme $N>3$, ses deux premières dérivées s’annulent en $1$. Les deux lois peuvent donc être distinctes tout en ayant la même espérance et la même variance.
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/144b0b4ae3d6426eb6cd1f366022e8457a187426#diff-2761f9c85f5669d1ea9313c9293612e17aff9d807e81330efaeeb0f85c7228d5) |
 
 ## Présentation du sujet
 
@@ -80,7 +81,9 @@ On néglige $v_l$ devant $v_v$ et on assimile la vapeur à un gaz parfait. En po
 
 $$\frac{d\ln e_s}{dT}\simeq\frac{L}{R_v T^2}.$$
 
-En traitant $L$ comme constante (Q4), on intègre de $T_m$ à $T$. La constante d'intégration $e_m$ est la pression saturante $e_s(T_m)$. Vers $T_m$, la figure 3 donne $e_ssimeq6\ \mathrm{hPa}$, d'où $v_v\sim2\times10^2\ \mathrm{m^3\,kg^{-1}}$, très supérieur à $v_l\sim10^{-3}\ \mathrm{m^3\,kg^{-1}}$.
+En traitant $L$ comme constante (Q4), on intègre de $T_m$ à $T$. La constante d'intégration $e_m$ est la pression saturante $e_s(T_m)$.
+
+Vers $T_m$, la figure 3 donne $e_s\simeq6\ \mathrm{hPa}$, d'où $v_v\sim2\times10^2\ \mathrm{m^3\,kg^{-1}}$, très supérieur à $v_l\sim10^{-3}\ \mathrm{m^3\,kg^{-1}}$.
 
 $$\boxed{e_s(T)=e_m\exp\!\left[\frac{M_e L}{R}\left(\frac1{T_m}-\frac1T\right)\right].}$$
 
@@ -130,7 +133,7 @@ $$H_j=\frac{RT_0}{M_jg}.$$
 
 $$\boxed{p_{\mathrm{N_2}}(z)=p_{\mathrm{N_2}}(0)e^{-z/H_{\mathrm{N_2}}}.}$$
 
-Avec $T_0=288\ \mathrm K$, on obtient
+Avec $T_0=288\ \mathrm K$ et $g\simeq9{,}8\ \mathrm{m\,s^{-2}}$, on obtient
 
 $$\boxed{H_{\mathrm{N_2}}\simeq9\ \mathrm{km}.}$$
 
@@ -156,7 +159,9 @@ La masse volumique totale est la somme des masses volumiques des espèces, chacu
 
 $$\rho(z)\simeq \rho(0)e^{-z/H}.$$
 
-Sur l'abscisse logarithmique de la figure 4c du PDF, le profil est presque rectiligne. On y lit environ $1{,}2\ \mathrm{kg\,m^{-3}}$ au sol, $0{,}4\ \mathrm{kg\,m^{-3}}$ à $10\ \mathrm{km}$ et $0{,}09\ \mathrm{kg\,m^{-3}}$ à $20\ \mathrm{km}$. Le modèle exponentiel normalisé au sol donne environ $0{,}3\ \mathrm{kg\,m^{-3}}$ à $10\ \mathrm{km}$ et $0{,}1\ \mathrm{kg\,m^{-3}}$ à $20\ \mathrm{km}$. **Le modèle rend compte de la décroissance et de son échelle de hauteur.**
+Sur l'abscisse logarithmique de la figure 4c du PDF, le profil est presque rectiligne. On y lit environ $1{,}2\ \mathrm{kg\,m^{-3}}$ au sol, $0{,}4\ \mathrm{kg\,m^{-3}}$ à $10\ \mathrm{km}$ et $0{,}09\ \mathrm{kg\,m^{-3}}$ à $20\ \mathrm{km}$.
+
+Le modèle exponentiel normalisé au sol donne environ $0{,}3\ \mathrm{kg\,m^{-3}}$ à $10\ \mathrm{km}$ et $0{,}1\ \mathrm{kg\,m^{-3}}$ à $20\ \mathrm{km}$. **Le modèle rend compte de la décroissance et de son échelle de hauteur.**
 
 ### Q12
 
@@ -166,9 +171,11 @@ Dans le modèle, le rapport des fractions molaires du dioxyde de carbone et du d
 
 $$\frac{r(z_2)}{r(z_1)}=\exp\!\left[-\frac{(M_{\mathrm{CO_2}}-M_{\mathrm{N_2}})g(z_2-z_1)}{RT_0}\right].$$
 
-Entre $15$ et $30\ \mathrm{km}$, l'exposant vaut environ $-1$, d'où un rapport d'environ $0{,}4$. Comme le diazote, déjà majoritaire au sol, a une fraction molaire peu variable sur cet intervalle dans le modèle, on attend une chute de l'ordre de $60\,\%$ de la concentration relative en dioxyde de carbone. Sur le trait noir de la figure 6 du PDF, on lit environ $373\ \mathrm{ppm}$ à $15\ \mathrm{km}$ et $363\ \mathrm{ppm}$ à $30\ \mathrm{km}$, soit une diminution d'environ $3\,\%$.
+Entre $15$ et $30\ \mathrm{km}$, l'exposant vaut environ $-1$, d'où un rapport d'environ $0{,}4$. Comme le diazote, déjà majoritaire au sol, a une fraction molaire peu variable sur cet intervalle dans le modèle, on attend une chute de l'ordre de $60\,\%$ de la concentration relative en dioxyde de carbone.
 
-**Le modèle d'équilibre hydrostatique séparé des espèces prédit une ségrégation beaucoup trop forte.** Les mouvements atmosphériques et le brassage turbulent transportent les espèces ensemble et tendent à homogénéiser leurs fractions molaires.
+Sur le trait noir de la figure 6 du PDF, on lit environ $373\ \mathrm{ppm}$ à $15\ \mathrm{km}$ et $363\ \mathrm{ppm}$ à $30\ \mathrm{km}$, soit une diminution d'environ $3\,\%$.
+
+**Le modèle d'équilibre hydrostatique séparé des espèces prédit une ségrégation beaucoup trop forte.** L'hypothèse en cause est celle d'un équilibre hydrostatique propre à chaque espèce, c'est-à-dire d'un air au repos dont les constituants n'échangent rien entre eux. Le phénomène responsable de l'écart est le brassage : les mouvements atmosphériques (convection, turbulence) transportent les espèces ensemble et tendent à homogénéiser leurs fractions molaires.
 
 ### Q13
 
@@ -182,7 +189,7 @@ Dans la troposphère, le refroidissement avec l'altitude réduit la pression de 
 
 #### Solution
 
-La grandeur $M_d$, en $\mathrm{g\,mol^{-1}}$, est la **masse molaire moyenne** de l'air sec. Le brassage maintient presque constantes les fractions molaires $x_j$ des constituants secs majoritaires dans la troposphère et la stratosphère. D'après le tableau 1, les contributions majeures viennent du diazote, du dioxygène et de l'argon.
+La grandeur $M_d$, en $\mathrm{g\,mol^{-1}}$, est la **masse molaire moyenne** de l'air sec : l'énoncé écrit « masse volumique », mais l'unité impose une masse molaire. Le brassage maintient presque constantes les fractions molaires $x_j$ des constituants secs majoritaires dans la troposphère et la stratosphère. D'après le tableau 1, les contributions majeures viennent du diazote, du dioxygène et de l'argon.
 
 $$M_d=\sum_j x_jM_j.$$
 
@@ -246,7 +253,9 @@ Le poids et la poussée d'Archimède sont les forces retenues. En notant $V_p$ l
 
 $$F_z=V_p g(\rho_{\mathrm{ext}}-\rho_p).$$
 
-À pression commune, la parcelle est plus dense si elle est plus froide. Sa transformation vérifie $c_p\,dT_p=dp/\rho_p$ par isentropie. La pression ambiante vérifie $dp=-\rho_{\mathrm{ext}}g\,dz$ et les deux masses volumiques coïncident au départ. Après une montée de $dz>0$, le refroidissement de la parcelle est donc $\Gamma_d\,dz$ au premier ordre et celui de l'air ambiant est $\Gamma\,dz$, avec $\Gamma=-dT/dz$. La force rappelle la parcelle vers sa position initiale lorsque $\Gamma_d>\Gamma$.
+À pression commune, la parcelle est plus dense si elle est plus froide. Sa transformation vérifie $c_p\,dT_p=dp/\rho_p$ par isentropie. La pression ambiante vérifie $dp=-\rho_{\mathrm{ext}}g\,dz$ et les deux masses volumiques coïncident au départ. Après une montée de $dz>0$, le refroidissement de la parcelle est donc $\Gamma_d\,dz$ au premier ordre et celui de l'air ambiant est $\Gamma\,dz$, avec $\Gamma=-dT/dz$.
+
+La force rappelle la parcelle vers sa position initiale lorsque $\Gamma_d>\Gamma$.
 
 $$\boxed{\text{Stabilité convective sèche si }-\frac{dT}{dz}<\Gamma_d.}$$
 
@@ -280,7 +289,11 @@ On choisit les origines d'enthalpie de façon que l'eau liquide et l'air sec aie
 
 $$h_l-h_d\simeq(c_{p,l}-c_p)(T-T_m).$$
 
-Le document 3.4 situe la fraction volumique de vapeur typique entre $0{,}5\,\%$ et $5\,\%$. La fraction massique de vapeur est donc de quelques pour cent au plus dans ces conditions. À titre de borne d'ordre de grandeur pour une parcelle initialement sans liquide près du sol, la figure 3 donne $e_s(313\ \mathrm K)\simeq70\ \mathrm{hPa}$. Sous $10^3\ \mathrm{hPa}$, la loi des gaz parfaits donne alors $q_e\simeq(M_e/M_d)e_s/p\simeq4\times10^{-2}$. Cette teneur totale se conserve lors d'une condensation en parcelle fermée, tant que le condensat y reste. Pour $40\ \mathrm K$ d'écart à $T_m$, la correction sensible $q_e(h_l-h_d)$ est de l'ordre de $5\times10^3\ \mathrm{J\,kg^{-1}}$, contre $4\times10^4\ \mathrm{J\,kg^{-1}}$ pour la variation sensible de l'air sec. La formule s'applique dans le régime d'eau totale diluée, avec une faible charge en condensat.
+Le document 3.4 situe la fraction volumique de vapeur typique entre $0{,}5\,\%$ et $5\,\%$. La fraction massique de vapeur est donc de quelques pour cent au plus dans ces conditions. À titre de borne d'ordre de grandeur pour une parcelle initialement sans liquide près du sol, la figure 3 donne $e_s(313\ \mathrm K)\simeq70\ \mathrm{hPa}$.
+
+Sous $10^3\ \mathrm{hPa}$, la loi des gaz parfaits donne alors $q_e\simeq(M_e/M_d)e_s/p\simeq4\times10^{-2}$. Cette teneur totale se conserve lors d'une condensation en parcelle fermée, tant que le condensat y reste.
+
+Pour $40\ \mathrm K$ d'écart à $T_m$, la correction sensible $q_e(h_l-h_d)$ est de l'ordre de $5\times10^3\ \mathrm{J\,kg^{-1}}$, contre $4\times10^4\ \mathrm{J\,kg^{-1}}$ pour la variation sensible de l'air sec. La formule s'applique dans le régime d'eau totale diluée, avec une faible charge en condensat.
 
 $$\boxed{h^{*,m}\simeq c_pT+Lq_v+gz.}$$
 
@@ -368,7 +381,9 @@ $$\frac{Lq_s/(R_dT)}{L^2q_s/(c_pR_vT^2)}=\frac{R_vc_pT}{R_dL}.$$
 
 $$\frac{d}{dT}\ln\!\left(\frac{q_s}{T^2}\right)\simeq\frac1T\left(\frac{L}{R_vT}-2\right).$$
 
-Elle est positive dans le domaine étudié. La hausse du terme correctif du dénominateur l'emporte sur celle du numérateur dans le régime dilué. Sur la figure 7 du PDF, à $800\ \mathrm{hPa}$, passer de l'isovaleur $8$ à l'isovaleur $5\ \mathrm{K\,km^{-1}}$ correspond par exemple à une hausse de la température d'environ $255$ à $285\ \mathrm K$. Du côté froid, la forte baisse de la pression saturante rend $q_s/T^2$ très faible.
+Elle est positive dans le domaine étudié. La hausse du terme correctif du dénominateur l'emporte sur celle du numérateur dans le régime dilué. Sur la figure 7 du PDF, à $800\ \mathrm{hPa}$, passer de l'isovaleur $8$ à l'isovaleur $5\ \mathrm{K\,km^{-1}}$ correspond par exemple à une hausse de la température d'environ $255$ à $285\ \mathrm K$.
+
+**$\Gamma_s$ diminue donc quand $T$ augmente**, jusqu'à environ $3\ \mathrm{K\,km^{-1}}$ vers $315\ \mathrm K$ à $10^3\ \mathrm{hPa}$ sur la figure 7. Du côté froid, la forte baisse de la pression saturante rend $q_s/T^2$ très faible.
 
 $$\boxed{\Gamma_s\simeq\Gamma_d.}$$
 
@@ -386,7 +401,9 @@ $$\boxed{\text{Stabilité convective en air saturé si }-\frac{dT}{dz}<\Gamma_s.
 
 #### Solution
 
-Sur la figure 7 du PDF, vers $288\ \mathrm K$ et $10^3\ \mathrm{hPa}$, on lit $\Gamma_s\simeq5\ \mathrm{K\,km^{-1}}$. On retrouve cet ordre de grandeur par (14), avec $e_m\simeq6\ \mathrm{hPa}$ (figure 3) et $q_s\simeq10^{-2}$ déduit de (8) à cette température. Le gradient de la figure 4a est d'environ $6{,}5\ \mathrm{K\,km^{-1}}$ dans la troposphère standard. **En basse troposphère, ce gradient est stable pour une parcelle sèche et instable pour une parcelle saturée.** C'est une instabilité conditionnelle. Plus haut, vers $220\ \mathrm K$ et quelques centaines d'hectopascals, la limite froide de Q29 donne un gradient saturé proche du gradient sec. Le même gradient ambiant est alors compatible avec la stabilité à la convection saturée.
+Sur la figure 7 du PDF, vers $288\ \mathrm K$ et $10^3\ \mathrm{hPa}$, on lit $\Gamma_s\simeq5\ \mathrm{K\,km^{-1}}$. On retrouve cet ordre de grandeur par (14), avec $e_m\simeq6\ \mathrm{hPa}$ (figure 3) et $q_s\simeq10^{-2}$ déduit de (8) à cette température.
+
+Le gradient de la figure 4a est d'environ $6{,}5\ \mathrm{K\,km^{-1}}$ dans la troposphère standard. **En basse troposphère, ce gradient est stable pour une parcelle sèche et instable pour une parcelle saturée.** C'est une instabilité conditionnelle. Plus haut, vers $220\ \mathrm K$ et quelques centaines d'hectopascals, la limite froide de Q29 donne un gradient saturé proche du gradient sec. Le même gradient ambiant est alors compatible avec la stabilité à la convection saturée.
 
 ## Partie 5 — Radiation
 
@@ -408,7 +425,7 @@ D'après la partie 1.4, $98\,\%$ du flux est émis entre $0{,}5\lambda_m$ et $8\
 
 #### Solution
 
-Sur la figure 8 du PDF, le pic solaire se situe vers $500\ \mathrm{nm}$, soit $0{,}5\ \mu\mathrm m$, dans le visible. À l'extrémité tracée, vers $2500\ \mathrm{nm}$, l'irradiance est déjà très faible. Le maximum terrestre se situe à une longueur d'onde environ vingt fois supérieure. **Les bandes qui transportent l'essentiel de l'énergie sont suffisamment éloignées pour traiter séparément le solaire et l'infrarouge terrestre.**
+Sur la figure 8 du PDF, le pic solaire se situe vers $500\ \mathrm{nm}$, soit $0{,}5\ \mu\mathrm m$, dans le visible, pour une irradiance d'environ $2\ \mathrm{W\,m^{-2}\,nm^{-1}}$. À l'extrémité tracée, vers $2500\ \mathrm{nm}$, elle est tombée sous $0{,}1\ \mathrm{W\,m^{-2}\,nm^{-1}}$. Le maximum terrestre se situe à une longueur d'onde environ vingt fois supérieure. **Les bandes qui transportent l'essentiel de l'énergie sont suffisamment éloignées pour traiter séparément le solaire et l'infrarouge terrestre.**
 
 **5.2 — Équilibre radiatif**
 
@@ -466,7 +483,7 @@ $$\boxed{\frac{d(U_L-D_L)}{dz}=0.}$$
 
 #### Solution
 
-Le rayonnement entrant au sommet est essentiellement solaire. Dans le découpage retenu en Q33, on néglige sa contribution au-delà de $5\ \mu\mathrm m$. On applique donc la condition au bord
+Le rayonnement entrant au sommet est essentiellement solaire. La figure 8 montre une irradiance solaire déjà quasi nulle à $2{,}5\ \mu\mathrm m$ et décroissante (Q33) : on néglige sa contribution au-delà de $5\ \mu\mathrm m$. On applique donc la condition au bord
 
 $$\boxed{D_L(0)=0.}$$
 
@@ -703,7 +720,9 @@ $$\boxed{H_t=\frac{CT_t+\sqrt{C^2T_t^2+32\Gamma\tau_0H_aT_t}}{16\Gamma}.}$$
 
 #### Solution
 
-On utilise $T_t\simeq214\ \mathrm K$ avant l'arrondi de Q45 et on compte les hauteurs en kilomètres. Dans (28), le premier terme du numérateur, $CT_t$, vaut environ $300\ \mathrm K$. Sous la racine, les deux termes valent respectivement environ $9\times10^4$ et $4{,}5\times10^5\ \mathrm{K^2}$. La racine est donc voisine de $730\ \mathrm K$, et le dénominateur vaut $104\ \mathrm{K\,km^{-1}}$.
+On utilise $T_t\simeq214\ \mathrm K$ avant l'arrondi de Q45 et on compte les hauteurs en kilomètres. Dans (28), le premier terme du numérateur, $CT_t$, vaut environ $300\ \mathrm K$.
+
+Sous la racine, les deux termes valent respectivement environ $9\times10^4$ et $4{,}5\times10^5\ \mathrm{K^2}$. La racine est donc voisine de $730\ \mathrm K$, et le dénominateur vaut $104\ \mathrm{K\,km^{-1}}$.
 
 $$\boxed{H_t\simeq10\ \mathrm{km}.}$$
 
@@ -791,7 +810,9 @@ Vers $900\ \mathrm{cm^{-1}}$, le coefficient du dioxyde de carbone est de l'ordr
 
 #### Solution
 
-À chaque nombre d'onde, on compare la courbe mesurée de la figure 10 du PDF aux courbes de corps noir tracées sur le même graphe. Vers $650\ \mathrm{cm^{-1}}$, la radiance correspond à une température de brillance voisine de $220\ \mathrm K$. Vers $900\ \mathrm{cm^{-1}}$, la courbe est entre $275$ et $300\ \mathrm K$, plus près de $300\ \mathrm K$, soit environ $290\ \mathrm K$.
+À chaque nombre d'onde, on compare la courbe mesurée de la figure 10 du PDF aux courbes de corps noir tracées sur le même graphe. Vers $650\ \mathrm{cm^{-1}}$, la radiance correspond à une température de brillance voisine de $220\ \mathrm K$.
+
+Vers $900\ \mathrm{cm^{-1}}$, la courbe est entre $275$ et $300\ \mathrm K$, plus près de $300\ \mathrm K$, soit environ $290\ \mathrm K$.
 
 Sur le profil de la figure 4a, $220\ \mathrm K$ correspond à un niveau élevé d'ordre $10\ \mathrm{km}$, au voisinage de la tropopause ou dans la basse stratosphère. La présence du minimum stratosphérique empêche une inversion unique de la température en altitude. À $15\ \mu\mathrm m$, la surface est masquée par la grande profondeur optique. Les couches qui contribuent efficacement vu de l'espace se situent vers le niveau où la profondeur restant au-dessus est d'ordre unité.
 
@@ -865,7 +886,9 @@ Dans l'approximation infrarouge de Q43, $B_L(T_s)\simeq\sigma T_s^4$. **La coord
 
 #### Solution
 
-Sur l'abscisse logarithmique de la figure 12 du PDF, les deux courbes à $-40$ et $20\,{}^\circ\mathrm C$ donnent environ $15\,\%$ à $10^{-3}\ \mathrm{g\,cm^{-2}}$, de l'ordre de $60\,\%$ à $1\ \mathrm{g\,cm^{-2}}$ et près de $90\,\%$ à $10\ \mathrm{g\,cm^{-2}}$. L'influence du chemin d'eau est dominante sur cet intervalle.
+Sur l'abscisse logarithmique de la figure 12 du PDF, les courbes à $-40$ et $20\,{}^\circ\mathrm C$ sont presque confondues : l'émissivité dépend très peu de la température.
+
+Elles donnent environ $15\,\%$ à $10^{-3}\ \mathrm{g\,cm^{-2}}$, de l'ordre de $60\,\%$ à $1\ \mathrm{g\,cm^{-2}}$ et près de $90\,\%$ à $10\ \mathrm{g\,cm^{-2}}$. L'influence du chemin d'eau est dominante sur cet intervalle.
 
 D'après (33), l'émissivité part de zéro et augmente à mesure que les termes $1-e^{-k_\lambda u}$ croissent. **Les raies les plus absorbantes saturent d'abord.** Avec une abscisse linéaire, la pente décroît, et les gains d'émissivité à grand chemin proviennent des longueurs d'onde les moins absorbées.
 
@@ -922,7 +945,11 @@ Ici $m_n$ désigne la masse d'air par unité d'aire dans la couche $n$, $C_s$ la
 
 #### Solution
 
-Sur la figure 5 du PDF, près de l'équateur et du sol, l'humidité relative est voisine de $80\,\%$ en été comme en hiver. Vers $35^\circ$ de latitude et $5\ \mathrm{km}$, elle se situe autour de $40\,\%$ selon la saison. Le champ dépend de la latitude et de l'altitude, mais les deux cartes donnent des ordres de grandeur similaires. Prescrire l'humidité relative consiste ici à garder un **profil de référence** lorsque la température change.
+Sur la figure 5 du PDF, près de l'équateur et du sol, l'humidité relative est voisine de $80\,\%$ en été comme en hiver. Vers $35^\circ$ de latitude et $5\ \mathrm{km}$, elle se situe autour de $40\,\%$ selon la saison. Le champ dépend de la latitude et de l'altitude, mais les deux cartes donnent des ordres de grandeur similaires.
+
+Or la température d'une même latitude moyenne varie de plusieurs kelvins d'une saison à l'autre, et la pression saturante de $6\,\%$ environ par kelvin d'après (8), soit d'un facteur voisin de $2$ pour $10\ \mathrm K$. La teneur en vapeur change donc beaucoup d'une carte à l'autre, alors que l'humidité relative reste comprise entre $35$ et $80\,\%$ : c'est la grandeur qui varie peu quand la température change.
+
+Prescrire l'humidité relative consiste ici à garder un **profil de référence** lorsque la température change.
 
 Si $r$ est l'humidité relative, la vapeur est reliée à la saturation par
 

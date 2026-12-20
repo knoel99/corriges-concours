@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cf6b632db34d60d8132d699470658d24cc0bda33#diff-93f3882d3c97cc55deec65b2512142745fa5a1679041af927fce7934ce2ec8a4) |
 
 ## Présentation du sujet
 
@@ -101,9 +102,9 @@ En diminuant progressivement la profondeur du piège, on abaisse cette vitesse s
 
 #### Solution
 
-Supposons que le piège contienne $N_a$ atomes d’énergie totale $E$ à un instant donné. Un atome qui franchit le seuil emporte typiquement une énergie $\varepsilon$ supérieure à la moyenne $E/N_a$. Lors de ce départ, à potentiel donné,
+Supposons que le piège contienne $N_{\mathrm{at}}$ atomes d’énergie totale $E$ à un instant donné. Un atome qui franchit le seuil emporte typiquement une énergie $\varepsilon$ supérieure à la moyenne $E/N_{\mathrm{at}}$. Lors de ce départ, à potentiel donné,
 
-$$\frac{E-\varepsilon}{N_a-1}<\frac{E}{N_a}$$
+$$\frac{E-\varepsilon}{N_{\mathrm{at}}-1}<\frac{E}{N_{\mathrm{at}}}$$
 
 La distribution a perdu une partie de ses atomes les plus énergétiques. Les collisions élastiques entre les atomes restants redistribuent l’énergie. Quand l’équilibre est rétabli, l’agitation thermique est moindre. **Le gaz a refroidi par évaporation.**
 
@@ -706,7 +707,7 @@ Sur la figure 3b, l’abscisse est le désaccord $\delta=\omega-\omega_1$, en un
 
 $$\boxed{\omega-\omega_1\in[-3{,}5\,;\,+2{,}5]\times10^6\,\mathrm{rad\,s^{-1}}}$$
 
-Le tracé ne fixe pas de seuil précis pour délimiter cette portion. Son centre est proche du désaccord $-0{,}6\times10^6\,\mathrm{rad\,s^{-1}}$. Le pic de transmission de Q25 s’y trouve tout entier à mi-hauteur. Pour observer le retard avec un signal encore mesurable, il faut placer le spectre de l’impulsion dans ce pic plus étroit.
+Le tracé ne fixe pas de seuil précis pour délimiter cette portion. Son centre est proche du désaccord $-0{,}6\times10^6\,\mathrm{rad\,s^{-1}}$. Le pic de transmission de Q25, pris à mi-hauteur, s’y trouve tout entier. Pour observer le retard avec un signal encore mesurable, il faut placer le spectre de l’impulsion dans ce pic plus étroit.
 
 > [!PIEGE]
 > Au maximum de l’indice, sa dérivée est nulle. Une forte pente négative, comme sur les deux branches descendantes voisines, ne produit pas non plus le grand indice de groupe positif recherché ici.

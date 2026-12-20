@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4f5186f86b6a1e399e2ec25a5eb46db2b06e5532#diff-d2b851413dd20951d88b42ca65974d901bb3bcc99f49751f3b1fdc264d3ca740) |
 
 ## Présentation du sujet
 
@@ -73,7 +74,7 @@ S_N(F)(t)-m_t
 \sin\bigl((N+\tfrac12)u\bigr)\,du.
 $$
 
-Le quotient est borné et continu par morceaux, y compris au voisinage de $u=0$ grâce à la régularité latérale. On peut l'approcher dans l'intégrale à une précision arbitraire par une fonction en escalier. Sur chaque marche, l'intégrale du sinus tend vers zéro par calcul d'une primitive. Cela prouve la convergence annoncée. La somme coïncide donc avec $A$ en tout point où $A$ est continue. Comme la somme est elle-même continue, les deux limites latérales de $A$ lui sont en fait égales en tout point. Les éventuels écarts portent sur les valeurs aux points de découpe. **Si $A$ est continue sur $\mathbb R$, elle est unique.**
+Le quotient est borné et continu par morceaux, y compris au voisinage de $u=0$ grâce à la régularité latérale. On peut l'approcher dans l'intégrale à une précision arbitraire par une fonction en escalier. Sur chaque marche, l'intégrale du sinus tend vers zéro par calcul d'une primitive. Cela prouve la convergence annoncée. La somme coïncide donc avec $A$ en tout point où $A$ est continue. Comme $A$ et sa somme ont les mêmes coefficients de Fourier, elles sont égales presque partout ; la somme étant continue, les deux limites latérales de $A$ valent alors la valeur de la somme en tout point. Les éventuels écarts portent sur les valeurs aux points de découpe. **Si $A$ est continue sur $\mathbb R$, elle est unique.**
 
 Pour retrouver la formule de convergence, on peut écrire la somme partielle comme l'intégrale de $F(t-u)D_N(u)/(2\pi)$ sur $[-\pi,\pi]$, avec
 
@@ -731,7 +732,7 @@ $$
 
 Il s'ensuit que $\|f''\|\ge 12$. La borne de Q24 donne l'égalité. Si $f'(a)=-3$, on applique le raisonnement à $-f$ et $f'''$ vaut $24$ sur le segment, aux points où elle est définie. Dans les deux cas, $\boxed{\|f''\|=12}$.
 
-L'annulation du premier terme du déficit impose aussi $f(a+1/2)=1$ et $f(a-1/2)=-1$ quand $f'(a)=3$. L'annulation du second impose ensuite la pente de $f''$ sur ce segment. La variation de $f''$ est de module $24$, donc ses deux valeurs extrêmes aux bornes sont séparées de toute la largeur autorisée par Q24.
+L'annulation du premier terme du déficit impose aussi $f(a+1/2)=1$ et $f(a-1/2)=-1$ quand $f'(a)=3$. L'annulation du second impose ensuite la pente de $f''$ sur ce segment. La variation de $f''$ sur le segment vaut $-24$, et Q24 borne $|f''|$ par $12$ : on a donc $f''(a+1/2)=-12$ et $f''(a-1/2)=12$.
 
 > [!PIEGE]
 > Le poids est nul aux deux bornes du segment. Pour déterminer la dérivée troisième à une borne où elle existe, utilisez la pente intérieure de $f''$.
@@ -759,7 +760,7 @@ $$
 \frac{2}{\alpha^2}\bigl(3-f'(a_n)\bigr).
 $$
 
-L'intégrale tend donc vers zéro. Par intégration de $f'''$, avec Q20 si nécessaire,
+Pour cette majoration : $\frac{\alpha^2}{2}\le w$ sur $[-b,b]$ et $24+f'''\ge0$, donc l'intégrale sur $[-b,b]$ est majorée par $\frac{2}{\alpha^2}\int_{-1/2}^{1/2}w(t)\,[24+f'''(a_n+t)]\,dt$ ; cette dernière intégrale est au plus $3-f'(a_n)$, car le terme $2-\Delta_{a_n}$ de l'identité de Q26 est positif. L'intégrale tend donc vers zéro. Par intégration de $f'''$, avec Q20 si nécessaire,
 
 $$
 f''(a_n+b)-f''(a_n-b)\longrightarrow -24(1-2\alpha).

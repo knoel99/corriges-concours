@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/34013fcc22d41415e1ceefdafb0b8e02af89e9d5#diff-b1a840974efa063b81ceec5014828c394881dae42365a1db5fad58aeae772312) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ En octobre 2019, la hausse du prix du métro de Santiago déclenche une mobilisa
 
 **El progreso chileno, a prueba en las calles de Santiago**
 
-En el frontal de uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, el mismo fotógrafo captó desde lo alto una multitud que ocupaba las avenidas de la capital. El pie de foto sitúa el modelo económico chileno en el centro de la protesta. ¿Por qué siguieron llenándose las calles tras la suspensión del alza del pasaje?
+En la carrocería de uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, el mismo fotógrafo captó desde lo alto una multitud que ocupaba las avenidas de la capital. El pie de foto sitúa el modelo económico chileno en el centro de la protesta. ¿Por qué siguieron llenándose las calles tras la suspensión del alza del pasaje?
 
 Según la redacción de *Actualidad RT*, el pasaje del metro de Santiago había subido de 800 a 830 pesos en hora punta. Los estudiantes se organizaron para saltar los torniquetes sin pagar. Tras los primeros enfrentamientos con la policía, el cierre de la red paralizó la capital. Mientras se multiplicaban los incendios y los saqueos, sonaban las cacerolas. Ni el despliegue militar bajo el estado de emergencia ni el toque de queda lograron contener las protestas, que se extendieron a otras regiones. Tampoco bastó con suspender el alza. A los treinta pesos del aumento, una consigna oponía treinta años de malestar.
 
@@ -50,7 +51,7 @@ Tras anunciar conversaciones con la oposición, Piñera pidió perdón, present�
 
 Me habría gustado acompañar a Mario Vargas Llosa en el viaje que evoca en «El enigma chileno» (*El País*, 3 de noviembre de 2019). El escritor volvió maravillado de ver cómo pueblos antes olvidados se habían convertido en ciudades prósperas. En una de ellas me habría detenido a la salida de un colegio para preguntar a los padres por qué lo habían elegido. ¿Cuántos me habrían hablado del proyecto educativo y cuántos me habrían contestado que era el único a su alcance? Sospecho que en la distancia entre esas dos respuestas se esconde buena parte del enigma.
 
-Comparto la admiración de Vargas Llosa por lo que consiguieron los chilenos en democracia. El escritor hace bien en recordar cuánto debe la apertura económica del país a los gobiernos de la Concertación. También me parece acertado que busque un término de comparación en los chalecos amarillos franceses. Quien ha conseguido salir de la pobreza tiene mucho que perder. Basta con que suba el coste de ir a trabajar para que una familia que empezaba a ahorrar vuelva a tener dificultades para llegar a fin de mes.
+Comparto la admiración de Vargas Llosa por lo que consiguieron los chilenos en democracia. El escritor hace bien en recordar cuánto debe el éxito del modelo económico a los gobiernos de la Concertación. También me parece acertado que busque un término de comparación en los chalecos amarillos franceses. Quien ha conseguido salir de la pobreza tiene mucho que perder. Basta con que suba el coste de ir a trabajar para que una familia que empezaba a ahorrar vuelva a tener dificultades para llegar a fin de mes.
 
 «En Chile nadie está excluido del sistema», afirma el escritor. Ahí discrepo. Pensemos en dos jóvenes que se presentan al mismo examen de ingreso en la universidad. El corrector desconoce sus apellidos. Uno lleva años preparando la prueba con profesores particulares. El otro dedica las tardes a trabajar para ayudar en casa. Por escrupulosa que sea la corrección, ¿quién se atrevería a atribuir la diferencia entre sus notas al esfuerzo de cada cual? Sin que haya mediado un solo enchufe, la renta de los padres ya ha decidido de cuánto tiempo dispone cada hijo para estudiar.
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7326d5c5380d6bc3b62134768a78048c3e94e26e#diff-3f597279353a82787c8e335595409ce45bfdd8f27316082e4a30c619c5631e42) |
 
 ## Présentation du sujet
 
@@ -50,11 +51,11 @@ L’écrit d’espagnol (épreuve nº 6, XEULCR) dure **quatre heures**, sans di
 
 **Synthèse rédigée**
 
-**Chile, de los torniquetes del metro a la plaza Baquedano**
+**Chile, de las vallas del metro a la plaza Baquedano**
 
 El 21 de octubre de 2019, *Actualidad RT* informaba de que el Senado chileno había aprobado la congelación de las tarifas del transporte público. Cuatro días después, según la crónica de Rocío Montes en *El País*, Santiago acogía la mayor manifestación registrada en Chile desde el retorno a la democracia. ¿Por qué se intensificaba la protesta una vez atendida la petición inicial?
 
-En uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago el 20 de octubre aún se lee «EVADE». La inscripción remite a la iniciativa estudiantil que describe la redacción de *Actualidad RT*. Al subir de 800 a 830 pesos el pasaje de metro en hora punta, los jóvenes se organizaron para saltarse los torniquetes. El Gobierno envió más policías a las estaciones. Tras varios enfrentamientos se cerró toda la red. Desbordado el servicio de autobuses, muchos pasajeros siguieron a pie.
+En uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago el 20 de octubre aún se lee «EVADE». La inscripción remite a la iniciativa estudiantil que describe la redacción de *Actualidad RT*. Al subir de 800 a 830 pesos el pasaje de metro en hora punta, los jóvenes se organizaron para saltarse las vallas. El Gobierno envió más policías a las estaciones. Tras varios enfrentamientos se cerró toda la red. Desbordado el servicio de autobuses, muchos pasajeros siguieron a pie.
 
 La segunda fotografía de Alvarado, del 21 de octubre, muestra desde lo alto una multitud que ocupa las avenidas de Santiago, con las torres de la capital al fondo. Pese al despliegue de los militares bajo el estado de emergencia y al toque de queda, las protestas ya se extendían a otras regiones. En el país que Sebastián Piñera acababa de calificar de «oasis», los cacerolazos coexistían con incendios y saqueos. Una consigna recogida por *Actualidad RT* contraponía los treinta pesos del alza a treinta años de malestar.
 
@@ -106,7 +107,7 @@ Une difficulté traverse son raisonnement. L’auteur écrit « En Chile nadie e
 
 **Texte d’opinion rédigé**
 
-Al leer «El enigma chileno», de Mario Vargas Llosa, subrayé dos veces la palabra «sensación». Según el escritor, una sociedad acepta las diferencias económicas si todos tienen la sensación de que su esfuerzo les permitirá prosperar. Un párrafo después, le pide al Gobierno de Sebastián Piñera que les dé a los chilenos esa misma sensación. Comparto su defensa de la igualdad de oportunidades. Propongo ponerla a prueba el día en que un joven elige su primer empleo.
+Al leer «El enigma chileno», de Mario Vargas Llosa, subrayé dos veces la palabra «sensación». Según él, una sociedad solo acepta las diferencias económicas cuando todos tienen la sensación de que su esfuerzo les permitirá prosperar. Un párrafo después, le pide al Gobierno de Sebastián Piñera que les dé a los chilenos esa misma sensación. Comparto su defensa de la igualdad de oportunidades. Propongo ponerla a prueba el día en que un joven elige su primer empleo.
 
 Al recorrer el interior de Chile, Vargas Llosa encontró ciudades prósperas donde treinta años antes había pueblos olvidados. Imaginemos a una familia que, por primera vez, puede plantearse mandar a un hijo a la universidad. Al averiguar cuánto cuesta la matrícula, los padres descubren que aquel sueño lejano se ha convertido en una preocupación muy concreta. A mi juicio, la prosperidad que tanto impresionó al viajero ayuda a explicar la indignación que tanto desconcierta al columnista.
 

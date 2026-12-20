@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/caaa0530df48ba6a8a028f2d28d69e2d3ca90eea#diff-d6bad0a3ae4d3abced8719e4df83108812703dbb6c1cc9ff7b46460a64a9d09d) |
 
 ## Présentation du sujet
 
@@ -23,7 +24,7 @@ L’épreuve écrite d’allemand dure quatre heures, sans dictionnaire ni outil
 
 * * *
 
-Was in Berlin die Inschrift leistet, übernehmen auf der Fahrt von Hamburg nach Thüringen die Eltern. 2014 schildert Jeannette Otto in der *Zeit*, wie sie und ihr Mann ihren Töchtern immer wieder zeigen, wo früher die innerdeutsche Grenze verlief. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen vermutlich nie kennengelernt. Doch die Fragen, die sich die Mutter erhofft, bleiben lange aus.
+Was in Berlin die Inschrift leistet, übernehmen auf den langen Autofahrten in Richtung Thüringen die Eltern. 2014 schildert Jeannette Otto in der *Zeit*, wie sie und ihr Mann ihren Töchtern immer wieder zeigen, wo früher die innerdeutsche Grenze verlief. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen vermutlich nie kennengelernt. Doch die Fragen, die sich die Mutter erhofft, bleiben lange aus.
 
 Bei den inzwischen erwachsenen Nachwendekindern, denen die *Deutsche Welle* 2019 einen Beitrag widmet, ist die Rollenverteilung oft umgekehrt. Beim Mauerfall waren sie zu jung, um den Umbruch mitzugestalten. Heute fragen sie nach den Träumen und Überzeugungen ihrer Eltern und Großeltern und stoßen auf Abwehr. Diese Suche nach den eigenen Wurzeln ist dem Beitrag zufolge kaum Ausdruck von Ostalgie. Schule und Medien haben ihr Bild der DDR geprägt. Was in der eigenen Familie geschah, erfahren sie bisweilen durch Zufall. Johannes Nichelmann fand mit seinem Bruder im Keller die Uniform des Vaters. Erst so erfuhr er, dass dieser Grenzsoldat gewesen war.
 

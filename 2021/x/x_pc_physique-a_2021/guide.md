@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9641564d44d3702b2cfb117697de03e746c1a625#diff-bbe43bad72cbb725d07c0a3eea587ee9d5181499ff67d5988aa49cba48ef07df) |
 
 ## Présentation du sujet
 
@@ -19,7 +20,7 @@ Les quatre parties sont largement indépendantes. Les premiers calculs de chaque
 
 ## I. Étude de la source laser
 
-**Rappel de cours.** L’énergie d’un photon s’écrit $h\nu$ et sa longueur d’onde dans le vide vaut $c/\nu$. Une loi en carré du champ ajoute des composantes spectrales que l’on repère avec les formules trigonométriques. Pour une pupille circulaire, l’angle du premier minimum de diffraction, en radians, est voisin de $1{,}22\lambda/d$ lorsque cet angle est petit.
+**Rappel de cours.** L’énergie d’un photon s’écrit $h\nu$ et sa longueur d’onde dans le vide vaut $c/\nu$. Une loi en carré du champ ajoute des composantes spectrales que l’on repère avec les formules trigonométriques. Une ouverture de diamètre $d$ diffracte la lumière sur un angle de l’ordre de $\lambda/d$ en radians lorsque cet angle est petit.
 
 ### Q1
 
@@ -37,11 +38,13 @@ $$E_\gamma=E_{\rm haut}-E_{\rm bas}$$
 
 $$\boxed{E_\gamma=1{,}25\,\mathrm{eV}}$$
 
+Avec $1\,\mathrm{eV}=1{,}6\times10^{-19}\,\mathrm J$,
+
 $$E_\gamma\simeq 2{,}0\times 10^{-19}\,\mathrm{J}$$
 
-Avec $h\simeq (20/3)\times10^{-34}\,\mathrm{J\,s}$, valeur approchée fournie dans l’énoncé, la longueur d’onde dans le vide vaut
+Avec $h\simeq (20/3)\times10^{-34}\,\mathrm{J\,s}$, valeur approchée fournie dans l’énoncé, et $c=3\times10^{8}\,\mathrm{m\,s^{-1}}$, la longueur d’onde dans le vide vaut
 
-$$\lambda_0=\frac{hc}{E_\gamma}$$
+$$\lambda_0=\frac{hc}{E_\gamma}=\frac{(20/3)\times10^{-34}\times3\times10^{8}}{2{,}0\times10^{-19}}$$
 
 $$\boxed{\lambda_0\simeq 1{,}0\,\mu\mathrm{m}}$$
 
@@ -82,7 +85,7 @@ Les premiers rangs convertis donnent environ $500\,\mathrm{nm}$, $330\,\mathrm{n
 
 #### Solution
 
-Sur la figure 2, l’absorption par l’hémoglobine décroît vers l’infrarouge et celle de l’eau croît au-delà du proche infrarouge, avec des bandes d’absorption. La fenêtre de faible absorption se situe **autour de $1\,\mu\mathrm{m}$**, approximativement de $0{,}7$ à $1{,}3\,\mu\mathrm{m}$ selon le seuil retenu. Le **fondamental du laser sans conversion** se trouve dans cette fenêtre. Les harmoniques visibles ou ultraviolets sont davantage absorbés.
+Sur la figure 2, l’absorption par l’hémoglobine décroît vers l’infrarouge et celle de l’eau augmente fortement dès $1{,}3\,\mu\mathrm{m}$ environ. La fenêtre de faible absorption se situe **autour de $1\,\mu\mathrm{m}$**, approximativement de $0{,}7$ à $1{,}3\,\mu\mathrm{m}$ selon le seuil retenu. Le **fondamental du laser sans conversion** se trouve dans cette fenêtre. Les harmoniques d’ordres 2 à 4 sont davantage absorbés par l’hémoglobine.
 
 > [!PIEGE]
 > La fenêtre se lit en tenant compte simultanément des deux absorbeurs. Le niveau qui définit une absorption acceptable dépend de la profondeur et du tissu traversés. Le graphe justifie donc une plage indicative, avec des bords dépendant du seuil choisi.
@@ -97,7 +100,9 @@ Sur la figure 2, l’absorption par l’hémoglobine décroît vers l’infrarou
 
 #### Solution
 
-On note $d$ le diamètre du faisceau éclairant l’objectif et $f_{\rm obj}$ sa focale. Pour une pupille circulaire limitée par la diffraction, le rayon $r_{\rm A}$ du disque central, au premier zéro de la figure d’Airy, vaut
+On note $d$ le diamètre du faisceau éclairant l’objectif et $f_{\rm obj}$ sa focale. La diffraction devient sensible lorsque la différence de marche $d\sin\theta$ entre les bords de l’ouverture est de l’ordre de $\lambda_0$. Aux petits angles, le rayon de la tache est donc de l’ordre de $f_{\rm obj}\lambda_0/d$, soit $10\,\mu\mathrm m$.
+
+Pour préciser cette estimation, on suppose la pupille circulaire uniformément éclairée et on délimite la tache au premier zéro de la figure d’Airy. Avec cette convention, le rayon du disque central vaut
 
 $$r_{\rm A}=1{,}22\,\frac{\lambda_0 f_{\rm obj}}{d}$$
 
@@ -107,13 +112,15 @@ $$S=\pi r_{\rm A}^2$$
 
 $$\boxed{S\simeq 4{,}7\times10^{-10}\,\mathrm{m^2}}$$
 
-En estimant l’irradiance par la puissance moyenne divisée par cette surface et en assimilant les impulsions à des créneaux de durée $\tau_p$, la puissance moyenne vaut $P_{\rm crête} f_{\rm rep}\tau_p$. La limite du modèle s’écrit
+Pour des impulsions assimilées à des créneaux de durée $\tau_p$, la puissance moyenne vaut $P_{\text{crête}} f_{\rm rep}\tau_p$. En estimant l’irradiance moyenne au foyer par cette puissance divisée par $S$, on obtient la limite du modèle.
 
-$$P_{\rm crête,max}=\frac{\Phi S}{f_{\rm rep}\tau_p}$$
+$$P_{\text{crête},\max}=\frac{\Phi S}{f_{\rm rep}\tau_p}$$
 
 La surface vaut $4{,}7\times10^{-6}\,\mathrm{cm^2}$ et le rapport cyclique $5\times10^{-6}$.
 
-$$\boxed{P_{\rm crête,max}\simeq 9{,}4\times10^1\,\mathrm{W}}$$
+$$\boxed{P_{\text{crête},\max}\simeq 9{,}4\times10^1\,\mathrm{W}}$$
+
+Ce résultat est un ordre de grandeur, car il dépend de la convention retenue pour la taille de la tache. Avec le rayon $f_{\rm obj}\lambda_0/d=10\,\mu\mathrm m$, on trouverait $6\times10^1\,\mathrm W$. Dans les deux cas, la puissance crête admissible est de l’ordre de $10^2\,\mathrm W$.
 
 > [!METHODE]
 > Vérifier séparément les dimensions de chaque étape. Le rapport $\lambda_0/d$ est un angle en radians dans l’approximation paraxiale. Le multiplier par la focale fournit une longueur. Le rapport cyclique $f_{\rm rep}\tau_p$ est sans dimension et fait passer de la puissance pendant une impulsion à la puissance moyenne sur plusieurs tirs. Convertir enfin la surface dans l’unité de la norme donnée.
@@ -132,7 +139,7 @@ $$\boxed{P_{\rm crête,max}\simeq 9{,}4\times10^1\,\mathrm{W}}$$
 L’absorption excite la matière. Une désexcitation non radiative transfère l’énergie à l’agitation thermique, comme dans la nanoparticule d’or. Une désexcitation radiative peut réémettre une partie de l’énergie sous forme lumineuse, par exemple en fluorescence. L’émission stimulée transfère l’énergie d’un état excité au champ lumineux incident, comme dans le laser Nd:YAG. L’énergie peut aussi déclencher une transformation chimique, comme en photosynthèse, ou produire un électron emportant de l’énergie cinétique par effet photoélectrique. La diffusion élastique, telle la diffusion Rayleigh, change la direction de la lumière et conserve son énergie. La diffusion Raman implique aussi un échange d’énergie avec la matière.
 
 > [!METHODE]
-> Classer les exemples par destination de l’énergie. Dans la fluorescence, une partie revient au champ rayonné. Dans une relaxation non radiative, les collisions et la relaxation des excitations internes la transmettent à l’agitation thermique. Pour distinguer absorption et diffusion, préciser s’il reste un photon sortant et si sa fréquence a changé.
+> Classer les exemples par destination de l’énergie. Dans la fluorescence, l’absorption peuple un état excité avant la réémission d’un photon. Un changement de fréquence du photon ne suffit pas à identifier ce mécanisme, car la diffusion Raman change aussi la fréquence. Dans une relaxation non radiative, les collisions et la relaxation des excitations internes transmettent de l’énergie à l’agitation thermique.
 
 ### Q6
 
@@ -171,7 +178,7 @@ $$\boxed{\rho_g c_{p,g}\,\partial_t T=\frac{\kappa_g}{r^2}\partial_r\!\left(r^2\
 Au centre, la régularité du champ sphérique impose que le gradient radial s’annule.
 
 > [!METHODE]
-> Faire correspondre les termes du bilan à des puissances. La quantité $P_V$ est en $\mathrm{W\,m^{-3}}$, comme la divergence du flux et la variation d’énergie volumique. Au centre, une solution sphérique régulière est différentiable dans toutes les directions, ce qui impose une dérivée radiale nulle.
+> Faire correspondre les termes du bilan local à des puissances par unité de volume. La quantité $P_V$ est en $\mathrm{W\,m^{-3}}$, comme la divergence de la densité de flux thermique et la dérivée temporelle de l’énergie volumique. Au centre, une solution sphérique régulière est différentiable dans toutes les directions, ce qui impose une dérivée radiale nulle.
 
 ### Q8
 
@@ -201,7 +208,11 @@ $$\boxed{\tau_g\ll\tau_p}$$
 
 $$\boxed{\tau_p\ll\tau_e}$$
 
-La température de l’or s’homogénéise pendant l’impulsion de $5\,\mathrm{ns}$. L’eau chauffe d’abord près de l’interface. Après l’impulsion, l’or se refroidit en cédant sa chaleur à l’eau. À une distance $a$ de la surface, l’échauffement devient appréciable à l’échelle $\tau_e$. Les deux milieux échangent déjà de la chaleur à des temps plus courts par la couche d’eau au contact de la particule. La diffusion étale ensuite la chaleur et ramène localement les températures vers l’équilibre.
+Comme $\tau_g\ll\tau_p$, la température de l’or reste uniforme pendant l’impulsion et suit le dépôt d’énergie. Comme $\tau_p\ll\tau_e$, la chaleur n’a presque pas le temps de pénétrer dans l’eau pendant le tir : l’échauffement de la nanoparticule est quasi adiabatique et l’eau reste à $T_0$, sauf dans une couche mince contre l’interface, d’épaisseur $\sqrt{D\tau_p}\simeq25\,\mathrm{nm}$ avec $D=\kappa/(\rho c_p)$ (voir Q12).
+
+Après l’impulsion, l’or uniformément chaud cède sa chaleur à l’eau : sa température décroît, tandis que l’eau voisine s’échauffe sur une épaisseur qui croît comme $\sqrt{Dt}$ et atteint $a$ à l’échelle $\tau_e$.
+
+La chaleur s’étale ensuite dans l’eau sur des distances grandes devant $a$, et l’ensemble revient vers $T_0$ en un temps long devant $\tau_e$.
 
 > [!PIEGE]
 > Le temps $\tau_g$ gouverne l’homogénéisation interne sur le rayon de l’or. La perte d’énergie de la particule est contrôlée par l’échange avec l’eau. Le temps $\tau_e$ concerne une diffusion sur un rayon entier dans l’eau, alors qu’une couche plus proche de l’interface absorbe déjà de la chaleur pendant le tir.
@@ -224,7 +235,7 @@ $$\boxed{\rho_g c_{p,g}V\,\frac{\mathrm dT_g}{\mathrm dt}=4\pi a^2\kappa_g\,\par
 Quand l’or cède de la chaleur à l’eau, le gradient du côté de l’or est négatif et le terme de surface diminue $T_g$.
 
 > [!METHODE]
-> Le passage de l’équation locale au bilan global peut aussi se vérifier en lisant le signe de la puissance au bord. Si la température décroît vers l’extérieur, le flux de Fourier orienté dans le sens des $r$ croissants est positif. C’est une puissance sortante et sa contribution au stockage dans la particule est négative.
+> Le passage de l’équation locale au bilan global peut aussi se vérifier en lisant le signe de la puissance au bord. Si la température décroît vers l’extérieur, la densité de flux radial $q_r(a^-,t)$ est positive. La puissance sortante $4\pi a^2 q_r(a^-,t)$ se retranche alors de la puissance absorbée.
 
 ### Q10
 
@@ -267,12 +278,18 @@ $$\boxed{T_g(t)-T_0=\beta_g P_\star\tau_p\int_{-\infty}^{(t-t_\star)/\tau_p}e^{-
 
 La courbe est une **sigmoïde**, avec une pente maximale au centre de l’impulsion. La montée se fait sur une durée de l’ordre de $\tau_p=5\,\mathrm{ns}$. Le plateau correspond à l’énergie totale déposée.
 
+Pour calculer sa hauteur, posons $I=\int_{-\infty}^{+\infty}e^{-s^2}\,\mathrm ds$. Le produit $I^2$ est l’intégrale de $e^{-(x^2+y^2)}$ sur le plan. En sommant sur des couronnes d’aire $2\pi r\,\mathrm dr$, on obtient
+
+$$I^2=2\pi\int_0^\infty r e^{-r^2}\,\mathrm dr$$
+
+L’intégrale radiale vaut $1/2$. Comme $I>0$, il vient
+
 $$T_g(+\infty)-T_0=\beta_g P_\star\tau_p\sqrt{\pi}$$
 
 ```text
 Tg − T0
-  │                    ───────── plateau
-  │                 ╭──
+  │                    ╭──────── plateau
+  │                 ╭──╯
   │               ╭─╯
   │             ╭─╯
   │─────────────╯
@@ -305,13 +322,13 @@ Pour une marche de température de surface $\theta_\star$ à l’instant $t=0$, 
 
 $$g''+2yg'=0$$
 
-Les conditions $g(0)=1$ et $g(+\infty)=0$ donnent le profil
+Une première intégration donne $g'(y)=C e^{-y^2}$. La température imposée à la surface fixe $g(0)=1$ et l’eau initialement à $T_0$ impose $g(+\infty)=0$. En intégrant $g'$ de zéro à l’infini et en utilisant la moitié de l’intégrale de Q11, on trouve $C=-2/\sqrt{\pi}$. Le profil est donc
 
 $$\boxed{\theta(r,t)=\frac{a}{r}\theta_\star\,\operatorname{erfc}\!\left(\frac{r-a}{2\sqrt{Dt}}\right)}$$
 
 $$\operatorname{erfc}(y)=\frac{2}{\sqrt{\pi}}\int_y^\infty e^{-s^2}\,\mathrm ds$$
 
-Pour la montée réelle, la superposition des réponses à des marches élémentaires $\theta_s'(s)\,\mathrm ds$ donne la dépendance radiale pour la température de surface effectivement suivie.
+Pour la montée réelle, on décompose $\theta_s(t)$ en marches de hauteur $\theta_s'(s)\,\mathrm ds$ appliquées aux instants $s<t$. Leur somme vaut $\int_{-\infty}^t\theta_s'(s)\,\mathrm ds=\theta_s(t)$ puisque l’élévation initiale est nulle. Par linéarité, chaque marche contribue au profil avec une durée de diffusion $t-s$.
 
 $$\theta(r,t)=\frac{a}{r}\int_{-\infty}^{t}\theta_s'(s)\operatorname{erfc}\!\left(\frac{r-a}{2\sqrt{D(t-s)}}\right)\mathrm ds$$
 
@@ -331,11 +348,11 @@ T − T0
 ```
 
 > [!METHODE]
-> Pour une marche imposée à la surface, la distance à l’interface et le temps n’interviennent dans la solution réduite que par leur rapport à la longueur de diffusion. On intègre une première fois l’équation de similitude en remarquant que $g'$ est proportionnel à une gaussienne. Les conditions au bord et au loin fixent les constantes. La superposition traite ensuite une température de bord variable, puisque l’équation dans l’eau est linéaire.
+> Pour une marche imposée à la surface, la solution réduite $u/(a\theta_\star)$ ne dépend de $r$ et de $t$ que par le rapport de la distance $r-a$ à la longueur $2\sqrt{Dt}$. On intègre une première fois l’équation de similitude en remarquant que $g'$ est proportionnel à une gaussienne. Les conditions au bord et au loin fixent les constantes. La superposition traite ensuite une température de bord variable, puisque l’équation dans l’eau est linéaire.
 
 ## III. Génération acoustique et formation d'image
 
-**Rappel de cours.** En acoustique linéaire, chaque champ est développé autour de son état d’équilibre. Les produits de deux perturbations sont d’ordre deux. Pour une onde progressive sans pertes, la forme temporelle se conserve et la géométrie du front détermine l’évolution de l’amplitude.
+**Rappel de cours.** En acoustique linéaire, chaque champ est développé autour de son état d’équilibre. Les produits de deux perturbations sont d’ordre deux. Dans le modèle non dispersif et sans pertes du sujet, l’onde sphérique progressive conserve sa forme temporelle et la géométrie du front détermine l’évolution de l’amplitude.
 
 ### Q13
 
@@ -415,7 +432,7 @@ $$\boxed{p_a(r,t)=\frac{1}{r}\mathcal F(t-r/c_0)}$$
 L’onde est **sphérique progressive**. À grande distance, **l’amplitude de pression décroît en $1/r$** dans le modèle sans atténuation.
 
 > [!METHODE]
-> En trois dimensions, une sphère de rayon $r$ intercepte un front d’aire proportionnelle à $r^2$. Dans la zone de rayonnement, la puissance traversant les sphères se conserve et l’intensité est proportionnelle au carré de la pression. Ce bilan fournit un contrôle physique de la loi en amplitude obtenue avec l’équation d’onde.
+> En trois dimensions, une sphère de rayon $r$ intercepte un front d’aire proportionnelle à $r^2$. Dans la zone de rayonnement, l’intensité est proportionnelle au carré de la pression. Pour comparer les puissances traversant deux sphères, il faut suivre le même point de l’impulsion, donc fixer le temps retardé $t-r/c_0$. La conservation de la puissance ainsi comparée permet de vérifier la loi en $1/r$.
 
 ### Q17
 
@@ -465,6 +482,18 @@ $$\boxed{t_d\simeq20\,\mu\mathrm s}$$
 La pression à la surface a des extrema de l’ordre de $\pm3\,\mathrm{kPa}$. Le rapport $a/r_C$ vaut environ $3{,}3\times10^{-6}$, d’où des extrema d’environ $\pm0{,}010\,\mathrm{Pa}$ au capteur.
 
 Le tracé est **une bosse positive suivie d’un creux négatif et d’un retour à zéro**, comme l’indiquent ses points caractéristiques au voisinage de $t_d$.
+
+```text
+p_C (mPa)
+ +10 │             ╭──╮
+     │           ╭─╯  ╰╮
+     │         ╭─╯     ╲
+   0 ├─────────╯────────╳────────╭─────────→ t − t_d (ns)
+     │                   ╲     ╭─╯
+     │                   ╰╮  ╭─╯
+ −10 │                    ╰──╯
+                   −2,5 0 +2,5
+```
 
 | Temps relatif à $t_d$ | Pression au capteur |
 | --- | --- |
@@ -535,7 +564,9 @@ Un retard $t_d$ indique la distance $c_0t_d$ au capteur pour un déclenchement c
 
 #### Solution
 
-Par analogie avec le premier minimum de la tache d’Airy d’une pupille circulaire, la séparation minimale de deux points dans le plan focal selon le critère de Rayleigh est
+Comme en Q4, l’ouverture diffracte sur un angle de l’ordre de $\lambda_{\rm ac}/D$. Dans le plan focal, deux points séparés de $\delta_\perp$ sont vus sous un angle voisin de $\delta_\perp/F$. La résolution latérale est donc de l’ordre de $\lambda_{\rm ac}F/D$, soit $45\,\mu\mathrm m$.
+
+Pour préciser ce résultat, on suppose le disque uniformément sensible. Selon le critère de Rayleigh, le maximum de la réponse à un point coïncide avec le premier minimum de la réponse à l’autre. On retrouve ainsi le facteur de la tache d’Airy de Q4.
 
 $$\delta_\perp\simeq1{,}22\,\frac{\lambda_{\rm ac}F}{D}$$
 
@@ -693,12 +724,12 @@ Le membre de gauche dépend seulement de $z$, celui de droite seulement de $r$. 
 $$\boxed{P(z)=P_e-\frac{P_e-P_s}{L}\,z}$$
 
 > [!PIEGE]
-> Une vitesse axiale peut varier avec le rayon. Son écoulement admet alors un cisaillement et un rotationnel azimutal $-u'(r)\vec e_\theta$. L’annulation de la composante axiale du rotationnel est compatible avec ce profil. Pour la dépendance de la pression, c’est l’équation radiale de quantité de mouvement qui fournit le résultat.
+> Une vitesse axiale peut varier avec le rayon. L’écoulement présente alors un cisaillement et un rotationnel azimutal $-u'(r)\vec e_\theta$. L’annulation de la composante axiale du rotationnel est compatible avec ce profil. Pour la dépendance de la pression, c’est l’équation radiale de quantité de mouvement qui fournit le résultat.
 
 ### Q28
 
 > [!INDICATION]
-> Intégrer l’équation radiale obtenue pour la vitesse. Fixer les constantes par la régularité sur l’axe et par la condition de paroi.
+> Intégrer par rapport à $r$ l’équation issue de la projection axiale de Q27. Fixer les constantes par la régularité sur l’axe et par la condition de paroi.
 
 > [!INDICATION]
 > Pour la moyenne, additionner les contributions des anneaux concentriques en utilisant l’aire propre à chacun.
@@ -732,7 +763,7 @@ $$\boxed{\bar v=\frac{\Delta P\,R^2}{8\eta L}}$$
 
 #### Solution
 
-Le facteur de Darcy–Weisbach inclut la perte de charge $\Delta P$, omise dans le texte de la question et présente dans l’encadré de la figure 4.
+Le facteur de Darcy–Weisbach inclut la perte de charge $\Delta P$, omise dans le texte de la question et présente dans la formule au bas de la figure 4.
 
 $$\xi=\frac{2D\,\Delta P}{\rho\bar v^2 L}$$
 
@@ -811,7 +842,7 @@ $$N=\frac{\mathcal R_{\rm cap}}{\mathcal R_{\rm aorte}}$$
 $$\boxed{N\simeq2{,}8\times10^{10}}$$
 
 > [!METHODE]
-> Le passage d’un capillaire à un réseau en parallèle se fait en additionnant les conductances, car une même différence de pression agit sur chaque branche. La résistance de Poiseuille est linéaire. Pour l’aorte modélisée sur la branche turbulente, le rapport de la perte de charge au débit dépend du point de fonctionnement choisi.
+> Le passage d’un capillaire à un réseau en parallèle se fait en additionnant les conductances, car une même différence de pression agit sur chaque branche. En régime de Poiseuille, la perte de charge est proportionnelle au débit et la résistance est constante. Pour l’aorte modélisée sur la branche turbulente, le rapport de la perte de charge au débit dépend du point de fonctionnement choisi.
 
 ## Bilan
 

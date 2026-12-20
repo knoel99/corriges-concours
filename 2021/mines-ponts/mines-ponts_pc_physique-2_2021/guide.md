@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/32ead930fab780a5a06261cf2799a756ba9b2fea#diff-9ff90d73cc3a34eb6a21e53a83e24f6a35b4d26db6e449a675cef56faefad96d) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ Comment peser un astre dont on observe surtout les effets sur son environnement 
 - **Partie II, Q11 à Q16.** Relier un spectre à une masse par l'effet Doppler et la troisième loi de Kepler. La difficulté est de bien identifier la grandeur mesurée sur le phasogramme.
 - **Partie III, Q17 à Q22.** Distinguer la date à laquelle un éjecta occupe une position et la date à laquelle on le voit à cette position. Cette distinction donne les vitesses apparentes sans loi de composition relativiste des vitesses.
 
-Sur les 4 h sans calculatrice, on peut consacrer 80 min à la première partie, 65 min à la deuxième, 75 min à la troisième et garder 20 min pour les vérifications. Les bilans de force de Q3 à Q5, la causalité en Q7 et la dynamique circulaire en Q15 sont des points d'entrée accessibles. Pour les dernières questions, conserver les expressions littérales : une donnée graphique manquante n'empêche ni de déterminer une inclinaison ni d'établir le critère qui distingue une étoile à neutrons d'un trou noir.
+Sur les 4 h sans calculatrice, on peut consacrer 80 min à la première partie, 65 min à la deuxième, 75 min à la troisième et garder 20 min pour les vérifications. Les bilans de force de Q3 à Q5, la causalité en Q7 et la dynamique circulaire en Q15 sont des points d'entrée accessibles. Pour les dernières questions, conserver les expressions littérales jusqu'au bout, puis lire soigneusement les graphiques : la courbe du document 4 donne l'amplitude Doppler, et les courbes d'arctangente et de cosinus fournies avec l'énoncé donnent l'inclinaison et la vitesse réelle des jets.
 
 ## Partie I — La nature de Grs 1915+105
 
@@ -86,7 +87,7 @@ $$
 \end{aligned}
 $$
 
-**La pression de radiation en absorption normale est $\mathcal E/c$.** La disparition de $\nu$ a un sens : pour un éclairement fixé, des photons plus énergétiques transportent chacun davantage de quantité de mouvement mais sont moins nombreux.
+**La pression de radiation en absorption normale est $\mathcal E/c$.** Que $\nu$ disparaisse du résultat s'interprète ainsi : pour un éclairement fixé, des photons plus énergétiques transportent chacun davantage de quantité de mouvement mais sont moins nombreux.
 
 > [!PIEGE]
 > Un facteur 2 correspondrait à une réflexion avec inversion de la quantité de mouvement normale. Ce n'est pas le modèle de paroi de l'énoncé.
@@ -214,7 +215,10 @@ $$\boxed{R_s=\frac{2GM}{c^2}}$$
 
 ### Q10
 > [!INDICATION]
-> Reprendre le test de Q7 en sens inverse : cette fois la taille caractéristique est donnée et l'on cherche une borne sur la durée.
+> D'après le document 2, la variabilité est la plus petite durée d'une variation **périodique**. Quelle matière du système a le mouvement périodique le plus rapide ?
+
+> [!INDICATION]
+> Sur la dernière orbite stable, la dynamique d'une orbite circulaire (Q15) donne la période. La comparer ensuite au test de causalité de Q7.
 
 #### Solution
 
@@ -222,14 +226,26 @@ Le rayon de Schwarzschild est proportionnel à la masse. Avec les constantes du 
 
 $$R_o=3R_s\simeq9{,}3\times10^2\,\mathrm{km}.$$
 
-Si l'émission variable provient d'une région de cette échelle, le temps minimal caractéristique est son temps de traversée à la vitesse de la lumière :
+Pour de la matière qui gravite autour du trou noir, la période la plus courte est celle de l'orbite la plus interne, de rayon $R_o$. Sur une orbite circulaire, $v^2=GM/R_o$ (Q15), d'où
 
-$$\boxed{\frac{R_o}{c}=\frac{6GM}{c^3}\simeq3{,}1\,\mathrm{ms}}$$
+$$
+\begin{aligned}
+T_o&=\frac{2\pi R_o}{v}\\
+&=2\pi\sqrt{\frac{R_o^3}{GM}}\\
+&=2\pi\sqrt6\,\frac{R_o}{c}.
+\end{aligned}
+$$
 
-La variabilité mesurée est plus lente que cette limite, ce qui est permis. **Le test qui écartait la géante bleue n'écarte pas le trou noir.** Cela ne signifie ni que l'objet a exactement $100M_\odot$, ni que la période des sursauts est celle d'une particule en orbite.
+Avec $R_o/c\simeq3{,}1\times10^{-3}\,\mathrm s$, on obtient
+
+$$\boxed{T_o\simeq4{,}8\times10^{-2}\,\mathrm s}$$
+
+soit une fréquence d'environ $20\,\mathrm{Hz}$. La seule causalité (Q7) donnerait la borne, moins contraignante, $\Delta t\gtrsim R_o/c\simeq3\times10^{-3}\,\mathrm s$.
+
+Cette échelle est du même ordre que celle des sursauts observés ($0{,}10\,\mathrm s$) et lui est inférieure. **Le test qui écartait la géante bleue n'écarte pas le trou noir** : cette variabilité est compatible avec un trou noir de $100M_\odot$. Cela ne prouve pas que l'objet ait exactement cette masse.
 
 > [!METHODE]
-> Une borne de causalité et une période orbitale ne répondent pas à la même question. La première compare taille et durée sans préciser le mécanisme ; pour utiliser une période orbitale, il faudrait identifier un motif lumineux qui accomplit un tour par cycle observé.
+> Une borne de causalité et une période orbitale ne répondent pas à la même question. La première compare taille et durée sans préciser le mécanisme ; la seconde suppose que la modulation est portée par la matière en orbite. Ici, la période orbitale ($\simeq50\,\mathrm{ms}$) est bien plus contraignante que la borne de causalité ($\simeq3\,\mathrm{ms}$).
 
 ## Partie II — La nature de l'astre central
 
@@ -361,7 +377,11 @@ K&=\frac{u_+-u_-}{2},\\
 \end{aligned}
 $$
 
-La dispersion des points ou les barres d'erreur servent à apprécier les demi-largeurs si le graphique est disponible. **La légende transmise donne la période, mais ne donne aucune ordonnée de vitesse : elle ne permet pas d'annoncer une amplitude ni une incertitude numériques.**
+Les barres d'erreur des points servent à apprécier ces demi-largeurs.
+
+Sur le document 4, la courbe ajustée est une sinusoïde centrée sur $0$ : la vitesse d'ensemble est déjà retranchée, $u_{\mathrm{sys}}\simeq0$. Elle culmine vers $u_+\simeq+140\,\mathrm{km\,s^{-1}}$ à la phase $0{,}25$ et descend vers $u_-\simeq-140\,\mathrm{km\,s^{-1}}$ à la phase $0{,}75$. Les barres d'erreur des points voisins des extrema ont des demi-hauteurs de $20$ à $30\,\mathrm{km\,s^{-1}}$ ; par prudence, on retient $\delta u_\pm\simeq30\,\mathrm{km\,s^{-1}}$. D'où
+
+$$\boxed{K=v_{p,\max}\simeq(140\pm30)\,\mathrm{km\,s^{-1}}}$$
 
 ### Q15
 > [!INDICATION]
@@ -400,9 +420,15 @@ $$\frac{(2{,}8\times10^6)(10^5)^3}{2\pi(7{,}0\times10^{-11})(2{,}0\times10^{30})
 
 La masse minimale en unités solaires est donc
 
-$$\boxed{\frac{g}{M_\odot}\simeq3{,}2\left(\frac{K}{100\,\mathrm{km\,s^{-1}}}\right)^3}$$
+$$\frac{g}{M_\odot}\simeq3{,}2\left(\frac{K}{100\,\mathrm{km\,s^{-1}}}\right)^3.$$
 
-Le seuil $g=3M_\odot$ correspond à $K\simeq98\,\mathrm{km\,s^{-1}}$. Si la semi-amplitude lue sur le graphique dépasse ce seuil, **le compagnon orbite autour d'un trou noir** parmi les possibilités du sujet. Pour vérifier la robustesse de la conclusion, on peut refaire le test avec la borne basse de la semi-amplitude. Sans les ordonnées manquantes de Q14, on ne peut pas achever ce test numérique. Une fonction de masse *inférieure* au seuil ne prouverait pas non plus la présence d'une étoile à neutrons : la masse vraie pourrait être plus élevée.
+Avec $K\simeq140\,\mathrm{km\,s^{-1}}$ (Q14), $1{,}4^3\simeq2{,}7$ et
+
+$$\boxed{g\simeq8{,}7M_\odot}$$
+
+Avec les valeurs approchées $1{,}4^3\simeq11/4$ et $3\pi\simeq10$ fournies par le sujet, on trouve $g\simeq8M_\odot$, au même ordre de grandeur. Comme $M\ge g$, la masse minimale de l'objet compact est **$M_{\min}\simeq8{,}7M_\odot$**.
+
+Le seuil $g=3M_\odot$ correspond à $K\simeq98\,\mathrm{km\,s^{-1}}$. Même avec la borne basse $K=110\,\mathrm{km\,s^{-1}}$, on obtient encore $g\simeq4{,}2M_\odot$. Dans tous les cas, $g$ dépasse la masse maximale de $3M_\odot$ d'une étoile à neutrons (document 3) : **l'objet compact est un trou noir.** Une fonction de masse *inférieure* au seuil ne prouverait pas, à l'inverse, la présence d'une étoile à neutrons : la masse vraie pourrait être plus élevée.
 
 > [!METHODE]
 > Dans cette mesure, une petite erreur relative sur l'amplitude compte trois fois au premier ordre dans l'erreur relative sur la masse, à période fixée. Distinguer amplitude et écart crête à crête est donc décisif.
@@ -455,7 +481,7 @@ La longueur projetée vaut $D\,\Delta\theta_{\mathrm{rad}}$. Les résultats sont
 
 L'écart est explicable : avec le pc métrique fourni, la longueur interceptée par $1''$ à $1\,\mathrm{pc}$ vaut $1{,}45\times10^{11}\,\mathrm m$. Les deux substitutions métriques ne respectent donc pas entre elles la définition angulaire à la précision demandée. Il faut garder trace du choix effectué car il affectera l'inversion de Q21.
 
-Dans les deux calculs, $v_1>c$ alors que $v_2<c$. À ce stade, on a mesuré un déplacement sur le ciel entre **deux images reçues**. Aucun chronomètre n'a mesuré sur place le temps mis par l'éjecta pour parcourir cette distance.
+Dans les deux calculs, $v_1>c$ alors que $v_2<c$. À ce stade, on a mesuré un déplacement sur le ciel entre **deux images reçues**. Aucun chronomètre n'a mesuré sur place le temps mis par l'éjecta pour parcourir cette distance. Une vitesse supérieure à $c$ serait impossible pour de la matière : c'est une vitesse **apparente**, que Q19 explique.
 
 ### Q19
 > [!INDICATION]
@@ -466,7 +492,7 @@ Dans les deux calculs, $v_1>c$ alors que $v_2<c$. À ce stade, on a mesuré un d
 
 #### Solution
 
-La droite d'éjection est normale au plan orbital ; la visée est normale au plan du ciel. L'angle aigu entre ces deux normales est donc le même $i$ qu'en partie II. Numérotons 1 le jet dont la composante radiale est dirigée vers la Terre.
+La droite d'éjection est normale au plan orbital ; la visée est normale au plan du ciel. L'angle aigu entre ces deux normales est donc le même $i$ qu'en partie II. Numérotons 1 le jet dont la composante radiale est dirigée vers la Terre : c'est celui dont la distance angulaire est la plus grande dans le document 5, et celui dont la vitesse apparente $v_1(i)$ passe par un maximum en Q20. Sur la figure 5 telle qu'elle est dessinée (observateur à droite), le jet 1 s'éloigne au contraire de l'observateur ; on suit ici la numérotation du document 5.
 
 Dans le référentiel de la source centrale, la distance au centre est $R(t)=v_et$ pour les deux jets. La projection dans le plan du ciel a pour norme $R(t)\sin i$ ; les deux vecteurs projetés sont opposés. Le déplacement angulaire correspondant est, à grande distance, $R(t)\sin i/D$ en radians.
 
@@ -555,7 +581,7 @@ $$\boxed{v_e=\frac{c(v_1-v_2)}{(v_1+v_2)\cos i}}$$
 
 $$X=\frac{0{,}50-0{,}26}{0{,}50+0{,}26}=\frac6{19}.$$
 
-**Ce qui dépend de la distance métrique.** Pour $Y$, il reste un facteur de vitesse à comparer à $c$. Avec le pc en mètres et les angles en radians, le calcul de Q18 donne $Y\simeq0{,}79$. Le rapport $Y/X$ vaut environ $2{,}5$ et la norme $\sqrt{X^2+Y^2}$ donne la vitesse réelle en unités de $c$. En gardant les valeurs non arrondies jusqu'à la fin :
+**Ce qui dépend de la distance métrique.** Pour $Y$, il reste un facteur de vitesse à comparer à $c$. Avec le pc en mètres et les angles en radians, le calcul de Q18 donne $Y\simeq0{,}79$. Le rapport $Y/X$ vaut environ $2{,}5$ : la courbe d'arctangente de l'énoncé en donne l'angle, puis la courbe de cosinus donne $\cos i\simeq0{,}37$, d'où $\beta=X/\cos i\simeq0{,}85$. La norme $\sqrt{X^2+Y^2}$, vitesse réelle en unités de $c$, donne le même résultat. En gardant les valeurs non arrondies jusqu'à la fin :
 
 $$\boxed{i\simeq68^\circ}$$
 
@@ -582,9 +608,13 @@ $$\sin i=\frac{Y}{\sqrt{X^2+Y^2}}.$$
 
 La solution subluminique de Q21 donne $\sin i\simeq0{,}93$, soit $\sin^3 i\simeq0{,}80$. La masse vraie est donc le quotient de la masse minimale de Q16 par environ $0{,}80$. En reprenant le coefficient calculé avec la période du document 4, il vient
 
-$$\boxed{\frac{M}{M_\odot}=\frac{PK^3}{2\pi G M_\odot\sin^3 i}\simeq4{,}0\left(\frac{K}{100\,\mathrm{km\,s^{-1}}}\right)^3}$$
+$$\frac{M}{M_\odot}=\frac{PK^3}{2\pi G M_\odot\sin^3 i}\simeq4{,}0\left(\frac{K}{100\,\mathrm{km\,s^{-1}}}\right)^3.$$
 
-Le facteur $100\,\mathrm{km\,s^{-1}}$ est une unité de comparaison, **pas** une lecture du document 4. Sur le document complet, il resterait à substituer à $K$ la demi-différence des vitesses extrêmes de la courbe ajustée. Dans l'extrait, on connaît la correction de projection, pas la valeur absolue de la masse.
+Le facteur $100\,\mathrm{km\,s^{-1}}$ est une unité de comparaison. Avec $K\simeq140\,\mathrm{km\,s^{-1}}$ (Q14), $4{,}0\times1{,}4^3\simeq11$ :
+
+$$\boxed{M\simeq\frac{8{,}7}{0{,}80}M_\odot\simeq11M_\odot}$$
+
+C'est une dizaine de masses solaires, nettement au-dessus de la limite de $3M_\odot$ : l'objet compact est bien un trou noir. La précision reste limitée par la lecture de $K$, qui intervient au cube : $\pm30\,\mathrm{km\,s^{-1}}$ sur $K$ donnent environ $\pm60\,\%$ sur $M$.
 
 ## Bilan
 

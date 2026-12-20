@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8dc21191d1973709197b01437457e3b8f7f2c27e#diff-b358d53c8964f30186668ed208228cb90073548ca81b526783324fccf1d08a0b) |
 
 ## Présentation du sujet
 
@@ -40,11 +41,11 @@ On peut consacrer **40 minutes** à la lecture croisée des documents 1 à 4, **
 
 في وصف إميل أمين لما آلت إليه التهنئة بالعيد، يكتفي المرء برسالة يبعث بها إلى قريبه عوضا عن زيارته. وفي تقرير لمحرر «القبس» تستطلع صاحبة متجر آراء أقاربها في شعار متجرها عبر الهاتف أيضا. تقوم الرسالة في الحالة الأولى مقام لقاء عائلي، وتفتح في الثانية بابا للتشاور. فكيف تتبدل الروابط بين أفراد الأسرة في المجتمعات العربية مع تغير عاداتهم وسبل عيشهم ووسائل اتصالهم؟
 
-في دراسة نشرتها مجلة «إنسانيات» عام 1998، يستعيد محمد سعيدي صورة مجتمع قروي كانت شؤون الحياة فيه تدور حول العائلة. فالعادات التي توارثها الناس تتجاوز في نظره حدود الفرجة والتسلية، إذ تعبر عن نظرتهم إلى العالم وتعينهم على تدبير معاشهم. ويرسم أمين في الملحق الثقافي لصحيفة «الاتحاد» الإماراتية عام 2016 صورة بيت جمع الأجداد والأبناء والأحفاد. فعلى مائدة الطعام كان الآباء يطلعون على ما يشغل أبناءهم، وإذا ألمت بأحد أفراد العائلة شدة هب الباقون للتخفيف عنه.
+في دراسة نشرتها مجلة «إنسانيات» عام 1998، يستعيد محمد سعيدي صورة مجتمع قروي كانت شؤون الحياة فيه تدور حول العائلة. فالعادات التي توارثها الناس تتجاوز في نظره حدود الفرجة والتسلية، إذ تعبر عن نظرتهم إلى العالم وتعينهم على تدبير معاشهم. ويرسم أمين في الملحق الثقافي لصحيفة «الاتحاد» الإماراتية عام 2016 صورة بيت جمع الأجداد والأبناء والأحفاد. فعلى مائدة الطعام كانت تتوثق الصلة بين الآباء والأبناء، وإذا ألمت بأحد أفراد العائلة شدة هب الباقون للتخفيف عنه.
 
 غير أن اتساع صلات الأسرة بمحيطها أتاح لعادات جديدة أن تدخل البيت، فانسجم بعضها مع ما ألفه أهله وأثار بعضها الآخر خلافا بينهم. ويرصد سعيدي داخل العائلة الواحدة تنازعا بين من يرى في التمسك بالموروث صونا للهوية ومن يرى فيه قيدا على مبادرات الفرد. ومع ذلك ظلت الأسرة تحتفل بالعيد، إذ استطاعت أن تكيف ما ورثته من تقاليد مع ظروفها المستجدة. وعلى تعدد دلالات العيد الدينية والثقافية والنفسية، تتصدر الشؤون الاجتماعية اهتمامات المحتفلين به.
 
-وإذا كان سعيدي يفسر كيف بقي العيد، فإن اهتمام أمين ينصبّ على ما بقي من الزيارة. كان الناس يتزاورون عقب الصلاة، فينعقد اللقاء بين الأقارب ويمتد إلى غيرهم. ثم استعاض كثيرون عن الزيارة بمكالمة غابت عنها صورة القريب وبقي فيها صوته. وحين أخذت البطاقات الإلكترونية والرسائل القصيرة تحل محل المكالمة، ازدادت التهنئة سرعة وفقدت في نظر الكاتب ما بقي من دفء الصوت.
+وإذا كان سعيدي يفسر كيف بقي العيد، فإن اهتمام أمين ينصبّ على ما بقي من الزيارة. كان الناس يتزاورون عقب الصلاة، فينعقد اللقاء بين الأقارب ويمتد إلى غيرهم. ثم استعاض كثيرون عن الزيارة بمكالمة غابت عنها صورة القريب وبقي فيها صوته. وحين أخذت البطاقات الإلكترونية والرسائل القصيرة تحل محل المكالمة، ازدادت التهنئة سرعة وفقدت في نظر الكاتب ما تركه الصوت من أثر نفسي.
 
 ولم يسلم اللقاء اليومي نفسه من التغير. فغلاء المعيشة يضطر أحد الزوجين أو كليهما إلى إطالة ساعات العمل، فإذا اجتمع الأهل حول المائدة استأثر التلفاز بالحديث. وبذلك تفوتهم حتى فرصة الاختلاف في الرأي وما قد يفضي إليه النقاش من تفاهم. ويميز أمين بين التلفزيون الوطني الذي جمع المشاهدين حول قضايا التحرر وأسهم في تكوين ذوق مشترك، وفضائيات عربية تشيع النزعة الاستهلاكية وتثير بين أفراد الأسرة خلافات حول مسائل هامشية، وأخرى أجنبية تغري الناشئة بالتقليد. ويخشى أن تحول سهولة الدردشة على الإنترنت دون اكتساب المراهقين مهارات في التعامل مع الغير سيحتاجون إليها حين يؤسسون أسرا بدورهم.
 
@@ -54,7 +55,7 @@ On peut consacrer **40 minutes** à la lecture croisée des documents 1 à 4, **
 
 وإذا كان دعاة التجديد في دراسة سعيدي يخشون أن تعوق التقاليد مبادرة الفرد، فإن «القبس» ترى في الترابط الأسري حافزا عليها. فكثيرا ما يجد أصحاب المشاريع بين ذويهم من يمدهم بالمال دون انتظار ربح ومن يشد أزرهم عند اليأس. وقد تكفل والدا الطالبة السعودية لينا الذكير بنفقات نشر روايتها الأولى وساعداها على الاتصال بجهة تتولى توزيعها. وترى لينا أن العمل في هذا المشروع زاد أفراد أسرتها تقاربا، فكان تماسك العائلة ثمرة للتعاون بعدما كان من أسبابه.
 
-أما لولوة السديري ففضلت مع شريكها تأسيس منصة «أرتيستيا» دون الاستعانة بمال العائلة، مع بقاء عرضها قائما. فالتمويل من خارج الأسرة أدعى في رأيها إلى التروي في الإنفاق، وهو احتياط تتضح أهميته في ضوء تحذير المستشار أندي سيمون من مغبة تبديد الأموال عند وفرتها.
+أما لولوة السديري ففضلت مع شريكيها تأسيس منصة «أرتيستيا» دون الاستعانة بمال العائلة، مع بقاء عرضها قائما. فالتمويل من خارج الأسرة أدعى في رأيها إلى التروي في الإنفاق، وهو احتياط تتضح أهميته في ضوء تحذير المستشار أندي سيمون من مغبة تبديد الأموال عند وفرتها.
 
 وهكذا قد يبقى موعد العيد وتغيب الزيارة، وقد تنتقل المشورة العائلية إلى شاشة الهاتف. وبين انحسار الزيارات واتساع فرص التعاون، تتوقف قوة الروابط العائلية على ما يتقاسمه الأقارب من وقت واهتمام ومسؤولية.
 
@@ -68,9 +69,9 @@ Le titre rapproche la visite de fête et le groupe familial sur le téléphone. 
 | --- | --- | --- |
 | Que reste-t-il des occasions de se réunir ? | L’étude de محمد سعيدي dans *إنسانيات* (1998, doc. 1) et les visites après la prière dans *نهاية الأسرة* d’إميل أمين (*الاتحاد*, 24 août 2016, doc. 3). | Une coutume peut perdurer en s’adaptant. La succession de la visite, de l’appel et du message fait mesurer ce qui change dans la relation. |
 | À qui revient la parole dans la maison ? | La télévision à table et les conversations des adolescents en ligne (doc. 3), puis le dessin de *تشرين* (12 mars 2019, doc. 4). | La parole peut manquer même si chacun est présent. Les mains qui franchissent le seuil donnent une forme à la crainte de l’intrusion. |
-| Comment la parenté intervient-elle dans un projet personnel ? | La crainte que la tradition freine l’initiative (doc. 1), les échanges en ligne (doc. 3) et les projets présentés dans *القبس* (25 avril 2019, doc. 2). | La consultation redonne la parole aux proches. Leur aide facilite le lancement du projet, qui peut à son tour les rapprocher. Le choix du financement pose la question de l’autonomie. |
+| Comment la parenté intervient-elle dans un projet personnel ? | La crainte que la tradition freine l’initiative (doc. 1), les atouts que l’auteur reconnaît à la technique (doc. 3) et les projets présentés dans *القبس* (25 avril 2019, doc. 2). | La consultation redonne la parole aux proches. Leur aide facilite le lancement du projet, qui peut à son tour les rapprocher. Le choix du financement pose la question de l’autonomie. |
 
-**Lire le dessin.** Au-dessus de la porte, on lit « وسائل التواصل الاجتماعي ». Les mains griffues passent déjà par l’entrebâillement malgré l’effort du personnage. Le contraste entre le nom donné à ces moyens de communication et le geste de défense permet d’expliquer l’ironie du dessin. Le verbe يوحي, « suggérer », convient pour passer du trait visible à son interprétation.
+**Lire le dessin.** La légende du document donne le titre de l’article d’origine : « وسائل التواصل الاجتماعي ... مشكلات أسرية خطيرة ». Au-dessus de la porte, on lit « وسائل التواصل الاجتماعي ». Les mains griffues passent déjà par l’entrebâillement malgré l’effort du personnage. Le contraste entre le nom donné à ces moyens de communication et le geste de défense permet d’expliquer l’ironie du dessin. Le verbe يوحي, « suggérer », convient pour passer du trait visible à son interprétation.
 
 > [!METHODE]
 > **Rappel de cours sur la mise en regard.** Dans وإذا كان سعيدي يفسر كيف بقي العيد، فإن اهتمام أمين ينصبّ على ما بقي من الزيارة, la reprise de بقي fait le lien. Le premier auteur explique la persistance de la fête, le second s’interroge sur ce qui subsiste de la visite. La construction إذا كان … فإنّ … permet ici de changer de point de vue en gardant un objet commun.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7d8b276018064aac7d5a9ee5073569584a891d62#diff-462cdaf8b38d9089c12be9b8daee3d72f33a2166b3aff55118a236eb41ab3e36) |
 
 ## Présentation du sujet
 
@@ -154,7 +155,7 @@ Le carré de $A_{15}$ se réduit à $I$ après six échanges de facteurs distinc
 
 #### Solution
 
-Écrivons $S_j$ pour l’ensemble des indices des générateurs qui figurent dans $A_j$. Les quinze $S_j$ sont les sous-ensembles non vides de $\{1,2,3,4\}$. Pour réduire $A_jA_k$, on ordonne les facteurs par échanges successifs, puis on supprime les doublons grâce à $A_p^2=I$. Il reste un scalaire non nul fois le produit associé à la différence symétrique $S_j\mathbin{\triangle}S_k$. Si $j\ne k$, l’ensemble restant est non vide et le produit a une trace nulle. Si $j=k$, le produit est $I$.
+Écrivons $S_j$ pour l’ensemble des indices des générateurs qui figurent dans $A_j$. Les quinze $S_j$ sont les sous-ensembles non vides de $\{1,2,3,4\}$. Pour réduire $A_jA_k$, on ordonne les facteurs par échanges successifs, puis on supprime les doublons grâce à $A_p^2=I$. Il reste un scalaire non nul fois le produit associé à la différence symétrique $S_j\mathbin{\triangle}S_k$. Si $j\ne k$, l’ensemble restant $T$ est non vide, et le produit $P_T$ des générateurs d’indices dans $T$ a une trace nulle : si $|T|$ est pair, un $A_p$ avec $p\in T$ vérifie $A_pP_TA_p=-P_T$ ; si $|T|$ est impair, $T\neq\{1,2,3,4\}$ et un $A_p$ avec $p\notin T$ vérifie la même relation. Comme $\operatorname{Tr}(A_pP_TA_p)=\operatorname{Tr}(P_T)$, on obtient $\operatorname{Tr}(P_T)=-\operatorname{Tr}(P_T)$, donc $\operatorname{Tr}(P_T)=0$. Si $j=k$, le produit est $I$.
 
 $$
 \boxed{\operatorname{Tr}(A_jA_k)=4\delta_{jk}}
@@ -316,7 +317,7 @@ $$
 D_r=\sum_{k=0}^{15}(A_k)_{rr}B_k.
 $$
 
-Dans la base $(B_k)$, la coordonnée d’indice $0$ de $D_r$ vaut $(A_0)_{rr}=1$. Par conséquent $D_r$ possède une ligne $s$ non nulle. **L’unité $E_{rs}$ correspondante donne une matrice $M$ non nulle.**
+Comme la famille $(B_k)$ est une base de $\mathcal A$ (II.2.b appliqué aux $B_p$), la coordonnée d’indice $0$ de $D_r$ vaut $(A_0)_{rr}=1$. Par conséquent $D_r$ possède une ligne $s$ non nulle. **L’unité $E_{rs}$ correspondante donne une matrice $M$ non nulle.**
 
 ### Q23
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/46332d5f37a200ea5ec55827ac93262ebd37d65a#diff-ac5ac7ecfe05d430508bcf8c6d8ec41d9f785e64f4ccbf9eacf9f342315aae6d) |
 
 ## Présentation du sujet
 
@@ -58,7 +59,7 @@ En posant $c=\sqrt{2}/2$, on obtient que $g$ décroît strictement sur $[0,c]$ e
 
 $$\boxed{\alpha\in\left]\frac{\sqrt{2}}{2},1\right[}$$
 
-**Rappel de cours.** Le théorème des valeurs intermédiaires fournit l'existence à partir de deux valeurs de signes opposés. Ici on choisit $c$, de signe négatif, et un point assez proche de $1$ pour que $g$ y soit positive. La stricte monotonie sur cet intervalle fournit l'unicité, tandis que le signe sur $]0,c]$ écarte les autres zéros positifs.
+**Rappel de cours.** Le théorème des valeurs intermédiaires fournit l'existence à partir de deux valeurs de signes opposés. Ici on prend $c$, où $g$ est négative, puis un point assez proche de $1$ où $g$ est positive. La stricte monotonie sur cet intervalle fournit l'unicité, tandis que le signe sur $]0,c]$ écarte les autres zéros positifs.
 
 **c)** Sur $]0,1[$, $f'$ est négative avant $\alpha$ et positive après. La fonction $f$ est impaire, sa dérivée est paire et $f(x)\sim 1/x$ en $0$. On en déduit le tableau suivant.
 
@@ -136,7 +137,7 @@ Elle est supérieure à $1$. Le point fixe est répulsif et la simple proximité
 Si $\beta<u_0<\pi/2$, alors $S(u)>u$ tant que $u$ reste dans $]\beta,\pi/2[$. Les itérés doivent quitter cet intervalle en un nombre fini d'étapes. En effet, s'ils y restaient, ils tendraient vers une limite intérieure supérieure à $\beta$, qui serait un autre point fixe, ou vers $\pi/2$, où $S$ tend vers l'infini. Seul le départ exact $u_0=\beta$ donne d'emblée la suite constante souhaitée.
 
 > [!METHODE]
-> Une équation peut admettre plusieurs écritures de point fixe. La pente en valeur absolue donne une première indication sur leur comportement local. Ici, les deux applications ont des pentes réciproques en $\beta$, puisque sur l'intervalle de la tangente elles sont inverses l'une de l'autre.
+> Une équation peut admettre plusieurs écritures de point fixe. La pente en valeur absolue donne une première indication sur leur comportement local. Ici, les deux applications ont des pentes réciproques en $\beta$, parce que la seconde écriture $t\mapsto\arctan(2t)$ est la réciproque de $S$ : $S(\arctan(2t))=t$.
 
 **c)** Posons $T(t)=\arctan(2t)$. Comme $T$ est croissante, $T(\beta)=\beta$ et $T(2)<\pi/2<2$, l'intervalle $[\beta,2]$ est stable et contient $v_0$. Pour $t\in[1{,}15\,;2]$,
 
@@ -222,12 +223,12 @@ Vue d'ensemble. Le trait vertical figure l'axe des ordonnées et l'asymptote. Le
 
 ```text
  3,25                               │        ↑
-                                    │        ·  ·
+                                    │         ·
+                                    │          ·
                                     │           ·
-                                    │           ·
-                                    │           ·  ·
-    2                               │              ·  ·
-                                    │                 ·  ·
+                                    │             ·
+    2                               │              ·
+                                    │                 ·
                                     │                    ·  ·  M  A
                                     │
                                     │
@@ -315,7 +316,7 @@ $$0\ge \varphi(t)+\varphi'(t)(\beta-t)$$
 
 En divisant l'inégalité réarrangée par $\varphi'(t)>0$, on obtient **$\psi(t)\ge\beta$**. L'inégalité est stricte si $t>\beta$ et $\psi(\beta)=\beta$.
 
-Géométriquement, à l'abscisse du zéro la tangente est de hauteur négative ou nulle. Comme elle a une pente positive, elle coupe l'axe horizontal à droite du zéro ou sur ce zéro. Lorsque $t>\beta$, elle part d'un point de la courbe qui est au-dessus de l'axe. Sa propre intersection avec l'axe se situe donc aussi à gauche de $t$.
+Géométriquement, à l'abscisse $\beta$, la tangente en $t$ est de hauteur négative ou nulle. Comme elle a une pente positive, elle coupe l'axe horizontal à droite du zéro ou sur ce zéro. Lorsque $t>\beta$, elle part d'un point de la courbe qui est au-dessus de l'axe. Sa propre intersection avec l'axe se situe donc aussi à gauche de $t$.
 
 **c)** Pour $t>\beta$, on a $\varphi(t)>0$, donc $\psi(t)<t$. Partant de $w_0=1{,}2>\beta$, on obtient
 
@@ -338,7 +339,7 @@ En évaluant l'arctangente comme en Q4c et en arrondissant chaque résultat à $
 Tous les $w_n-10^{-8}$ sont dans l'intervalle où $\varphi$ est croissante. Le test, positif au rang 2, est négatif à partir de **$n=3$** par décroissance de $w_n$. Il donne $w_3-10^{-8}<\beta<w_3$. Comme $1{,}16556118520$ appartient aussi à cet intervalle d'après l'encadrement de $w_3$, **$1{,}16556118520$ approche $\beta$ à $10^{-8}$ près.**
 
 > [!PIEGE]
-> La petitesse de $w_{n+1}-w_n$ constitue un indice de stabilisation. Ici, la preuve de la précision utilise un intervalle contenant le zéro. On connaît le côté où se trouve $w_n$ grâce à b) et c), puis le signe au point décalé donne l'autre côté de l'intervalle. C'est cette information qui permet de choisir un nombre à afficher.
+> La petitesse de $w_{n+1}-w_n$ n'est qu'un indice de stabilisation : elle ne prouve pas que $w_n$ est proche de $\beta$. Ici, la preuve de la précision utilise un intervalle contenant le zéro. On connaît le côté où se trouve $w_n$ grâce à b) et c), puis le signe au point décalé donne l'autre côté de l'intervalle. C'est cette information qui permet de choisir un nombre à afficher.
 
 ### Q7
 
@@ -368,7 +369,7 @@ $$\boxed{I=\frac{\beta}{\sin\beta}-\frac{\pi}{2}-\ln\tan\left(\frac{\beta}{2}\ri
 
 $$J'(y)=-\frac{y\cos y}{\sin^2 y}$$
 
-On en déduit $|J'(y)|<1$. En remplaçant $\beta$ par l'approximation de Q6d, l'erreur introduite est donc inférieure à $10^{-8}$. On calcule le logarithme sous la forme $\ln q$ avec $q=(1+\cos y)/\sin y$. Si $r=(q-1)/(q+1)$, alors $|r|<1/4$. Les onze premiers termes de $2\sum_{j\ge0}r^{2j+1}/(2j+1)$ donnent $\ln q$ avec un reste inférieur à $2\times10^{-15}$. Les séries alternées du sinus et du cosinus à douze termes donnent chacune un reste inférieur à $10^{-20}$ sur l'intervalle considéré. On obtient $J(1{,}16556118520)\simeq0{,}114287529659$.
+On en déduit $|J'(y)|<1$. En remplaçant $\beta$ par l'approximation de Q6d, l'erreur introduite est donc inférieure à $10^{-8}$. On calcule le logarithme sous la forme $\ln q$ avec $q=(1+\cos y)/\sin y$ : comme $\tan(y/2)=1/q$, on a $-\ln\tan(y/2)=\ln q$. Si $r=(q-1)/(q+1)$, alors $|r|<1/4$. Les onze premiers termes de $2\sum_{j\ge0}r^{2j+1}/(2j+1)$ donnent $\ln q$ avec un reste inférieur à $2\times10^{-15}$. Les séries alternées du sinus et du cosinus à douze termes donnent chacune un reste inférieur à $10^{-20}$ sur l'intervalle considéré. On obtient $J(1{,}16556118520)\simeq0{,}114287529659$.
 
 La série du logarithme se déduit en intégrant celle de $1/(1-r^2)$ entre $0$ et $r$. Une fois le facteur $2$ réintroduit, le premier terme omis majoré par la somme géométrique donne
 

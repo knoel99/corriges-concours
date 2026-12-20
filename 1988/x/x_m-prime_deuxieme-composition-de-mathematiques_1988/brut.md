@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d3e02752e41c5a1340fd805d6f299f8144001fd6#diff-71fa550eedbcdb320a35a59636c4dd249cc6cef5f3204dbdc247e056abbd92a9) |
 
 ## Présentation du sujet
 
@@ -242,7 +243,7 @@ $$
 t^{2\alpha}\chi' =(t^{\alpha+1}\psi_\lambda'')(t^{\alpha-1}f) +(t^\alpha\psi_\lambda')(t^\alpha f').
 $$
 
-Chaque facteur est de carré intégrable par Q12 ou par la définition de $\mathcal F$. Les deux produits sont intégrables en valeur absolue par Cauchy–Schwarz. On applique Q3 à $\chi\in\mathcal D$ avec $\gamma=2\alpha>0$.
+Chaque facteur est de carré intégrable par Q12 ou par la définition de $\mathcal F$. Les deux produits sont intégrables en valeur absolue par Cauchy–Schwarz. Ensuite $\chi\in\mathcal D$ : $\psi_\lambda''$, donnée par $E_\lambda$, est continue sur $]0,a]$, donc $\chi'$ aussi. On applique Q3 à $\chi$ avec $\gamma=2\alpha>0$.
 
 $$
 \boxed{\lim_{t\to0^+} t^{2\alpha}\psi_\lambda'(t)f(t)=0.}
@@ -302,13 +303,13 @@ $$
 
 **Le terme en $z'$ disparaît exactement lorsque $b=0$.**
 
-La famille ci-dessus vaut sur $]0,+\infty[$ si l’on demande la réduction sur tout cet intervalle. Si l’on impose la réduction seulement sur $]0,\pi]$, la formule y reste imposée, mais le prolongement $C^1$ au-delà de $\pi$ est libre. Dans ce cas, les dérivées de l’équation en $\pi$ sont prises à gauche.
+La famille ci-dessus convient sur $]0,+\infty[$, comme le demande l’énoncé. La suite n’utilise que sa restriction à $]0,\pi]$.
 
 ### Q17
 
 #### Solution
 
-**III.1.b.** Avec $z=t^\alpha y$, l’équation devient
+**III.1.b.** Avec $z=t^\alpha y$ (et $\lambda\ge0$, convention de II.2), l’équation devient
 
 $$
 z''+\lambda z=0.
@@ -370,7 +371,7 @@ $$
 
 L’intégration par parties de cette expression entre $\pi/2$ et $t$ donne $S_M(t)-S_M(\pi/2)=O(1/M)$ uniformément sur tout segment de $]0,\pi[$, puisque $(2\sin t)^{-1}$ et sa dérivée sont bornées sur le segment agrandi jusqu’à $\pi/2$. Ainsi **$P_N$ converge vers $f$ sur $]0,\pi[$, uniformément sur chacun de ses segments**.
 
-L’énoncé inclut $\pi$, mais la somme y vaut $0$, alors que $f(\pi)=\pi^{-\alpha}>0$. La convergence simple vers $f$ sur $]0,\pi]$ est donc fausse. Sur $]0,\pi[$, **la convergence vers $f$ est non uniforme**. Pour chaque $N$, on a $P_N(t)=O(t^{1-\alpha})$ quand $t\to0^+$, alors que $f(t)$ tend vers $+\infty$. Cela exclut aussi la convergence uniforme vers la somme sur $]0,\pi]$.
+L’énoncé inclut $\pi$, mais la somme y vaut $0$, alors que $f(\pi)=\pi^{-\alpha}>0$. La convergence simple vers $f$ sur $]0,\pi]$ est donc fausse. Sur $]0,\pi[$, **la convergence vers $f$ est non uniforme**. Pour chaque $N$, on a $P_N(t)=O(t^{1-\alpha})$ quand $t\to0^+$, alors que $f(t)$ tend vers $+\infty$ : $P_N-f$ n’est pas bornée sur $]0,\pi[$, donc la convergence n’y est pas uniforme. Chaque $P_N$ est bornée sur $]0,\pi]$ (continue, nulle en $\pi$, tendant vers $0$ en $0^+$) ; une limite uniforme serait donc bornée, alors que la somme vaut $f$ sur $]0,\pi[$, non bornée. La convergence uniforme vers la somme sur $]0,\pi]$ échoue donc aussi.
 
 ### Q20
 
@@ -406,7 +407,7 @@ $$
 b_j=\int_0^\pi (j\pi+v)^{-\alpha}\sin v\,\mathrm dv.
 $$
 
-L’intégrale $b_0$ est finie. Les $b_j$ sont strictement positifs, strictement décroissants et tendent vers zéro. L’intégrale jusqu’à $n\pi$ est la somme alternée des $n$ premiers $b_j$. Elle tend vers une limite comprise entre $b_0-b_1>0$ et $b_0$. En notant $A$ cette limite multipliée par $\sqrt{2/\pi}$, on trouve
+L’intégrale $b_0$ est finie. Les $b_j$ sont strictement positifs, strictement décroissants et tendent vers zéro. L’intégrale jusqu’à $n\pi$ est la somme alternée des $n$ premiers $b_j$. Les $b_j$ décroissent vers zéro : le critère des séries alternées donne une limite, et toutes les sommes partielles d’indice $n\ge2$ sont comprises entre $b_0-b_1$ et $b_0$. Cette limite est donc comprise entre $b_0-b_1>0$ et $b_0$. En notant $A$ cette limite multipliée par $\sqrt{2/\pi}$, on trouve
 
 $$
 \boxed{\widehat g_n\sim A n^{\alpha-1}.}

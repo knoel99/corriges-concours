@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/39d2f71718d68e418ab097105601f3606129aba4#diff-7bbc0bba3291e3af6d88bd9c3ee58326f1c5d2799279e451366604130d60b797) |
 
 ## Présentation du sujet
 
@@ -76,7 +77,7 @@ Florian Kunze insiste sur la discipline nécessaire pour changer de rôle au cou
 
 Le client entend la formule d’accueil « Sie sprechen mit Susanne ». Le lecteur voit la cuisine. Susanne tape d’une main, nourrit un enfant de l’autre et remue le contenu d’une casserole du pied. Au sol, un second enfant enroule du papier toilette autour du chien. **L’exploit physique rend visible le travail domestique que le client ne perçoit pas.**
 
-Dans l’exemple de Schneider, les membres de la famille se disputent l’ordinateur. Susanne, elle, dispose de son clavier. La formule *Was Susanne fehlt, ist eine dritte Hand* prépare la question de la garde posée par Ahlers.
+Dans l’exemple de Schneider, les membres de la famille se disputent l’ordinateur. Susanne, elle, dispose de son clavier. La formule de la synthèse proposée plus bas, *Was Susanne fehlt, ist eine dritte Hand*, prépare la question de la garde posée par Ahlers.
 
 ## Problématique
 
@@ -156,13 +157,13 @@ Für Schneider hat die Distanz allerdings ihren Preis. Gerade die Gespräche, be
 
 Auch der Oktoberbeitrag zum Recht auf Homeoffice zeichnet ein zwiespältiges Bild. Laut der gewerkschaftsnahen Hans-Böckler-Stiftung sind Beschäftigte zu Hause zufriedener und arbeiten effizienter. Häufig leisten sie jedoch Überstunden, die weder bezahlt noch durch Freizeit ausgeglichen werden. Elke Ahlers von der Stiftung warnt vor den Folgen für Schlaf und Erholung.
 
-Mit der Aussicht, nach getaner Arbeit am Meer auszuspannen, wirbt die von der Reiseflaute getroffene Tourismusbranche um neue Kunden. Die TUI-Tochter Robinson bietet an der Algarve auf Wunsch technische Unterstützung an. Ob diese Verbindung von Arbeit und Urlaub, die sogenannte Workation, gelingt, hängt für Kunze davon ab, wie gut man seinen Tag selbst strukturieren und nach der Arbeit abschalten kann. Gegen die Einsamkeit am Rechner dürfte allerdings, so der Autor des Novemberbeitrags, selbst der Meerblick wenig ausrichten.
+Mit der Aussicht, nach getaner Arbeit am Meer auszuspannen, wirbt die von der Reiseflaute getroffene Tourismusbranche um neue Kunden. Die TUI-Tochter Robinson bietet an der Algarve auf Wunsch technische Unterstützung an. Ob diese Verbindung von Arbeit und Urlaub, die sogenannte Workation, gelingt, hängt für Kunze davon ab, wie gut man seinen Tag selbst strukturieren und Privates vom Dienstlichen trennen kann. Gegen die Einsamkeit am Rechner dürfte allerdings, so der Autor des Novemberbeitrags, selbst der Meerblick wenig ausrichten.
 
 * * *
 
 Während die Reisebranche schon den Arbeitsplatz am Meer vermarktet, streitet die Große Koalition in Deutschland über ein Recht auf Homeoffice. Bundesarbeitsminister Hubertus Heil von der SPD will Beschäftigten einen Anspruch auf 24 Tage Homeoffice im Jahr einräumen. Die Union und Vertreter der Wirtschaft lehnen den Entwurf ab. Beschäftigte könnten Zeit und Fahrtkosten sparen. Ein Betrieb müsste womöglich zwei Arbeitsplätze pro Person ausstatten. Das könne die Einsparungen bei den Bürokosten aufzehren, gibt Oliver Stettes vom arbeitgebernahen Institut der deutschen Wirtschaft zu bedenken. Wie groß der Umweltvorteil ausfällt, den sich Umweltministerin Svenja Schulze von weniger Pendelverkehr verspricht, ist in Europa bisher kaum untersucht.
 
-Sofern die Kinderbetreuung gesichert sei, könnten berufstätige Eltern ihre Arbeitszeiten zu Hause besser aufeinander abstimmen. Darin sieht Ahlers eine Chance auf mehr Gleichberechtigung bei Beschäftigung und Einkommen. Zwischen Berufsgruppen hingegen drohen sich Unterschiede zu verschärfen. Zwar entfallen laut Schneider rund 80 Prozent der Tätigkeiten auf Dienstleistungen, doch viele erfordern persönlichen Kontakt. Für das Homeoffice eignen sich laut Kunze etwa 40 Prozent der Stellen. Das ifo-Institut geht von 17 bis 42 Prozent aus. Dürften manche sogar vom Strand aus arbeiten, wäre das laut Kunze den Kollegen, die täglich vor Ort sein müssen, schwer zu vermitteln.
+Sofern die Kinderbetreuung gesichert sei, könnten berufstätige Eltern ihre Arbeitszeiten zu Hause besser aufeinander abstimmen. Darin sieht Ahlers eine Chance auf mehr Gleichberechtigung bei Beschäftigung und Einkommen. Zwischen Berufsgruppen hingegen drohen sich Unterschiede zu verschärfen. Zwar entfallen laut Schneider rund 80 Prozent der Tätigkeiten auf Dienstleistungen, doch manche erfordern persönlichen Kontakt. Für das Homeoffice eignen sich laut Kunze etwa 40 Prozent der Stellen. Das ifo-Institut geht von 17 bis 42 Prozent aus. Dürften manche sogar vom Strand aus arbeiten, wäre das laut Kunze den Kollegen, die täglich vor Ort sein müssen, schwer zu vermitteln.
 
 * * *
 

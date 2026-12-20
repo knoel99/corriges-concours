@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1bddb5bb5c6dd3557b8edae9ef884402e4bb2633#diff-9a25db6cf167d8c6ce9d3ef2e50e3a6bd321c83d484cb5f5b43f7fb397f02038) |
 
 ## Présentation du sujet
 
@@ -72,7 +73,7 @@ $$D(x)=x_0^2\bigl(\varphi_2'(x_0)-\varphi_1'(x_0)\bigr)+\int_{x_0}^x t^2\frac{\v
 
 L'intégrale est positive ou nulle. On obtient $\varphi_2'(x)>\varphi_1'(x)$ sur $[x_0,x_1]$, puis $\varphi_2(x)>\varphi_1(x)$ pour $x_0<x\le x_1$. **L'hypothèse $H$ est donc impossible.**
 
-Les deux courbes ont ainsi au plus un point commun. Avec les pentes ordonnées comme ci-dessus, $w$ est négative sur tout l'intervalle commun à gauche de $x_0$, puisqu'elle l'est près de $x_0$. Sur cet intervalle, $D'=x^2w/(\varphi_1\varphi_2)<0$ et $D(x)>D(x_0)>0$.
+Les deux courbes n'ont donc aucun autre point commun à droite de $x_0$. À gauche, $w'(x_0)>0$ donne $w<0$ près de $x_0$. Si $w$ s'annulait encore à gauche de $x_0$, l'ensemble de ses zéros, fermé et éloigné de $x_0$, aurait un plus grand élément $x_2$. Sur $]x_2,x_0[$, $w$ serait négative, donc $D'=x^2w/(\varphi_1\varphi_2)<0$ et $D(x)>D(x_0)>0$ : $w'=D/x^2>0$, et $w$ croîtrait sur $[x_2,x_0]$. Alors $w(x)>w(x_2)=0$ sur $]x_2,x_0[$, ce qui contredit $w<0$ sur cet intervalle. Ainsi $w$ ne s'annule pas à gauche de $x_0$ : elle y est négative, et $D'<0$, $D(x)>D(x_0)>0$ sur tout l'intervalle commun.
 
 ### Q3
 

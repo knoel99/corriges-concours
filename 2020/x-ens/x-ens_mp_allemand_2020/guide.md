@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0006d0e45f70c1fb7720e5b4ef44672313bf9024#diff-4c9bac7e59530299475b9cf3dad8e9e599e533e11ba23e691eb1259c35514b16) |
 
 ## Présentation du sujet
 
 L’épreuve écrite d’allemand (XEULCR) dure **quatre heures**, sans dictionnaire ni appareil de traduction. Les deux travaux se rédigent en allemand. Le changement de point de vue entre eux fait la difficulté du sujet.
 
-- **A · Synthèse de documents.** En **600 à 675 mots**, sous un **titre de votre choix**, confrontez les trois articles et la photographie. Comment une histoire aussi visible dans l’espace public que celle de la division allemande peut-elle être si difficile à raconter chez soi ? Toute appréciation personnelle est exclue.
+- **A · Synthèse de documents.** En **600 à 675 mots**, sous un **titre de votre choix**, confrontez les trois articles et la photographie sans les paraphraser, et dégagez leurs principaux enseignements et enjeux dans le contexte allemand. Comment une histoire aussi visible dans l’espace public que celle de la division allemande peut-elle être si difficile à raconter chez soi ? Toute appréciation personnelle est exclue.
 - **B · Texte d’opinion.** En **500 à 600 mots**, répondez aux arguments de l’éditorial de Kay-Alexander Scholz, document 5. Il s’agit cette fois de prendre position sur le rôle que l’auteur confie aux descendants de ceux qui ont vécu la division et la réunification.
 
 Voici un plan possible, construit autour de l’échange entre celui qui interroge et celui qui répond. On peut consacrer 45 minutes à la lecture et au rapprochement des documents de A, 90 minutes à sa rédaction, 25 minutes à l’analyse de B et 65 minutes à sa rédaction. Il reste 15 minutes pour vérifier séparément les longueurs et relire les verbes.
@@ -27,7 +28,7 @@ Voici un plan possible, construit autour de l’échange entre celui qui interro
 
 #### Solution
 
-À l’occasion des trente ans de la chute du Mur, l’article adopte le point de vue d’une génération déjà née en 1989, mais trop jeune pour peser sur les événements. La caisse reléguée au grenier figure le passé tenu à l’écart. L’uniforme, lui, est bien la découverte qui révèle à Nichelmann et à son frère le service de leur père à la frontière.
+À l’occasion des trente ans de la chute du Mur, l’article adopte le point de vue d’une génération déjà née en 1989, mais trop jeune pour participer à la construction de l’avenir. La caisse reléguée au grenier figure le passé tenu à l’écart. L’uniforme, lui, est bien la découverte qui révèle à Nichelmann et à son frère le service de leur père à la frontière.
 
 Les enfants voudraient savoir à quoi leurs parents croyaient. Pour le père, prétendre avoir toujours condamné son engagement serait mentir. Expliquer comment il a pu jadis le juger légitime l’expose à devoir se justifier. Plus les questions ressemblent à un interrogatoire, moins il peut répondre. Nichelmann défend à la fois la liberté de poser la question et celle de garder le silence. Il tient à la place des victimes de la dictature dans la mémoire collective et cherche des récits familiaux qui échappent à l’alternative entre répression permanente et bonheur sans ombre.
 
@@ -113,7 +114,7 @@ Le tableau rapproche les situations familiales en trois étapes. Pour chaque lig
 #### Solution
 
 - **II.1 — Le jugement rétrospectif.** L’uniforme renseigne le fils sur un fait. Pour comprendre les raisons d’un engagement à la frontière, il lui faudrait entendre son père expliquer comment il jugeait alors sa décision.
-- **II.2 — Le secret imposé.** Chez *Cicero*, le silence organisait déjà le quotidien. Herbrich devait donner une réponse convenue au sujet de son père. Des années après la disparition du régime, Warnke hésite encore à saisir le nom du sien dans un moteur de recherche.
+- **II.2 — Le secret imposé.** Chez *Cicero*, le silence organisait déjà le quotidien. Herbrich devait donner une réponse convenue au sujet de son père. Des années après la disparition du régime, Warnke n’ose saisir le nom du sien dans un moteur de recherche qu’au cours d’une thérapie.
 - **Transition.** Le refus d’une réponse fait souffrir. Or le sentiment d’être mis en accusation peut lui-même provoquer ce refus. Cette difficulté rapproche les deux articles.
 
 ### Partie III — Comment une nouvelle génération peut-elle former son jugement ?
@@ -125,7 +126,7 @@ Le tableau rapproche les situations familiales en trois étapes. Pour chaque lig
 
 - **III.1 — Laisser une question ouverte.** Le droit de se taire défendu par Nichelmann prend tout son relief après le récit des enfants de la Stasi. L’accord des deux générations permet de raconter une vie sans minimiser le sort des victimes.
 - **III.2 — Articuler l’école et la famille.** Otto aimerait être mise à l’épreuve par ses filles. Pour cela, il leur faut des connaissances et le sentiment que ces événements les concernent. Ses deux expériences scolaires distinguent ces deux conditions.
-- **Conclusion.** Revenir à la plaque, puis à la façon dont les filles regardent les autres. Elles paraissent peu concernées par l’ancienne séparation, mais elles sont aussi affranchies du réflexe de classer les gens d’après elle.
+- **Conclusion.** Revenir à la plaque, qui ne livre que des dates, puis rappeler que le sens familial de la division passe par un dialogue impossible à forcer. Terminer sur la façon dont les filles regardent les autres. Elles paraissent peu concernées par l’ancienne séparation, mais elles sont aussi affranchies du réflexe de classer les gens d’après elle.
 
 ## Première partie (A) — Synthèse de documents
 
@@ -134,23 +135,26 @@ Le tableau rapproche les situations familiales en trois étapes. Pour chaque lig
 > [!INDICATION]
 > Relisez la première et la dernière phrase de chaque mouvement. Vérifiez que chacune prépare une comparaison ou la prolonge. Choisissez ensuite un titre allemand qui suggère la question commune.
 
+> [!INDICATION]
+> Dans l’introduction, repérez dans l’ordre l’accroche, la présentation du dossier, la problématique et l’annonce des trois mouvements.
+
 #### Solution
 
 **Was die Jahreszahlen im Pflaster offenlassen**
 
-Wo einst die Berliner Mauer stand, kann man heute über ihren Namen hinweggehen. Die Fotografie zeigt eine ins Pflaster eingelassene Platte mit der Aufschrift „BERLINER MAUER 1961 - 1989“. Wann die Mauer fiel, lässt sich auf der Straße ablesen. Was der eigene Vater damals beruflich machte, erfahren manche Kinder erst Jahrzehnte später. Wie wird aus der öffentlich dokumentierten Geschichte der deutschen Teilung ein Stück eigener Familiengeschichte?
+Wo einst die Berliner Mauer stand, kann man heute über ihren Namen hinweggehen. Die Fotografie zeigt eine ins Pflaster eingelassene Platte mit der Aufschrift „BERLINER MAUER 1961 - 1989“. Drei Artikel handeln dagegen von Familien, in denen Fragen offenbleiben: die *Deutsche Welle* (2019), das Magazin *Cicero* (2012) und Jeannette Otto in *Die Zeit* (2014). Wie wird aus der öffentlich dokumentierten Geschichte der deutschen Teilung ein Stück eigener Familiengeschichte? Zu klären ist zuerst, wer das Gespräch beginnt, dann, warum das Schweigen anhält, und schließlich, wie sich ein eigenes Urteil bildet.
 
 * * *
 
-In manchen Familien drängen die Kinder auf ein Gespräch, in anderen warten die Eltern darauf. Die „Nachwendekinder“, denen die *Deutsche Welle* 2019 einen Beitrag widmet, waren 1989 schon geboren, konnten den Umbruch aber noch nicht mitgestalten. Unterricht und Medien haben ihr Bild vom Osten geprägt. Doch wovon ihre Eltern als junge Leute träumten und ob sie an den Sozialismus glaubten, erfahren sie dort kaum. Hinter solchen Fragen erkennt der Beitrag vor allem das Bedürfnis, die eigene Herkunft zu verstehen. Mit Ostalgie hat diese Neugier wenig zu tun.
+In manchen Familien drängen die Kinder auf ein Gespräch, in anderen warten die Eltern darauf. Die „Nachwendekinder“, denen die *Deutsche Welle* einen Beitrag widmet, waren 1989 schon geboren, konnten die Zukunft aber noch nicht mitgestalten. Unterricht und Medien haben ihr Bild vom Osten geprägt. Doch wovon ihre Eltern träumten und ob sie an den Sozialismus glaubten, erfahren sie dort kaum. Hinter solchen Fragen erkennt der Beitrag vor allem das Bedürfnis, die eigene Herkunft zu verstehen. Mit Ostalgie hat diese Neugier wenig zu tun.
 
-Bei Jeannette Otto, die 2014 in der Wochenzeitung *Die Zeit* von ihren beiden in Hamburg geborenen Töchtern erzählt, ergreifen hingegen die Eltern die Initiative. Auf den Fahrten nach Thüringen zeigen sie den Mädchen immer wieder, wo früher die Grenze verlief. Ähnlich wie die Bodenplatte in Berlin macht dieser Hinweis die Teilung im Alltag sichtbar. Für die Mädchen hängt sogar die eigene Familiengeschichte von der Grenzöffnung ab. Ohne sie hätten sich die Thüringerin und ihr Mann aus Niedersachsen wohl nie kennengelernt. Dennoch bleiben die erhofften Fragen lange aus.
+Bei Otto, deren beide Töchter in Hamburg geboren wurden, ergreifen hingegen die Eltern die Initiative. Auf den Fahrten nach Thüringen zeigen sie den Mädchen immer wieder, wo früher die Grenze verlief. Ähnlich wie die Bodenplatte in Berlin macht dieser Hinweis die Teilung im Alltag sichtbar. Für die Mädchen hängt sogar die eigene Familiengeschichte von der Grenzöffnung ab. Ohne sie hätten sich die Thüringerin und ihr Mann aus Niedersachsen wohl nie kennengelernt. Dennoch bleiben die erhofften Fragen lange aus.
 
 * * *
 
 Gehen die Fragen von den Kindern aus, fällt den Eltern die Antwort oft schwer. Johannes Nichelmann, den die *Deutsche Welle* zu Wort kommen lässt, fand mit seinem Bruder im Keller eine Uniform. Erst dadurch erfuhr er, dass sein Vater an der Grenze gedient hatte. Dem Sohn zufolge müsste der Vater lügen, wollte er behaupten, er habe den Grenzdienst schon damals abgelehnt. Um zu erklären, weshalb er ihn für richtig hielt, fehlen ihm heute die Worte.
 
-In den Familien hauptamtlicher Mitarbeiter des Ministeriums für Staatssicherheit hatte das Schweigen, wie das Magazin *Cicero* 2012 berichtet, schon vor dem Mauerfall System. Vom Verhalten der Kinder konnte die berufliche Zukunft des Vaters abhängen. Selbst die Vorliebe eines Sohnes für einen bestimmten Fußballverein konnte aktenkundig werden. Der Sohn wiederum wusste kaum, für wen sein Vater arbeitete. So sollte Stefan Herbrich seinen Mitschülern das Innenministerium als Arbeitgeber des Vaters nennen, ohne selbst Auskunft zu bekommen.
+In den Familien hauptamtlicher Mitarbeiter des Ministeriums für Staatssicherheit hatte das Schweigen, wie *Cicero* berichtet, schon vor dem Mauerfall System. Vom Verhalten der Kinder konnte die berufliche Zukunft des Vaters abhängen. Selbst die Vorliebe eines Sohnes für einen bestimmten Fußballverein konnte aktenkundig werden. Der Sohn wiederum wusste kaum, für wen sein Vater arbeitete. So sollte Stefan Herbrich seinen Mitschülern das Innenministerium als Arbeitgeber des Vaters nennen, ohne selbst Auskunft zu bekommen.
 
 Wie lange solche Tabus nachwirken, zeigt Anna Warnkes Erfahrung. Erst während einer Therapie wagte sie es, im Internet nach ihrem Vater zu suchen. Dabei bestätigte sich ihr Verdacht, dass der Hochschullehrer zugleich Stasioffizier gewesen war. Ob er anderen bewusst geschadet hat, weiß sie bis heute nicht. Für viele der von *Cicero* beschriebenen Kinder wiegt die Weigerung der Eltern, darüber zu reden, noch schwerer als deren Tätigkeit.
 
@@ -162,9 +166,9 @@ Otto wünscht sich ausdrücklich, ihre Töchter würden sie einmal fragen, ob au
 
 * * *
 
-Die Spur im Pflaster kann also ebenso wie der Unterricht zu Fragen anregen. Was die Teilung für die eigene Familie bedeutete, erschließt sich im Gespräch zwischen den Generationen. Die Distanz der Jüngeren zur Vergangenheit hat bei Ottos Töchtern auch eine andere Seite. Ob jemand aus dem Osten oder dem Westen kommt, spielt für ihr Urteil über ihn keine Rolle.
+Die Platte im Pflaster liefert nur Eckdaten. Was die Teilung für die eigene Familie bedeutete, erschließt sich im Gespräch zwischen den Generationen, das sich nicht erzwingen lässt. Die Distanz der Jüngeren zur Vergangenheit hat bei Ottos Töchtern auch eine andere Seite. Ob jemand aus dem Osten oder dem Westen kommt, spielt für ihr Urteil über ihn keine Rolle.
 
-*(659 mots)*
+*(665 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -248,6 +252,6 @@ Wir Jüngeren können solche Gespräche anstoßen. Insofern hat Scholz recht. So
 
 ## Bilan
 
-Pour relire la synthèse, soulignez le sujet de *fragen*, *erzählen* ou *schweigen* à chaque changement de famille. Vérifiez ensuite que chaque occurrence de la plaque apporte quelque chose, de l’observation initiale à la comparaison avec le geste des parents. Pour l’opinion, cherchez un argument accepté, une objection justifiée et une conséquence concrète de votre prise de position.
+Pour relire la synthèse, vérifiez d’abord que l’introduction présente le dossier, pose la question et annonce les trois mouvements. Soulignez ensuite le sujet de *fragen*, *erzählen* ou *schweigen* à chaque changement de famille. Vérifiez enfin que chaque occurrence de la plaque apporte quelque chose, de l’observation initiale à la comparaison avec le geste des parents, puis au bilan. Pour l’opinion, cherchez un argument accepté, une objection justifiée et une conséquence concrète de votre prise de position.
 
-Les décomptes incluent les titres allemands et comptent le nom complet de chaque auteur pour un mot. Sans les titres, les deux textes restent dans les limites demandées, avec **653 mots** pour A et **569 mots** pour B. Si une coupe est nécessaire en A, on peut raccourcir un exemple de *Cicero* en conservant le lien entre la surveillance initiale et le silence ultérieur.
+Les décomptes incluent les titres allemands et comptent le nom complet de chaque auteur pour un mot. Sans les titres, les deux textes restent dans les limites demandées, avec **659 mots** pour A et **569 mots** pour B. Si une coupe est nécessaire en A, on peut raccourcir un exemple de *Cicero* en conservant le lien entre la surveillance initiale et le silence ultérieur.

@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/df61d0ec6c9274addab1b0333d2bbf807da90f5d#diff-831460dd3042ed879f65f5499eb907e31e3f4ff28c2ebfe0376a91eb4423555d) |
 
 ## Présentation du sujet
 
-En 1857, les frères Molson financent une chaire d’anglais à McGill en pensant à l’avenir professionnel des étudiants. Un siècle et demi plus tard, des familles invoquent ce même avenir pour déconseiller les lettres. La difficulté est d’expliquer comment les inscriptions peuvent reculer alors que l’intérêt pour ces disciplines demeure.
+En 1857, les frères Molson financent une chaire d’anglais à McGill en pensant à l’avenir professionnel des étudiants. Un siècle et demi plus tard, des familles invoquent ce même avenir pour déconseiller les lettres. La difficulté est d’expliquer comment les inscriptions peuvent reculer alors que, selon Schmidt, l’intérêt pour ces disciplines ne semble pas faiblir.
 
 L’épreuve dure **quatre heures**, sans dictionnaire ni outil de traduction. Les deux textes se rédigent en anglais.
 
@@ -35,7 +36,7 @@ On peut consacrer **45 min** à l’étude du dossier, **85 min** à la synthès
 
 **The Humanities Beyond the First Paycheck**
 
-In 1857, the Molson brothers endowed the first research chair at McGill University. Intent on preparing students to earn a living and contribute to society, they chose English language and literature. Today, Maggie Kilgour, who holds that chair, hears from students whose parents and friends consider the same choice irresponsible on both counts. How far can job prospects guide North American students weighing the value of the humanities?
+In 1857, the Molson brothers gave McGill University its first endowed research chair. Intent on preparing students to earn a living and contribute to society, they chose English language and literature. Today, Maggie Kilgour, who holds that chair, hears from students whose parents and friends consider the same choice irresponsible on both counts. How far can job prospects guide North American students weighing the value of the humanities?
 
 * * *
 
@@ -53,7 +54,7 @@ As Kilgour acknowledges, an English degree points to no single occupation. Demin
 
 The pattern reverses with intercultural fluency. Nearly a third of employers judged graduates proficient, yet fewer than a quarter thought it essential. For Kilgour, encountering unfamiliar ways of thinking is central to the education her students seek. Their concerns range from world poverty to the environment, and they look to the university for room to explore such questions freely.
 
-Access to that freedom has varied over time. Kilgour recalls how English gained ground as education spread to women and working people with little access to the classical languages. By the 1960s, Schmidt observes, English and history had themselves come to define a shared American culture that could make whole groups feel excluded. Today, ethnic, gender and cultural studies have weathered the decline relatively well, and humanities enrollments have held steady at historically Black colleges and universities. Schmidt sees particular value in the opportunity these fields offer to examine a culture from outside its dominant tradition.
+Access to that freedom has varied over time. Kilgour recalls how English gained ground as education spread to women and working people for whom Latin and Greek seemed unnecessary. By the 1960s, Schmidt observes, English and history had themselves come to define a shared American culture that could make whole groups feel excluded. Today, ethnic, gender and cultural studies have weathered the decline relatively well, and humanities enrollments have held steady at historically Black colleges and universities. Schmidt sees particular value in the opportunity these fields offer to examine a culture from outside its dominant tradition.
 
 * * *
 
@@ -63,7 +64,7 @@ The first paycheck thus captures little of the value Deming attaches to adaptabi
 
 #### Analyse du dossier
 
-**Document 1 — Maggie Kilgour, *Why students persist in studying English lit in a tech world*, *Montreal Gazette*, 20 novembre 2019.** La titulaire de la chaire rappelle que l’anglais s’est imposé à mesure que l’enseignement s’ouvrait à des publics peu formés au latin et au grec. Elle répond à l’accusation d’irresponsabilité sociale et professionnelle en faisant entendre ses étudiants. Ils veulent trouver un emploi tout en réfléchissant à la pauvreté ou aux droits humains.
+**Document 1 — Maggie Kilgour, *Why students persist in studying English lit in a tech world*, *Montreal Gazette*, 20 novembre 2019.** La titulaire de la chaire rappelle que l’anglais s’est imposé à mesure que l’enseignement s’ouvrait à des publics pour qui le latin et le grec ne semblaient pas nécessaires. Elle répond à l’accusation d’irresponsabilité sociale et professionnelle en faisant entendre ses étudiants. Ils veulent trouver un emploi tout en réfléchissant à la pauvreté ou aux droits humains.
 
 **Document 2 — David Deming, *In the Salary Race, Engineers Sprint but English Majors Endure*, *The New York Times*, 20 septembre 2019.** En 2017, parmi les 23 à 25 ans travaillant à temps plein, les diplômés en informatique et en ingénierie gagnent en moyenne 61 744 dollars contre 45 032 pour ceux d’histoire et de sciences sociales. Le second groupe rattrape le premier vers 40 ans. Deux mécanismes se combinent. Les savoirs techniques se renouvellent vite, comme l’illustre l’essor de l’apprentissage automatique à Stanford. Les aptitudes transférables ouvrent des carrières rémunératrices en gestion ou en droit.
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/df61d0ec6c9274addab1b0333d2bbf807da90f5d#diff-2f29f33831054868d65974027964d0c714ba10b8c61103cd356aa9bbac35560c) |
 
 ## Présentation du sujet
 
@@ -19,7 +20,7 @@ Les candidats disposent de quatre heures pour rédiger deux compositions en angl
 
 **The Humanities Beyond the First Paycheck**
 
-In 1857, the Molson brothers endowed the first research chair at McGill University. Intent on preparing students to earn a living and contribute to society, they chose English language and literature. Today, Maggie Kilgour, who holds that chair, hears from students whose parents and friends consider the same choice irresponsible on both counts. How far can job prospects guide North American students weighing the value of the humanities?
+In 1857, the Molson brothers gave McGill University its first endowed research chair. Intent on preparing students to earn a living and contribute to society, they chose English language and literature. Today, Maggie Kilgour, who holds that chair, hears from students whose parents and friends consider the same choice irresponsible on both counts. How far can job prospects guide North American students weighing the value of the humanities?
 
 * * *
 
@@ -37,7 +38,7 @@ As Kilgour acknowledges, an English degree points to no single occupation. Demin
 
 The pattern reverses with intercultural fluency. Nearly a third of employers judged graduates proficient, yet fewer than a quarter thought it essential. For Kilgour, encountering unfamiliar ways of thinking is central to the education her students seek. Their concerns range from world poverty to the environment, and they look to the university for room to explore such questions freely.
 
-Access to that freedom has varied over time. Kilgour recalls how English gained ground as education spread to women and working people with little access to the classical languages. By the 1960s, Schmidt observes, English and history had themselves come to define a shared American culture that could make whole groups feel excluded. Today, ethnic, gender and cultural studies have weathered the decline relatively well, and humanities enrollments have held steady at historically Black colleges and universities. Schmidt sees particular value in the opportunity these fields offer to examine a culture from outside its dominant tradition.
+Access to that freedom has varied over time. Kilgour recalls how English gained ground as education spread to women and working people for whom Latin and Greek seemed unnecessary. By the 1960s, Schmidt observes, English and history had themselves come to define a shared American culture that could make whole groups feel excluded. Today, ethnic, gender and cultural studies have weathered the decline relatively well, and humanities enrollments have held steady at historically Black colleges and universities. Schmidt sees particular value in the opportunity these fields offer to examine a culture from outside its dominant tradition.
 
 * * *
 
@@ -84,6 +85,6 @@ When the project ends and the library has its search tool, someone still has to 
 
 ## Bilan
 
-**Synthèse.** Le premier salaire renseigne peu sur la capacité à changer de métier ou sur la possibilité d’interroger la culture dont on hérite.
+**Synthèse.** Le premier salaire renseigne peu sur la capacité à changer de métier, et la pression économique peut éloigner des disciplines où l’on interroge les idées dominantes sur la culture et la réussite.
 
 **Texte d’opinion.** L’histoire peut infléchir la conception d’un logiciel. La décision de recueillir et de préserver la parole d’une ouvrière mérite aussi un financement public pour sa valeur propre.

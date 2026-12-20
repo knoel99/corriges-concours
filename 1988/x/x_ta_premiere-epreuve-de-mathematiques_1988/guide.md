@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93729269aef6f6e96a6c70344a9d808ca617be3f#diff-241c998fc6d9f3130efbfa272ce1b54dfb3427a33efd2cd79ec3666141b8f1f6) |
 
 ## Présentation du sujet
 
@@ -232,7 +233,7 @@ Le quotient $(1-t)/(1+t)$ est lisse pour $t>0$. La puissance $r^2$ donne au seco
 
 $$(T-2I)(g_2\ln r)=g_2$$
 
-Cette identité tient aussi sur la bissectrice $t=1$, où le second membre s’annule.
+Pour le calcul, $Tg_2=2g_2$ et $T(\ln r)=1$ donnent $T(g_2\ln r)=2g_2\ln r+g_2$.
 
 Il appartient à $N_2$ d’après I.4. Le cas $\alpha=\beta=2$ de II.1.b donne
 
@@ -338,7 +339,7 @@ Comme $Ts=1$ et $T(A_{j+1}(t))=0$, un antécédent est
 
 $$F=\sum_{j=0}^{n-1}\frac{s^{j+1}}{(j+1)!}A_{j+1}(t)$$
 
-La factorielle normalise chaque monôme pour qu’une dérivation par rapport à $s$ fasse descendre son indice d’une unité. Les fonctions en $t$ sont inchangées par cette dérivation, puisqu’elles appartiennent à $N_0$.
+La factorielle normalise chaque monôme pour qu’une dérivation par rapport à $s$ fasse descendre son indice d’une unité. Les fonctions en $t$ sont annulées par cette dérivation, puisqu’elles appartiennent à $N_0$.
 
 On obtient $f=F+A_0(t)$, puisque $T(f-F)=0$. Réciproquement, chaque application de $T$ dérive les puissances de $s$ et laisse leurs coefficients en $t$ constants. Ainsi $T^{n+1}$ annule cette somme, ce qui achève la récurrence.
 
@@ -384,7 +385,7 @@ Les fonctions $A,B\in\mathcal A$ sont arbitraires. Les formules de II.1 valent a
 > Chercher une solution particulière sous la forme $gH(s)$. Suivre dans l’expression obtenue le terme en $H$, puis celui en $H'$ quand le premier disparaît.
 
 > [!INDICATION]
-> Choisir le polynôme de plus petit degré permettant de produire le second membre. Distinguer les cas selon le nombre de facteurs qui s’annulent sur $g$.
+> Choisir le polynôme de plus petit degré permettant de produire le second membre. Distinguer les cas selon le nombre de facteurs $\gamma-\alpha$ et $\gamma-\beta$ qui sont nuls.
 
 #### Solution
 
@@ -396,7 +397,7 @@ En appliquant successivement $L_\beta$ puis $L_\alpha$, on en déduit
 
 $$L_\alpha L_\beta\bigl(gH(s)\bigr)=g\bigl(H''(s)+(2\gamma-\alpha-\beta)H'(s)+(\gamma-\alpha)(\gamma-\beta)H(s)\bigr)$$
 
-Il suffit de rendre la parenthèse égale à $1$. On choisit un polynôme constant, de degré un ou de degré deux selon la multiplicité de $\gamma$ comme racine de $(X-\alpha)(X-\beta)$.
+Il suffit de rendre la parenthèse égale à $1$. On choisit pour $H$ un polynôme en $s$ dont le degré est la multiplicité de $\gamma$ comme racine de $(X-\alpha)(X-\beta)$, soit $0$, $1$ ou $2$.
 
 | Condition | Solution particulière $f_0$ |
 | --- | --- |

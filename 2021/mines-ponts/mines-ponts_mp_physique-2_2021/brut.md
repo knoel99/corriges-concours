@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c55af7f8678defa2e3ad0e58f6ba6a5e95793ba4#diff-b10088ec60f88fd628aeb2113952df4ceb87b689d1c803757df51899fd49f6d4) |
 
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 3 h sans calculatrice, comporte 23 questions. Après une estimation de la masse du marteau de Thor, on étudie le spectre de la naine blanche Lawd 21, son équilibre gravitationnel et la possibilité d'un réseau cristallin de noyaux de carbone. Les courbes des figures 2 et 3 ne sont pas lisibles dans l'extrait : on distinguera les valeurs calculées des lectures graphiques.
+L'épreuve, d'une durée de 3 h sans calculatrice, comporte 23 questions. Après une estimation de la masse du marteau de Thor, on étudie le spectre de la naine blanche Lawd 21, son équilibre gravitationnel et la possibilité d'un réseau cristallin de noyaux de carbone. Deux figures fournissent des données à lire : le spectre de la figure 2 (positions des raies, maximum de l'ajustement de Planck) et les largeurs à mi-hauteur de la figure 3. Ces lectures graphiques sont signalées comme telles, par opposition aux valeurs calculées.
 
 ## Partie I — Le marteau
 
@@ -39,23 +40,31 @@ $$\boxed{\lambda_n=\lambda_\infty\frac{n^2}{n^2-1}},$$
 où la limite de série vaut
 $$\lambda_\infty=\frac{hc}{E_0}\simeq9\times10^1\,\mathrm{nm}.$$
 
-Les premières longueurs d'onde sont respectivement $4/3$, $9/8$ et $16/15$ fois $\lambda_\infty$. Elles dépassent la limite de série d'environ $3\times10^1\,\mathrm{nm}$, $1\times10^1\,\mathrm{nm}$ et $6\,\mathrm{nm}$. **Les raies prévues se situent donc vers $10^{-7}\,\mathrm m$, dans l'ultraviolet lointain**, conformément au domaine indiqué. Le pointage individuel des raies sur la figure 2 n'est pas possible dans l'extrait.
+Les premières longueurs d'onde sont respectivement $4/3$, $9/8$, $16/15$ et $25/24$ fois $\lambda_\infty$, soit environ $121$, $102$, $97$ et $95\,\mathrm{nm}$ pour Ly$\alpha$, Ly$\beta$, Ly$\gamma$ et Ly$\delta$. **Les raies prévues se situent donc vers $10^{-7}\,\mathrm m$, dans l'ultraviolet lointain**, conformément au domaine indiqué.
+
+Lecture sur les figures : les deux raies détaillées sur la figure 3 sont centrées vers $102{,}58\,\mathrm{nm}$ et $97{,}26\,\mathrm{nm}$, ce qui correspond à Ly$\beta$ et Ly$\gamma$ ; Ly$\delta$ est annotée sur la figure 2 entre $92$ et $96\,\mathrm{nm}$. Ly$\alpha$ ($\simeq121\,\mathrm{nm}$) sort de la fenêtre tracée, qui s'arrête vers $118\,\mathrm{nm}$. L'affirmation est donc vraisemblable.
 
 ### Q4
 #### Solution
 
-On a $\lambda_n=\lambda_\infty[1+1/(n^2-1)]$. La fonction $x\mapsto1/(x^2-1)$ est décroissante et convexe pour $x>1$ : **les raies se resserrent du côté des courtes longueurs d'onde, vers $\lambda_\infty$**. Ainsi, les séparations théoriques Ly$\alpha$–Ly$\beta$, Ly$\beta$–Ly$\gamma$ et Ly$\gamma$–Ly$\delta$ valent, dans cet ordre, environ $2\times10^1\,\mathrm{nm}$, $5\,\mathrm{nm}$ et $2\,\mathrm{nm}$. Cette propriété ne dépend pas de l'intensité des raies.
+Les niveaux $E_n=-E_0/n^2$ se resserrent vers l'énergie d'ionisation $E=0$ quand $n$ augmente : les photons de Lyman, d'énergie $E_0(1-1/n^2)$, s'accumulent vers $E_0$, donc les raies vers la limite de série $\lambda_\infty$. Précisément, $\lambda_n=\lambda_\infty[1+1/(n^2-1)]$ et la fonction $x\mapsto1/(x^2-1)$ est décroissante et convexe pour $x>1$ : **les raies se resserrent du côté des courtes longueurs d'onde, vers $\lambda_\infty$**.
+
+Pour le triplet de l'énoncé, Ly$\beta$ ($n=3$), Ly$\gamma$ ($n=4$) et Ly$\delta$ ($n=5$) :
+$$\begin{aligned}\lambda_\beta-\lambda_\gamma&=\frac{7}{120}\lambda_\infty\simeq5\,\mathrm{nm},\\ \lambda_\gamma-\lambda_\delta&=\frac{3}{120}\lambda_\infty\simeq2\,\mathrm{nm}.\end{aligned}$$
+
+**Ly$\delta$ est donc plus proche de Ly$\gamma$ que Ly$\gamma$ ne l'est de Ly$\beta$.** Entre Ly$\alpha$ et Ly$\beta$, l'écart est d'environ $2\times10^1\,\mathrm{nm}$. Cette propriété ne dépend pas de l'intensité des raies.
 
 ### Q5
 #### Solution
 
-L'agitation thermique des atomes d'hydrogène entraîne un **élargissement Doppler**. Au premier ordre en $v_\parallel/c$, le décalage relatif est $v_\parallel/c$ pour une vitesse de récession $v_\parallel$. Dans le référentiel du gaz, cette composante a une moyenne nulle et une variance $k_BT/m_{\mathrm H}$, avec $m_{\mathrm H}\simeq m_p$. Pour un profil dominé par cet effet, l'écart-type en longueur d'onde est donc
-$$\boxed{\frac{\sigma_\lambda}{\lambda_0}=\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}}.$$
+L'agitation thermique des atomes d'hydrogène entraîne un **élargissement Doppler**. Au premier ordre en $v_\parallel/c$, le décalage relatif est $v_\parallel/c$ pour une vitesse de récession $v_\parallel$. Dans le référentiel du gaz, cette composante a une moyenne nulle et une variance $k_BT/m_{\mathrm H}$, avec $m_{\mathrm H}\simeq m_p$. Pour un profil dominé par cet effet, gaussien comme l'ajustement de la figure 3, l'écart-type en longueur d'onde est donc
+$$\frac{\sigma_\lambda}{\lambda_0}=\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}.$$
 
-Si la largeur considérée est la **largeur totale à mi-hauteur** de la gaussienne, on a plutôt
-$$\boxed{\frac{\Delta\lambda}{\lambda_0}=2\sqrt{2\ln2}\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}}.$$
+La largeur $\delta\lambda$ de la figure 3 est la **largeur totale à mi-hauteur** de la gaussienne ajustée (flèches), soit $2\sqrt{2\ln2}\,\sigma_\lambda$. Avec $\lambda\simeq\lambda_0$ :
+$$\boxed{\frac{\delta\lambda}{\lambda}=2\sqrt{2\ln2}\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}}$$
+$$\boxed{T=\frac{m_{\mathrm H}c^2}{8\ln2\,k_B}\left(\frac{\delta\lambda}{\lambda}\right)^2}.$$
 
-La température ainsi sondée est celle du gaz qui forme la raie.
+La température ainsi sondée est celle du gaz qui forme la raie. Application, avec les largeurs lues sur la figure 3 : $\delta\lambda\simeq0{,}036\,\mathrm{nm}$ pour $\lambda\simeq102{,}58\,\mathrm{nm}$ et $0{,}034\,\mathrm{nm}$ pour $97{,}26\,\mathrm{nm}$, soit dans les deux cas $\delta\lambda/\lambda\simeq3{,}5\times10^{-4}$ et $T\simeq2\times10^5\,\mathrm K$. Cet ordre de grandeur dépasse la température du continu trouvée en Q9 : l'effet thermique n'est pas la seule cause d'élargissement, ou les raies se forment dans une couche plus chaude.
 
 ### Q6
 #### Solution
@@ -88,19 +97,21 @@ $$\boxed{\lambda_{\max}T\simeq\frac{hc}{5k_B}\simeq3\times10^{-3}\,\mathrm{m\,K}
 ### Q9
 #### Solution
 
-Il faut lire l'abscisse du maximum de **l'ajustement continu de Planck**, et non celle d'une raie. La loi de Wien donne
-$$\boxed{T_s\simeq(3\times10^4\,\mathrm K)\frac{10^2\,\mathrm{nm}}{\lambda_{\max}}}.$$
+Il faut lire l'abscisse du maximum de **l'ajustement continu de Planck** de la figure 2, et non celle d'une raie. Le sommet de la courbe d'ajustement se situe vers $\lambda_{\max}\simeq108\,\mathrm{nm}$ (lecture graphique). La loi de Wien donne $T_s=(3\,\mathrm{mm\,K})/\lambda_{\max}$, d'où
+$$\boxed{T_s\simeq\frac{3\times10^{-3}}{1{,}08\times10^{-7}}\simeq3\times10^4\,\mathrm K}.$$
 
-Un maximum à l'échelle de $10^2\,\mathrm{nm}$ correspond donc à quelques dizaines de milliers de kelvins. **L'abscisse du maximum de Lawd 21 n'est pas fournie dans le texte** : on ne peut préciser la valeur issue du tracé.
+Cette température est cohérente avec un maximum dans l'ultraviolet lointain.
 
 ## Partie III — Estimation du rayon de la naine blanche
 
 ### Q10
 #### Solution
 
-Pour une estimation thermique, on compare $k_BT_s$ aux énergies d'ionisation. Le premier seuil correspond à $E_{i1}/k_B\simeq10^5\,\mathrm K$. Pour un maximum du continu voisin de $10^2\,\mathrm{nm}$, $k_BT_s$ est de quelques eV ; même l'énergie cinétique moyenne $3k_BT_s/2$ est alors inférieure à $11\,\mathrm{eV}$. **Le critère sommaire de l'agitation moyenne donne, à cette échelle, du carbone atomique, de degré d'ionisation 0.**
+Pour une estimation thermique, on compare $k_BT_s$ aux énergies d'ionisation. Le premier seuil correspond à $E_{i1}/k_B\simeq10^5\,\mathrm K$. Avec $T_s\simeq3\times10^4\,\mathrm K$ (Q9), $k_BT_s\simeq4\times10^{-19}\,\mathrm J\simeq3\,\mathrm{eV}$ ; même l'énergie cinétique moyenne $3k_BT_s/2\simeq4\,\mathrm{eV}$ est inférieure à $11\,\mathrm{eV}$. **Le critère sommaire de l'agitation moyenne donne du carbone atomique, de degré d'ionisation 0.**
 
-Il faut distinguer la **photoionisation** : un photon d'énergie comprise entre $E_{i1}$ inclus et $E_{i2}$ exclu peut produire $\mathrm{C}^+$, mais pas arracher un deuxième électron à cet ion. C'est notamment le cas des photons de Lyman issus de $n\ge3$. Une ionisation simple est donc possible par irradiation. Les seuils et le seul ordre de grandeur de $T_s$ ne fixent pas les proportions réelles d'atomes et d'ions en surface ; ils ne justifient pas d'y supposer le carbone entièrement ionisé comme dans le cœur.
+Il faut distinguer la **photoionisation** : un photon d'énergie comprise entre $E_{i1}$ inclus et $E_{i2}$ exclu peut produire $\mathrm{C}^+$, mais pas arracher un deuxième électron à cet ion. C'est le cas des photons de Lyman issus de $n\ge3$, d'énergie $12{,}1$ à $13{,}6\,\mathrm{eV}$ ; les photons du maximum du continu, d'énergie $hc/\lambda_{\max}\simeq11\,\mathrm{eV}$, sont au voisinage du premier seuil. Une ionisation simple est donc possible par irradiation. Les seuils et la seule valeur de $T_s$ ne fixent pas les proportions réelles d'atomes et d'ions en surface.
+
+Au cœur, $T_c\simeq10^7\,\mathrm K$ (donnée de Q23) donne $k_BT_c\simeq9\times10^2\,\mathrm{eV}>E_{i6}\simeq490\,\mathrm{eV}$ : le carbone y est entièrement ionisé, comme l'admet Q11.
 
 ### Q11
 #### Solution
@@ -140,7 +151,10 @@ $$P_e=\frac{\pi^{4/3}\hbar^2}{15m_e}\left(\frac{9M_\star}{8\pi m_p}\right)^{5/3}
 À l'équilibre, $P_e=P_{\rm grav}$. La simplification des puissances de $R_\star$ et de $M_\star$ donne
 $$\boxed{R_\star=\frac{(9\pi)^{2/3}}{8}\frac{\hbar^2}{Gm_e m_p^{5/3}M_\star^{1/3}}}.$$
 
-Pour $M_\star=10^{30}\,\mathrm{kg}$, on trouve **un rayon de l'ordre de $10^7\,\mathrm m$, soit $10^4\,\mathrm{km}$**, en accord avec l'échelle utilisée en Q1.
+Pour $M_\star=10^{30}\,\mathrm{kg}$, on a $M_\star^{1/3}=10^{10}\,\mathrm{kg^{1/3}}$ et $m_p^{5/3}=1{,}7^{5/3}\times10^{-45}$ en unités SI. L'indication $\frac18\frac{(9\pi)^{2/3}}{1{,}7^{5/3}}\simeq\frac12$ de l'énoncé absorbe le facteur numérique :
+$$\begin{aligned}R_\star&\simeq\frac12\frac{\hbar^2}{Gm_e\times10^{-45}\times10^{10}}\\&\simeq\frac12\frac{(1{,}1\times10^{-34})^2}{6{,}7\times10^{-11}\times9{,}1\times10^{-31}\times10^{-35}}\\&\simeq10^7\,\mathrm m.\end{aligned}$$
+
+On trouve **un rayon de l'ordre de $10^7\,\mathrm m$, soit $10^4\,\mathrm{km}$**, en accord avec l'échelle utilisée en Q1.
 
 ## Partie IV — Au cœur de la naine blanche
 
@@ -165,7 +179,7 @@ $$\boxed{\vec E(M)=-\frac{2e}{\varepsilon_0a^3}\vec r}.$$
 ### Q18
 #### Solution
 
-La force $6e\vec E$ est centrale ; le moment cinétique en $O$ est conservé. Le mouvement se fait dans le plan perpendiculaire à ce vecteur, ou sur une droite s'il est nul. Avec $m_c=12m_p$, le principe fondamental de la dynamique donne
+La force $6e\vec E$ est centrale ; le moment cinétique en $O$ est conservé. Le mouvement se fait dans le plan perpendiculaire à ce vecteur, ou sur une droite s'il est nul. Avec $m_c=12m_p$, le principe fondamental de la dynamique donne $12m_p\ddot{\vec r}=6e\vec E=-\dfrac{12e^2}{\varepsilon_0a^3}\vec r$, soit
 $$\ddot{\vec r}+\omega^2\vec r=\vec 0,$$
 avec
 $$\boxed{\omega=\frac{e}{\sqrt{\varepsilon_0m_pa^3}}}.$$
@@ -207,11 +221,11 @@ $$\boxed{E_{\rm qs}=\frac{\hbar\omega}{2\tanh\!\left(\hbar\omega/(2k_BT)\right)}
 ### Q22
 #### Solution
 
-Notons $\delta=\sqrt{s^2}/a$ le rapport de Lindemann. L'identification demandée est $12m_p\omega^2a^2\delta^2=E_{\rm qs}$. Il vient
-$$\boxed{\delta^2=\frac{\delta_0^2}{\tanh(\theta/T)}}.$$
+Notons $\gamma=\sqrt{s^2}/a$ le rapport de Lindemann. L'identification demandée est $12m_p\omega^2a^2\gamma^2=E_{\rm qs}$. Il vient
+$$\boxed{\gamma^2=\frac{\gamma_0^2}{\tanh(\theta/T)}}.$$
 
-On a $\delta_0^2=\hbar/(24m_p\omega a^2)$ et $\theta=\hbar\omega/(2k_B)$. Avec la pulsation de Q18 :
-$$\delta_0^2=\frac{1}{24}\frac{\hbar}{e}\sqrt{\frac{\varepsilon_0}{m_pa}},$$
+On a $\gamma_0^2=\hbar/(24m_p\omega a^2)$ et $\theta=\hbar\omega/(2k_B)$. Avec la pulsation de Q18 :
+$$\gamma_0^2=\frac{1}{24}\frac{\hbar}{e}\sqrt{\frac{\varepsilon_0}{m_pa}},$$
 $$\theta=\frac12\frac{\hbar e}{k_B\sqrt{\varepsilon_0m_pa^3}}.$$
 
 **Les constantes sont $A=1/24$ et $B=1/2$.**
@@ -219,13 +233,13 @@ $$\theta=\frac12\frac{\hbar e}{k_B\sqrt{\varepsilon_0m_pa^3}}.$$
 ### Q23
 #### Solution
 
-Pour un maximum dans l'UV lointain, $T_s\ll\theta$ : il suffit que $\lambda_{\max}$ soit grande devant $(3\,\mathrm{mm\,K})/\theta\simeq5\,\mathrm{nm}$. Ainsi $\tanh(\theta/T_s)\simeq1$ et
-$$\boxed{\delta_s\simeq\sqrt{10^{-3}}\simeq3\times10^{-2}}.$$
+À la surface, $T_s\simeq3\times10^4\,\mathrm K$ (Q9), donc $\theta/T_s\simeq2\times10^1\gg1$ et $\tanh(\theta/T_s)\simeq1$ :
+$$\boxed{\gamma_s\simeq\sqrt{10^{-3}}\simeq3\times10^{-2}}.$$
 
-Au cœur, $\theta/T_c\ll1$, donc $\tanh(\theta/T_c)\simeq\theta/T_c$. D'où
-$$\delta_c^2\simeq10^{-3}\frac{T_c}{\theta}\simeq2\times10^{-2}.$$
+Au cœur, $\theta/T_c\simeq5{,}5\times10^{-2}\ll1$, donc $\tanh(\theta/T_c)\simeq\theta/T_c$. D'où
+$$\gamma_c^2\simeq10^{-3}\frac{T_c}{\theta}\simeq2\times10^{-2}.$$
 
-**$\delta_c$ est de l'ordre de $10^{-1}$, du côté supérieur du seuil** : c'est son carré qu'il faut comparer à $10^{-2}$. Le modèle prévoit donc **un réseau solide dans les couches de surface modélisées et fondu au cœur**. Cette conclusion porte sur le matériau carboné à paramètres de réseau fixés, non sur l'atmosphère d'hydrogène.
+**$\gamma_c\simeq0{,}13$ est de l'ordre de $10^{-1}$, du côté supérieur du seuil** : c'est son carré qu'il faut comparer à $10^{-2}$. Le modèle prévoit donc **un réseau solide dans les couches de surface modélisées et fondu au cœur**. Cette conclusion porte sur le matériau carboné à paramètres de réseau fixés, non sur l'atmosphère d'hydrogène.
 
 ## Bilan
 

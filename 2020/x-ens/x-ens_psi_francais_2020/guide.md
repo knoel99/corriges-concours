@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/352aae317ca775c4a6481aee5b1917abb520dfb5#diff-1c9b52ba4200a84685ebdf07e62fa55b9608a2cf492b9fd815ee26e6960bd3fa) |
 
 ## Présentation du sujet
 
@@ -144,18 +145,18 @@ Les chapitres de Tocqueville renvoient à la quatrième partie du tome II (1840)
 | Même œuvre, chapitre VII, administration locale, presse, formes et justice | Le lieu de la décision, l’étendue du public et le délai disponible sont trois conditions concrètes de la possibilité de se faire écouter. | I.3, III.1 |
 | Philip Roth, *Le Complot contre l’Amérique*, 2004, campagne de Lindbergh et interventions de Winchell | Un candidat réduit l’éventail des choix. Un journaliste donne une audience nationale à la contestation. | I.3, II.1 |
 | Même roman, séjour de Sandy au Kentucky et mutation refusée par Herman | À l’audience accordée au témoin favorable répond le coût du refus pour le salarié. | II.2, II.3 |
-| Même roman, dernier chapitre, appel de Seldon et intervention de Bess | Les liens noués par Sandy aident à secourir celui que la dispersion a éloigné de ses anciens voisins. | III.2 |
+| Même roman, fin du récit, appel de Seldon et intervention de Bess | Les liens noués par Sandy aident à secourir celui que la dispersion a éloigné de ses anciens voisins. | III.2 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Au brouillon, partir du jugement du Charcutier sur Démos. À la fin du devoir, revenir au même personnage en précisant ce qu’il pourrait faire une fois la séance levée.
+> Au brouillon, partir du jugement du Charcutier sur Démos. À la fin du devoir, revenir à Démos en précisant ce qu’il pourrait faire une fois la séance levée.
 
 #### Solution
 
 **Introduction**
 
-Dans *Les Cavaliers* d’Aristophane, le Charcutier a un singulier motif de redouter le jugement de Démos, le vieillard qui personnifie le peuple athénien. Tant que Démos reste chez lui, le Charcutier le trouve fort avisé. Que le vieillard aille s’asseoir sur la Pnyx, où se réunit l’Assemblée, et le voilà bouche bée. Au théâtre, les citoyens d’Athènes ont ainsi le loisir de rire d’eux-mêmes en train d’écouter. Comment se fait-il qu’un homme risque de perdre son jugement à l’instant même où la cité lui demande de l’exercer ?
+Dans *Les Cavaliers* d’Aristophane (424 av. J.-C.), le Charcutier a un singulier motif de redouter le jugement de Démos, le vieillard qui personnifie le peuple athénien. Tant que Démos reste chez lui, le Charcutier le trouve fort avisé. Que le vieillard aille s’asseoir sur la Pnyx, où se réunit l’Assemblée, et le voilà bouche bée. Au théâtre, les citoyens d’Athènes ont ainsi le loisir de rire d’eux-mêmes en train d’écouter. Comment se fait-il qu’un homme risque de perdre son jugement à l’instant même où la cité lui demande de l’exercer ?
 
 « En somme, la démocratie a d’abord été une nouvelle manière de distribuer concrètement la parole, notamment pour délibérer en vue de prendre des décisions à tous les niveaux, une nouvelle manière de savoir la prendre en public mais aussi un nouveau rapport à l’écoute de l’autre. » Dans cette formule publiée en 2008 dans *Raison présente*, Philippe Breton rapproche deux actes que la langue désigne par le même verbe. Pour prendre ensemble une décision, il aurait fallu apprendre à prendre la parole. Or, dans une assemblée, à l’instant où l’un se lève pour parler, tous les autres sont invités à se taire. De leur conduite dépendrait donc, autant que de l’habileté des orateurs, l’invention politique que Breton situe aux origines de la démocratie.
 

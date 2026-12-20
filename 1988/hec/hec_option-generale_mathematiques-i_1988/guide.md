@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c91c78358ca2cb0c1160c8dd136f9b26132658f0#diff-6d9e4307cb501579b9fd5795efd72ece6f1708282bf9530900733a11f846b61d) |
 
 ## Présentation du sujet
 
@@ -207,7 +208,7 @@ $$\boxed{A(x)=c_nQ_n(x)\quad\text{pour tout }x\in\mathbb R}$$
 > Chercher une valeur de $x$ pour laquelle on connaît $A(x)$ sans connaître $P_n(x)$. Employer cette valeur dans l’identité **polynomiale**, puis seulement revenir à la fraction rationnelle.
 
 #### Solution
-**III.1(c).** Prenons $x=-\alpha^2$ : le coefficient de $P_n(x)$ dans $A(x)$ est alors nul et $A(-\alpha^2)=1$. Pour calculer le produit de l’autre membre, on sort un signe moins de chacun de ses $n$ facteurs :
+**III.1(c).** Prenons $x=-\alpha^2$ : le facteur $x+\alpha^2$, qui multiplie $P_n(x)$ dans $A(x)$, s’annule alors et $A(-\alpha^2)=1$. Pour calculer le produit de l’autre membre, on sort un signe moins de chacun de ses $n$ facteurs :
 $$Q_n(-\alpha^2)=(-1)^n\prod_{k=1}^n(\alpha^2+x_k).$$
 
 Aucun de ces facteurs n’est nul. On en déduit
@@ -256,7 +257,7 @@ $$\boxed{h'(x)=\pi-2\arctan x}$$
 #### Solution
 **III.2(c).** Sous la forme $2\arctan(1/x)$, la dérivée est strictement positive pour tout $x>0$. Ainsi $h$ est **strictement croissante**. En outre, puisque $x^2+u^2\ge x^2$, son intégrale est minorée par $2\ln x$, qui tend vers $+\infty$ en $+\infty$.
 
-À gauche, remplaçons $\arctan(1/x)$ par $\pi/2-\arctan x$ dans la formule de $h$ :
+Pour $x>0$, remplaçons $\arctan(1/x)$ par $\pi/2-\arctan x$ dans la formule de $h$ :
 $$h(x)=\ln(1+x^2)-2+\pi x-2x\arctan x.$$
 
 Le membre de droite est défini et de classe $C^1$ même en $0$. Sa restriction à $[0,+\infty[$ est donc le prolongement cherché. Sa valeur et sa dérivée à droite en $0$ sont
@@ -311,7 +312,7 @@ Le logarithme transforme le produit intervenant dans $c_n$ en une somme. Les tro
 > Identifier les deux rôles de $t$ : c’est la longueur de l’intervalle d’intégration, mais il déplace aussi le point où $F$ est évaluée dans le second terme.
 
 #### Solution
-**III.3(a), i.** Pour $0\le t\le1-a$, la définition cohérente avec l’intervalle de longueur $t$ est
+**III.3(a), i.** L’énoncé imprime $a+1$ comme borne supérieure ; c’est une coquille, car avec cette borne $F$ sortirait de $[0,1]$ dès que $a>0$, et $G(0)$ ne vaudrait pas $0$ en général, alors que III.3(a)iii en a besoin. Pour $0\le t\le1-a$, la définition cohérente avec l’intervalle de longueur $t$ est
 $$G(t)=\int_a^{a+t}F(u)\,du-tF(a+t/2).$$
 
 La dérivée de l’intégrale par rapport à sa borne mobile est $F(a+t)$. Dans le produit qui suit, le facteur $t$ contribue un terme $F(a+t/2)$ ; la dérivée de l’argument de $F$ contribue un facteur $1/2$. En tenant compte du signe moins,

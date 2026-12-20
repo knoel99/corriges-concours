@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5980d994191c11e58fe76676af54881c8f04376c#diff-0cbe7dba3b4273bebfafb35156d078f971f0b3fb828a884c64bd93d85e3de3e4) |
 
 ## Présentation du sujet
 
@@ -235,9 +236,9 @@ $$\boxed{\Delta m_4\simeq3\,\mathrm{\mu g}}$$
 
 #### Solution
 
-La poussée, qui allège un étalon d’environ $60\,\mathrm{mg}$, représente la plus grande correction. L’incertitude résiduelle dépend de la connaissance du volume des étalons et de la masse volumique de l’air. Lors d’une comparaison dans le même air, la correction différentielle est proportionnelle à la différence des volumes et s’annule pour deux volumes identiques.
+La poussée, qui allège un étalon d’environ $60\,\mathrm{mg}$, représente la plus grande correction, mais elle se corrige **facilement** : le volume de l’étalon est connu et la masse volumique de l’air se calcule, comme à la Q7, à partir de la pression et de la température mesurées. D’après la Q7(b), une correction à $10\,\mathrm{\mu g}$ près demande de connaître cette masse volumique à $1{,}7\times10^{-4}$ près. Cela revient à connaître la température à $0{,}05\,\mathrm K$ près ou la pression à $20\,\mathrm{Pa}$ près. L’incertitude résiduelle dépend de la connaissance du volume des étalons et de la masse volumique de l’air. Lors d’une comparaison dans le même air, la correction différentielle est proportionnelle à la différence des volumes et s’annule pour deux volumes identiques.
 
-L’adsorption ajoute quelques microgrammes, ordre de grandeur pertinent à la précision visée. Les écarts d’état de surface, de propreté et de pression partielle de vapeur rendent sa correction plus délicate. Les cotes fixent la masse nominale de fabrication. À cette précision, la masse réelle se détermine par comparaison avec un étalon.
+L’adsorption ajoute quelques microgrammes, ordre de grandeur pertinent à la précision visée : elle contribue donc à l’incertitude. Elle se corrige **difficilement** : les écarts d’état de surface, de propreté et de pression partielle de vapeur la rendent variable d’un étalon à l’autre. Les cotes fixent la masse nominale de fabrication. À cette précision, la masse réelle se détermine par comparaison avec un étalon.
 
 ## II — Effet Hall et mesures
 
@@ -505,7 +506,7 @@ Les chutes de force magnétomotrice s’additionnent puisque le même flux les t
 
 #### Solution
 
-Le courant continu $I$ fixe la polarisation de la sonde. Le courant $i(t)$ du bobinage crée le champ à mesurer. Avec la convention de tension de la Q18 et une sonde orientée suivant le champ de l’entrefer,
+Le courant continu $I$ fixe la polarisation de la sonde. Le courant $i(t)$ du bobinage crée le champ à mesurer. Avec la convention de tension de la Q18 et une sonde dont le plan est perpendiculaire au champ de l’entrefer (ce champ joue le rôle de $\vec B_0$),
 
 $$V_H(t)=\frac{I}{eN_s}B_e(t)$$
 
@@ -552,7 +553,7 @@ Dans le modèle de résistance effective fixe de la Q31, une composante d’ampl
 
 ## II.3 — Mesure expérimentale
 
-La figure 5 compare une résistance classique proportionnelle à $B$ et une réponse expérimentale qui présente des paliers. Les ordonnées des paliers et la pente de l’enveloppe à faible champ jouent des rôles différents dans le raisonnement.
+La figure 5 montre une réponse expérimentale qui présente des paliers, à confronter à une résistance classique proportionnelle à $B$. Les ordonnées des paliers et la pente de l’enveloppe à faible champ jouent des rôles différents dans le raisonnement.
 
 ### Q33
 
@@ -567,7 +568,7 @@ $$a_{\mathrm{cl}}=\frac{1}{eN_s}$$
 
 $$a_{\mathrm{cl}}\simeq7{,}8\times10^2\,\mathrm{\Omega\,T^{-1}}$$
 
-Sur la figure 5 du PDF, la courbe croît de façon quasi linéaire aux faibles champs, avec une pente du même ordre que la prévision classique. Elle évolue ensuite par **paliers séparés par des transitions rapides**. La résistance reste presque constante sur chaque palier malgré la variation de $B$.
+Sur la figure 5, la courbe croît de façon quasi linéaire aux faibles champs, avec une pente du même ordre que la prévision classique. Elle évolue ensuite par **paliers séparés par des transitions rapides**. La résistance reste presque constante sur chaque palier malgré la variation de $B$.
 
 ### Q34
 
@@ -600,7 +601,13 @@ $$R_u=\frac{h}{e^2}$$
 
 $$\boxed{R_u\simeq2{,}59\times10^4\,\mathrm\Omega}$$
 
-Cette résistance donne l’échelle universelle des paliers. Sur la figure 5, les niveaux proches de $6{,}5$, $8{,}6$ et $13\,\mathrm{k\Omega}$ montrent que les écarts successifs ont des hauteurs différentes.
+Cette résistance donne l’échelle universelle des paliers. Sur la figure 5, les niveaux se situent vers $6{,}5$, $8{,}6$ et $13\,\mathrm{k\Omega}$. Ils valent $R_u/4$, $R_u/3$ et $R_u/2$.
+
+Chaque palier vaut donc $R_u/\nu$ avec $\nu$ entier. L’écart entre deux paliers successifs vaut
+
+$$\frac{R_u}{\nu}-\frac{R_u}{\nu+1}=\frac{R_u}{\nu(\nu+1)}$$
+
+Il diffère d’un palier à l’autre : l’énoncé désigne par « écart entre paliers » l’échelle commune $R_u$.
 
 ### Q36
 
@@ -754,7 +761,7 @@ $$\boxed{\Gamma\simeq\frac{2k_{\mathrm B}T}{m^*\tau_0}}$$
 
 #### Solution
 
-L’autocorrélation stationnaire est paire, par translation de l’origine des temps et permutation des deux facteurs. L’exponentielle de l’énoncé est $e^{-|\tau|/\tau_0}$, comme l’indique le PDF. Avec le changement de variable $x=\tau/\tau_0$, on obtient
+L’autocorrélation stationnaire est paire, par translation de l’origine des temps et permutation des deux facteurs. L’exponentielle de l’énoncé est $e^{-|\tau|/\tau_0}$, avec la valeur absolue du retard. Avec le changement de variable $x=\tau/\tau_0$, on obtient
 
 $$S_v(f)=\frac{k_{\mathrm B}T\tau_0}{m^*}\int_{-\infty}^{+\infty}e^{-|x|}e^{-2\mathrm i\pi(f\tau_0)x}\,\mathrm dx$$
 

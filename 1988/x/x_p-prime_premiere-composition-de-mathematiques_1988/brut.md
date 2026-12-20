@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1d907f8c02010bca350aba77a66e2bca69db67e3#diff-4f6d4c6434fc886a1bf48cc33b529e1244629e1d1d434113bb126866f4ee006c) |
 
 ## Présentation du sujet
 
@@ -126,7 +127,7 @@ $$\boxed{\Phi(xy_0^{\mathsf T})=Axq_0^{\mathsf T}}.$$
 ### Q3
 #### Solution
 
-Fixons un $x_0\ne 0$ et un facteur colonne $p_0$ de $\Phi(x_0y_0^{\mathsf T})$. Par hypothèse, tout facteur colonne d’une image $\Phi(xy_0^{\mathsf T})$ non nulle est colinéaire à $p_0$. En reportant le coefficient dans le facteur ligne, on écrit chaque image sous la forme $p_0q^{\mathsf T}$, avec $q=0$ pour $x=0$.
+Fixons un $x_0\ne 0$ et un facteur colonne $p_0$ de $\Phi(x_0y_0^{\mathsf T})$. Par l’hypothèse appliquée au couple $(x_0,x)$, tout facteur colonne d’une image $\Phi(xy_0^{\mathsf T})$ non nulle est colinéaire à $p_0$. En reportant le coefficient dans le facteur ligne, on écrit chaque image sous la forme $p_0q^{\mathsf T}$, avec $q=0$ pour $x=0$.
 
 Choisissons une ligne $\ell$ telle que $\ell p_0=1$. La ligne $q^{\mathsf T}=\ell\Phi(xy_0^{\mathsf T})$ dépend linéairement de $x^{\mathsf T}$. Toute application linéaire sur les lignes est une multiplication à droite par une matrice $B$, donc $q^{\mathsf T}=x^{\mathsf T}B$. Si cette ligne s’annule, la conservation du rang donne $x=0$. Il s’ensuit que $B^{\mathsf T}$, puis $B$, est inversible. Ainsi
 
@@ -160,7 +161,7 @@ $$\boxed{\Phi(xy^{\mathsf T})=\lambda Axq_0^{\mathsf T}}.$$
 ### Q5.b
 #### Solution
 
-Pour $y$ indépendant de $y_0$, II.2 et II.3 donnent les deux types de restriction possibles avec $y$ fixé. Le type de II.3 est exclu par II.4, car $y_0$ réalise déjà le type de II.2. Il existe donc une matrice inversible $A_y$ et un vecteur $q\ne 0$ tels que
+Pour $y$ indépendant de $y_0$, deux cas seulement. Ou bien il existe $x_1,x_2$ non nuls dont les facteurs colonnes $p_1,p_2$ sont libres (II.2.b : un facteur ligne $q$ fixe) ; ou bien $p_1,p_2$ sont liés quels que soient $x_1,x_2$ (II.3 : un facteur colonne $p$ fixe). Le second cas est exclu par II.4, car $y_0$ réalise déjà le premier (II.2.c). Le premier cas donne donc, comme en II.2.c, une matrice inversible $A_y$ et un vecteur $q\ne 0$ tels que
 
 $$\boxed{\Phi(xy^{\mathsf T})=A_yxq^{\mathsf T}}.$$
 

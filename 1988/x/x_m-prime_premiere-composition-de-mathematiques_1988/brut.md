@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4097c9b31984e6ba6e8a30d77a03bf9220f29626#diff-7c133cff7c986e7079a2a8052fd31290515a740cafa775ace5a4b6df7ea97e9f) |
 
 ## Présentation du sujet
 
@@ -62,7 +63,7 @@ Si $s\notin\operatorname{sp}X$, alors $\Gamma(X)$ est inversible et son rang est
 
 Lorsque $s$ est une valeur propre non nulle, le spectre au sens de l’énoncé peut laisser la comparaison indéterminée. En dimension $4$, prenons $D=\operatorname{diag}(0,1,1,-1)$ et $D'=D+E_{23}$. Les deux matrices sont triangulaires de même diagonale, de trace $1$ et de rang $3$.
 
-Le noyau de $D-I$ est de dimension $2$. Celui de $D'-I$ est de dimension $1$. Il s’ensuit que $\operatorname{rg}\Gamma(D)=2$ et $\operatorname{rg}\Gamma(D')=3$.
+Le noyau de $D-I$ est de dimension $2$. Celui de $D'-I$ est de dimension $1$. Les noyaux de $D$ et de $D'$ sont tous deux la droite $\mathbb C e_1$ : $d_0=1$ dans les deux cas. Il s’ensuit que $\operatorname{rg}\Gamma(D)=3+1-2=2$ et $\operatorname{rg}\Gamma(D')=3+1-1=3$.
 
 ### Q4
 
@@ -112,7 +113,7 @@ Elles sont indépendantes, car $Xu$ parcourt tout le plan image. On obtient **$X
 
 La matrice $xy^{\mathsf T}$ a rang $1$, tout comme son image par $\Phi$. La Q5.a donne $\Phi(xy^{\mathsf T})=pq^{\mathsf T}$ avec $p,q\ne 0$.
 
-Dans toute autre écriture, le premier facteur engendre la même droite image, donc vaut $\lambda p$ pour un certain $\lambda\in\mathbb C^*$. L’égalité des matrices impose alors que le second facteur vaille $\lambda^{-1}q$. **Les couples possibles sont exactement les $(\lambda p,\lambda^{-1}q)$ pour $\lambda\ne 0$.**
+Dans toute autre écriture, le premier facteur engendre la même droite image, donc vaut $\lambda p$ pour un certain $\lambda\in\mathbb C^*$. L’égalité des matrices impose alors que le second facteur vaille $\lambda^{-1}q$. **Le couple n’est donc pas unique : les couples possibles sont exactement les $(\lambda p,\lambda^{-1}q)$ pour $\lambda\ne 0$.**
 
 ### Q6.b
 

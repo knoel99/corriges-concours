@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8645f35129bda2483c9d7224cb37dc15ca260027#diff-b2002154113e8613a3539597a59593f05bdb646aad2437da9ceda92225a7c989) |
 
 ## Présentation du sujet
 
-L’écrit des ENS Paris-Saclay et Rennes comporte un résumé de 250 mots et un commentaire imposé sur les libertés et la protection d’autrui.
+L’épreuve écrite de français et culture générale du cycle master de mathématiques des ENS Paris-Saclay et Rennes comporte, selon la notice, un résumé de 250 mots et un commentaire imposé sur les libertés et la protection d’autrui.
 
 **Corrigé partiel.** La notice disponible ne reproduit ni le texte à résumer ni le libellé du commentaire. La rédaction proposée pour le second exercice porte sur le seul thème indiqué, sans prétendre restituer la question du concours.
 
@@ -17,7 +18,7 @@ L’écrit des ENS Paris-Saclay et Rennes comporte un résumé de 250 mots et un
 ### Q1
 #### Solution
 
-Le résumé doit compter **250 mots**. Il manque le passage qui permettrait d’en restituer les idées, l’ordre et les nuances. Le thème du commentaire ne permet pas de reconstituer le résumé.
+La longueur demandée pour le résumé est de **250 mots**, sans tolérance connue. Il manque le passage qui permettrait d’en restituer les idées, l’ordre et les nuances. Le thème du commentaire ne permet pas de reconstituer le résumé.
 
 ## Commentaire imposé
 
