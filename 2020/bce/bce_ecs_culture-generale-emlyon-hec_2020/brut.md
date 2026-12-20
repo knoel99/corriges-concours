@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_ecs_culture-generale-emlyon-hec_2020/brut.md) |
 
 **Problématique** : Comment faire du désir le principe d’une vie commune durable si, pour accorder les désirs, il faut des institutions qui risquent de nous dicter ce que nous devons désirer ?
 

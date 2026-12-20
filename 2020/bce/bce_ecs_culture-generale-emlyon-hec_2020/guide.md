@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_ecs_culture-generale-emlyon-hec_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -35,6 +36,8 @@ On peut réserver 25 minutes à l’analyse de la formule et à la recherche d�
 **Du désir** autorise plusieurs constructions. Si l’on civilise le désir, il subit un travail de transformation. Si le désir engendre une civilisation, il en est une force créatrice. Une civilisation peut enfin se donner pour fin de cultiver chez ses membres la faculté de désirer. Les deux dernières lectures doivent être distinguées avec soin. Un pouvoir qui tirerait toute sa force des aspirations de ses sujets pourrait avoir grand intérêt à les diriger.
 
 L’énoncé ne délimite aucune aire géographique ni aucune époque. Le recours à la philosophie, à la littérature et à l’histoire sociale permet de varier les preuves. Une expérience de pensée explore une possibilité. L’histoire d’une institution en établit la réalisation sur un terrain délimité. La France des grands magasins fournit ici un cas parmi d’autres.
+
+**Ce qui serait hors sujet.** Un exposé général sur la nature du désir, une discussion de la seule opportunité de satisfaire ses envies ou un réquisitoire contre la société de consommation traiteraient un autre sujet. La question porte sur le rapport entre le désir et ce qui rend une vie commune durable : usages, œuvres et institutions.
 
 > [!METHODE]
 > Au brouillon, donner un verbe à chacun des deux noms. Écrire une phrase où *civilisation* commande le verbe et une autre où *désir* le commande. Entourer ensuite le verbe qui demanderait le plus de preuves. Est-ce *limiter*, *engendrer*, *entretenir* ou *servir* ?
@@ -73,7 +76,7 @@ Une chronologie des mœurs laisserait entière la question de la possibilité. L
 
 - **I.1 — Distinguer l’accord sur le bien et l’accord sur son partage.** Chez Hobbes, deux hommes qui se jugent également capables d’atteindre une même fin ont chacun de bonnes raisons d’espérer. Si un seul peut jouir de la chose, l’autre devient un obstacle. Préciser aussitôt la condition d’exclusion. Sans elle, l’argument vaudrait même pour deux amis qui aimeraient écouter le même concert. Pour répondre à l’objection de l’abondance, passer d’un bien que l’on pourrait produire en plus grande quantité au désir de prééminence. Il entre dans la définition de la première place qu’on y devance les autres.
 - **I.2 — Rendre possible une attente légitime.** Un désir de paix peut conduire les rivaux à s’accorder. Chez Hobbes, le problème resurgit quand l’un doit s’acquitter le premier de ce qu’il a promis et a des raisons de craindre la défection du second. Montrer alors pourquoi tous deux peuvent souhaiter une autorité qui les oblige. Reprendre l’amorce de Zola sous cet angle. La cliente hésite aujourd’hui. Pour qu’elle se décide, elle doit déjà pouvoir compter sur ce que fera le vendeur lorsqu’elle reviendra.
-- **I.3 — Élargir le cercle des attachements.** La pacification des échanges laisse à expliquer la force des liens entre des millions d’inconnus. Essayer l’hypothèse la plus favorable au désir en prenant l’amour partagé. Au chapitre V de *Malaise dans la civilisation*, Freud fait apparaître une tension entre l’intensité du lien amoureux et l’étendue des liens sociaux. Deux amants comblés peuvent se désintéresser du monde. La civilisation doit détourner une part de l’énergie libidinale vers des liens plus larges et contenir l’agressivité. Distinguer ces deux tâches permet de comprendre que l’institution travaille aussi avec les forces qu’elle limite.
+- **I.3 — Élargir le cercle des attachements.** La pacification des échanges laisse à expliquer la force des liens entre des millions d’inconnus. Essayer l’hypothèse la plus favorable au désir en prenant l’amour partagé. Aux chapitres IV et V de *Malaise dans la civilisation*, Freud fait apparaître une tension entre l’intensité du lien amoureux et l’étendue des liens sociaux. Deux amants comblés peuvent se désintéresser du monde. La civilisation doit détourner une part de l’énergie libidinale vers des liens plus larges et contenir l’agressivité. Distinguer ces deux tâches permet de comprendre que l’institution travaille aussi avec les forces qu’elle limite.
 - *Transition* — Une règle peut rendre prévisible la conduite d’un étranger. D’où vient que je puisse, en outre, tenir à lui et me soucier des générations qui me succéderont ?
 
 **Rappel de cours.** L’état de nature chez Hobbes se définit ici par l’absence de pouvoir commun capable de garantir les engagements. La rivalité s’explique à partir d’une situation. Il est inutile de prêter à l’auteur une thèse sur la méchanceté innée des hommes. Chez Freud, un attachement peut conserver son énergie affective alors que son but sexuel direct est inhibé. L’amitié aide à concevoir cette transformation.
@@ -128,7 +131,7 @@ Une chronologie des mœurs laisserait entière la question de la possibilité. L
 | Sigmund Freud, *Malaise dans la civilisation* (1930), chap. IV et V | L’amour peut unir deux êtres en les isolant. La communauté mobilise une part de cette énergie pour étendre les liens affectifs. | I.3 et transition |
 | Platon, *Le Banquet* (IVe siècle av. J.-C.), 206a à 209e | Le désir de posséder le bien pour toujours éclaire la fécondité de l’âme. Les lois de Solon survivent à leur auteur. | II.1 |
 | Gilles Lipovetsky, *Le Bonheur paradoxal. Essai sur la société d’hyperconsommation* (2006) | La recherche de satisfactions personnelles donne à la consommation des domaines d’expansion qui dépassent la rivalité de prestige. | II.2 |
-| Aldous Huxley, *Le Meilleur des mondes* (1932), chap. II | Dans le Londres du roman, le plaisir de la promenade est jugé selon la dépense qu’il occasionne. | II.3 et reprise en III.1 |
+| Aldous Huxley, *Le Meilleur des mondes* (1932), chap. II | Dans le Londres du roman, le goût de la campagne est jugé d’après la consommation qu’il suscite : le paysage est gratuit, les sports de plein air exigent transport et équipement. | II.3 et reprise en III.1 |
 | Baruch Spinoza, *Éthique* (1677), III, proposition 9, scolie, et définition des affects I, puis IV, propositions 28, 36 et 37 | Le désir fonde nos jugements de valeur. Lorsqu’il exprime notre raison, il peut nous porter vers un bien commun. | III.2 |
 | Bibliothèque publique d’information, Centre Pompidou, Paris, ouverture en 1977 | La gratuité et le libre accès aux collections répondent à deux obstacles différents, le coût et l’ignorance de ce que l’on pourrait chercher. | III.3 |
 | France, loi du 20 juin 1936 sur les congés payés | Après un an de services continus, les salariés visés disposent de deux semaines de congé payé dont l’emploi reste ouvert. | III.4 |
@@ -168,6 +171,6 @@ Oui, il peut y avoir une civilisation du désir. Si chacun prétendait faire de 
 
 ## Bilan
 
-Pour vérifier le plan, reprendre une même question à trois moments du devoir. **Qui peut changer d’avis, et à quelles conditions ?** La cliente le peut parce que le vendeur tient sa parole. Le promeneur de Huxley a été formé pour que son goût ne déjoue jamais le calcul des dirigeants. Le lecteur peut changer de projet parce qu’il dispose de livres, de temps et de la liberté d’en user.
+Pour vérifier le plan, reprendre une même question à trois moments du devoir. **Qui peut changer d’avis, et à quelles conditions ?** La cliente le peut parce que le vendeur tient sa parole. Le citoyen conditionné de Huxley a été formé pour que son goût ne déjoue jamais le calcul des dirigeants. Le lecteur peut changer de projet parce qu’il dispose de livres, de temps et de la liberté d’en user.
 
 Pour réviser, rapprocher le bien exclusif de Hobbes et le bien commun de Spinoza, puis expliquer comment, chez Diotime, le désir se rapporte à l’avenir. À titre d’exercice, reprendre ces distinctions pour traiter *Peut-on apprendre à désirer ?* ou *Le désir de l’autre est-il un obstacle au mien ?* Dans chaque cas, chercher quel détail de l’exemple doit changer avec le sujet.
