@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7939b5eb2e0d3eda902ad87c3f476f94de9b41be#diff-083e3eb9ec0a43a7edb4543dc46e3e511a35add03a77ad3a7300c533c6ea2fbd) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/bce/bce_bel_synthese-de-textes-escp-hec_2026/brut.md) |
 
 **Problématique** : Comment la traduction peut-elle rapprocher les langues sans effacer leurs différences ?
 
@@ -19,6 +20,6 @@ Que permet alors la traduction ? Elle met en évidence, selon Yannic, la diversi
 
 * * *
 
-Quelles limites rencontre ce rapprochement ? Pour Benjamin, la réconciliation des langues reste un horizon. Si l’œuvre survit en se transformant, le renouvellement de la langue du traducteur condamne sa traduction à disparaître. Yannic et Larsonneur redoutent, quant à eux, que la multiplication des échanges internationaux ne favorise l’uniformité. (250) Selon Yannic, le plurilinguisme ne garantit pas la coexistence des cultures, d’autant que la conquête de nouveaux marchés favorise des traductions simplifiées. Larsonneur observe que les plateformes privilégient désormais les clics aux dépens de la fidélité. En simplifiant leurs requêtes pour les machines, les usagers eux-mêmes uniformisent leur expression. (300)
+Quelles limites rencontre ce rapprochement ? Pour Benjamin, la réconciliation des langues reste un horizon. Si l’œuvre survit en se transformant, le renouvellement de la langue du traducteur condamne sa traduction à disparaître. Yannic et Larsonneur redoutent, quant à eux, que la multiplication des échanges internationaux ne favorise l’uniformité. (250) Selon Yannic, le multilinguisme ne garantit pas la coexistence des cultures, d’autant que la conquête de nouveaux marchés favorise des traductions simplifiées. Larsonneur observe que les plateformes privilégient désormais les clics aux dépens de la fidélité. En simplifiant leurs requêtes pour les machines, les usagers eux-mêmes uniformisent leur expression. (300)
 
 *(300 mots)*
