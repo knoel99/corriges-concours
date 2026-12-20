@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_histoire-geographie-emc_2018/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d83bf3dcec1c526cd33e31dac3189bafe0c4110a#diff-adeb2c0276bc135457c7fa77a7fbe6ae838e3652f40cc4627cf8bff2309e5b12) |
 
 ## Présentation du sujet
 
