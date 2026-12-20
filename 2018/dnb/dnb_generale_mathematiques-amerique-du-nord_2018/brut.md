@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_mathematiques-amerique-du-nord_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -61,7 +62,7 @@ $$
 3. Prolonger les côtés sur les demi-droites $[AD)$ et $[AE)$. Le cercle de centre $A$ et de rayon 9 cm coupe la première en $B$ et la seconde en $C$.
 4. Tracer par $F$ la parallèle à $(DE)$. Son intersection avec $[AE]$ est **le point $G$**. Conserver le segment $[FG]$.
 
-Voici les positions obtenues sur papier millimétré, avec $[AC)$ horizontale vers la droite et $B$ en dessous. Les déplacements se lisent en millimètres à partir de $A$.
+Voici les positions à reporter sur papier millimétré (valeurs calculées à partir des longueurs), avec $[AC)$ horizontale vers la droite et $B$ en dessous. Les déplacements se lisent en millimètres à partir de $A$.
 
 ```text
 Point            A   G   E   C   F   D   B
@@ -104,7 +105,8 @@ On en déduit
 $$
 \begin{aligned}
 FG &= \frac{DE\times AF}{AD} \\
-   &= \frac{5{,}6\times 2{,}5}{7}
+   &= \frac{5{,}6\times 2{,}5}{7} \\
+   &= \frac{14}{7}
 \end{aligned}
 $$
 
@@ -313,7 +315,7 @@ On retrouve le membre de droite. **Le nombre $-5$ est donc une solution.**
 
 **3 b)** La fonction $f$ définie par $f(x)=-3x+1{,}5$ est affine. Son coefficient directeur vaut $-3$, donc sa droite descend de gauche à droite. Seule la droite $(d_2)$ descend.
 
-On vérifie en outre que $f(0)=1{,}5$ et que $f(0{,}5)=0$. La droite du graphique B coupe bien l’axe des ordonnées à 1,5 et celui des abscisses à 0,5.
+On vérifie en outre que $f(0)=1{,}5$ et que $f(0{,}5)=-3\times 0{,}5+1{,}5=0$. La droite du graphique B coupe bien l’axe des ordonnées à 1,5 et celui des abscisses à 0,5.
 
 ## Exercice 8 (6 points)
 
@@ -321,7 +323,7 @@ On vérifie en outre que $f(0)=1{,}5$ et que $f(0{,}5)=0$. La droite du graphiqu
 
 #### Solution
 
-Sur les 115,2 Mo, 9,7 Mo sont déjà téléchargés. Il reste donc $115{,}2-9{,}7=105{,}5$ Mo. On divise cette quantité par la vitesse constante de 1,3 Mo/s pour obtenir la durée restante.
+**Question unique.** Sur les 115,2 Mo, 9,7 Mo sont déjà téléchargés. Il reste donc $115{,}2-9{,}7=105{,}5$ Mo. On divise cette quantité par la vitesse constante de 1,3 Mo/s pour obtenir la durée restante.
 
 $$
 \begin{aligned}
