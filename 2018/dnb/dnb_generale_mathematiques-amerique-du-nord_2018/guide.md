@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_mathematiques-amerique-du-nord_2018/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6d1a97140d6d9e7d583a6d7e4c8a8b80ea42c046#diff-335d048dbd12c6f34470d79cd33362d512181f6f2ce6bb401e72a1c31010e95b) |
 
 ## Présentation du sujet
 
