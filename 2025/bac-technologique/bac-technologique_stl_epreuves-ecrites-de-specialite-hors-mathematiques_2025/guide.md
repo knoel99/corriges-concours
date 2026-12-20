@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bac-technologique/bac-technologique_stl_epreuves-ecrites-de-specialite-hors-mathematiques_2025/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/62d4b3f8c6666debfda6949e018588b7792e503f#diff-37077a93404604a71588489ff4a93c5f03968e6962dd569511aeefaaeb3ed4d3) |
 
 ## Présentation du sujet
 
