@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e51-bts-cim-juin-e51-td-2019_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -15,7 +16,7 @@ Le travail demandé compte **19 questions**, réparties en sept parties et deux 
 - **Problématique du support** (parties 1 à 5). Le support A du canon est aujourd'hui injecté à l'unité avec ses quatre plots de connectique surmoulés. On étudie son injection sans les plots dans un moule à huit empreintes, les plots étant posés avant le soudage de la carte électronique : mise en grappe et coût (partie 1), comparaison économique (partie 2), choix de la presse (partie 3), position du seuil d'injection (partie 4), logement du nouveau plot, éjection tubulaire et fabrication d'une broche du moule (partie 5).
 - **Problématique de la lame ressort** (parties 6 et 7). Choix du matériau, puis angle de cambrage compte tenu du retour élastique.
 
-**Sources et limites.** Les deux pages du travail demandé ne portent aucune donnée chiffrée : les valeurs utilisées viennent du dossier technique de la session (DT1 à DT12). Les documents réponses DR1 à DR8 sont des feuilles de tracé : les dessins demandés sont décrits (construction, cotes, croquis de principe hors échelle). Deux valeurs se relèvent sur des tracés à l'échelle et sont reprises de la proposition officielle de corrigé : la distance de 11,5 mm entre empreintes (Q1.2) et les longueurs des éjecteurs (Q5.2).
+**Sources et limites.** Le travail demandé ne porte que quelques valeurs (8 mm entre pièces, grappe de 8 pièces, cambrage à 97°) : les autres valeurs viennent du dossier technique de la session (DT1 à DT12). Les documents réponses DR1 à DR8 sont des feuilles de tracé : les dessins demandés sont décrits (construction, cotes, croquis de principe hors échelle). Deux valeurs se relèvent sur des tracés à l'échelle et sont reprises de la proposition officielle de corrigé : la distance de 11,5 mm entre empreintes (Q1.2) et les longueurs des éjecteurs (Q5.2).
 
 ## Problématique du support
 
@@ -311,7 +312,7 @@ $$\boxed{D_{\text{puits}} = 3{,}50\ \text{mm}}$$
 - **jeu de centrage d'au plus 0,1 mm** entre l'embase Ø2,40 et son trou (trou Ø2,50, soit 0,05 mm au rayon). C'est lui qui positionne le plot et présente la queue en face du trou de la carte ;
 - **jeu axial J positif** entre l'extrémité de l'embase et le plan d'appui de la carte : la carte électronique doit porter sur le support, pas sur les plots. L'épaisseur du fond sous la collerette vaut donc 0,75 + J.
 
-Tracé à l'échelle : chaque cote est multipliée par l'échelle du DR6 (à l'échelle 10:1, la collerette Ø2,90 se dessine sur 29 mm).
+Tracé à l'échelle : chaque cote est multipliée par l'échelle imprimée sur le DR6 (par exemple 10:1 : la collerette Ø2,90 se dessine alors sur 29 mm).
 
 ### Q5.2
 
@@ -415,6 +416,37 @@ Op. 5 - assemblage : insert 2 goupillé dans le corps 1, coupe
    └────┤                             │
         └─────────────────────────────┘
         │ 3,50 │        24,00         │      o : goupille
+```
+
+Croquis des opérations 3, 4 et 6 (début et fin, à refaire sur la copie) :
+
+```text
+Op. 3 - fraisage de l'insert 2, vue de côté
+  début : bloc brut
+  ┌──────────────────────────────┐
+  │                              │
+  └──────────────────────────────┘
+  fin : bloc à deux faces parallèles, H = 24,00
+  ┌──────────────┐
+  │              │
+  └──────────────┘
+
+Op. 4 - contournage au fil de l'insert 2, vue en bout
+  début : bloc de section rectangulaire
+  ┌──────────────┐
+  │              │
+  └──────────────┘
+  fin : prisme au profil complémentaire de la découpe, sans jeu
+  ┌──────────────┐
+  │ ░░░░░░░░░░░░ │
+  └──────────────┘
+
+Op. 6 - contrôle au projecteur de profil, broche assemblée, vue de côté
+  début : broche assemblée
+  ═════════════════════════════════════
+  fin : rainure contrôlée, profondeur 6,00 depuis l'extrémité
+  ═════════════════════════════════════
+  ├──────┤ 6,00
 ```
 
 Variantes. Si la rainure traverse le corps de part en part, celui-ci est remplacé par deux demi-coquilles découpées au fil, et la broche comporte trois éléments goupillés. La zone de matière laissée par le rayon du fil dans les angles est admise par le dessin de définition ; à défaut, on la supprime par une reprise locale.
