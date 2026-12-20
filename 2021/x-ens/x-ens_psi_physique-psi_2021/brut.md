@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_psi_physique-psi_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/850758e2d20c4b8571a7cbf876ac43efc77a38f7#diff-f185d1f7d777883860befff28717a24fecada238dd3405465e064c7b4b0c6261) |
 
 ## Présentation du sujet
 
