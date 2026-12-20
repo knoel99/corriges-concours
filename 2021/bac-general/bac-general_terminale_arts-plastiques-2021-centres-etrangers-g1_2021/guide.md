@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_arts-plastiques-2021-centres-etrangers-g1_2021/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5b2743b76ad6faebd68991b7ba6ad99a1ef2adce#diff-819a6552efa8ac7512e70733f07096cbc9428459c3bd94aa5d53140a475e4ccc) |
 
 ## Présentation du sujet
 
