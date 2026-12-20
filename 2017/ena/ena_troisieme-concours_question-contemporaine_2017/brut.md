@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_troisieme-concours_question-contemporaine_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a8406df468de507ed9a65a8fd6b52b9a064c4353#diff-80dd96897c286258ed097235184a590d09f90d3e6835a1bf7af7d7676516cb30) |
 
 **Problématique** : Comment l’État peut-il répondre des conditions qui permettent à des personnes qui ne se sont pas choisies de faire société, sans décider à leur place de la vie qu’elles entendent mener ensemble ?
 
