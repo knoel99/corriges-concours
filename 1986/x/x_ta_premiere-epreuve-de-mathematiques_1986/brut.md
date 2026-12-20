@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_ta_premiere-epreuve-de-mathematiques_1986/brut.md) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@ Si $|x|>1$, le dénominateur a un unique zéro $\theta=\arccos(1/x)$ sur $]0,\pi
 
 Si $\cos(n\theta)\ne 0$, l’intégrande est équivalent à $\cos(n\theta)/(x\sin\theta\,(t-\theta))$ et les intégrales de part et d’autre de $\theta$ divergent.
 
-Si $\cos(n\theta)=0$, le quotient se prolonge par continuité en $\theta$ avec la valeur $-n\sin(n\theta)/(x\sin\theta)$.
+Si $\cos(n\theta)=0$, le quotient se prolonge par continuité en $\theta$ avec la valeur $-n\sin(n\theta)/(x\sin\theta)$. L’intégrale converge alors, l’intégrande étant continu sur $[0,\pi]$.
 
 Pour $n\ge 1$, les zéros de $\cos(nt)$ dans $]0,\pi[$ sont les angles suivants, pour $k$ allant de $1$ à $n$.
 
@@ -174,7 +175,7 @@ $$
 
 Soit $|y|>1$, $h=1/y$ et $F(h)=\sum_{j=0}^{\infty}S_{p+1+j}(t)h^j$. La borne $|S_m(t)|\le m+1$ assure la convergence absolue.
 
-Par la récurrence, le produit $D_t(h)F(h)$ n’a de termes que de degrés $0$ et $1$. Le coefficient de $h$ vaut $S_{p+2}(t)-2\cos t\,S_{p+1}(t)$, soit $-S_p(t)$.
+Par la récurrence, le produit $D_t(h)F(h)$ n’a de termes que de degrés $0$ et $1$. Le terme constant vaut $S_{p+1}(t)$, et le coefficient de $h$ vaut $S_{p+2}(t)-2\cos t\,S_{p+1}(t)$, soit $-S_p(t)$.
 
 Comme $D_t(y)=y^2D_t(h)$ et que la somme demandée vaut $hF(h)$, le produit cherché, pour $0<t<\pi$, est
 
@@ -189,7 +190,7 @@ $$
 \frac{y^{p+2}}{D_t(y)}=\sum_{m=0}^{\infty}S_m(t)y^{p-m}.
 $$
 
-On sépare les termes d’indices $0$ à $p$ et on multiplie par $D_t(y)$. D’après a), le produit avec la queue vaut $S_{p+1}(t)y-S_p(t)$. Le calcul par récurrence de a) vaut pour tout $t$ réel avec les coefficients $S_m$ de Q3a.
+On sépare les termes d’indices $0$ à $p$ et on multiplie par $D_t(y)$. D’après a), le produit avec la queue vaut $S_{p+1}(t)y-S_p(t)$. Ce calcul ne repose que sur la récurrence des $S_m$ : il vaut donc pour tout $t$ réel, y compris $t\in\pi\mathbb Z$, où la forme en sinus n’a pas de sens.
 
 Comme l’égalité polynomiale obtenue vaut pour tout $y>1$, elle vaut identiquement. Le premier polynôme est donné en puissances décroissantes et le second est de degré inférieur à $2$. Ce sont le quotient et le reste,
 
@@ -250,9 +251,9 @@ $$
 \boxed{I_n(x)=\pi\sum_{j=0}^{\infty}\binom{n+2j}{j}\left(\frac{x}{2}\right)^{n+2j}.}
 $$
 
-Le rayon vaut $1$, puisque la série converge pour $|x|<1$ et que Q2 donne $I_n(x)\to+\infty$ quand $x\to1^-$.
+Le rayon vaut $1$ : il est au moins $1$ puisque la série converge pour $|x|<1$, et s’il était supérieur à $1$, la somme serait continue en $1$, donc bornée au voisinage de $1$, alors que Q2 donne $I_n(x)\to+\infty$ quand $x\to1^-$.
 
-**c) Suite et limite.** Pour $0<x<1$, la formule de Q2 donne une suite géométrique de raison $r\in]0,1[$. **Elle décroît strictement vers $0$.** Pour $n$ fixé, on a
+**c) Suite et limite.** Pour $0<x<1$, la formule de Q2 donne une suite géométrique de raison $r\in]0,1[$, car $r=x/(1+s)<x<1$. **Elle décroît strictement vers $0$.** Pour $n$ fixé, on a
 
 $$
 I_n(x)-I_{n+1}(x)=\pi r^n\frac{1-r}{s}.
@@ -293,7 +294,7 @@ $$
 \frac{I_n(4/5)}{\pi}=\frac{5}{3\cdot 2^n}.
 $$
 
-Le tracé ci-dessous utilise l’ordonnée $I_n(x)/\pi$. Les lettres $A$ à $E$ repèrent respectivement les indices $0$ à $4$. Les deux verticales latérales matérialisent les asymptotes. L’astérisque signale plusieurs courbes dans une même case du dessin.
+Le tracé ci-dessous utilise l’ordonnée $I_n(x)/\pi$. Les lettres $A$ à $E$ repèrent respectivement les indices $0$ à $4$. Les deux verticales latérales matérialisent les asymptotes $x=\pm1$, et la verticale centrale l’axe $x=0$. L’astérisque signale plusieurs courbes dans une même case du dessin.
 
 ```text
  2.4 |* AA                               |                               AAB*|
