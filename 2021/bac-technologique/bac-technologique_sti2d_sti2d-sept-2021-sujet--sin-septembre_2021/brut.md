@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_sti2d_sti2d-sept-2021-sujet--sin-septembre_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -267,21 +268,21 @@ Il faut **six mises en marche** pour atteindre $420\,\mathrm g$ si l’on fait c
 
 #### Solution
 
-À $\lambda_{\mathrm{réf}}=1{,}3$, le DT9 donne **$A/G \approx 7{,}7$**. Pour $75\,\mathrm g$ de granulés, soit $0{,}075\,\mathrm{kg}$, on obtient
+À $\lambda_{\mathrm{réf}}=1{,}3$, le DT9 donne **$A/G \approx 7{,}8$** (la droite du DT9 suit $A/G \approx 6\lambda$). Pour $75\,\mathrm g$ de granulés, soit $0{,}075\,\mathrm{kg}$, on obtient
 
 $$m_{\mathrm{air}} = \frac{A}{G}\,m_{\text{granulés}}$$
 
-$$m_{\mathrm{air}} \approx 7{,}7 \times 0{,}075\,\mathrm{kg}$$
+$$m_{\mathrm{air}} \approx 7{,}8 \times 0{,}075\,\mathrm{kg}$$
 
-$$\boxed{m_{\mathrm{air}} \approx 0{,}58\,\mathrm{kg}}$$
+$$\boxed{m_{\mathrm{air}} \approx 0{,}585\,\mathrm{kg}}$$
 
 Le volume d’air correspondant est donné par
 
 $$V_{\mathrm{air}} = \frac{m_{\mathrm{air}}}{\rho_{\mathrm{air}}}$$
 
-$$V_{\mathrm{air}} \approx \frac{0{,}5775}{1{,}204}\,\mathrm{m^3}$$
+$$V_{\mathrm{air}} \approx \frac{0{,}585}{1{,}204}\,\mathrm{m^3}$$
 
-$$\boxed{V_{\mathrm{air}} \approx 0{,}48\,\mathrm{m^3}}$$
+$$\boxed{V_{\mathrm{air}} \approx 0{,}486\,\mathrm{m^3}}$$
 
 ### Q4.9
 
@@ -291,9 +292,9 @@ Le débit horaire s’obtient en rapportant ce volume à un cycle de $20\,\mathr
 
 $$D_{\mathrm{air}} = \frac{V_{\mathrm{air}}}{t_{\mathrm{cycle}}}$$
 
-$$D_{\mathrm{air}} \approx \frac{0{,}480}{20/3\,600}\,\mathrm{m^3\,h^{-1}}$$
+$$D_{\mathrm{air}} \approx \frac{0{,}486}{20/3\,600}\,\mathrm{m^3\,h^{-1}}$$
 
-$$\boxed{D_{\mathrm{air}} \approx 86\,\mathrm{m^3\,h^{-1}}}$$
+$$\boxed{D_{\mathrm{air}} \approx 87\,\mathrm{m^3\,h^{-1}}}$$
 
 Le maximum indiqué par le DT3 est $290\,\mathrm{m^3\,h^{-1}}$. **Le moto-ventilateur peut fournir le débit demandé.**
 
