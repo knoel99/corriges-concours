@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-de-nouvelle-caledonie-sti2d-au-format-pdf-pour-une-lecture-rapide_2015/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/11359ec9f65bc44e0f97f747ab9a1fef96efe36c#diff-6faa421be4b6a49686b523031e53345651feb42654de19577cc361cd2578eb62) |
 
 ## Présentation du sujet
 
