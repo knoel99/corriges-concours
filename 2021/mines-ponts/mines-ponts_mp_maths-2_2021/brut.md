@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_mp_maths-2_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a48c6b39c7d5151371da658813b0577bf1bfee55#diff-f20c7aa703a61a9343b556111dd340de63fc376d639f89d298e9347e39e5d2a8) |
 
 ## Présentation du sujet
 
