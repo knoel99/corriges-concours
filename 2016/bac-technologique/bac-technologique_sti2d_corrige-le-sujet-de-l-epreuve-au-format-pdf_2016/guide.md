@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2016/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2016/guide.md) |
 
 ## Présentation du sujet
 
@@ -190,11 +191,7 @@ Le poids de l'auge de longueur $L$ est $P_{\mathrm{auge}}=p_{\mathrm{auge}}L$. A
 | Structure et eau à l'appui bas | 208 | 0 | 208 |
 | **Total retenu** | **environ 2 600** | **1 100** | **1 500** |
 
-La somme de la colonne des charges vaut 2 599 kN avec les valeurs affichées. Sur le croquis du DR2, la force de l'eau de 60 kN est dirigée selon l'axe de la vis, incliné de 35°. En ajoutant le poids de 130 kN, la charge verticale de la vis sur la structure vaut
-
-$$F_{\mathrm{verticale}}=\bigl(130+60\sin(35^\circ)\bigr)\ \mathrm{kN}$$
-
-On obtient environ 164,4 kN, soit 164 kN arrondis au total. Les deux projections relevées et arrondies séparément donnent 165 kN lorsqu'on les additionne.
+La somme de la colonne des charges vaut 2 599 kN avec les valeurs affichées. La ligne « action de la vis » est déjà renseignée au DR3 : 164 kN, dont 46 kN en appui haut et 119 kN en appui bas. C'est la projection verticale de la résultante $\vec R$ du poids et de l'eau (172 kN, DR2). Les deux projections relevées au DR2, 46 kN et 119 kN, donnent 165 kN à l'arrondi près.
 
 > [!METHODE]
 > Additionnez les charges en kN après avoir appliqué les deux parts à l'auge. Les autres postes ont déjà leur propre répartition dans le DR3. Gardez des chiffres intermédiaires tant que possible lors des calculs à partir d'une lecture graphique.
@@ -226,7 +223,7 @@ Pour chaque appui, le nombre entier minimal de micropieux est l'arrondi par exc�
 | Haut | $1\,100/314{,}5\approx3{,}50$ | **4** |
 | Bas | $1\,500/314{,}5\approx4{,}77$ | **5** |
 
-**Neuf micropieux suffisent au calcul des charges axiales verticales.** Les dix prévus satisfont à cette vérification de l'implantation dans la digue, dès lors que la répartition assure au moins quatre micropieux en haut et cinq en bas.
+**Neuf micropieux suffisent au calcul des charges axiales verticales.** Les dix prévus suffisent donc : l'implantation ne fragilise pas la digue, dès lors que la répartition assure au moins quatre micropieux en haut et cinq en bas.
 
 > [!PIEGE]
 > Le total général sert à vérifier le bilan des charges. Pour dimensionner les appuis, comparez séparément chaque charge à la capacité du groupe de micropieux qui la reprend. Un pieu supplémentaire en haut ne compense pas un manque en bas.
@@ -472,7 +469,7 @@ La **grille** retient les déchets et bloque l'accès des poissons à la turbine
 | Retenir les déchets et bloquer les poissons | Grille |
 | Saisir les déchets | Râteau |
 | Ouvrir et fermer le balancier OF | Vérin A |
-| Monter et descendre le bras MO | Vérin B |
+| Monter et descendre le bras M/D | Vérin B |
 | Recueillir les déchets | Bac de réception |
 | Supporter le bras et guider le râteau | Bâti |
 
