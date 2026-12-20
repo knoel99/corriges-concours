@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_troisieme-concours_economie_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a23c317cf7b310d13702b86b05426752bd6fd034#diff-56b97768afa046136851e22afd4d877ab16bb8bd01bb208bf73e8e3bc53bc963) |
 
 **Problématique** : Comment protéger les dépôts et le crédit d’un choc bancaire ou souverain national tout en laissant aux investisseurs la responsabilité des risques pris ?
 
