@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1998/ena/ena_archives-des-concours_culture-generale_1998/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dddd6cd136ba0dd9ad2d087679cdbc23ab2af558#diff-81a0d2061b4857044d6b55d8608a80fce34a19eddb99c1dc64f5a3d6546d5c3f) |
 
 *Concours externe — La crise de la représentativité*
 
