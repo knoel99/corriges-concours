@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_mp_physique-chimie-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Comment purifier un fluide qui circule en boucle, puis vérifier ce qu'il contie
 
 **Gestion des 4 heures.** On peut consacrer environ une demi-heure à la partie I, une heure à la partie II, puis garder plus de deux heures pour la partie III et les vérifications. Les questions de titrage restent accessibles sans la thermochimie, de même que le réseau sans le calcul complet du dispositif de Young. Dans la dernière partie, écrire les deux équations scalaires de Q33 sur une ligne de brouillon permet de reprendre chaque modèle sans refaire l'étude des lames.
 
-Les dessins de mailles et de capteurs ainsi que le tracé de la figure 4 manquent dans l'extraction. Les solutions distinguent les résultats accessibles des lectures qui demanderaient ces dessins.
+Quatre questions reposent sur une lecture de figure : Q3 (mailles de la figure 2), Q7 (tracé de $K^\circ$ de la figure 4), Q13 (capteurs de la figure 6) et Q41 (profils de puissance de la figure 11). Les solutions indiquent les valeurs lues.
 
 ## Partie I — Le plutonium dans le combustible nucléaire MOX
 
@@ -71,14 +72,16 @@ $$N_{\mathrm{propre}}=\frac{N_{\mathrm{sommets}}}{8}
 +\frac{N_{\mathrm{faces}}}{2}
 +N_{\mathrm{intérieur}}.$$
 
-La structure usuelle de $\mathrm{PuO_2}$ est de type fluorine. Dans sa maille conventionnelle :
+Le décompte sur les deux dessins de la figure 2 donne :
 
-| Ion | Positions | Nombre en propre |
+| Structure | Positions | Nombre en propre |
 |---|---|---:|
-| $\mathrm{Pu}^{4+}$ | 8 sommets et 6 centres de faces | $8/8+6/2=4$ |
-| $\mathrm{O}^{2-}$ | 8 sites tétraédriques, tous intérieurs | $8$ |
+| A (type fluorine) | sommets et centres des faces | $8/8+6/2=4$ |
+| A (type fluorine) | huit sites tétraédriques, tous intérieurs | $8$ |
+| B (type chlorure de sodium) | sommets et centres des faces | $8/8+6/2=4$ |
+| B (type chlorure de sodium) | milieux des arêtes et centre | $12/4+1=4$ |
 
-On vérifie le rapport $8/4=2$ ; le contenu est **$4\,\mathrm{PuO_2}$**, soit quatre motifs. Avec la figure originale, le même décompte sur le second dessin doit faire écarter celui qui n'a pas le bon rapport. Ici, les seules légendes « Structure A » et « Structure B » ne permettent ni d'attribuer une lettre à la fluorine ni de déterminer les populations de l'autre dessin. Les Q4–Q6 utilisent explicitement la maille fluorine décrite ci-dessus.
+La structure B contient autant d'ions de chaque sorte : son rapport $1:1$ donnerait « PuO », qui n'est pas neutre avec $\mathrm{Pu}^{4+}$ et $\mathrm{O}^{2-}$. La structure A a le rapport $8/4=2$ exigé par la neutralité : c'est la seule possible. Ses quatre ions du réseau cubique à faces centrées sont les cations $\mathrm{Pu}^{4+}$, ses huit ions des sites tétraédriques les anions $\mathrm{O}^{2-}$. La formule est $\mathrm{PuO_2}$ et la maille contient **$4\,\mathrm{PuO_2}$**, soit quatre motifs. Les Q4–Q6 utilisent cette maille fluorine.
 
 ### Q4
 > [!INDICATION]
@@ -147,18 +150,32 @@ Avec des enthalpie et entropie standard de réaction indépendantes de $T$, on a
 
 $$\ln K^\circ=\frac{\Delta_r S^\circ}{R}-\frac{\Delta_r H^\circ}{RT}.$$
 
-Sur la figure semi-logarithmique, posons $X=1/T$ et $Y=\log_{10}K^\circ$. Pour deux points du **tracé**, la pente vaut $s=(Y_2-Y_1)/(X_2-X_1)$ et l'ordonnée à l'origine vaut $b=Y_1-sX_1$. Il vient
+Sur la figure semi-logarithmique, posons $X=1/T$ et $Y=\log_{10}K^\circ$ : les points sont alignés. Pour deux points du **tracé**, la pente vaut $s=(Y_2-Y_1)/(X_2-X_1)$ et l'ordonnée à l'origine vaut $b=Y_1-sX_1$. Il vient
 
-$$\boxed{\Delta_r H^\circ=-R\ln(10)\,s}$$
+$$\Delta_r H^\circ=-R\ln(10)\,s$$
 
-$$\boxed{\Delta_r S^\circ=R\ln(10)\,b}$$
+$$\Delta_r S^\circ=R\ln(10)\,b$$
 
-La pente a pour unité le kelvin ; les résultats sont respectivement en $\mathrm{J\,mol^{-1}}$ et $\mathrm{J\,mol^{-1}\,K^{-1}}$. L'extraction conserve les échelles mais pas le tracé : les graduations seules ne déterminent ni $s$ ni $b$.
+La pente a pour unité le kelvin ; les résultats sont respectivement en $\mathrm{J\,mol^{-1}}$ et $\mathrm{J\,mol^{-1}\,K^{-1}}$.
 
-Chimiquement, la réaction est une déshydrogénation, inverse de l'hydrogénation exothermique du styrène : elle est **endothermique**. Sur le graphique complet, ce caractère doit se traduire par une pente négative. Pour l'entropie, le passage d'une à deux molécules gazeuses suggère un gain de possibilités de translation, donc **$\Delta_r S^\circ>0$ attendu**. C'est une prévision de signe, pas un bilan exact des entropies molaires.
+On lit sur le premier et le dernier point du tracé : $K^\circ\simeq0{,}6$ pour $X_1=1{,}00\times10^{-3}\ \mathrm{K^{-1}}$ et $K^\circ\simeq4\times10^{-10}$ pour $X_2=2{,}50\times10^{-3}\ \mathrm{K^{-1}}$, soit $Y_1\simeq-0{,}2$ et $Y_2\simeq-9{,}4$. Alors
+
+$$s=\frac{Y_2-Y_1}{X_2-X_1}\simeq-6{,}1\times10^{3}\ \mathrm K$$
+
+$$b=Y_1-sX_1\simeq5{,}9$$
+
+et, avec $R\ln 10\simeq19{,}1\ \mathrm{J\,K^{-1}\,mol^{-1}}$,
+
+$$\boxed{\Delta_r H^\circ\simeq+1{,}2\times10^{2}\ \mathrm{kJ\,mol^{-1}}}$$
+
+$$\boxed{\Delta_r S^\circ\simeq+1{,}1\times10^{2}\ \mathrm{J\,K^{-1}\,mol^{-1}}}$$
+
+Ces valeurs viennent d'une lecture graphique : compter au mieux $\pm3\ \mathrm{kJ\,mol^{-1}}$ sur $\Delta_r H^\circ$ et $\pm5\ \mathrm{J\,K^{-1}\,mol^{-1}}$ sur $\Delta_r S^\circ$.
+
+Le signe de $\Delta_r H^\circ$ se lit aussi sur le graphique : $K^\circ$ augmente avec $T$, la pente en $1/T$ est négative, donc $\Delta_r H^\circ>0$ et la réaction est **endothermique**. Le signe de $\Delta_r S^\circ$ se prévoit sans calcul : on passe d'une à deux moles de gaz, le désordre augmente, donc **$\Delta_r S^\circ>0$**, ce que confirme l'ordonnée à l'origine positive.
 
 > [!PIEGE]
-> Les extrémités des axes ne sont pas deux points expérimentaux. Par ailleurs, utiliser $\log_{10}$ avec la formule écrite pour $\ln$ ferait perdre le facteur $\ln 10$.
+> Lire les coordonnées sur des points du tracé, non sur les bords du cadre : les axes dépassent les données. Par ailleurs, utiliser $\log_{10}$ avec la formule écrite pour $\ln$ ferait perdre le facteur $\ln 10$.
 
 ### Q8
 > [!INDICATION]
@@ -245,10 +262,10 @@ Après agitation puis séparation des billes, prélever le liquide homogène à 
 
 Employer un pH-mètre étalonné avec des solutions tampons. Les deux fonctions à immerger sont :
 
-- une **électrode indicatrice de verre** : le potentiel associé à sa membrane est sensible à l'activité des ions hydrogène ;
-- une **électrode de référence**, par exemple à Ag/AgCl : son potentiel est stable et sa jonction assure le contact avec la solution.
+- une **électrode indicatrice de verre**, le **capteur 3** : le potentiel associé à sa membrane sphérique est sensible à l'activité des ions hydrogène ;
+- une **électrode de référence**, le **capteur 2**, ici l'électrode au calomel saturé que la légende détaille (mercure, calomel, solution saturée de KCl, jonction) : son potentiel est stable et sa jonction assure le contact avec la solution.
 
-Une **sonde de pH combinée** regroupe ces deux fonctions ; elle suffit à elle seule. Sur un dessin détaillé, on chercherait la membrane de verre d'une part et la jonction de référence d'autre part. Aucune silhouette ni description individuelle des capteurs 1 à 4 n'apparaît dans le texte : leurs noms respectifs ne peuvent pas être attribués.
+Une **sonde de pH combinée** regrouperait ces deux fonctions. Les deux autres capteurs ne conviennent pas à un suivi pH-métrique : le **capteur 1** est une cellule de conductimétrie (deux lames de platine), qui mesure une conductivité ; le **capteur 4** est une électrode métallique fine, de type platine, utile pour les dosages redox.
 
 Relever les couples (volume d'acide, pH) en resserrant les ajouts près du saut décroissant. L'inflexion, ou le maximum de la valeur absolue de la pente, donne $V_{\mathrm{eq}}$.
 
@@ -258,7 +275,7 @@ Relever les couples (volume d'acide, pH) en resserrant les ajouts près du saut 
 
 #### Solution
 
-Au moment du prélèvement, la quantité d'hydroxyde dans $V_0$ vaut $C_1V_{\mathrm{eq}}$. La figure 5 conserve l'indication $6{,}7\ \mathrm{mL}$, soit $6{,}7\times10^{-3}\ \mathrm L$. La prise d'essai contient donc $6{,}7\times10^{-4}\ \mathrm{mol}$.
+Au moment du prélèvement, la quantité d'hydroxyde dans $V_0$ vaut $C_1V_{\mathrm{eq}}$. La figure 5 indique $V_{\mathrm{eq}}=6{,}7\ \mathrm{mL}$, soit $6{,}7\times10^{-3}\ \mathrm L$. La prise d'essai contient donc $6{,}7\times10^{-4}\ \mathrm{mol}$.
 
 Le volume initial de solution est deux fois celui de la prise d'essai, à concentration identique. La quantité **restante dans les $100{,}0\ \mathrm{mL}$ après échange et avant prélèvement** est donc
 
@@ -747,13 +764,13 @@ Le courant et le champ électrique sont en phase localement puisque $\sigma$ est
 
 $$\boxed{\langle P_{\mathrm{vol}}\rangle=\frac{\sigma}{2}|g(x)|^2}$$
 
-Cela permet d'interpréter les profils même sans lecture de leurs ordonnées :
+Cela permet d'interpréter les profils de la figure 11 :
 
 - **Au centre**, le champ électrique est nul par imparité ; il n'y a pas de chauffage local dans ce modèle. Le profil de puissance est pair et croît vers les faces.
 - **Lorsque $a/\delta$ est petit**, le champ magnétique pénètre presque uniformément. Au premier ordre, Faraday donne alors $g(x)\simeq-i\omega f_0 x$ : le profil de puissance est approximativement parabolique et le chauffage est faible à basse fréquence pour $f_0$ fixé.
-- **Lorsque la pulsation augmente**, $\delta$ diminue. Pour $a\gg\delta$, à la distance $a-|x|$ de la face la plus proche et dans sa couche périphérique, l'amplitude décroît sensiblement comme $\exp[-(a-|x|)/\delta]$. La puissance, proportionnelle à son carré, est encore plus localisée : c'est l'**effet de peau**.
+- **Lorsque la pulsation augmente**, $\delta$ diminue. Pour $a\gg\delta$, à la distance $a-|x|$ de la face la plus proche et dans sa couche périphérique, l'amplitude décroît sensiblement comme $\exp[-(a-|x|)/\delta]$. La puissance, proportionnelle à son carré, est encore plus localisée : c'est l'**effet de peau**. Sur la figure 11, la valeur sur les bords passe d'environ $0{,}2$ pour $a/\delta=0{,}6$ à $2{,}6$, $4{,}9$ puis $7{,}4$ (unité arbitraire) pour $a/\delta=2{,}0$, $2{,}8$ et $3{,}4$, alors que la puissance reste quasi nulle pour $|x|/a\lesssim0{,}25$.
 
-Pour $\nu\simeq10^7\ \mathrm{Hz}$, on doit employer $\omega=2\pi\nu$. Les valeurs de conductivité et de perméabilité du sujet donnent $\delta\simeq5\times10^{-3}\ \mathrm m$. Le rapport $a/\delta$ est donc voisin de **2** : la longueur de pénétration n'est pas négligeable, mais elle est inférieure au rayon d'environ un centimètre. Une émission plus intense en couronne est cohérente avec une excitation et un chauffage privilégiés en périphérie.
+Pour $\nu\simeq10^7\ \mathrm{Hz}$, on doit employer $\omega=2\pi\nu$. Les valeurs de conductivité et de perméabilité du sujet donnent $\delta\simeq5\times10^{-3}\ \mathrm m$. Le rapport $a/\delta$ est donc voisin de **2**, ce qui correspond à la courbe $a/\delta=2{,}0$ de la figure 11 : la longueur de pénétration n'est pas négligeable, mais elle est inférieure au rayon d'environ un centimètre. Une émission plus intense en couronne est cohérente avec une excitation et un chauffage privilégiés en périphérie.
 
 L'amélioration décisive par rapport à Q37 est énergétique : **les collisions permettent un transfert moyen positif au plasma**, qui peut ainsi compenser ses pertes. L'accord avec la vue axiale est qualitatif ; le modèle plan ne calcule ni l'écoulement du gaz ni l'émission lumineuse locale d'une torche cylindrique.
 
