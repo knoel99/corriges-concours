@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_mathematiques-amerique-du-nord_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -82,7 +83,7 @@ $$
 f(-1)=5-3\times(-1)
 $$
 
-L’image de $-1$ vaut **8**. **L’affirmation 2 est fausse.**
+L’image de $-1$ vaut **8**, alors que l’affirmation annonce $-2$. **L’affirmation 2 est fausse.**
 
 ### Q6
 
@@ -160,7 +161,7 @@ aller à x: (-180) y: (-120)
 
 #### Solution
 
-**2)** Du départ à la sortie, l’abscisse passe de $-180$ à $210$, ce qui impose au moins 13 pas horizontaux de 30 unités. Dans le labyrinthe, les passages obligés sont successivement $(-150\,;\,-30)$, $(-90\,;\,-120)$ et $(-30\,;\,0)$. Le départ et la sortie sont tous deux à l’ordonnée $-120$. Il faut donc au moins 3 pas vers le haut, 3 vers le bas, 4 vers le haut et 4 vers le bas entre ces passages, soit 14 pas verticaux.
+**2)** Du départ à la sortie, l’abscisse passe de $-180$ à $210$, ce qui impose au moins 13 pas horizontaux de 30 unités. Dans le labyrinthe, les passages obligés sont successivement $(-150\,;\,-30)$, $(-90\,;\,-120)$ et $(-30\,;\,0)$. Le départ et la sortie sont tous deux à l’ordonnée $-120$. Il faut donc au moins 3 pas vers le haut, 3 vers le bas, 4 vers le haut et 4 vers le bas entre le départ, ces passages et la sortie, soit 14 pas verticaux.
 
 Un trajet sans collision effectue 3 pas vers le haut, 2 vers la droite, 3 vers le bas, 2 vers la droite, 4 vers le haut, 8 vers la droite, 4 vers le bas, puis 1 vers la droite. Il atteint les deux minima, soit 27 pas de 30 unités.
 
