@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_mathematiques-metropole-la-reunion-antilles-guyane-maroc_2018/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fbbdd032418755f2c094026838b56f269e79d86b#diff-2854066cc098cc6ef011b4ba57deaf5c74123a03650379ddb605d17418b11d8c) |
 
 ## Présentation du sujet
 
