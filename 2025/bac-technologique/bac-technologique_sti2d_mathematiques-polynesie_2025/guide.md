@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bac-technologique/bac-technologique_sti2d_mathematiques-polynesie_2025/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/246e33b310fc552d9e8b7296d8c7d08afac24299#diff-1ed28af401c4a8e4e64aa4b4db90d52381d4ea5f3d9ad76fa2ec64e884e5e1dd) |
 
 ## Présentation du sujet
 
