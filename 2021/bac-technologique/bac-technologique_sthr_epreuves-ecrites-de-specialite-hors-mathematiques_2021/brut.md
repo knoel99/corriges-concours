@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_sthr_epreuves-ecrites-de-specialite-hors-mathematiques_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -130,7 +131,7 @@ On retient les matières comme entièrement variables et le coût d’occupation
 | Chiffre d’affaires HT | 848 378 € | 100,00 % |
 | Charges variables | 388 640 € | 45,81 % |
 | Marge sur coût variable | 459 738 € | 54,19 % |
-| Charges fixes | 453 069 € | 53,40 % |
+| Charges fixes | 453 069 € | — |
 | **Résultat courant avant impôts** | **6 669 €** | **0,79 %** |
 
 La marge sur coût variable est le CA HT diminué des charges variables (848 378 − 388 640). Le RCAI est cette marge diminuée des charges fixes (459 738 − 453 069). Chaque pourcentage rapporte le montant de la ligne au CA HT, multiplié par 100.
