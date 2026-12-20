@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_francais-19-genfrdme1_2019/guide.md) |
 
 ## Présentation du sujet
 
-Cette dictée de 20 minutes vaut 10 points. Dans l’extrait adapté du *Premier Homme* d’Albert Camus (1994), Jacques et ses camarades courent vers un champ en passant par une fontaine. Les phrases longues sollicitent surtout les accords à distance, les terminaisons de l’imparfait et la ponctuation.
+Cette dictée de 20 minutes vaut 10 points. Dans l’extrait adapté du *Premier Homme* d’Albert Camus (1994), Jacques et ses camarades courent vers un champ en s’arrêtant près d’une fontaine. Les phrases longues sollicitent surtout les accords à distance, les terminaisons de l’imparfait et la ponctuation.
 
 La lecture préalable permet de suivre le trajet du groupe. Pendant la dictée, écrivez une ligne sur deux et notez la ponctuation annoncée. Lors de la dernière lecture, les liaisons sont encore marquées et vous pouvez vérifier les mots et les signes déjà écrits. Le tableau indique « les glycines » et la référence. Les nombres sont à écrire en lettres.
 
@@ -28,7 +29,7 @@ Dès qu’ils étaient au complet, ils partaient, promenant la raquette le long 
 
 D’après Albert Camus, *Le Premier Homme*, 1994
 
-## Rappels de cours
+### Rappels de cours
 
 « Ils » désigne Jacques et ses camarades. À l’imparfait, ce sujet commande la terminaison **-aient** de « étaient », « partaient » et « couraient ». « Qui » reprend « un grand bruit » et sert de sujet à « réveillait » et à « faisait », à la troisième personne du singulier. On retrouve **-ait** dans « il y avait », « qu’on appelait », « l’eau ne coulait pas » et « le bassin […] était rempli ». « Bondir » et « s’attraper » sont des infinitifs, dans les constructions « faisait bondir » et « essayant de s’attraper ».
 
@@ -43,7 +44,7 @@ Les participes présents « promenant », « traversant » et « essayant » res
 
 Les apostrophes marquent des élisions dans « qu’ils », « d’une », « qu’on », « d’eau », « l’eau » et « jusqu’à ». « Bassin » s’écrit avec deux *s*. « Pays » garde son *s* final au singulier. Les expressions « à ras bord » et « de loin en loin » s’écrivent en mots séparés.
 
-La virgule après « au complet » marque la fin du complément de temps qui ouvre la première phrase. Dans la deuxième, les virgules détachent « traversant la rue » et « essayant de s’attraper », deux actions menées pendant la course.
+La virgule après « au complet » marque la fin de la proposition subordonnée de temps qui ouvre la première phrase. Dans la deuxième, les virgules détachent « traversant la rue » et « essayant de s’attraper », deux actions menées pendant la course.
 
 > [!METHODE]
 > Les deux virgules autour de « depuis longtemps bouché » isolent une précision. Retirez mentalement ce groupe pour retrouver le sujet et son verbe dans « le bassin était rempli ». Dans « dont le bassin », le pronom « dont » reprend la fontaine. Il s’agit du bassin de cette fontaine.
