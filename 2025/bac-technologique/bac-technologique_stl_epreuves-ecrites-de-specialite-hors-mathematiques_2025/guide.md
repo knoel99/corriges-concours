@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bac-technologique/bac-technologique_stl_epreuves-ecrites-de-specialite-hors-mathematiques_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -72,7 +73,7 @@ Le signal de la figure 1 est périodique, puisque le même motif se répète ré
 
 #### Solution
 
-Pour que l'incertitude soit la plus petite possible, on ne mesure pas une seule période : on mesure la durée $\Delta t$ du plus grand nombre possible de périodes entières, puis on divise par ce nombre. L'incertitude de lecture sur $\Delta t$ se trouve ainsi divisée par le nombre de périodes.
+Pour que l'incertitude soit la plus petite possible, on ne mesure pas une seule période : on mesure la durée $\Delta t$ du plus grand nombre possible de périodes entières, puis on divise par ce nombre. L'erreur de lecture sur $\Delta t$ reste à peu près la même quelle que soit la durée lue. Quand on divise $\Delta t$ par le nombre de périodes pour obtenir $T$, on divise donc aussi cette erreur par ce nombre : c'est l'incertitude sur la période qui diminue.
 
 Sur la figure 2, l'enregistrement de 24 ms contient 10 périodes entières. Entre le premier maximum et le onzième, on lit $\Delta t = 23{,}3\ \text{ms}$.
 
@@ -350,7 +351,7 @@ On lit les deux fréquences sur la droite du modèle : environ 122 Hz pour le po
 
 $$f_0(\text{été}) > f_0(\text{hiver})$$
 
-La fréquence du son est plus élevée en été. Or un son est d'autant plus aigu que sa fréquence est élevée : **le son est bien plus aigu en été.**
+La fréquence du son est plus élevée en été. Or un son est d'autant plus aigu que sa fréquence est élevée. **Le son est donc plus aigu en été, mais de peu : la fréquence augmente d'environ 2 %.**
 
 La relation de la question Q10 donne le même classement : $7{,}2 \times \sqrt{296} \approx 124\ \text{Hz}$ en été, contre $7{,}2 \times \sqrt{283} \approx 121\ \text{Hz}$ en hiver. L'écart d'environ 1 Hz avec les lectures vient du coefficient directeur de la droite tracée, un peu supérieur à 7,2 ; il ne change pas la conclusion.
 
