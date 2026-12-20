@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -25,7 +26,7 @@ Au brouillon, réserver deux espaces distincts. Dans le premier, consigner uniqu
 
 #### Solution
 
-**La longueur visée est de 250 mots.** La notice ne donne ni le titre, ni l’auteur, ni une phrase de l’extrait. Elle associe les libertés et la protection d’autrui à la consigne du commentaire. Cette association laisse même indéterminé le sens de l’argument. On ignore si le texte traite directement de cette question et, le cas échéant, quelle position il examine ou défend. On ne peut donc établir le contenu du résumé ni en annoncer le décompte.
+**La longueur visée est de 250 mots.** La notice ne donne ni le titre, ni l’auteur, ni une phrase de l’extrait. Elle associe les libertés et la protection d’autrui à la consigne du commentaire et ne dit rien du texte à résumer : le sens de son argument reste indéterminé. On ignore si ce texte traite directement de cette question et, le cas échéant, quelle position il examine ou défend. On ne peut donc établir le contenu du résumé ni en annoncer le décompte.
 
 **Rappel de cours.** Un thème désigne ce dont on parle. Une thèse est une proposition que l’on peut soutenir ou contester. Le mouvement d’un texte est le chemin par lequel il conduit le lecteur d’une difficulté à une réponse. Le résumé conserve ce chemin, le point de vue adopté et le degré de certitude de chaque affirmation. Il se rédige directement, sans introduire chaque proposition par une formule qui rapporte les propos de l’auteur.
 
@@ -63,7 +64,7 @@ Pour chaque mouvement, on peut effectuer les vérifications suivantes au brouill
 
 #### Solution
 
-**Analyse du thème.** Les libertés s’exercent dans des actes précis, comme se déplacer, s’exprimer ou s’associer. Le pluriel employé dans la notice aide à distinguer les libertés en jeu. Quelqu’un peut admettre qu’on limite ses déplacements et tenir à discuter publiquement les raisons de cette limite. L’expression *protection d’autrui* invite aussi à changer de place. Autrui peut être le tiers exposé par mon choix, la personne dont je prétends connaître l’intérêt ou le voisin qui me demande de l’aide. Ces rôles n’autorisent pas les mêmes conclusions.
+**Analyse du thème.** Les libertés s’exercent dans des actes précis, comme se déplacer, s’exprimer ou s’associer. Le pluriel employé dans la notice, à vérifier sur la consigne, aide à distinguer les libertés en jeu. Quelqu’un peut admettre qu’on limite ses déplacements et tenir à discuter publiquement les raisons de cette limite. L’expression *protection d’autrui* invite aussi à changer de place. Autrui peut être le tiers exposé par mon choix, la personne dont je prétends connaître l’intérêt ou le voisin qui me demande de l’aide. Ces rôles n’autorisent pas les mêmes conclusions.
 
 **Rappel de cours.** La liberté peut désigner l’absence d’obstacle imposé par autrui, la possibilité effective d’agir ou l’autonomie du jugement. Ces sens se distinguent en posant trois questions simples. Ai-je le droit de le faire ? En ai-je les moyens ? Puis-je décider moi-même de ce qui est bon pour moi ? Dans la dernière question se joue le risque de paternalisme, qui consiste à écarter le jugement d’une personne capable de décider au motif que l’on agit pour son bien.
 
@@ -97,7 +98,7 @@ Dans *De la liberté* (1859, chapitre II), John Stuart Mill invite à se placer 
 L’autorité qui restreint une liberté doit donc pouvoir en répondre devant les intéressés. Quel dommage précis prévient-elle ? Pourquoi une mesure moins contraignante n’y suffirait-elle pas ? À quelles conditions l’interdiction sera-t-elle levée ? Ainsi, même si la fermeture d’une ville est justifiée, rien n’autorise à en conclure qu’il faille empêcher ses habitants de débattre de cette fermeture. Comment saura-t-on ce qu’elle leur coûte, et qui en souffre le plus, si l’on commence par les faire taire ?
 
 > [!METHODE]
-> Chez Mill, l’hypothèse décisive est la seconde. Quand bien même le censeur aurait raison sur le fond, il resterait à examiner ce que ses lecteurs perdraient en ne rencontrant jamais l’objection. Pour mettre à l’épreuve une thèse, accorder à son adversaire le point qui lui est le plus favorable et chercher si la difficulté subsiste.
+> Dans cet argument, la seconde hypothèse est la plus probante contre le censeur. Quand bien même il aurait raison sur le fond, il resterait à examiner ce que ses lecteurs perdraient en ne rencontrant jamais l’objection. Pour mettre à l’épreuve une thèse, accorder à son adversaire le point qui lui est le plus favorable et chercher si la difficulté subsiste.
 
 Le retour à la ville fermée donne sa fonction à l’exemple de la presse. L’argument invoqué pour limiter la circulation peut-il encore justifier une restriction de la parole ? Demander ce que les habitants ont à dire prépare le passage de la critique de l’interdiction aux besoins qu’elle laisse sans réponse.
 
