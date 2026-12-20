@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_mathematiques-antilles-guyane_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@ L’épreuve dure deux heures, vaut 100 points et autorise la calculatrice. Les 
 - Le partage d’un trésor mobilise les facteurs premiers et les diviseurs communs.
 - La découpe de la plaque associe trigonométrie, calcul d’aire et triangles semblables.
 - Le sablier donne lieu à un calcul de volume, puis à l’étude d’une série de mesures.
-- Les scripts Scratch demandent de suivre le stylo, puis d’analyser et de modifier un tirage aléatoire.
+- Les scripts à blocs demandent de suivre le stylo, puis d’analyser et de modifier un tirage aléatoire.
 - Les transformations d’un tableau relient translation, rotation, homothétie, aire et ratio.
 - Les programmes de calcul se comparent à l’aide d’expressions littérales.
 
@@ -305,7 +306,7 @@ La moyenne vaut **2 min 30,1 s**, dans l’intervalle de 2 min 28 s à 2 min 32 
 
 ## Exercice 4 (19 points)
 
-Pour simuler un script Scratch, suivre la position du stylo, son orientation et son état, levé ou baissé. Une boucle répète les instructions dans l’ordre. Un appel à « nombre aléatoire entre 1 et 2 » fournit deux issues équiprobables. Deux appels successifs donnent des tirages indépendants.
+Pour simuler un script à blocs, suivre la position du stylo, son orientation et son état, levé ou baissé. Une boucle répète les instructions dans l’ordre. Un appel à « nombre aléatoire entre 1 et 2 » fournit deux issues équiprobables. Deux appels successifs donnent des tirages indépendants.
 
 ### Q1
 
@@ -378,7 +379,7 @@ $$\boxed{P(\text{deux premiers éléments carrés})=\frac14}$$
 
 #### Solution
 
-La couleur se choisit **dans la boucle « répéter 46 fois », juste avant le test de la ligne 7**. La même instruction de couleur sert ensuite au bloc Carré ou au bloc Tiret. Voici la boucle modifiée en écriture textuelle des blocs Scratch.
+La couleur se choisit **dans la boucle « répéter 46 fois », juste avant le test de la ligne 7**. La même instruction de couleur sert ensuite au bloc Carré ou au bloc Tiret. Voici la boucle modifiée en écriture textuelle des blocs.
 
 ```text
 répéter 46 fois
@@ -588,6 +589,6 @@ Un produit de deux nombres est nul si et seulement si l’un au moins de ses fac
 - Pour un partage exact en parts égales, chercher l’ensemble des diviseurs communs et utiliser les conditions de l’énoncé pour choisir parmi eux.
 - Pour choisir entre tangente et cosinus, nommer les côtés par rapport à l’angle donné. Dans des triangles semblables, apparier les angles avant de diviser les longueurs.
 - Pour exploiter un tableau de mesures, traduire chaque question en opération sur les valeurs ou les effectifs. Les effectifs cumulés localisent la médiane et les produits par les effectifs donnent la somme utile à la moyenne.
-- Pour étudier une boucle Scratch, suivre une ou deux itérations à la main en relevant le déplacement, l’état du stylo et les nouveaux tirages.
+- Pour étudier une boucle à blocs, suivre une ou deux itérations à la main en relevant le déplacement, l’état du stylo et les nouveaux tirages.
 - Pour retrouver les dimensions à partir d’un ratio et d’une aire, poser une même unité de part pour les deux dimensions.
 - Pour comparer deux programmes de calcul, étudier leur différence. Une fois la différence factorisée, chercher les zéros de chacun des facteurs.
