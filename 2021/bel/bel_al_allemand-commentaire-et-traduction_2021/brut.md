@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_allemand-commentaire-et-traduction_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d9bd25216debd897c4b59de4fce1fb7c59890e89#diff-48a1c294350f1d09c1fde8ec0a19cb33123a11fa9d1a0168cf626635d94a8583) |
 
 **Problématique** — Comment Zuckmayer fait-il entendre sa vocation de dramaturge dans le récit même de son échec à la scène ?
 
