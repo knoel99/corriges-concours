@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_troisieme-concours_economie_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a244d671094b71ab80b48266abd9d188774045e8#diff-da90499564a8274c92d280aace937368521a2cd6aea41c0b91969ae6e6dcb9f3) |
 
 **Problématique** : Quand une capacité de production en France ou dans l’Union européenne protège-t-elle mieux qu’un stock ou que plusieurs fournisseurs, et quelles règles commerciales permettent de garantir cette sécurité sans déplacer les coûts environnementaux et sociaux ?
 
