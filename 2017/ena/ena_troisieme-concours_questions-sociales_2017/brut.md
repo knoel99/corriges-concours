@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_troisieme-concours_questions-sociales_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d531e2b0043e619b0c90c087b3b38c6e60d26976#diff-7c1c2d65c44ede602904420a108843b883a3185a872ae1e2476a4e14a93fdd3b) |
 
 **Problématique** : Comment ramener le nombre de branches à environ 200 en 2019 tout en renforçant leur capacité de négociation et en assurant la continuité des garanties des salariés ?
 
