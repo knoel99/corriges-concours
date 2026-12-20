@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/40cfa7831d9210c978871d8b2b91e63d5a1834b2#diff-8210a2d136522ec535f723e89417aac871d2d4e13d5f6af66040fc0c9de96de6) |
 
 ## Présentation du sujet
 
@@ -50,7 +51,7 @@ Un plan par siècles laisserait croire que chaque époque a son temps propre et 
 #### Solution
 
 - **I.1 — Il existe des choix passés incorporés dans le présent.** Une ligne de chemin de fer attire des activités et des habitants. Sa suppression n'annule pas seulement le choix du tracé : elle atteint une population dont les projets se sont réglés sur lui. L'exemple explique pourquoi le décideur hérite d'obligations qu'il n'a pas lui-même contractées.
-- **I.2 — L'occasion est une configuration, non un synonyme de vitesse.** Dans *Le Prince*, chapitre XXV, Machiavel examine le décalage entre une manière d'agir et des temps qui ont changé. En juin 1936, les grévistes contribuent à modifier les conditions de la négociation. L'initiative politique ne consiste donc pas toujours à devancer les événements ; elle peut consister à reconnaître qu'un autre acteur en a changé le cours.
+- **I.2 — L'occasion est une configuration, non un synonyme de vitesse.** Dans *Le Prince*, chapitre XXV, Machiavel examine le décalage entre une manière d'agir et des temps qui ont changé. En mai-juin 1936, les grévistes contribuent à modifier les conditions de la négociation. L'initiative politique ne consiste donc pas toujours à devancer les événements ; elle peut consister à reconnaître qu'un autre acteur en a changé le cours.
 - *Transition* : si une mobilisation peut déplacer le moment d'une décision, une décision peut-elle, en retour, modifier durablement le temps dont disposent les personnes ?
 
 ### Partie II — Les institutions produisent des durées communes

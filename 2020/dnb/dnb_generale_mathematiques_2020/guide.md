@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cdbdb3d09702f8c0405de93fee47362a335f8b14#diff-58c33b3cada17767e0eb808045244738b1369a7ddf73463b99c6e2142a5324c5) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ Le QCM, les substitutions numériques dans les programmes et les premiers calcul
 
 ## Exercice 1 — QCM
 
-Sur la copie, seule la lettre choisie est demandée pour chaque question.
+Sur la copie, il faut indiquer le numéro de la question et la lettre A, B ou C de la réponse choisie. Aucune justification n’est demandée.
 
 ### Q1
 
@@ -646,7 +647,7 @@ Le lutin part vers la droite, car il est orienté à $90^\circ$ dans Scratch. Il
 | 3 | Vers la gauche | 60 |
 | 4 | Vers le bas | 70 |
 
-Le cycle de directions se poursuit jusqu’au douzième segment, long de 150 unités. La figure 1 est une spirale triangulaire et la figure 3 compte seize segments à angles droits. Le tracé à douze segments est **la figure 2**.
+Le cycle de directions se poursuit jusqu’au douzième segment, long de 150 unités. La figure 1 est une spirale carrée à quatre niveaux emboîtés : elle correspond au même script avec seize répétitions, et non douze. La figure 3 est une spirale triangulaire, qui tourne de 120° à chaque sommet : elle ne peut pas venir d’un script qui tourne de 90°. Le tracé à douze segments est **la figure 2**.
 
 > [!METHODE]
 > Pour suivre une boucle avec une variable, relever sa valeur au moment où le bloc qui dessine l’utilise. Ici, l’ajout de 10 se fait après chaque avancée et prépare la suivante.

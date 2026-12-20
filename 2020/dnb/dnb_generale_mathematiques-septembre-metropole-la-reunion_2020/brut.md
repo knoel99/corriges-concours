@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8283ef8723e4f82d553a8872983b4506c374eb36#diff-f3f5a0fa79a595b5060681ed21c7834f129836d5f0b358ca7dcb5c76c1d601b1) |
 
 ## Présentation du sujet
 
@@ -92,7 +93,7 @@ Pour obtenir 17, on résout
 
 $$x^2+1=17$$
 
-On obtient $x^2=16$. Comme $16=4^2$, on peut factoriser la différence des deux carrés.
+On obtient $x^2=16$, soit $x^2-16=0$. Comme $16=4^2$, on peut factoriser la différence des deux carrés.
 
 $$(x-4)(x+4)=0$$
 
@@ -116,6 +117,8 @@ Avec $AC=342\,\mathrm{cm}$,
 
 $$AH=\sqrt{342^2-145^2}\,\mathrm{cm}$$
 
+Avec la calculatrice, $AH\approx 309{,}74\,\mathrm{cm}$.
+
 **La hauteur est de 310 cm au centimètre près.**
 
 ### Q2
@@ -129,6 +132,8 @@ $$\frac{MN}{BC}=\frac{AN}{AC}$$
 En utilisant $AN=165\,\mathrm{cm}$,
 
 $$MN=\frac{165\times 290}{342}\,\mathrm{cm}$$
+
+Avec la calculatrice, $MN\approx 139{,}91\,\mathrm{cm}$.
 
 **Chaque barre de maintien mesure environ 140 cm.**
 
@@ -195,7 +200,7 @@ $$\widehat{BAC}=2\,\widehat{HAC}$$
 
 #### Solution
 
-**La fonction $f$ traduit une situation de proportionnalité.** Le coût est le produit du nombre de demi-journées par le prix unitaire de 8 €.
+**La fonction $f$ traduit une situation de proportionnalité.** Le coût est le produit du nombre de demi-journées par le prix unitaire de 8 €. En revanche, $g(0)=30\neq 0$ à cause de l’adhésion : le tarif B n’est donc pas proportionnel.
 
 ### Q4
 
@@ -226,6 +231,8 @@ Le maximum est de 12 demi-journées.
 Pour le tarif B,
 
 $$30+5x\le 100$$
+
+$$5x\le 70$$
 
 $$x\le 14$$
 

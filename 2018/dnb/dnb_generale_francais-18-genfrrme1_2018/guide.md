@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb61908f702b6376585cc23c06e2d178b7594498#diff-aa9a6f8e70da6e01fba4fb95dba2ff323ec450e75b4897a9b574a98849d85375) |
 
 ## Présentation du sujet
 
@@ -127,7 +128,7 @@ Il sourit au souvenir de ce premier samedi.
 
 ##### Solution
 
-- **III.1 — Faire chercher Léopold.** On peut congédier un client importun. Grâce à la remarque du professeur, Léopold devine ce que souffre Andromaque, qui ne peut échapper à elle-même.
+- **III.1 — Passer du mot au sens du vers.** On peut congédier un client importun. Grâce à la remarque du professeur, Léopold devine ce que souffre Andromaque, qui ne peut échapper à elle-même.
 - **III.2 — Rapprocher deux émotions.** Le sort de la veuve d’Hector le bouleverse. Il songe aussi à toutes les œuvres dont il a été privé.
 - *Transition.* En révélant qu’il sait déjà deux vers, il donne à M. Didier l’occasion de l’interroger.
 

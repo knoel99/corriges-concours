@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/66ceab8e941d247ed22f3f5b5f69295a7d69571d#diff-f0309b7f480950d4f646d0ad715cda6d2d43709778ff73288541eebb12574a02) |
 
 ## Présentation du sujet
 
@@ -178,7 +179,7 @@ Pour l’externe, trois opérations : expliquer une attente, mesurer l’efficac
 
 #### Solution
 
-**Introduction.** Le 17 juin 1940, les Français entendent le maréchal Pétain annoncer à la radio qu’il a demandé à l’adversaire les conditions d’un armistice. Le lendemain, de Londres, un général beaucoup moins connu les invite à poursuivre la guerre. Duquel de ces deux hommes aurait-on dit, sur le moment, qu’il était providentiel ? Le prestige allait d’abord au vainqueur de Verdun ; l’histoire de la France libre devait donner à l’appel du 18 Juin une autorité sans commune mesure avec son audience initiale. Le contraste éclaire le sens du mot. Qualifier un homme de providentiel, ce n’est pas seulement lui reconnaître un mérite exceptionnel : c’est voir dans sa présence, au moment du péril, la promesse d’un salut collectif. Il faut donc partir de ceux qui attendent cet homme, avant de déterminer ce que son initiative peut changer et à quelles conditions la confiance qu’elle suscite demeure compatible avec la liberté.
+**Introduction.** Le 17 juin 1940, les Français entendent le maréchal Pétain annoncer à la radio qu’il a demandé à l’adversaire les conditions d’un armistice. Le lendemain, de Londres, un général beaucoup moins connu les invite à poursuivre la guerre. Duquel de ces deux hommes aurait-on dit, sur le moment, qu’il était providentiel ? Le prestige allait d’abord au vainqueur de Verdun ; l’histoire de la France libre devait donner à l’appel du 18 Juin une autorité sans commune mesure avec son audience initiale. Le contraste éclaire le sens du mot. Qualifier un homme de providentiel, ce n’est pas seulement lui reconnaître un mérite exceptionnel : c’est voir dans sa présence, au moment du péril, la promesse d’un salut collectif. Le sujet n’impose aucune borne d’espace ni de temps ; on s’appuiera surtout sur l’histoire de la France, de Boulanger à de Gaulle, avec un contrepoint britannique en 1945. La question est double : pourquoi une collectivité attend-elle d’un seul homme son salut, et à quoi reconnaît-on que son intervention lui rend le pouvoir d’agir au lieu de l’en déposséder ? Il faut donc partir de ceux qui attendent cet homme, avant de déterminer ce que son initiative peut changer et à quelles conditions la confiance qu’elle suscite demeure compatible avec la liberté.
 
 **Conclusion.** Il y a des moments où la décision d’un homme rouvre une possibilité qui semblait perdue. Il n’y a pas de raison d’en conclure que cet homme la contenait tout entière, ni qu’elle lui appartient désormais. Le recours est légitime lorsqu’il rend aux autres la faculté d’agir, y compris celle de contredire ou de remplacer celui qu’ils ont suivi. À cette condition seulement, la reconnaissance envers une personne n’a pas pour prix l’abdication des citoyens.
 

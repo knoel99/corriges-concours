@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/517d22b9f33a34055894ca964869afa0e2591be9#diff-37746739ab7a66ea3332fc1d8a8d8c28ec0e969cdacee35ca3f6842b6cb46bf5) |
 
 ## Présentation du sujet
 
@@ -17,7 +18,7 @@ La page 10 du fascicule est un tableau d’archives. **Quatre lignes concernent 
 | Premier concours interne | Les risques du progrès technique. | Comparer des situations d’exposition, plutôt qu’additionner inventions utiles et catastrophes. |
 | Deuxième concours interne | Les privilèges. | Relier le sens juridique ancien à l’accusation sociale moderne sans les confondre. |
 
-Il s’agit de dissertations sans dossier à synthétiser. La page n’indique ni durée ni longueur imposée. En entraînement, on peut réserver le premier cinquième du temps à la définition des termes, au choix d’un cas et d’un contre-exemple, puis garder un temps de relecture distinct de la rédaction. Pour chacune des quatre copies, l’horizon de connaissance est **septembre 1982** : l’histoire peut être ancienne, mais une démonstration ne doit pas dépendre d’événements ou de textes encore à venir à cette date.
+Les quatre intitulés se présentent comme des sujets de dissertation : à la différence de la ligne de 1987, qui renvoie à une documentation jointe, aucune ligne de 1982 ne mentionne de dossier à synthétiser. La page n’indique ni durée ni longueur imposée. En entraînement, on peut réserver le premier cinquième du temps à la définition des termes, au choix d’un cas et d’un contre-exemple, puis garder un temps de relecture distinct de la rédaction. Pour chacune des quatre copies, l’horizon de connaissance est **septembre 1982** : l’histoire peut être ancienne, mais une démonstration ne doit pas dépendre d’événements ou de textes encore à venir à cette date.
 
 ## Analyse du sujet
 
@@ -301,7 +302,7 @@ Une référence vaut par l’inférence précise qu’elle autorise. La dernièr
 | Technique — vaccin de Salk autorisé aux États-Unis en 1955 ; ceinture à l’avant en France, obligation hors agglomération en 1973 pour les voitures concernées | Comparer risque évité, exposition résiduelle et personnes protégées. | I : la protection a un objet déterminé ; ne pas conclure à la disparition de tout risque. |
 | Technique — accident de Seveso, Italie, 1976 ; directive 82/501/CEE du 24 juin 1982 | Distinguer la survenue d’un dommage territorial et l’organisation juridique de la prévention. | II et III : la directive concerne certaines activités industrielles ; elle ne garantit pas l’absence d’accident. |
 | Technique — loi française du 6 janvier 1978 relative à l’informatique, aux fichiers et aux libertés | Le traitement de l’information appelle un contrôle des usages et des droits pour les personnes. | II et III : ne pas la confondre avec la loi de juillet 1978 sur l’accès aux documents administratifs. |
-| Technique — Hans Jonas, *Das Prinzip Verantwortung*, 1979 | Les effets différés étendent la responsabilité au-delà des seuls partenaires présents. | III : 1979 est la date de l’ouvrage allemand ; il s’agit d’un argument éthique, non d’une règle juridique française. |
+| Technique — Hans Jonas, *Das Prinzip Verantwortung*, 1979 | Les effets différés étendent la responsabilité au-delà des seuls partenaires présents. | III : 1979 est la date de l’ouvrage allemand (traduction française en 1990, donc référence rare en 1982) ; il s’agit d’un argument éthique, non d’une règle juridique française. |
 | Privilèges — Sieyès, *Essai sur les privilèges*, 1788 ; Déclaration des droits de l’homme et du citoyen, 26 août 1789, art. 1er | Passer de la critique des intérêts séparés à un critère de distinction légitime. | I : la Déclaration condamne le fondement arbitraire des distinctions, non toute différence sociale. |
 | Privilèges — Pierre Bourdieu et Jean-Claude Passeron, *Les Héritiers. Les étudiants et la culture*, 1964 | L’enquête montre l’importance de ressources culturelles inégalement transmises. | II : transposer prudemment le mécanisme ; ce n’est pas une enquête portant spécifiquement sur l’ENA. |
 | Privilèges — Constitution du 4 octobre 1958, art. 26 | La liberté des votes et opinions dans l’exercice du mandat appelle une protection fonctionnelle. | III : ne pas confondre cette irresponsabilité avec une immunité générale pour tous les actes de la personne. |
@@ -359,7 +360,7 @@ Une référence vaut par l’inférence précise qu’elle autorise. La dernièr
 > **Irrationnel — attribuer aux personnes ce qu’il faut expliquer par une situation.** Écrire que les habitants d’Orléans « étaient crédules » laisse entière la question : pourquoi des propos sans source identifiable ont-ils pris l’apparence de témoignages concordants ? Inversement, expliquer la fonction d’une rumeur ne la rend pas vraie. Séparer l’explication sociologique du jugement sur les faits.
 
 > [!PIEGE]
-> **Révolutions — inventer l’histoire qui n’a pas eu lieu.** Deux siècles de recul ne permettent pas d’assigner une date certaine à une abolition qui aurait été votée sans Février 1848. Présenter les autres voies comme plus ou moins plausibles ; ne pas les traiter comme des faits. Ne pas attribuer non plus à Montherlant une œuvre, une date ou une intention personnelle que l’intitulé ne donne pas.
+> **Révolutions — inventer l’histoire qui n’a pas eu lieu.** Plus d’un siècle de recul ne permet pas d’assigner une date certaine à une abolition qui aurait été votée sans Février 1848. Présenter les autres voies comme plus ou moins plausibles ; ne pas les traiter comme des faits. Ne pas attribuer non plus à Montherlant une œuvre, une date ou une intention personnelle que l’intitulé ne donne pas.
 
 > [!PIEGE]
 > **Progrès technique — compter les exemples à la place des risques.** Un accident spectaculaire ne démontre pas que l’innovation est globalement nuisible. Un bénéfice important ne répond pas non plus au riverain qui en supporte le danger. Pour chaque cas, préciser l’alternative, la personne exposée et la mesure qui changerait effectivement sa situation.

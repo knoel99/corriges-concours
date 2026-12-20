@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d3ea983c48ce8d47edf51a055061a678ff59f165#diff-f306333f0595bd9fd6ca2d1d48870f527ba9d1f5da5214a8fe9e43d4c00e8578) |
 
 ## Présentation du sujet
 
@@ -96,7 +97,7 @@ $$\boxed{\operatorname{Med}=5{,}5}$$
 
 #### Solution
 
-Avec le sommet commun pour centre, le sommet opposé de A et celui de B sont placés sur la même droite, de part et d’autre du centre. Le rapport est donc négatif. Sur la figure, le côté du carré B vaut la moitié de celui du carré A. Pour le rapport $k$, on obtient
+L'énoncé ne fixe pas le centre de l'homothétie. On prend le sommet commun, centre attendu sur cette figure (un centre extérieur aux carrés donnerait aussi un rapport positif de 0,5). Avec ce centre, le sommet opposé de A et celui de B sont placés sur la même droite, de part et d’autre du centre. Le rapport est donc négatif. Sur la figure, le côté du carré B paraît valoir la moitié de celui du carré A. Pour le rapport $k$, on obtient
 
 $$\boxed{k=-0{,}5}$$
 
@@ -274,9 +275,11 @@ $$\boxed{B=90}$$
 
 $$\boxed{C=3}$$
 
-Les trois angles intérieurs d’un triangle équilatéral ont la même mesure, soit $60^\circ$ puisque leur somme vaut $180^\circ$. L’angle intérieur et le virage forment ensemble un angle plat. Le virage à entrer dans le bloc, en degrés, vaut donc $180-60$.
+Les trois angles intérieurs d’un triangle équilatéral ont la même mesure, soit $60^\circ$ puisque leur somme vaut $180^\circ$. L’angle intérieur et le virage forment ensemble un angle plat. Le virage à saisir dans le bloc, en degrés, vaut donc $180-60$.
 
 $$\boxed{D=120}$$
+
+Les trois blocs « tourner » ont le même sens de rotation : les virages de 90° et de 120° sont donc tous deux positifs.
 
 > [!METHODE]
 > Pour vérifier une boucle qui doit ramener le lutin dans sa direction initiale après un tour complet du contour, additionner les rotations. Une somme de 360° convient aux deux figures.
@@ -532,6 +535,8 @@ Le volume est d’environ 3,451 m³. Avec le tarif de 2,03 € par mètre cube, 
 
 $$C_{\text{eau}}=2{,}03\times 1{,}0985\pi$$
 
+Soit $C_{\text{eau}}\approx 7{,}006$ €.
+
 **Électricité.** La pompe est comptée chaque jour de juin à septembre inclus. Juin et septembre durent 30 jours chacun. Juillet et août durent 31 jours chacun.
 
 $$N=30+31+31+30$$
@@ -555,6 +560,8 @@ $$C_{\text{électricité}}=62{,}586$$
 $$T=80+C_{\text{eau}}+C_{\text{électricité}}$$
 
 $$T=80+2{,}03\times 1{,}0985\pi+0{,}15\times 417{,}24$$
+
+$$T\approx 80+7{,}006+62{,}586$$
 
 $$\boxed{T\approx 149{,}59}$$
 

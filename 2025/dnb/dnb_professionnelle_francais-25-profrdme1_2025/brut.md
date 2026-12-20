@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/79cdd00cbabdb64318bcb788c1d823e3ebb2bd99#diff-842c935a0aec833e103f451d1e8bab029aa0e4e23b240329fc355a8239c625c8) |
 
 ## Présentation du sujet
 

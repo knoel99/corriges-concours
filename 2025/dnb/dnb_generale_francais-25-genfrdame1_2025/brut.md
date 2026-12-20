@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/74e64a5ea2c8bc3533e6db814055c97431d8513d#diff-a2ba6e74ab09edba91ec4c5fc7e86630c9bc6b0ebeacd6098687ce1c4cda713e) |
 
 ## Présentation du sujet
 
@@ -86,7 +87,7 @@ Passage : « mais je trouvais de la douceur à cette …… ». Propositions : �
 
 #### Solution
 
-On écrit **nostalgie**. Le déterminant « cette » annonce un nom féminin ; terminé par le son « i », il s’écrit « -ie », comme « vie », « énergie » ou « mélancolie ». Devant « i », la lettre « g » note le son « j », comme dans « magie » ou dans « névralgie », autre nom en « -algie ». « Nostalgi » omet le « e » final ; « nostaljie » remplace à tort le « g » par un « j ».
+On écrit **nostalgie**. Le déterminant « cette » annonce un nom féminin ; terminé par le son « i », il s’écrit presque toujours « -ie », comme « vie », « énergie » ou « mélancolie ». Devant « i », la lettre « g » note le son « j », comme dans « magie » ou dans « névralgie », autre nom en « -algie ». « Nostalgi » omet le « e » final ; « nostaljie » remplace à tort le « g » par un « j ».
 
 ### Q10
 
@@ -110,7 +111,7 @@ Les dix mots à recopier sont, dans l’ordre : **ennuyais**, **battue**, **bris
 
 Ils relèvent de quatre points d’orthographe :
 
-- **accord du verbe avec son sujet** : « ennuyais » (Q1, sujet « je », radical en « y »), « brisaient » (Q3, sujet inversé « les lames »), « attendait » (Q8, sujet « rien ») ;
+- **conjugaison et accord du verbe** : « ennuyais » (Q1, sujet « je », radical en « y »), « brisaient » (Q3, sujet inversé « les lames »), « attendait » (Q8, sujet « rien ») ;
 - **accord du participe passé** : « battue » (Q2, sans auxiliaire, accord avec « jetée »), « connue » (Q10, auxiliaire « avoir », complément d’objet direct « que » placé avant le verbe) ;
 - **homophones** : « aux » (Q5), « sans » (Q6), « vers » (Q7), que la classe grammaticale permet de distinguer ;
 - **orthographe lexicale** : « escaliers » (Q4), « nostalgie » (Q9).

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0710150addfefde90bafc0ae8ad5ad3e845defb8#diff-31da0c7f2eeb78bbcb48ac9dff2f5c27f805bb491b76ab2799be8986c0b12849) |
 
 ## Présentation du sujet
 

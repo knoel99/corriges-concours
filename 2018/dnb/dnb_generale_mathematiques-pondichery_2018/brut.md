@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d9e32421e560bbdc76333bad432701ad16f85545#diff-7d75bca1a08b07cb5505be34a99dde110dc956704d78f5aaf4532711a868e63f) |
 
 ## Présentation du sujet
 
@@ -53,7 +54,7 @@ $$
 
 ### Q6
 #### Solution
-**2.** Sur la figure 2, $[AB]$ correspond à un côté de carreau. Comme $AB=1$ cm, chaque carreau a une aire de 1 cm². Le carré central $AEHK$ contient quatre carreaux entiers. On compte trois demi-carreaux dans $LMNK$, trois dans $BCDE$ et un dans chacun des triangles $JHI$ et $HGF$.
+**2.** Sur la figure 2, $[AB]$ correspond à un côté de carreau. Comme $AB=1$ cm, chaque carreau a une aire de 1 cm². Le carré central $AEHK$ contient quatre carreaux entiers. On compte trois demi-carreaux dans $LMNK$, trois dans $BCDE$ et un demi-carreau dans chacun des triangles $JHI$ et $HGF$.
 
 $$
 \begin{aligned}
@@ -189,6 +190,8 @@ La distance est positive, donc $\boxed{OF=90\,\text{mm}}$.
 **2.** La cible a pour centre $O$ et pour rayon 100 mm. Un point du bord est exclu. La condition est donc
 
 $$\boxed{OF<100\,\text{mm}}$$
+
+Le nombre cherché est donc **100 mm**, le rayon de la cible.
 
 ### Q19
 #### Solution

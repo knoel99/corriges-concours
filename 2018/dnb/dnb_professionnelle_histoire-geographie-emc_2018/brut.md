@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d83bf3dcec1c526cd33e31dac3189bafe0c4110a#diff-adeb2c0276bc135457c7fa77a7fbe6ae838e3652f40cc4627cf8bff2309e5b12) |
 
 ## Présentation du sujet
 
@@ -109,8 +110,7 @@ Les jeunes peuvent **s’engager dans une association** comme bénévoles, encou
 
 En démocratie, **voter est un droit et un devoir civique**. Chaque électeur
 a une voix pour choisir ses représentants. S’il s’abstient, il laisse
-les autres choisir. Pour Gilbert, voter permet aux jeunes d’améliorer
-leur quotidien. Une fois inscrits, par exemple en ligne, ils peuvent
+les autres choisir. Pour Gilbert, c’est en allant voter que les jeunes peuvent faire bouger les choses. Une fois inscrits, par exemple en ligne, ils peuvent
 soutenir une liste qui propose de desservir leur quartier en bus.
 
 ## Bilan

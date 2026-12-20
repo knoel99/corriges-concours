@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/98144b18e0ba16af27fe76caf8701e5224f4ce06#diff-e4909fc019f107c9b27fecf67e34e4d58182ff657d9543d8d0b0c87b59147e9e) |
 
 ## Présentation du sujet
 
@@ -151,18 +152,18 @@ Sur un vélo à assistance électrique (VAE), comment l’aide du moteur évolue
 ### Q1
 
 > [!INDICATION]
-> Repérer dans la légende de la figure 1 le motif qui représente l’assistance. Comparer l’épaisseur de cette partie d’une barre à l’autre.
+> Repérer dans la légende de la figure 1 le motif qui représente l’assistance. Comparer la hauteur de cette partie d’une barre à l’autre.
 
 > [!INDICATION]
-> Repérer la situation dessinée au-dessus du maximum. À quelle vitesse le motif disparaît-il ?
+> Repérer, en haut de la figure, la situation « Sur le plat à pleine vitesse ». À quelle vitesse le motif disparaît-il ?
 
 #### Solution
 
-Sur la figure 1, la partie grise représente l’effort musculaire du cycliste et la partie quadrillée représente l’assistance du moteur. La zone quadrillée est la plus épaisse **en montée, vers 10 km/h**. Elle disparaît **sur le plat à pleine vitesse, dès 25 km/h**. L’assistance est alors nulle.
+Sur la figure 1, la partie grise représente l’effort musculaire du cycliste et la partie quadrillée représente l’assistance du moteur. La zone quadrillée est la plus haute **en montée, vers 10 km/h**. Elle disparaît **sur le plat à pleine vitesse, dès 25 km/h**. L’assistance est alors nulle.
 
 Au démarrage, il faut accélérer le vélo. En montée, la pesanteur tend à le faire redescendre. Le moteur utilise l’énergie électrique de la batterie pour soulager le cycliste. Le calculateur ajuste l’aide selon la vitesse et le couple de pédalage, qui traduit l’effort de rotation exercé sur le pédalier.
 
-Jusqu’à environ 15 km/h, le moteur fournit la moitié du couple représenté. Or la barre est plus haute en montée qu’au démarrage. **La moitié d’un couple plus élevé représente une aide plus grande.** Entre 15 et 25 km/h, l’aide décroît progressivement. Dès 25 km/h, la règle donnée dans l’énoncé impose sa coupure. Seule l’énergie musculaire assure alors la propulsion.
+Jusqu’à environ 15 km/h, le moteur fournit la moitié du couple représenté. Or la barre est plus haute en montée qu’au démarrage. **La moitié d’un couple plus élevé représente une aide plus grande.** Entre 15 et 25 km/h, l’aide décroît progressivement. Dès 25 km/h, la directive européenne impose la coupure, pour que le VAE reste un vélo et non un cyclomoteur. Seule l’énergie musculaire assure alors la propulsion.
 
 > [!PIEGE]
 > Les dernières barres sont très hautes, mais entièrement grises. Leur hauteur traduit alors le seul effort du cycliste.
@@ -234,7 +235,7 @@ Le signe « inférieur à » est déjà présent dans la figure 4. Seul le nombr
 
 | Cadre | Contenu à inscrire | Justification |
 |---|---|---|
-| A | **25** | La vitesse est exprimée en km/h. |
+| A | **25** | Le seuil de la figure 3 est 25 km/h. |
 | B | **Mise en marche de l’assistance** | La branche « oui » correspond à « alors ». |
 | C | **Arrêt de l’assistance** | La branche « non » correspond à « sinon ». |
 

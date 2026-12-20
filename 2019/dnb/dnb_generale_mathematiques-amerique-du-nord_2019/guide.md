@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7e495f9701156005f029c2ac64323fa5d45b1412#diff-863ea24ef331607a750b28d6d344313db11d3390ab2355a7f7acbff97bd8a0b7) |
 
 ## Présentation du sujet
 
@@ -111,7 +112,7 @@ $$
 f(-1)=5+3
 $$
 
-L’image de $-1$ est **8**. **L’affirmation 2 est fausse.**
+L’image de $-1$ est **8**, et non $-2$ comme l’annonce l’affirmation. **L’affirmation 2 est fausse.**
 
 ### Q6
 

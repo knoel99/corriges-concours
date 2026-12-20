@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/79cdd00cbabdb64318bcb788c1d823e3ebb2bd99#diff-60f987de95c986ded2413dac9412cea6849aa6ed1a3f427dbc9992db8394d5da) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@ L’exercice demande de transcrire sans erreur un texte entendu trois fois. Troi
 > À la première lecture, se demander qui raconte, de qui il parle et à quelle époque de sa vie : le temps qui domine le récit s’en déduit. Pour chaque verbe conjugué, chercher ensuite qui fait l’action. La réponse change plusieurs fois au fil des trois phrases, et la terminaison change avec elle.
 
 > [!INDICATION]
-> À trois endroits, la fin d’un verbe oblige à choisir entre *-é* et *-er* : essayer à sa place « vendu », puis « vendre ». Dans la deuxième phrase, un groupe est isolé entre deux virgules : ajoute-t-il une action à faire, ou décrit-il celui qui parle ?
+> À trois endroits, la fin d’un verbe oblige à choisir entre *-é* et *-er* : essayer à sa place « donné », puis « donner ». Dans la deuxième phrase, un groupe est isolé entre deux virgules : ajoute-t-il une action à faire, ou décrit-il celui qui parle ?
 
 > [!INDICATION]
 > Relire les petits mots qui ont un homophone : celui qui précède « qui » à la fin de la première phrase, celui qui précède « la va-vite », le pronom relatif de la deuxième phrase, la préposition qui exprime la sortie dans les derniers mots. Vérifier chaque groupe nominal au pluriel : le nom et l’adjectif portent-ils la marque annoncée par le déterminant ? Dans la dernière proposition, le même mot est prononcé deux fois de suite : les deux sont-ils nécessaires ?
@@ -70,7 +71,7 @@ Les terminaisons *-ais* et *-ait* se prononcent de la même façon : seul le suj
 - « Je sortais » : le sujet change. Après trois verbes en *-ait*, celui-ci prend *-ais*, avec « Je ».
 - « de la chaleur de mon lit » : « chaleur », nom féminin, se termine par *-eur* sans *e*, comme « lueur » ; « lit » finit par un *t* muet, que l’on entend dans « literie ».
 - « pour le suivre […] et descendre » : la préposition « pour » commande deux infinitifs, reliés par « et ». Devant le verbe, « le » est un pronom : il reprend « mon frère ». « Descendre » s’écrit avec *sc*, comme « descente ».
-- « habillé à la va-vite » : ce groupe est isolé entre deux virgules. On peut le supprimer (« pour le suivre et descendre ») ou le déplacer (« Habillé à la va-vite, je sortais… ») : il n’ajoute pas une action, il décrit le narrateur au moment où il sort du lit. C’est un participe passé employé comme adjectif ; on peut dire « vêtu à la va-vite », la finale est donc *-é*. Pour une action, on aurait l’infinitif « m’habiller ». Le participe s’accorde avec « Je ». Aucun mot du texte ne marque le féminin, et le texte officiel écrit « habillé », au masculin singulier : celui qui raconte est un garçon. Dans l’extrait du même roman étudié en première partie de l’épreuve, le narrateur est d’ailleurs un homme, Benedict.
+- « habillé à la va-vite » : ce groupe est isolé entre deux virgules. On peut le supprimer (« pour le suivre et descendre ») ou le déplacer (« Habillé à la va-vite, je sortais… ») : il n’ajoute pas une action, il décrit le narrateur au moment où il sort du lit. C’est un participe passé employé comme adjectif ; on peut dire « vêtu à la va-vite », la finale est donc *-é*. Pour une action, on aurait l’infinitif « m’habiller ». Le participe s’accorde avec « Je ». Rien d’autre dans le texte ne dit le sexe du narrateur ; le texte officiel écrit « habillé », au masculin singulier : celui qui raconte est un garçon. Dans l’extrait du même roman étudié en première partie de l’épreuve, le narrateur est d’ailleurs un homme, Benedict.
 - « à la va-vite » : « à » est la préposition ; on ne peut pas dire « avait la va-vite », il faut donc l’accent grave. « Va-vite », écrit au tableau, se recopie avec son trait d’union. La locution signifie « très vite et sans soin ».
 - « le plus silencieusement possible » : l’adverbe se forme sur le féminin de l’adjectif, « silencieuse », auquel s’ajoute *-ment*. On y retrouve « silence », avec *en* et *c*. L’adverbe est invariable, et « possible », avec deux *s*, reste au singulier.
 - « un escalier dont nous connaissions les moindres faiblesses » : « dont » est un pronom relatif, terminé par un *t* ; il reprend « un escalier » (nous connaissions les moindres faiblesses de cet escalier). Il ne faut pas le confondre avec « donc », qui annonce une conséquence. « Connaissions » prend deux *n* et deux *s*, sans accent circonflexe. « Les » annonce un pluriel : dans « les moindres faiblesses », c’est-à-dire « les plus petites faiblesses », l’adjectif et le nom prennent un *s*. « Faiblesse » est formé de « faible » et du suffixe *-esse*, comme « tristesse ».
@@ -103,13 +104,13 @@ Les terminaisons *-ais* et *-ait* se prononcent de la même façon : seul le suj
 
 **L’imparfait de l’indicatif.** Les terminaisons sont les mêmes pour tous les verbes : *-ais*, *-ais*, *-ait*, *-ions*, *-iez*, *-aient*. Le radical est celui de la première personne du pluriel du présent : nous sortons, je sortais ; nous connaissons, nous connaissions. Seul « être » fait exception : j’étais, nous étions. Les terminaisons *-ais*, *-ait* et *-aient* se prononcent de la même façon ; c’est le sujet qui décide. Dans un récit au passé, l’imparfait sert à décrire et à raconter ce qui se répétait : ici, une habitude d’enfance.
 
-**Finale en -é ou en -er.** Remplacer le verbe par « vendu » ou par « vendre ». Si « vendu » convient, c’est un participe passé : *-é*. Si « vendre » convient, c’est un infinitif : *-er*. Après les prépositions « à », « de », « pour » et « sans », le verbe est à l’infinitif.
+**Finale en -é ou en -er.** Remplacer le verbe par « donné » ou par « donner ». Si « donné » convient, c’est un participe passé : *-é*. Si « donner » convient, c’est un infinitif : *-er*. Après les prépositions « à », « de », « pour » et « sans », le verbe est à l’infinitif.
 
 **Accord du participe passé.** Employé sans auxiliaire, il s’accorde comme un adjectif avec le nom ou le pronom qu’il décrit : « habillé » avec « Je ». Avec l’auxiliaire « avoir », il ne s’accorde jamais avec le sujet ; il ne s’accorde avec le complément d’objet direct que si celui-ci est placé avant le verbe. Dans « aurait réveillé notre père », le complément suit le verbe : pas d’accord.
 
 **Le conditionnel passé.** Il se forme avec l’auxiliaire au conditionnel présent, suivi du participe passé. « Avoir » au conditionnel présent : j’aurais, tu aurais, il aurait, nous aurions, vous auriez, ils auraient. Ce temps présente un fait passé comme imaginé, et non comme réel.
 
-**Accords dans le groupe nominal.** À l’oral, c’est souvent le déterminant qui fait entendre le pluriel : « les », « nos », « aux ». Le nom et les adjectifs du groupe prennent alors une marque de pluriel qui, elle, ne s’entend pas.
+**Accords dans le groupe nominal.** À l’oral, c’est souvent le déterminant qui fait entendre le pluriel : « les », « nos ». « Aux » se prononce comme « au » (seule la liaison, « aux endroits », en trahit le pluriel). Le nom et les adjectifs du groupe prennent alors une marque de pluriel qui, elle, ne s’entend pas.
 
 **Le participe présent.** Il se termine par *-ant* et ne s’accorde pas.
 
@@ -132,7 +133,7 @@ Les terminaisons *-ais* et *-ait* se prononcent de la même façon : seul le suj
 **Méthodes à retenir**
 
 - **Le sujet avant la terminaison.** Les huit verbes conjugués du texte se partagent entre trois personnes : la première du pluriel (« nous »), la première du singulier (« Je ») et la troisième du singulier (« mon frère », puis « qui » mis pour « ce » et pour « le craquement »). Chercher le sujet règle chaque terminaison.
-- **Remplacer pour entendre.** « Vendu » ou « vendre » pour choisir entre *-é* et *-er* ; « avait » pour choisir entre « a » et « à » ; « il » à la place du groupe sujet pour vérifier la personne.
+- **Remplacer pour entendre.** « Donné » ou « donner » pour choisir entre *-é* et *-er* ; « avait » pour choisir entre « a » et « à » ; « il » à la place du groupe sujet pour vérifier la personne.
 - **Lire le pluriel sur le déterminant.** « Les », « nos » et « aux » annoncent huit des neuf marques de pluriel des noms et des adjectifs du texte ; la neuvième, celle de « petits », vient du sujet « nous ».
 - **Recopier les mots du tableau** lettre à lettre, trait d’union compris.
 

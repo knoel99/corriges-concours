@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0fbfd1e960ca4589bfbd09beb60221efc6e21649#diff-2edcab28205b5d868b8259627b6f20dbd381dc774dbd664ac491634c7e7a3abe) |
 
 ## Présentation du sujet
 
@@ -108,7 +109,7 @@ Après avoir identifié les échanges sur le schéma de l’échographe, on choi
 > Prendre la ligne ⑥ comme modèle. Suivre chaque flèche de son origine à sa destination et placer une croix par groupe de colonnes.
 
 > [!INDICATION]
-> Comparer les tracés entre le chargeur et le connecteur, puis entre le voyant et le médecin. Où retrouve-t-on chacun de ces tracés ?
+> Dans le document 1, quel tracé (pointillés ou trait plein) relie les éléments qui se transmettent de l'énergie électrique ? Comparer la flèche ① à la flèche ⑥.
 
 #### Solution
 

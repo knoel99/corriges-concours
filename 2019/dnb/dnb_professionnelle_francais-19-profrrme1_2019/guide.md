@@ -5,26 +5,27 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f35b429e3c42047c808749f2a878b530ef3e8bbd#diff-ac1aec7f8bca3698d6f83da5d37aa837789b459484d492ca19df4fb0a6e193ad) |
 
 ## Présentation du sujet
 
 L’épreuve de rédaction du diplôme national du brevet, série professionnelle, dure 1 h 30 et vaut 40 points. Le candidat traite un seul sujet et compose sur une copie distincte, en respectant l’anonymat. Le dictionnaire est autorisé.
 
-Pour choisir entre le récit et la lettre, cherchez une scène précise dont vous pouvez raconter les sensations, ou un exemple de gaspillage à la cantine et un geste à proposer. Vous pouvez consacrer 15 minutes au choix et au brouillon, une heure à la rédaction et 15 minutes à la relecture.
+Pour choisir entre le récit et la lettre, cherchez une scène précise dont vous pouvez raconter les sensations, ou un exemple de gaspillage à la cantine et un geste à proposer. Vous pouvez consacrer 15 minutes au choix et au brouillon, une heure à la rédaction et 15 minutes à la relecture. Le sujet ne fixe ni longueur ni plan imposé. Notions mobilisées : pour le récit, la première personne, les temps du passé et le discours direct ; pour la lettre, l’argumentation par des exemples et l’énonciation (« je » et « vous »).
 
 ## Sujet d’imagination
 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Repérez le verbe de la consigne et le point de vue qu’il vous invite à adopter. Demandez-vous pourquoi le narrateur se souvient encore de cette scène.
+> Repérez le verbe de la consigne et le point de vue qu’il vous invite à adopter. Demandez-vous pourquoi votre narrateur se souvient encore de cette scène.
 
 > [!INDICATION]
 > Choisissez un seul épisode. Pour chaque sensation, cherchez ce qu’elle fait remarquer, éprouver ou décider au personnage.
 
 #### Solution
 
-« Racontez à votre tour » invite à prendre la parole à la première personne. L’évocation de la rue des boulangers et des meuniers montre comment une sensation peut rester attachée à un souvenir d’enfance. Un autre lieu et une scène imaginée conviennent. Ici, une panne de courant bouleverse les repères d’un enfant et ses perceptions l’aident à retrouver son assurance.
+« Racontez à votre tour » invite à prendre la parole à la première personne. L’évocation de la rue des boulangers et des meuniers montre comment une sensation peut rester attachée à un souvenir d’enfance. Un autre lieu et une scène imaginée conviennent. Ici, une panne de courant bouleverse les repères d’un enfant et ses perceptions l’aident à retrouver son assurance. La problématique du brut en fixe le fil : les sensations aident l’enfant à reprendre confiance pendant la panne, et chacune doit servir cet effet.
 
 > [!METHODE]
 > Pour préparer un souvenir, notez au brouillon l’âge du personnage, l’événement principal et ce qu’il en retient aujourd’hui. Choisissez ensuite les détails qu’il peut percevoir au moment où la scène se déroule.
@@ -78,7 +79,7 @@ Lorsque la lumière est revenue, les épluchures formaient un petit tas dans l�
 
 #### Solution
 
-Un élève s’adresse à l’ensemble de ses camarades. Il vise deux effets. En partant d’une situation que tous connaissent, il fait comprendre les conséquences du gaspillage. En proposant des gestes précis, il permet à chacun de choisir une habitude à changer. L’adresse aux camarades et la formule finale inscrivent cette argumentation dans une lettre.
+Un élève s’adresse à l’ensemble de ses camarades. Il vise deux effets. En partant d’une situation que tous connaissent, il fait comprendre les conséquences du gaspillage. En proposant des gestes précis, il permet à chacun de choisir une habitude à changer. L’adresse aux camarades et la formule finale inscrivent cette argumentation dans une lettre. La problématique du brut demande à la lettre de faire agir, et pas seulement de constater le problème : chaque argument doit mener à un geste.
 
 ### Plan détaillé
 

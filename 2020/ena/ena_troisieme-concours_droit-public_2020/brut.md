@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e7b80ed2a2bc04169fe68d9cd1b0a1431642efeb#diff-bac4cf2894e7ca51fe49fb8669a86da1cbbedcb62f6bcfd26834ce07aa88fe85) |
 
 **Problématique** : Comment permettre au Gouvernement d’agir sans délai tout en maintenant, dans les deux assemblées, une capacité effective de légiférer, de contrôler son action et d’en évaluer les résultats ?
 

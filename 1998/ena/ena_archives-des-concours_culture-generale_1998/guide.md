@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dddd6cd136ba0dd9ad2d087679cdbc23ab2af558#diff-3b4f5f19fcff7715540cc30a67f1fc691ad91d494ec89f0699f778bef4785fc4) |
 
 ## Présentation du sujet
 

@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/61a29d8cb62d340ad2ced914a24cce415db9d720#diff-7e59fc4866d97fe6f35820a70d014c1fcec53d514eb688d4666dbb2edb68e6b9) |
 
 ## Présentation du sujet
 
-La dictée aménagée porte sur un extrait de *L’Homme des bois* de Pierric Bailly (2017). Le narrateur montre à la personne qui l’accompagne un tunnel situé près de l’endroit où son père est tombé.
+La dictée aménagée porte sur un extrait de *L’Homme des bois* de Pierric Bailly (2017). Le narrateur montre à quelqu’un un tunnel situé près de l’endroit où son père est tombé.
 
 L’épreuve dure **20 minutes** et vaut **10 points**. À l’écoute du texte, le candidat inscrit directement sur le sujet un mot parmi les trois proposés pour chaque blanc. La page 2 contient les huit premiers blancs (Q1 à Q8) et la page 3 les deux derniers (Q9 et Q10).
 
@@ -42,7 +43,7 @@ Dans « je lui **ai** », le sujet de l’auxiliaire *avoir* est *je*. La forme 
 
 #### Solution
 
-On parle *à quelqu’un* et *de quelque chose*. Dans « dont je lui ai également beaucoup **parlé** », les pronoms *lui* et *dont* sont deux compléments indirects. Faute de complément d’objet direct placé avant lui, le participe passé employé avec *avoir* reste au masculin singulier.
+On parle *à quelqu’un* et *de quelque chose*. Dans « dont je lui ai également beaucoup **parlé** », les pronoms *lui* et *dont* sont deux compléments indirects. Aucun complément d’objet direct ne précède le participe passé employé avec *avoir*, qui reste au masculin singulier.
 
 ### Q6
 

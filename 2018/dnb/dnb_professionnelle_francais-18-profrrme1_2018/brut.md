@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-La rédaction dure **1 h 30** et vaut **40 points**. Il faut traiter **un seul des deux sujets**. Les repères Q1 et Q2 désignent ici, dans l’ordre du sujet, la lettre au maire et le récit à la première personne. Aucune longueur n’est imposée. Le dictionnaire est autorisé et la calculatrice interdite. La copie doit rester anonyme.
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/376bd13407f7f25848cae43db3a6e9fadf48c52f#diff-4363724f8d269a6eb4280a2381929e29c43cddf248a8418e23df1316110bdde2) |
 
 ## Sujet de réflexion
 
@@ -63,7 +60,3 @@ Je referme la bouche.
 Quand elle m’aperçoit, je gonfle les joues comme un poisson. Elle m’imite, éclate de rire et descend un barreau, puis un autre. Je desserre enfin les doigts. La rambarde a laissé une marque rouge au creux de mes paumes.
 
 Mercredi prochain, même si ma mère est libre, c’est moi qui l’accompagnerai.
-
-## Bilan
-
-Dans la lettre, le souvenir partagé avec le grand-père conduit à défendre les jardins pour les récoltes, l’entraide et la vie des oiseaux. Dans le récit, la vue du plot de départ ravive la honte d’être resté immobile au signal. Ce souvenir aide le narrateur à trouver le geste qui rassurera sa sœur.

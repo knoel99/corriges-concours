@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/98144b18e0ba16af27fe76caf8701e5224f4ce06#diff-fd3f067d2ae0fffc7adf922eb7a94bfe0e8be35b5623faae6b8e9314863fec3b) |
 
 ## Présentation du sujet
 
@@ -19,7 +20,7 @@ L’épreuve dure **1 h** et vaut **50 points**, à raison de 30 minutes et 25 p
 J’utilise du **papier pH avec son nuancier**, une coupelle propre et sèche, un bécher et une pipette munie d’une poire.
 
 1. Je verse un peu de solution dans le bécher et je pose une bandelette de papier pH dans la coupelle.
-2. Avec la pipette, je dépose une goutte de solution sur la bandelette.
+2. Avec la pipette, je prélève une goutte de solution dans le bécher et je la dépose sur la bandelette.
 3. Après le délai indiqué sur la boîte, je compare la couleur obtenue aux couleurs du nuancier. Je relève **la valeur approchée du pH** associée à la teinte la plus proche.
 
 ### Q2
@@ -87,11 +88,11 @@ Les six appareils peuvent donc fonctionner ensemble sans provoquer de coupure po
 
 #### Solution
 
-Sur la figure 1, la partie quadrillée des barres est la plus épaisse **en montée, vers 10 km/h**. L’assistance y est maximale. Elle est **nulle sur le plat à pleine vitesse, dès 25 km/h**.
+Sur la figure 1, la partie quadrillée des barres est la plus haute **en montée, vers 10 km/h**. L’assistance y est maximale. Elle est **nulle sur le plat à pleine vitesse, dès 25 km/h**.
 
 Au démarrage, le cycliste doit mettre le vélo en mouvement. En montée, la pesanteur tend à faire redescendre le vélo, ce qui augmente l’effort à fournir. Le moteur utilise l’énergie électrique de la batterie pour compléter l’effort musculaire du cycliste. Le calculateur adapte cette aide au couple de pédalage et à la vitesse.
 
-Jusqu’à environ 15 km/h, le graphique montre des contributions égales du cycliste et du moteur. De 15 à 25 km/h, l’assistance diminue progressivement. Dès 25 km/h, la règle indiquée dans le sujet impose sa coupure. Seule l’énergie musculaire assure alors la propulsion.
+Jusqu’à environ 15 km/h, le graphique montre des contributions égales du cycliste et du moteur. De 15 à 25 km/h, l’assistance diminue progressivement. Dès 25 km/h, la directive européenne impose la coupure, pour que le VAE reste un vélo et non un cyclomoteur. Seule l’énergie musculaire assure alors la propulsion.
 
 ### Q2
 

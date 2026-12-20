@@ -5,12 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-L’épreuve de rédaction dure 1 h 30 et vaut 40 points. Le candidat choisit un seul des deux sujets et compose sur une copie distincte, en respectant l’anonymat. Le dictionnaire est autorisé.
-
-* * *
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f35b429e3c42047c808749f2a878b530ef3e8bbd#diff-2fa7ab39d3527d37978ae6cfe7ac2bf3ae9b6772873d39dd8595455c4b1787ff) |
 
 **Sujet d’imagination**
 
@@ -47,7 +42,3 @@ Nos observations peuvent aussi aider l’équipe qui prépare les repas. Si beau
 Dès demain, je vous propose de choisir un geste et de le répéter pendant une semaine. Pour ma part, je commencerai par prendre un seul morceau de pain quand j’en aurai envie. En fin de semaine, nous pourrons échanger sur ce qui a été le plus facile à changer. Ensemble, nous pouvons faire en sorte qu’une plus grande part du repas préparé soit mangée.
 
 Merci d’avoir pris le temps de lire cette lettre. À bientôt à la cantine !
-
-## Bilan
-
-Dans le récit, l’odeur de l’orange relie le souvenir d’enfance à la vie du narrateur aujourd’hui. Dans la lettre, l’engagement personnel de l’auteur donne l’exemple du changement qu’il demande à ses camarades.

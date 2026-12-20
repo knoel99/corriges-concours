@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6282c05143c613cc8753e4c39a6c610ba732519d#diff-584e22cd425ea2f001736841c7e45bc29fd9efda076ed760cdbbe174dff53a50) |
 
 ## Présentation du sujet
 
-Il s’agit d’une **note d’analyse et de propositions**, et non d’une dissertation sur la surveillance ou d’une synthèse neutre des huit documents. En cinq heures, le chef de bureau doit mettre son directeur en mesure d’arbitrer : que peut-on continuer à faire, que faut-il modifier, que faut-il préparer alors que le juge européen n’a pas encore répondu ? Aucune longueur en mots n’est imposée. Le plan proposé ci-dessous est un plan possible, non un plan officiel.
+Il s’agit d’une **note d’analyse et de propositions**, et non d’une dissertation sur la surveillance ou d’une synthèse neutre des huit documents. En cinq heures, le chef de bureau doit mettre son destinataire en mesure d’arbitrer (l’énoncé ne le désigne pas : le directeur, supérieur hiérarchique naturel d’un chef de bureau, est retenu ici) : que peut-on continuer à faire, que faut-il modifier, que faut-il préparer alors que le juge européen n’a pas encore répondu ? Aucune longueur en mots n’est imposée. Le plan proposé ci-dessous est un plan possible, non un plan officiel.
 
 La difficulté se concentre dans le document 6 : le Conseil d’État y **tranche** plusieurs moyens et **pose** trois questions. Une lecture qui ne distingue pas ces deux opérations fausse ensuite toutes les préconisations. Les documents 1 et 3 donnent, en revanche, deux points d’appui immédiatement utilisables : la définition française des données et l’explication du pouvoir révélateur de leur accumulation.
 
@@ -118,9 +119,9 @@ Ces échéances sont des **propositions de pilotage**, pas des délais légaux. 
 
 | Référence du dossier | Apport précis et emploi dans la note |
 |---|---|
-| **1. Conseil constitutionnel, 24 juillet 2015, n° 2015-478 QPC, Association French Data Network et autres** | Lire notamment les considérants 12, 13 et 18 : exclusion du contenu, transmission par l’opérateur, garanties d’accès. Utile pour I.1 ; ne porte pas sur la conformité au droit de l’Union. |
+| **1. Conseil constitutionnel, 24 juillet 2015, n° 2015-478 QPC, Association French Data Network et autres** | Lire notamment les considérants 12, 13 et 18 : exclusion du contenu, transmission par l’opérateur, garanties d’accès. Le considérant 5 rappelle que l’État compense les surcoûts identifiables et spécifiques des opérateurs (ancien L. 246-5) : un repère pour chiffrer les solutions proposées. Utile pour I.1 ; ne porte pas sur la conformité au droit de l’Union. |
 | **2. CNIL, Observations sur le projet de loi renforçant la sécurité intérieure et la lutte contre le terrorisme, 11 juillet 2017** | Deux applications en II.5 : exclure les mots de passe ne suffit pas à borner l’usage des identifiants ; la pérennisation du PNR n’exonère pas d’évaluer les usages nationaux plus étendus et l’effectivité des garanties. Le PNR concerne les passagers aériens, pas le trafic des communications. |
-| **3. CJUE, 21 décembre 2016, Tele2 Sverige et Watson, C-203/15 et C-698/15** | Points 97 à 111 : partir de ce qu’un historique permet d’inférer pour expliquer le strict nécessaire et construire le ciblage. Pour les conditions d’accès et d’information, utiliser aussi le rappel de l’arrêt au point 30 du document 6. |
+| **3. CJUE, 21 décembre 2016, Tele2 Sverige et Watson, C-203/15 et C-698/15** | Points 72 et 73 : l’article 15, paragraphe 1, n’est pas exclu du champ de la directive, sauf à le priver de tout effet utile (I.3). Points 97 à 111 : partir de ce qu’un historique permet d’inférer pour expliquer le strict nécessaire et construire le ciblage. Pour les conditions d’accès et d’information, utiliser aussi le rappel de l’arrêt au point 30 du document 6. |
 | **4. CJCE, 11 janvier 2000, Tanja Kreil, C-285/98** | Aux points 15 et 16, distinguer responsabilité étatique et exclusion générale du droit de l’Union. Ce précédent de méthode ne porte ni sur une obligation de stockage ni sur un service de renseignement. |
 | **5. Charte des droits fondamentaux de l’Union, article 8** | Ne pas réduire la protection des données à la confidentialité : il faut une finalité, une base légitime, des droits d’accès et de rectification et un contrôle indépendant. Le consentement n’est pas la seule base possible. |
 | **6. Conseil d’État, 26 juillet 2018, La Quadrature du Net et autres, n° 394922 et autres** | Points 8 à 14 : recours et Convention ; 18 à 21 : champ de la directive ; 25, 29 et 31 : difficultés soumises à la Cour ; 32 : portée du sursis. C’est la référence à utiliser pour séparer conclusions acquises et scénarios. |

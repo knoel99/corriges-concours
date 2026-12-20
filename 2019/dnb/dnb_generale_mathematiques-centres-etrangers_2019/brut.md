@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d3ea983c48ce8d47edf51a055061a678ff59f165#diff-a5b6cad2b14f076695d4cb399e2f6cb86bf287cb733ec1cea311b34c993418ba) |
 
 ## Présentation du sujet
 
 L’épreuve dure 2 h, vaut 100 points et comporte sept exercices. La calculatrice est autorisée. L’annexe 1, qui contient le tableau de l’exercice 4, est à rendre avec la copie.
 
-Le QCM est suivi d’un programme de calcul, d’une étude de périmètres avec Scratch, d’un exercice de probabilités, d’une étude géométrique, d’une lecture de graphique et d’un calcul de budget. La justification est dispensée dans le QCM et à la question 2 de l’exercice 6.
+Le QCM est suivi d’un programme de calcul, d’une étude de périmètres avec Scratch, d’un exercice de probabilités, d’une étude géométrique, d’une lecture de graphique et d’un calcul de budget. Le QCM et la question 2 de l’exercice 6 ne demandent pas de justification.
 
 ## Exercice 1 (15 points)
 
@@ -42,7 +43,7 @@ Le QCM est suivi d’un programme de calcul, d’une étude de périmètres avec
 
 #### Solution
 
-**Réponse A · −0,5** en prenant le sommet commun des carrés pour centre.
+**Réponse A · −0,5**, le centre étant le sommet commun des carrés. L'énoncé ne fixe pas ce centre : avec un centre extérieur aux carrés, un rapport positif de 0,5 conviendrait aussi.
 
 ## Exercice 2 (14 points)
 
@@ -80,7 +81,7 @@ Par double distributivité,
 
 $$(x+2)(x+1)=x^2+x+2x+2$$
 
-En regroupant les termes en $x$, on retrouve $R(x)$. Pour tout $x$,
+En regroupant les termes en $x$, on obtient $x^2+3x+2$, soit $R(x)$. Pour tout $x$,
 
 $$\boxed{R(x)=(x+2)(x+1)}$$
 
@@ -146,7 +147,7 @@ $$\boxed{A=2}$$
 
 $$\boxed{B=90}$$
 
-**Le script 2 trace le triangle équilatéral.** Chaque répétition trace un côté. Il faut trois répétitions. L’angle intérieur vaut 60°, donc le changement de direction vaut 120°.
+**Le script 2 trace le triangle équilatéral.** Chaque répétition trace un côté. Il faut trois répétitions. L’angle intérieur vaut 60°, donc le changement de direction vaut 120°, dans le même sens que les virages du script 1.
 
 $$\boxed{C=3}$$
 
@@ -293,9 +294,13 @@ $$V=(\pi\times 1{,}30^2\times 0{,}65)\,\text{m}^3$$
 
 $$V=1{,}0985\pi\,\text{m}^3$$
 
+Soit $V\approx 3{,}451\,\text{m}^3$.
+
 Le coût de l’eau est donné par
 
 $$C_{\text{eau}}=2{,}03\times 1{,}0985\pi$$
+
+Soit $C_{\text{eau}}\approx 7{,}006$ €.
 
 De juin à septembre inclus, le nombre de jours $N$ vérifie
 
@@ -313,9 +318,13 @@ Le coût de l’électricité est donné par
 
 $$C_{\text{électricité}}=0{,}15\times 417{,}24$$
 
+Soit $C_{\text{électricité}}=62{,}586$ €.
+
 Le coût total $T$ de l’achat et du fonctionnement vaut
 
 $$T=80+C_{\text{eau}}+C_{\text{électricité}}$$
+
+$$T\approx 80+7{,}006+62{,}586$$
 
 $$\boxed{T\approx 149{,}59}$$
 

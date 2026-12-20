@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e52feba77cb3d878f3b9962c8a7d31d61caadd60#diff-feaa4573b5636c98dbe22fceee66dddcad75b965ea7b7e11ef837d38c311f137) |
 
 ## Présentation du sujet
 
@@ -34,7 +35,7 @@ Un pronom peut reprendre un groupe nominal ou une idée exprimée par plusieurs 
 
 **d)** « L’ » reprend **« ce qu’il vaut »** (l. 26), soit la valeur du pain. À la prédiction du père « Tu verras ce qu’il vaut », le narrateur répond qu’il en a fait l’expérience.
 
-**e)** « Eux » reprend **« les patrons »** (l. 33). L’adverbe « aussi » rapproche leur tenue de celle des mitrons décrits dans les lignes qui précèdent.
+**e)** « Eux » reprend **« les patrons »** (l. 33). L’adverbe « aussi » rapproche les patrons des mitrons, dont les joues sont blanches comme de la farine (l. 30).
 
 ### Q2
 
@@ -69,7 +70,7 @@ Un pronom peut reprendre un groupe nominal ou une idée exprimée par plusieurs 
 
 ## Compréhension et compétences d’interprétation (32 points)
 
-Pour justifier une réponse, relevez une citation, un geste ou un détail de l’affiche et expliquez ce que cet indice permet de comprendre.
+Pour justifier une réponse, relevez une citation, un geste ou un détail du texte ou de l’affiche et expliquez ce que cet indice permet de comprendre.
 
 ### Q4
 
@@ -81,7 +82,7 @@ Pour justifier une réponse, relevez une citation, un geste ou un détail de l�
 
 #### Solution
 
-**a)** Le père explique à l’enfant que la porte de Pannesac peut lui donner une idée des monuments romains. Après « une espèce de vénération » (l. 4), **l’enfant se lasse de contempler la porte**, comme l’indique « puis ça m’ennuie » (l. 4). Cet ennui s’étend aux monuments évoqués par son père, jusqu’au « dégoût des monuments romains » (l. 5).
+**a)** Le père explique à l’enfant que la porte de Pannesac peut lui donner une idée des monuments romains. Après « une espèce de vénération » (l. 4), **l’enfant se lasse de contempler la porte**, comme l’indique « puis ça m’ennuie » (l. 4). Cet ennui s’étend aux monuments évoqués par son père, jusqu’au « dégoût des monuments romains » (l. 5). La porte n’évoque qu’un passé figé, qui ne suffit pas à retenir son intérêt.
 
 **b)** **Ce sont la rue vivante et les activités liées au pain qui retiennent son attention.** L’exclamation « Mais la rue !... » (l. 6) marque son regain d’enthousiasme. Il évoque l’odeur du grain, l’animation des marchés ainsi que les boulangers et les meuniers qui viennent s’approvisionner. La phrase « J’ai le respect du pain » (l. 10) relie cet intérêt à la leçon que son père lui a donnée après qu’il a jeté une croûte.
 

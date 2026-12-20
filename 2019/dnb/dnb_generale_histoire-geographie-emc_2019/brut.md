@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f935df26ac5ed0cf14830faa11b9fb4a34040a11#diff-7f87ab10e0a7202ba649103c3f7df8442a5621b7b28853fb47f5fd661d34ca83) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ Les autorités allemandes décident des arrestations. Le directeur de la police 
 ### Q5
 #### Solution
 
-La rafle des 16 et 17 juillet 1942 est une étape d’arrestation et de rassemblement. Les personnes arrêtées sont ensuite internées dans des camps. La carte montre des convois partis de France, notamment de Drancy, vers des centres de mise à mort comme Auschwitz-Birkenau, en Pologne sous domination allemande. Des itinéraires vers Auschwitz partent aussi d’autres pays d’Europe, comme la Belgique et les Pays-Bas. **L’arrestation et l’internement précèdent ainsi la déportation et l’assassinat de masse des Juifs d’Europe par les nazis. Ce génocide est appelé la Shoah.**
+La rafle des 16 et 17 juillet 1942 est une étape d’arrestation et de rassemblement. Les personnes arrêtées sont ensuite internées dans des camps. La carte montre des convois partis de France, notamment de Drancy, vers des centres de mise à mort comme Auschwitz-Birkenau, en Pologne sous domination allemande. Des itinéraires vers Auschwitz partent aussi d’autres pays d’Europe, comme la Belgique et les Pays-Bas. **L’arrestation et l’internement précèdent ainsi la déportation et l’assassinat de masse des Juifs d’Europe, dans le cadre de la « solution finale » décidée par les nazis. Ce génocide est appelé la Shoah.**
 
 ## Exercice 2 — Maîtriser différents langages pour raisonner et utiliser des repères géographiques (20 points)
 

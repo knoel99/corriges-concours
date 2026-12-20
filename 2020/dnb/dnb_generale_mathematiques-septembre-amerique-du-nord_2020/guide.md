@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1f02f55a5d4010a4875bdf1112de7d514dad923e#diff-3290f30c3bf61ff3e1bf02064fee173874d44e1fcf69ff5f0f3491098d7c3bfd) |
 
 ## Présentation du sujet
 
@@ -58,7 +59,7 @@ On a donc $AB^2+BC^2=AC^2$. D’après la réciproque du théorème de Pythagore
 ### Q3
 
 > [!INDICATION]
-> Repérez les deux triangles qui ont le sommet $C$ en commun et dont deux côtés sont portés par des droites parallèles.
+> Repérez les deux triangles qui ont le sommet $C$ en commun et dont les côtés opposés à $C$ sont parallèles.
 
 > [!INDICATION]
 > Dans les rapports de Thalès, mettez au numérateur les longueurs du petit triangle et au dénominateur les longueurs correspondantes du grand triangle.

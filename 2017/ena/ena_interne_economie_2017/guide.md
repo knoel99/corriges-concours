@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/edecaf329faac87c9cd61a9dfdd0bfc89ba571b7#diff-e87cf77a40b156cac896000f939c6834ac9b823fa79a7ca808f337bd0ee37f75) |
 
 ## Présentation du sujet
 
@@ -25,7 +26,7 @@ La difficulté est de décider alors que les résultats sont partiels. Le CICE p
 
 Les 110 Md€ correspondent à une définition très large des interventions en faveur des acteurs économiques. Le champ examiné représente 46,5 Md€, dont près de 40 Md€ pour l’État et 6,5 Md€ pour les collectivités. La mission signale la multiplication des guichets, le défaut de suivi et le faible nombre de dispositifs orientés vers les secteurs exposés. Les 2 Md€ d’économies sur deux ans sont un **objectif de mission**, pas des fonds disponibles pour financer une réforme en 2017.
 
-Ce rapport fournit deux critères pour arbitrer : la cohérence avec l’investissement, l’innovation, l’industrie et l’international ; la simplicité pour l’entreprise. Il n’apporte pas de mesure d’impact propre au CICE ou au CIR. On l’utilisera pour préférer, par exemple, un appel à projets porté par un opérateur existant à une nouvelle agence d’aide à l’innovation.
+Ce rapport fournit deux critères pour arbitrer : la cohérence avec l’investissement, l’innovation, l’industrie et l’international ; la simplicité pour l’entreprise. La consultation des entreprises y ajoute une attente de stabilité, de lisibilité et d’accessibilité : elle plaide pour une transition annoncée et un avantage visible, plus que pour des changements de barème répétés. Il n’apporte pas de mesure d’impact propre au CICE ou au CIR. Il cite ce dernier pour 3,5 Md€ parmi les dépenses « sanctuarisées » : ce montant ne coïncide pas avec ceux des documents 4 et 6 (voir « Pièges à éviter »). On l’utilisera pour préférer, par exemple, un appel à projets porté par un opérateur existant à une nouvelle agence d’aide à l’innovation.
 
 ### Document 2 — France Stratégie, *Évaluation des effets du CICE*, septembre 2016
 
@@ -37,7 +38,7 @@ Ce rapport fournit deux critères pour arbitrer : la cohérence avec l’investi
 
 #### Solution
 
-Le préfinancement transforme une créance fiscale en liquidités. La baisse du coût du travail peut ensuite modifier le nombre d’heures ou de salariés qu’il est rentable d’employer. Enfin, à effectif inchangé, l’entreprise peut réduire son prix ou conserver le gain en marge. Une marge accrue ouvre une possibilité de désendettement, d’investissement ou de distribution ; les comptes disponibles ne permettent pas de choisir entre ces usages.
+Le préfinancement transforme une créance fiscale en liquidités. La baisse du coût du travail peut ensuite modifier le nombre d’heures ou de salariés qu’il est rentable d’employer. Enfin, à effectif inchangé, l’entreprise peut réduire son prix ou conserver le gain en marge. Une marge accrue ouvre une possibilité de désendettement, d’investissement ou de distribution ; les comptes disponibles ne permettent pas de choisir entre ces usages. Le schéma de France Stratégie (page 8 du dossier) ordonne ces canaux par horizon : le canal financier (trésorerie, solvabilité, survie, donc emplois sauvegardés) agit à court terme ; celui du coût du travail (emploi, salaire, prix) à moyen terme ; celui des profits (marges, puis investissement, innovation et qualité, compétitivité structurelle, enfin emploi) du moyen au long terme. La période observée, 2013-2014, ne couvre donc de ce dernier que les premiers maillons.
 
 TEPP et le LIEPP comparent notamment des entreprises plus et moins exposées au crédit du fait de leur masse salariale. TEPP estime entre 45 000 et 115 000 les emplois créés ou sauvegardés ; le LIEPP ne met pas en évidence de gain d’emploi, mais décèle une hausse du salaire horaire, non du salaire par tête. Le comité retient **un effet direct probable de 50 000 à 100 000 emplois sur 2013-2014**. Ce n’est ni une moyenne arithmétique des études ni une fourchette annuelle. L’amélioration globale des marges est le jugement du comité, pas un résultat significatif pour chaque indicateur dans chaque étude.
 
@@ -68,9 +69,11 @@ L’effet salarial éventuel est faible et aurait plutôt bénéficié aux cadre
 
 Le billet critique le passage à une assiette en volume et rapproche près de 6 Md€ de CIR d’environ 1,5 Md€ avant la réforme. Son argument le plus utile à la note porte sur la décision : dans certains groupes, la direction financière demanderait le crédit après que la direction scientifique a arrêté le programme. Une recherche peut alors être éligible sans que l’aide explique sa réalisation.
 
+Le graphique de la page 14 (créance fiscale du CIR en euros courants, source : ministère chargé de la recherche, données 2010-2012 provisoires) est la seule série annuelle du dossier sur le CIR : de 0,4 à 0,7 Md€ par an de 1990 à 2003, 1,8 Md€ en 2007, environ 4,5 Md€ en 2008, 5,3 Md€ en 2012. Il confirme le « triplé depuis 2007 » cité dans l’article (de 1,8 à 5,3). Le « multiplié par cinq en cinq ans » du même discours ne se retrouve que sur une fenêtre précise (de 1,0 en 2005 à 5,3 en 2010), et le « par 6 » du syndicat Solidaire des finances publiques ne concerne que les grandes entreprises, entre 2007 et 2012. Le graphique mesure un coût, pas un effet : il ne dit rien de la recherche qui aurait été faite sans le crédit.
+
 Huet fait aussi état de **200 M€ récupérés en 2014** et évoque des requalifications de personnels. Cela motive des contrôles, mais ne donne ni la fréquence nationale de la fraude ni le rendement futur d’un contrôle supplémentaire. De même, la baisse des effectifs chez un bénéficiaire comme Sanofi n’indique pas quelle aurait été cette baisse sans CIR.
 
-Deux alternatives sont à instruire : soutenir l’embauche de docteurs par les PME et financer des programmes convenus avec les laboratoires publics. Leur intérêt tient à la diffusion des connaissances, pas à la seule substitution d’un bénéficiaire public à un bénéficiaire privé. Les milliards que l’auteur juge mal employés ne peuvent être inscrits d’avance en économies.
+Deux alternatives sont à instruire : soutenir l’embauche de docteurs par les PME et financer des programmes convenus avec les laboratoires publics. Leur intérêt tient à la diffusion des connaissances, pas à la seule substitution d’un bénéficiaire public à un bénéficiaire privé. Les milliards que l’auteur juge mal employés ne peuvent être inscrits d’avance en économies. Le recentrage sur les PME et les ETI, présenté comme l’alternative à la suppression, suppose de mesurer la part de la créance perçue par les grands groupes (80 % selon le rapport Carrez, cité par François Hollande) et le risque de départ de laboratoires. Le calcul des 660 directeurs de laboratoire se vérifie (180 M€ pour 3 000 postes, soit 60 000 € par poste, et 3 % d’un CIR de plus de 6 Md€), mais il oppose une dépense récurrente à une économie dont le montant réalisable reste à établir. Quant à l’affichette de la page 15 (Renault : 140 M€ de CIR par an, rapprochés de la dotation moyenne d’une université de 20 000 étudiants), c’est un argument de campagne : un ordre de grandeur, non l’effet du crédit sur les décisions du groupe.
 
 ### Document 5 — Les trois contributions de *La Croix*, septembre 2016 et mars 2017
 
@@ -167,6 +170,9 @@ Commencer par ce que les évaluations permettent d’attribuer à chaque disposi
 
 > [!PIEGE]
 > **Changer la date ou la nature de la preuve.** Une projection pour 2019, une prise de position de décembre 2016 et une estimation sur données de 2013-2014 n’ont pas le même statut. Une proposition de réforme faite au ministre en 2017 doit rester une proposition, non le récit d’une décision ultérieure.
+
+> [!PIEGE]
+> **Mélanger les montants de CIR du dossier.** La mission de 2013 le cite pour 3,5 Md€, le graphique du document 4 donne une créance de 4,5 à 5,3 Md€ sur 2008-2012, l’OFCE un coût autour de 5 Md€ sur 2008-2014, Huet près de 6 Md€ en 2016. Les années et la nature des montants (créance, coût budgétaire) ne sont pas toujours précisées : citer chaque chiffre avec sa source et son année, et ne calculer aucune évolution entre deux sources différentes.
 
 ## Bilan
 

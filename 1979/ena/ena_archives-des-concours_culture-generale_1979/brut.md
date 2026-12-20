@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/40cfa7831d9210c978871d8b2b91e63d5a1834b2#diff-3149599bb8b8e621dd813ae0cd0ff27a8f227ab86c302ca8c8826572d89a8f2d) |
 
 **Premier concours externe — Le temps et la politique.**
 
@@ -16,7 +17,7 @@
 
 Une majorité peut changer en un jour ; elle hérite cependant des mêmes villes, des mêmes voies ferrées et des mêmes dettes que la précédente. Avant la construction d'une ligne, deux tracés sont comparables. Une fois la ligne ouverte, des bourgs vivent de ses gares, des ateliers s'y sont établis : la supprimer ne ramènerait pas les populations au point de départ. Le passé pèse moins, en ce cas, par l'autorité d'une tradition que par les possibilités qu'une décision ancienne a ouvertes aux uns et fermées aux autres. Gouverner exige de connaître cette histoire, sous peine de prendre pour une liberté présente ce qui fut le choix d'une génération disparue.
 
-Mais hériter d'une situation n'est pas la subir indéfiniment. Au chapitre XXV du *Prince*, publié en 1532, Machiavel remarque qu'une conduite jusque-là heureuse peut mener à l'échec si celui qui la suit demeure le même alors que les temps changent. L'occasion n'est pas le simple moment où le gouvernant se décide : d'autres peuvent la produire. En France, les grèves de juin 1936 donnent aux revendications ouvrières une urgence nouvelle. Attendre, pour le salarié qui perd sa paie comme pour l'employeur dont l'usine ne produit plus, a désormais un coût. La négociation de Matignon devient possible dans un rapport de forces que la suspension du travail a modifié. Le calendrier des décisions n'appartient donc jamais tout entier à ceux qui gouvernent.
+Mais hériter d'une situation n'est pas la subir indéfiniment. Au chapitre XXV du *Prince*, publié en 1532, Machiavel remarque qu'une conduite jusque-là heureuse peut mener à l'échec si celui qui la suit demeure le même alors que les temps changent. L'occasion n'est pas le simple moment où le gouvernant se décide : d'autres peuvent la produire. En France, les grèves de mai-juin 1936 donnent aux revendications ouvrières une urgence nouvelle. Attendre, pour le salarié qui perd sa paie comme pour l'employeur dont l'usine ne produit plus, a désormais un coût. La négociation de Matignon devient possible dans un rapport de forces que la suspension du travail a modifié. Le calendrier des décisions n'appartient donc jamais tout entier à ceux qui gouvernent.
 
 * * *
 

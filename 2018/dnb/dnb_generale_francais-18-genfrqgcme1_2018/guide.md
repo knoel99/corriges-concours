@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7a2bd17cbd24e94a722587dfaa2215c09b110eb9#diff-8a6c331d76d1725f107b5146e35a8262234db83584fc1a2e70f47861ed5b05fd) |
 
 ## Présentation du sujet
 
@@ -44,7 +45,7 @@ D’abord, Léopold « se pencha sur son siège » (l. 9) pour apercevoir Hautem
 
 #### Solution
 
-**Léopold admire Andromaque et s’identifie à elle en imaginant la jouer.** Elle lui inspire « la timidité et le respect » (l. 23). Il croit pouvoir émouvoir Pyrrhus en prenant la voix d’Andromaque. La veuve d’Hector voudrait que ce guerrier, dont elle est la captive, renonce à l’aimer (note 3). Léopold se figure une voix que la mélancolie affaiblirait et qui s’échapperait du comptoir « comme une vapeur de deuil et de tendresse » (l. 25-26). Cette comparaison associe le chagrin d’Andromaque à la douceur du ton avec lequel Léopold l’exprimerait.
+**Léopold admire Andromaque et s’identifie à elle en imaginant réciter ses vers.** Elle lui inspire « la timidité et le respect » (l. 23). Il croit pouvoir émouvoir Pyrrhus en prenant la voix d’Andromaque. La veuve d’Hector voudrait que ce guerrier, dont elle est la captive, renonce à l’aimer (note 3). Léopold se figure une voix que la mélancolie affaiblirait et qui s’échapperait du comptoir « comme une vapeur de deuil et de tendresse » (l. 25-26). Cette comparaison associe le chagrin d’Andromaque à la douceur du ton avec lequel Léopold l’exprimerait. Cette identification s’explique par son grand regret de n’être qu’un « simple témoin » (l. 19-20), qu’il n’oserait jamais confier à M. Didier : en prêtant sa voix à la captive, il se donne le rôle qu’il ne peut pas tenir en classe.
 
 ### Q4
 

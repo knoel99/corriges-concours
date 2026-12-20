@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7a2bd17cbd24e94a722587dfaa2215c09b110eb9#diff-84833b13aa3baf773fbbd8cd9604338977d980e0b30705614f59bdc6105338a4) |
 
 ## Présentation du sujet
 
@@ -28,7 +29,7 @@ Léopold se penche sur son siège pour voir Hautemain, que la poutre lui cache (
 
 #### Solution
 
-Léopold admire Andromaque, qui lui inspire « la timidité et le respect » (l. 23). **Il se met en imagination à la place du personnage** et voudrait prononcer ses paroles pour émouvoir Pyrrhus, « le jeune guerrier » (l. 24). Andromaque est captive et pleure Hector. En imaginant sa propre voix « amenuisée par la mélancolie » (l. 25) et s’échappant du zinc « comme une vapeur de deuil et de tendresse » (l. 25-26), Léopold montre qu’il est sensible à la douleur de la veuve et à l’amour qu’elle garde pour son mari.
+Léopold admire Andromaque, qui lui inspire « la timidité et le respect » (l. 23). **Il se met en imagination à la place du personnage** et voudrait prononcer ses paroles pour émouvoir Pyrrhus, « le jeune guerrier » (l. 24). Andromaque est captive et pleure Hector. En imaginant sa propre voix « amenuisée par la mélancolie » (l. 25) et s’échappant du zinc « comme une vapeur de deuil et de tendresse » (l. 25-26), Léopold montre qu’il est sensible à la douleur de la veuve et à l’amour qu’elle garde pour son mari. Cette identification s’explique par son grand regret de n’être qu’un « simple témoin » (l. 19-20), qu’il n’oserait jamais confier à M. Didier : en prêtant sa voix à la captive, il se donne le rôle qu’il ne peut pas tenir en classe.
 
 ### Q4
 

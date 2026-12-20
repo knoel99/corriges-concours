@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fbbdd032418755f2c094026838b56f269e79d86b#diff-8b528ee08426bd03082093163d2480c70a77507308193a73bdd85f28451b2660) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ On passe de la lecture du planisphère à celle du dessin coté du trophée.
 
 #### Solution
 
-**1.** Le point se trouve à peu près à mi-distance des parallèles de $30^\circ$ et $40^\circ$ nord. On lit une latitude d’environ **35° nord**.
+**1.** Le point se trouve entre les parallèles de $30^\circ$ et $40^\circ$ nord, plus près de $40^\circ$. On lit une latitude d’environ **37° nord**.
 
 Entre $120^\circ$ et $150^\circ$ est, le méridien intermédiaire marque $135^\circ$. Pyeongchang se situe à peu près à mi-chemin entre $120^\circ$ et $135^\circ$ est, soit une longitude d’environ **128° est**.
 
@@ -62,7 +63,7 @@ $$
 L’arrondi au centimètre cube près est bien **6 371 cm³**.
 
 > [!PIEGE]
-> Remplacer le rayon par le diamètre doublerait la longueur élevée au cube. Le volume serait donc huit fois trop grand.
+> Prendre le diamètre à la place du rayon double R. Comme R est élevé au cube, le volume serait donc huit fois trop grand.
 
 ### Q3
 > [!INDICATION]
@@ -93,7 +94,7 @@ V_{\mathrm{total}} &= V_{\mathrm{boule}}+V_{\mathrm{cylindre}} \\
 \end{aligned}
 $$
 
-Pour calculer la part de la boule, on garde les valeurs non arrondies.
+Les valeurs ci-dessus sont arrondies à 0,01 cm³ près ; cet arrondi ne change pas le résultat affiché.
 
 $$
 \begin{aligned}
@@ -149,7 +150,7 @@ La moyenne à Lyon vaut $72{,}5\ \mu\mathrm{g}/\mathrm{m}^3$. **C’est Lyon qui
 | Lyon | $107-22$ | **85** |
 | Grenoble | $89-32$ | **57** |
 
-**Lyon présente la plus grande étendue.** Sur la période étudiée, l’écart entre la concentration la plus forte et la plus faible dépasse de $28\ \mu\mathrm{g}/\mathrm{m}^3$ celui de Grenoble.
+**Lyon présente la plus grande étendue.** Sur la période étudiée, l’écart entre la concentration la plus forte et la plus faible dépasse de $28\ \mu\mathrm{g}/\mathrm{m}^3$ celui de Grenoble. Les concentrations de Lyon sont donc plus dispersées que celles de Grenoble.
 
 > [!PIEGE]
 > Deux valeurs suffisent au calcul de l’étendue. On ne peut en déduire les variations d’un jour au suivant.
@@ -285,7 +286,7 @@ Une longueur étant positive, on retient la racine carrée positive de 16. Ainsi
 Les trois rapports sont égaux. **Les triangles $CBD$ et $BFE$ sont donc semblables.**
 
 > [!METHODE]
-> Pour retrouver deux sommets correspondants, suivre deux lignes du tableau et chercher le sommet commun aux côtés de chaque colonne.
+> Pour trouver les sommets correspondants, repérer le sommet commun à deux côtés d’un même triangle : $B$ dans $CBD$ (côtés $[CB]$ et $[BD]$), $F$ dans $BFE$ (côtés $[BF]$ et $[FE]$). $B$ et $F$ se correspondent.
 
 ### Q12
 > [!INDICATION]

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2dae9f456bae53ee3b01aa979c664cb3f488cd8f#diff-d25fe2ea92959b1c45156d3d7faddf31fbcd8d27329b600a5f636a11e034ac68) |
 
 ## Présentation du sujet
 
@@ -209,7 +210,7 @@ La **Constitution du 4 octobre 1958** garantit ces valeurs. Son article 1er affi
 | Le bizutage. | La liberté d’information et d’expression. |
 | Toute violence physique ou morale. | L’égalité des chances et de traitement entre filles et garçons. |
 
-La première ligne reprend deux exemples du texte du CIDJ et la seconde les deux derniers points du règlement du collège de Rousset.
+La première ligne reprend le bizutage, cité par le CIDJ, et l’interdiction de toute violence, prévue par le règlement du collège de Rousset. La seconde reprend la liberté d’information et d’expression, commune aux deux documents, et l’égalité entre filles et garçons, dernier point du règlement du collège.
 
 > [!PIEGE]
 > Dans le document 1, l’interdiction de certains vêtements « peut être prévue ». Cette formule laisse un choix à l’établissement. Elle ne permet donc pas d’affirmer que le collège de Rousset interdit le port de la casquette.

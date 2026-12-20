@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/795ea4d45bae9743bdf0b52d44a97594d3ba8f4f#diff-23b900866cedf047a0b432de8df160333adf7d1f3de0502d959ffba57bef70dd) |
 
 ## Présentation du sujet
 
@@ -92,7 +93,7 @@ $$
 p \approx 6{,}102
 $$
 
-La diagonale mesure **6,102 pouces au millième près**.
+La diagonale mesure **6,102 pouces au millième près**. Cette conversion part de la mesure arrondie de 155 mm trouvée à la question 2 ; avec 155,206 mm non arrondi, on obtiendrait 6,110 pouces, ce qui ne change pas la réponse à la question 4.
 
 ### Q4
 
@@ -387,7 +388,7 @@ $$
 | $2x + 90 = 180$ | L’équation initiale est correctement recopiée. |
 | $2x = 180 + 90$ | On soustrait 90 aux deux membres. On obtient $2x = 180 - 90$. |
 | $2x = 280$ | L’addition écrite à l’étape précédente donnerait 270. La soustraction correcte donne $2x = 90$. |
-| $x = \frac{280}{-2}$ | Le coefficient de $x$ est 2. On divise les deux membres par 2 et on obtient $x = \frac{90}{2}$. |
+| $x = \frac{280}{-2}$ | Le coefficient de $x$ est 2 et non $-2$ : on divise les deux membres par 2 et on obtient $x = \frac{90}{2}$. |
 | $x = -140$ | Le quotient corrigé donne **$x = 45$**. |
 
 On vérifie le résultat dans l’équation de départ.

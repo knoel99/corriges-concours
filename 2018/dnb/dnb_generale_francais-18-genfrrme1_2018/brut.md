@@ -5,14 +5,9 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb61908f702b6376585cc23c06e2d178b7594498#diff-f9d5d028109cb18914b137d79c63bc7ad4a9ba9e4bfa69184ff6e194a381df03) |
 
-## Présentation du sujet
-
-La rédaction vaut **40 points**. Le candidat dispose de **1 h 30** pour traiter **un seul des deux sujets** sur une copie distincte. Le dictionnaire est autorisé, la calculatrice interdite. Aucune longueur n’est imposée.
-
-Le sujet d’imagination prolonge une scène d’*Uranus* de Marcel Aymé. Dans le café de Léopold, les élèves de M. Didier ont lu des vers d’*Andromaque* de Racine. Le sujet de réflexion invite à partir de ses propres lectures pour expliquer pourquoi il importe encore de lire aujourd’hui.
-
-**Sujet 1 — Sujet d’imagination**
+## Sujet 1 — Sujet d’imagination
 
 **Problématique** : Comment Léopold parviendra-t-il à confier au professeur ce qu’il n’a pu dire à sa femme ?
 
@@ -86,7 +81,7 @@ Pour la première fois depuis que la troisième se réunissait chez lui, Léopol
 
 La voix de Léopold trembla un peu sur « Captive ». Au second vers, il osa regarder son professeur.
 
-**Sujet 2 — Sujet de réflexion**
+## Sujet 2 — Sujet de réflexion
 
 **Problématique** : Qu’ai-je appris de mes lectures et pourquoi ces découvertes me sont-elles utiles aujourd’hui ?
 
@@ -109,7 +104,3 @@ Lire ensemble permet aussi de discuter d’une injustice sans commencer par s’
 * * *
 
 Je tiens donc à continuer de lire pour le plaisir d’être surpris par quelques mots, mais aussi pour apprendre à juger moins vite et à écouter une autre voix que la mienne. Si j’avais gommé « paisible » dans mon cahier, il ne resterait que mon dernier avis. Je préfère garder la trace du chemin qui m’y a conduit.
-
-## Bilan
-
-Dans le récit, Léopold finit par entendre son nom à la place de celui d’Hautemain. Dans la réflexion, les deux mots laissés dans la marge gardent la trace d’un jugement qui a changé. Les deux copies montrent ainsi ce qu’une lecture peut changer dans une vie ordinaire.
