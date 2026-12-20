@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bts/bts_cim_e51-bts-cim-juin-dossier-reponses-2018_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -260,7 +261,7 @@ Coût (k€)
                                  Nombre de pièces (milliers)
 ```
 
-La droite S part de l’origine et monte plus vite. Elle croise A vers **17 100 pièces**, pour un coût proche de **429 000 €**.
+La droite S part de l’origine et monte plus vite. Elle croise A vers **17 143 pièces**, pour un coût proche de **429 000 €**.
 
 ### Q6-3
 
