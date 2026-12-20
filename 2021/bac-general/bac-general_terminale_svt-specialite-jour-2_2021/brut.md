@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_svt-specialite-jour-2_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -56,7 +57,7 @@ Une partie des produits de la photosynthèse sert à synthétiser du saccharose,
 
 Dans le document 1, seules les cellules portant les récepteurs à l’acétylcholine et exposées au sérum de personnes myasthéniques présentent une fluorescence. Le sérum myasthénique sur les cellules dépourvues de récepteurs et le sérum sain sur les cellules qui en portent donnent tous deux un résultat négatif. Les anticorps fluorescents révèlent les anticorps du sérum restés fixés après lavage. Le signal dépend donc à la fois de la présence du récepteur et de l’origine du sérum. Il met en évidence des autoanticorps dirigés contre les récepteurs à l’acétylcholine dans la forme de myasthénie étudiée. Leur fixation à la plaque motrice réduit le nombre de récepteurs fonctionnels disponibles.
 
-Le document 2 mesure la baisse moyenne de l’amplitude de la réponse électrique du muscle entre la première et la 200e stimulation du nerf sciatique, au cours d’une série de 5 secondes. La baisse est d’environ 5 % chez les rats sains et 18 % chez les rats myasthéniques sans traitement. Lors de stimulations rapprochées, la quantité d’acétylcholine libérée par impulsion tend à diminuer. Avec moins de récepteurs fonctionnels, la dépolarisation atteint moins souvent le seuil. Moins de fibres répondent et la réponse électrique d’ensemble baisse davantage, ce qui rend compte de la fatigabilité. Chez les rats myasthéniques traités par la pyridostigmine, la baisse est d’environ 4,5 %, proche de celle des rats sains.
+Le document 2 mesure la baisse moyenne de l’amplitude de la réponse électrique du muscle entre la première et la 200e stimulation du nerf sciatique, au cours d’une série de 5 secondes. La baisse est d’environ 5 % chez les rats sains et 18 % chez les rats myasthéniques sans traitement. Lors de stimulations rapprochées, la quantité d’acétylcholine libérée par impulsion tend à diminuer, faute de temps pour renouveler le neurotransmetteur. Avec moins de récepteurs fonctionnels, la dépolarisation atteint moins souvent le seuil. Moins de fibres répondent et la réponse électrique d’ensemble baisse davantage, ce qui rend compte de la fatigabilité. Chez les rats myasthéniques traités par la pyridostigmine, la baisse est d’environ 4,5 %, proche de celle des rats sains.
 
 Le document 3 montre que, chez les rats sains qui ont reçu la pyridostigmine, l’activité de l’acétylcholinestérase chute à quelques pour cent de celle du témoin sans traitement à 1 h. Elle remonte à environ 45 % du témoin à 8 h et à 24 h. La pyridostigmine inhibe donc l’activité de cette enzyme. Selon le document 4, l’acétylcholinestérase hydrolyse l’acétylcholine en choline et en acide acétique. La choline est recyclée dans le neurone présynaptique pour reformer de l’acétylcholine avec l’acétyl-coenzyme A grâce à la choline acétyltransférase.
 

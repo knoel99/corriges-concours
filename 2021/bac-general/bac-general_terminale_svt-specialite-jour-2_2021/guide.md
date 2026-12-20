@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_svt-specialite-jour-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -99,7 +100,7 @@ Le dossier associe un test sur cellules, un enregistrement de réponse musculair
 
 **Origine du défaut de transmission.** Dans le document 1, la fluorescence apparaît à la surface des cellules portant des récepteurs à l’acétylcholine qui ont été exposées au sérum myasthénique. Avec le même type de sérum, les cellules dépourvues de récepteurs restent sombres. Avec des cellules portant les récepteurs, le sérum sain donne également un résultat négatif. Le premier lavage élimine les anticorps libres du sérum. Les anticorps fluorescents se fixent sur la partie constante des anticorps restés en place et le second lavage élimine le marqueur libre. La fluorescence révèle donc une fixation d’anticorps du sérum myasthénique qui dépend de la présence du récepteur. Dans la forme étudiée, il s’agit d’autoanticorps car leur cible est un récepteur de l’organisme. À la plaque motrice, la fixation de ces autoanticorps réduit le nombre de récepteurs fonctionnels, ce qui rend le déclenchement de la réponse musculaire plus difficile.
 
-**Conséquence d’une sollicitation répétée.** Dans le document 2, les 200 stimulations en 5 secondes correspondent à une fréquence moyenne de 40 Hz, obtenue en divisant le nombre de stimulations par la durée. Elle est supérieure à 1 Hz. Dans ces conditions, le texte indique que la quantité d’acétylcholine libérée tend à diminuer au fil de la série. On relève les valeurs suivantes sur le graphique.
+**Conséquence d’une sollicitation répétée.** Dans le document 2, les 200 stimulations en 5 secondes correspondent à une fréquence moyenne de 40 Hz, obtenue en divisant le nombre de stimulations par la durée. Elle est supérieure à 1 Hz. Dans ces conditions, le texte indique que la quantité d’acétylcholine libérée tend à diminuer au fil de la série, faute de temps pour renouveler le neurotransmetteur. On relève les valeurs suivantes sur le graphique.
 
 | Lot de rats | Baisse moyenne d’amplitude entre la première et la 200e stimulation |
 | --- | ---: |
@@ -107,7 +108,7 @@ Le dossier associe un test sur cellules, un enregistrement de réponse musculair
 | Myasthéniques sans traitement | Environ 18 % |
 | Myasthéniques traités par la pyridostigmine | Environ 4,5 % |
 
-Chez les rats myasthéniques, la diminution de la quantité d’acétylcholine libérée s’ajoute à la diminution du nombre de récepteurs disponibles. À la 200e stimulation, moins de fibres atteignent le seuil, ce qui explique la baisse plus forte de la réponse électrique d’ensemble. Chez les rats traités, l’amplitude se maintient mieux. La baisse moyenne est proche de celle du lot sain au regard de la variabilité représentée sur le graphique.
+Chez les rats myasthéniques, la différence avec les rats sains s’interprète par la perte de récepteurs (document 1), car le document 2 ne mesure pas la libération d’acétylcholine dans ce lot. À la 200e stimulation, moins de fibres atteignent le seuil, ce qui explique la baisse plus forte de la réponse électrique d’ensemble. Chez les rats traités, l’amplitude se maintient mieux. La baisse moyenne est proche de celle du lot sain au regard de la variabilité représentée sur le graphique.
 
 **Action du traitement.** Le document 3 prend pour référence l’activité de l’acétylcholinestérase des rats sains sans traitement, fixée à 100 %. Après administration de pyridostigmine à des rats sains, l’activité tombe à quelques pour cent de cette valeur à 1 h. Elle est d’environ 45 % à 8 h et à 24 h. La comparaison avec le témoin révèle une inhibition de l’enzyme. Le document 4 donne la fonction de cette enzyme. Dans la fente synaptique, elle hydrolyse l’acétylcholine en choline et en acide acétique. La choline est récupérée par la terminaison présynaptique. La choline acétyltransférase permet d’y reformer de l’acétylcholine à partir de cette choline et d’acétyl-coenzyme A.
 
