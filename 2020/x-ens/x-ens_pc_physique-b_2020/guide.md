@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_pc_physique-b_2020/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6b4ab99569c0be3c1a2458a165614309916a8dd9#diff-7c718afe93bfab73314898452837411b0560992b19a7005a79c6782e70182b81) |
 
 ## Présentation du sujet
 
