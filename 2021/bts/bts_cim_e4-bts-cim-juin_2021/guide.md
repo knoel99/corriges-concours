@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_cim_e4-bts-cim-juin_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -22,7 +23,7 @@ Les **25 questions** se répartissent entre la mécanique et l’électronique. 
 
 Les relevés de Q8, Q15, Q18 et Q20 permettent de reprendre le travail après un calcul difficile. Les deux points délicats sont les bornes des tests de Q13 et le sens du rapport de transmission de Q19. Garder du temps pour le dessin de Q25, qui représente à lui seul 6 points.
 
-Le document disponible est intitulé « CORRECTION ». Il fournit les résultats des lectures techniques et reproduit certaines figures. Les regroupements par thème ci-dessous conservent les numéros du document.
+Les références DT, TD et DR renvoient aux dossiers technique, de travail demandé et de documents-réponses du sujet officiel. Les regroupements ci-dessous conservent la numérotation des questions.
 
 ## Résolution et entraînement de la carte
 
@@ -66,7 +67,7 @@ Le seuil s’énonce **environ 291 dpi**. Si l’on spécifie une résolution en
 
 #### Solution
 
-La résolution de 300 dpi dépasse 291,06 dpi. L’écartement réel est donc inférieur à l’écartement limite. **À 300 mm, l’œil ne distingue plus deux points voisins** selon le critère retenu.
+Pour la fonction FP1 (DT2), on retient une résolution standard de **300 dpi**, supérieure au seuil de 291,06 dpi. La tête KPE-57-12GBH2-STA offre 300 dpi d’après DT14. L’écartement réel est donc inférieur à l’écartement limite. **À 300 mm, l’œil ne distingue plus deux points voisins** selon le critère retenu.
 
 ### Q3
 > [!INDICATION]
@@ -89,7 +90,7 @@ Chaque nouvelle ligne exige donc **84,7 µm d’avance**. C’est bien un peu mo
 
 ### Q4
 > [!INDICATION]
-> Repérer le diamètre du galet moteur sur le dessin du trajet du ruban. Quelle longueur parcourt un point de la périphérie quand le galet tourne d’un angle donné ?
+> Repérer le diamètre du rouleau de tête dans TD1. Quelle longueur parcourt un point de sa périphérie quand le rouleau tourne d’un angle donné ?
 
 #### Solution
 
@@ -166,18 +167,18 @@ On pondère la note $n_{kj}$ de la solution $j$ pour le critère $k$ par le coef
 
 $$S_j=K_1 n_{1j}+K_2 n_{2j}+K_3 n_{3j}+K_4 n_{4j}$$
 
-Les solutions sont l’engrenage à denture droite (S1), les poulies avec courroie crantée (S2) et les poulies avec courroie poly-V (S3). Dans le tableau, la flèche va de la note à la contribution au score.
+Les solutions sont l’engrenage à denture droite (S1), les poulies avec courroie crantée (S2) et les poulies avec courroie poly-V (S3). Le critère C4 évalue la simplicité de la chaîne pour le rapport de transmission recherché. Dans le tableau, la flèche va de la note à la contribution au score.
 
 ```text
 Critère                    K      S1       S2       S3
 C1  Précision              3     1 → 3    4 → 12   2 → 6
 C2  Silence                2     1 → 2    4 → 8    4 → 8
-C3  Facilité de réglage    1     4 → 4    3 → 3    3 → 3
+C3  Facilité de réglages   1     4 → 4    3 → 3    3 → 3
 C4  Simplicité             1     4 → 4    3 → 3    3 → 3
 Total pondéré                       13        26      20
 ```
 
-S2 et S3 ont les mêmes notes en silence, réglage et simplicité. Les deux points d’écart en précision sont multipliés par trois. S2 gagne donc six points sur S3. S1 facilite le réglage et simplifie la chaîne, mais perd trop de points sur les deux critères les plus importants.
+S2 et S3 ont les mêmes notes en silence, facilité de réglages et simplicité. Les deux points d’écart en précision sont multipliés par trois. S2 gagne donc six points sur S3. S1 facilite le montage et simplifie la chaîne, mais perd trop de points sur les deux critères les plus importants.
 
 On retient **S2, les poulies et la courroie crantées, avec 26 points**. Les dents imposent la synchronisation des poulies. Cet avantage est déterminant lorsqu’il faut répéter la même petite avance à chaque ligne.
 
@@ -216,12 +217,12 @@ Le courant demandé atteint quatorze fois la limite de la broche. **Il faut inte
 #### Solution
 
 ```text
-Grandeur                 Besoin      Maximum admissible
+Grandeur                 Besoin      Limite absolue (DT18)
 Courant par phase        0,42 A            2,0 A
 Tension d’alimentation     24 V             36 V
 ```
 
-L’interface peut commander une phase à 0,42 A et supporter l’alimentation de 24 V de l’imprimante. **Les deux conditions sont satisfaites.**
+Le circuit BD63847EFV fonctionne entre 19 et 28 V, avec un courant de sortie limité à 1,7 A par phase dans les conditions thermiques prévues par le constructeur. L’alimentation de 24 V et le courant de 0,42 A par phase se situent dans ce domaine. **Les deux conditions sont satisfaites.**
 
 > [!PIEGE]
 > Les valeurs maximales admissibles sont des limites du composant. Le courant de fonctionnement se choisit à partir de la caractéristique du moteur.
@@ -247,14 +248,14 @@ Trigonométrique      NL1       NL1        NL1
 
 ### Q12
 > [!INDICATION]
-> Sur l’organigramme de la page 5, repérer la valeur de chaque sortie à l’initialisation, puis la temporisation encadrée par ses deux changements d’état.
+> Dans le chronogramme de DT15, repérer le niveau actif de chaque signal. Chercher la largeur de l’impulsion de `LATCH` dans le tableau et la durée de chauffe dans DT14.
 
 #### Solution
 
 Les signaux `LATCH` et `STROBE` démarrent à 1. Pour chacun, la séquence est un passage à 0, une attente, puis un retour à 1. Ils sont donc **actifs à l’état bas**.
 
-- **`LATCH` reste à 0 pendant 70 ns.** Cette impulsion transfère les données de la ligne vers les sorties parallèles.
-- **`STROBE` reste à 0 pendant 2 ms.** L’impulsion commande le chauffage des points sélectionnés pour la sublimation.
+- **`LATCH` reste à 0 pendant au moins 70 ns** (DT15). Cette impulsion transfère les données de la ligne vers les sorties parallèles.
+- **`STROBE` reste à 0 pendant 2 ms en durée typique** (DT14). L’impulsion commande le chauffage des points sélectionnés pour la sublimation.
 
 L’attente de 50 ns après la remontée de `LATCH` sépare les deux impulsions. Pendant cette attente, les deux signaux sont à l’état haut.
 
@@ -267,7 +268,7 @@ L’attente de 50 ns après la remontée de `LATCH` sépare les deux impulsions.
 
 #### Solution
 
-**Transfert série.** Le compteur $n$ désigne le pixel à écrire. Dans l’organigramme, la réponse « Non » au premier test conduit à `DATA IN 2`, la réponse « Non » au second à `DATA IN 1`. Les deux chemins se rejoignent avant l’impulsion d’horloge.
+**Transfert série.** Le compteur $n$ désigne le pixel à écrire et commence à 0. Dans le DR2, le test $n>289$ conduit à `DATA IN 2` s’il est faux. Lorsqu’il est vrai, on teste $n>673$ pour savoir s’il reste un pixel à envoyer sur `DATA IN 1`. Les deux chemins de transfert se rejoignent avant l’impulsion d’horloge.
 
 **Validation puis impression.** Après le chargement de tous les pixels, `LATCH` commande leur transfert en parallèle. Une fois le délai de séparation écoulé, `STROBE` déclenche la sublimation.
 
@@ -301,13 +302,16 @@ Début gestion_impression
 Fin gestion_impression
 ```
 
-À chaque pixel, $t_1$ laisse la donnée s’établir 20 ns avant le front montant de `CLOCK`, puis $t_2$ maintient l’horloge haute 10 ns. En fin de ligne, $t_4$ fixe la durée de validation à 70 ns. Le délai $t_5$ de 50 ns précède la chauffe.
+Le DR2 reprend les minima de DT15 pour préparer la donnée avant le front montant de `CLOCK` ($t_1=20\ \mathrm{ns}$) et la maintenir après ce front ($t_2=10\ \mathrm{ns}$). En fin de ligne, le DR2 retient 70 ns pour `LATCH` puis 50 ns avant la chauffe.
 
 - De 0 à 289 inclus, on écrit **290 pixels** sur `DATA IN 2`.
 - De 290 à 673 inclus, on écrit **384 pixels** sur `DATA IN 1`.
 - À 674, on sort de la boucle sans écrire de pixel supplémentaire.
 
-La ligne comporte donc **674 pixels et 674 impulsions d’horloge**. La validation et le chauffage n’interviennent qu’une fois par ligne.
+Le DR2 compte donc **674 pixels et 674 impulsions d’horloge**. La validation et le chauffage n’interviennent qu’une fois par ligne.
+
+> [!METHODE]
+> Pour exécuter cet organigramme, respecter aussi la limite de 16 MHz de DT15 et son rapport cyclique de 50 % ± 5 %. Par exemple, 40 ns à l’état bas et 40 ns à l’état haut donnent 12,5 MHz et laissent le temps de préparer puis de maintenir la donnée. Attendre au moins 50 ns entre le dernier front d’horloge et l’activation de `LATCH` ($t_3$).
 
 > [!PIEGE]
 > Le premier pixel porte l’indice 0. Si la boucle s’arrête dès que le compteur atteint le dernier indice, le dernier pixel manque à la ligne.
@@ -318,11 +322,11 @@ La ligne comporte donc **674 pixels et 674 impulsions d’horloge**. La validati
 
 ### Q14
 > [!INDICATION]
-> Chercher la valeur imposée à la broche dans la situation décrite. Pour associer cette valeur à une mise en veille, quelle information faudrait-il sur la polarité de l’entrée ?
+> Sur les courbes de TD4, relever la tension d’alimentation du ventilateur quand `SLEEP` est à l’état haut, puis quand il est à l’état bas.
 
 #### Solution
 
-La page 6 indique **`SLEEP` au niveau logique 1 (NL1)**. À ce niveau, une commande de veille active à 0 serait désactivée. Une commande de veille active à 1 serait au contraire sollicitée. La page ne reproduit pas la table qui permettrait de préciser la polarité.
+Sur les courbes de TD4, lorsque `SLEEP` est à 5 V (NL1), U32 est alimenté et fournit 12 V au ventilateur. Lorsque `SLEEP` passe à 0 V (NL0), les tensions à l’entrée du régulateur et aux bornes du ventilateur retombent à environ 0 V. **Il faut donc placer `SLEEP` à NL1 pour faire fonctionner le ventilateur.**
 
 ### Q15
 > [!INDICATION]
@@ -338,7 +342,7 @@ La rubrique *Power current* donne **110 mA** pour le ventilateur. On divise par 
 
 #### Solution
 
-Le régulateur U32 abaisse la tension de 24 V à 12 V. Son courant propre étant négligé, le même courant $I_{\mathrm{vent}}$ circule à l’entrée et à la sortie. En régime continu, la puissance électrique est le produit de la tension par l’intensité.
+Pour la tension d’entrée de 24 V imposée en Q16, le régulateur U32 fournit 12 V en sortie. Son courant propre étant négligé, le même courant $I_{\mathrm{vent}}$ circule à l’entrée et à la sortie. En régime continu, la puissance électrique est le produit de la tension par l’intensité.
 
 $$P_{\mathrm{U32}}=U_e I_{\mathrm{vent}}-U_s I_{\mathrm{vent}}$$
 
@@ -376,7 +380,7 @@ $$T_{a,\mathrm{lim}}=T_{j,\max}-\Delta T$$
 
 $$\boxed{T_{a,\mathrm{lim}}=64{,}2\,^\circ\mathrm{C}}$$
 
-**Le régulateur se passe de dissipateur supplémentaire pour une ambiance inférieure à environ 64 °C**, dans les conditions de la figure. Par exemple, avec de l’air à 25 °C, la jonction atteindrait 110,8 °C. Cette température ambiante est un exemple de vérification. L’extrait ne fixe pas la température maximale à l’intérieur de l’imprimante.
+**Le régulateur se passe de dissipateur supplémentaire pour une ambiance inférieure à environ 64 °C**, dans les conditions de la figure. Par exemple, avec de l’air à 25 °C, la jonction atteindrait 110,8 °C.
 
 ## Relevage de la tête d’impression
 
@@ -397,11 +401,11 @@ Il faut relever la plus grande valeur absolue du couple qui s’oppose à la rot
 > Nommer les deux arbres de part et d’autre du réducteur. Écrire le rendement comme le rapport de la puissance mécanique disponible sur la came à celle fournie par le moteur.
 
 > [!INDICATION]
-> Remplacer le quotient des vitesses angulaires par le produit des rapports des deux étages. Isoler le couple d’entrée et vérifier dans quelle zone du diagramme moteur il se situe.
+> Remplacer le quotient des vitesses angulaires par le produit des rapports des deux réducteurs. Isoler le couple d’entrée et vérifier dans quelle zone du diagramme moteur il se situe.
 
 #### Solution
 
-On note $e$ l’entrée côté moteur et $s$ la sortie côté came. Chaque étage réduit la vitesse. Dans le sens moteur vers came, on a
+On note $e$ l’entrée côté moteur et $s$ la sortie côté came. Chaque réducteur diminue la vitesse. Dans le sens moteur vers came, on a
 
 $$r_{\mathrm{g}}=\frac{\omega_s}{\omega_e}$$
 
@@ -427,7 +431,7 @@ $$C_{e,\mathrm{requis}}=\frac{310}{96{,}125\times 0{,}576}\ \mathrm{N\,mm}$$
 
 $$\boxed{C_{e,\mathrm{requis}}\simeq 5{,}6\ \mathrm{N\,mm}}$$
 
-D’après la lecture indiquée dans le document, ce point appartient à la zone *Continuous operation* et se trouve assez près du rendement optimal. **Le moteur peut donc assurer le relevage, y compris au couple résistant maximal.**
+Sur la courbe vitesse-couple de DT12, le point à 5,6 N·mm se situe dans la zone de fonctionnement continu. Il n’est pas trop éloigné du rendement optimal du moteur. **Le moteur peut donc assurer le relevage, y compris au couple résistant maximal.**
 
 > [!METHODE]
 > Sans pertes, 310 N·mm en sortie demanderaient environ 3,225 N·mm à l’entrée. Vérifier que la prise en compte des pertes augmente bien le couple moteur nécessaire.
@@ -438,7 +442,7 @@ D’après la lecture indiquée dans le document, ce point appartient à la zone
 
 #### Solution
 
-Pour estimer le temps de parcours, on se place au **couple moteur moyen de 3,5 N·mm**. La vitesse associée, indiquée dans le document, est
+Pour estimer le temps de parcours, on se place au **couple moteur moyen de 3,5 N·mm**. La courbe de vitesse $N$ de DT12 donne
 
 $$\boxed{N_e\simeq 4\,700\ \mathrm{tr/min}}$$
 
@@ -457,9 +461,9 @@ On utilise le rapport de vitesses de Q19 et la vitesse moyenne relevée en Q20.
 
 $$N_s=r_{\mathrm{g}}N_e$$
 
-$$N_s=\frac{4\,700}{19{,}225\times 5}\ \mathrm{tr/min}$$
+$$N_s\simeq\frac{4\,700}{19{,}225\times 5}\ \mathrm{tr/min}$$
 
-$$N_s\simeq 48{,}89\ \mathrm{tr/min}$$
+$$N_s\simeq 48{,}9\ \mathrm{tr/min}$$
 
 La came parcourt 90°, soit un quart de tour. La durée en secondes de ce déplacement est
 
@@ -476,7 +480,7 @@ $$\omega_s\simeq 5{,}12\ \mathrm{rad/s}$$
 En divisant l’angle de $\pi/2$ radians par cette vitesse, on retrouve environ **307 ms**.
 
 > [!PIEGE]
-> Appliquer le rapport de vitesses une seule fois. Le rendement affecte le couple disponible, sans changer le nombre de tours imposé par les deux étages.
+> Appliquer le rapport de vitesses une seule fois. Le rendement affecte le couple disponible, sans changer le nombre de tours imposé par les deux réducteurs.
 
 ## Cadence d’impression en couleur simple face
 
@@ -487,11 +491,11 @@ En divisant l’angle de $\pi/2$ radians par cette vitesse, on retrouve environ 
 > Dans la chronologie, entourer les phases qui recommencent à chaque passage. Séparer les opérations effectuées une seule fois par carte.
 
 > [!INDICATION]
-> Transformer le nombre de cartes attendu en une heure en temps maximal disponible pour une carte.
+> Reprendre la durée de levée calculée à la question 21, exprimée en secondes.
 
 #### Solution
 
-Pour chaque phase du cycle, on multiplie la durée unitaire par le nombre d’occurrences sur une carte.
+Pour chaque phase du cycle de DT7, on multiplie la durée unitaire par le nombre d’occurrences sur une carte. Les cinq panneaux Y, M, C, K et O suivent la même séquence, recul compris. La durée $T_4$ est celle calculée à la question 21, soit $0{,}307\ \mathrm{s}$.
 
 ```text
 Durée    Temps unitaire    Occurrences    Total par carte
@@ -503,21 +507,13 @@ Durée    Temps unitaire    Occurrences    Total par carte
  T6          2,5 s              1             2,5 s
 ```
 
-La valeur de $T_5$ est celle de la somme numérique fournie. Le bloc répété dure 2,707 s. Les opérations exécutées une fois totalisent 6 s.
+Les autres durées sont données dans DT7, dont 200 ms pour le recul $T_5$. Le bloc répété dure 2,707 s. Les opérations exécutées une fois totalisent 6 s.
 
 $$T_{\mathrm{cycle}}=T_1+5(T_2+T_3+T_4+T_5)+T_6$$
 
 $$T_{\mathrm{cycle}}=(6+5\times 2{,}707)\ \mathrm{s}$$
 
 $$\boxed{T_{\mathrm{cycle}}=19{,}535\ \mathrm{s}}$$
-
-Pour une cadence minimale $q_{\min}$ de 180 cartes par heure, le temps maximal par carte est
-
-$$T_{\max}=\frac{3\,600}{q_{\min}}$$
-
-$$T_{\max}=20\ \mathrm{s}$$
-
-La carte est terminée **0,465 s avant la limite**. Le critère de durée est respecté.
 
 ### Q23
 > [!INDICATION]
@@ -533,10 +529,10 @@ $$q=\frac{3\,600}{19{,}535}\ \mathrm{cartes/h}$$
 
 $$\boxed{q\simeq 184{,}3\ \mathrm{cartes/h}}$$
 
-On peut achever **184 cartes en une heure** de cycles successifs. L’exigence de DT2, **180 cartes par heure en couleur simple face**, est satisfaite.
+On peut achever **184 cartes en une heure** de cycles successifs. L’écart à la cadence de 180 cartes par heure de DT2 est de +2,4 %, dans la tolérance de ±10 %. **L’exigence est satisfaite.**
 
 > [!METHODE]
-> Pour mesurer l’effet d’une modification, répartir la marge de temps entre les opérations concernées. Si seule la levée s’allonge, chaque levée peut durer jusqu’à 0,093 s de plus, car elle intervient cinq fois par carte.
+> Pour tenir la cadence nominale de 180 cartes par heure, on dispose de 20 s par carte, soit 0,465 s de marge. Si seule la levée s’allonge, on peut lui attribuer environ 0,09 s de plus, car elle intervient cinq fois par carte.
 
 ## Capteur photoélectrique et freinage du tambour
 
@@ -585,16 +581,16 @@ R24 limite le courant de la diode émettrice (DEL). Le phototransistor commande 
 
 #### Solution
 
-On veut empêcher le tambour de ruban neuf T1 de continuer à se vider par inertie à chaque arrêt. Un **frein à friction axiale sur R1** crée un couple résistant tout en laissant le ruban se dérouler sous l’effet de la traction.
+On veut maintenir le ruban légèrement tendu pendant son avance. Un **frein à friction axiale sur R1** crée un couple résistant tout en laissant le ruban se dérouler sous l’effet de la traction.
 
 ```text
-                    vers T1
+              engrènement avec T1
                        │
 bâti ┃ butée axiale ┃ R1 ║ patin ← ressort comprimé ┃ bâti
                        ↻      └─ guidage axial sur le bâti
 ```
 
-- La roue R1, liée à T1, tourne autour d’un axe fixe. Une butée reprend l’effort axial du côté opposé au patin.
+- La roue dentée R1 tourne autour d’un axe fixe et engrène avec T1. Le frein agit ainsi sur le tambour sans modifier la cassette standard. Une butée reprend l’effort axial du côté opposé au patin.
 - Un patin garni peut coulisser suivant cet axe. Un guidage solidaire du bâti empêche le patin de tourner avec R1.
 - Un ressort de compression prend appui sur le bâti et presse le patin contre une face de la roue. La réaction tangentielle passe du patin au bâti par le guidage.
 
@@ -616,7 +612,7 @@ Le couple est dirigé en sens inverse de la rotation. Une précharge trop faible
 Trois contrôles permettent de retrouver les résultats essentiels.
 
 - **Revenir à une ligne imprimée.** Un pas entier de 1,8° réduit d’un facteur 3,67 donne environ 0,490° au galet. À 9,9 mm de rayon, on retrouve les 84,7 µm attendus à 300 dpi.
-- **Suivre les changements d’état.** Pour une ligne, compter 674 fronts montants d’horloge puis une validation et une chauffe. Pour le capteur, tester successivement le transistor bloqué et le transistor saturé.
-- **Distinguer charge maximale et fonctionnement moyen.** Le couple de 5,6 N·mm valide le choix du moteur. La vitesse moyenne de 4 700 tr/min donne une levée de 0,307 s. Cinq levées par carte conduisent, avec les autres phases, à 19,535 s par cycle et environ 184 cartes par heure.
+- **Suivre les changements d’état.** Pour une ligne, compter 674 fronts montants d’horloge dans le DR2 puis une validation et une chauffe. Pour le capteur, tester successivement le transistor bloqué et le transistor saturé.
+- **Distinguer charge maximale et fonctionnement moyen.** Le couple de 5,6 N·mm valide le choix du moteur. La vitesse moyenne de 4 700 tr/min donne une levée d’environ 0,307 s. Avec cette durée, le cycle dure 19,535 s et la cadence atteint environ 184 cartes par heure.
 
 Pour reprendre le sujet, refaire le bilan de puissance du régulateur et celui de la transmission. Dans les deux cas, commencer par identifier ce qui entre dans le composant, ce qui en sort et ce qui est perdu.

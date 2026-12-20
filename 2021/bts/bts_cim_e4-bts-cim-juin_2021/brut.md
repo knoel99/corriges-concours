@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_cim_e4-bts-cim-juin_2021/brut.md) |
 
 ## Présentation du sujet
 
 L’épreuve E4 de conception préliminaire d’un système microtechnique (4 h, coefficient 2) porte sur une **imprimante pour cartes en matière plastique**. Les 25 questions relient la finesse d’impression à l’avance de la carte, puis étudient la commande électrique, le refroidissement, le relevage de la tête, la cadence, la détection et le freinage du ruban.
 
-Le document fourni porte la mention « CORRECTION ». Les valeurs de catalogue et les lectures de simulation proviennent des résultats qu’il donne. Les schémas et l’organigramme sont repris sous forme de descriptions, de tableaux et de pseudo-code.
+Les références DT, TD et DR renvoient aux dossiers technique, de travail demandé et de documents-réponses du sujet officiel. Les schémas et l’organigramme sont repris sous forme de descriptions, de tableaux et de pseudo-code.
 
 ## Résolution et entraînement de la carte
 
@@ -36,7 +37,7 @@ Le seuil est d’environ **291 dpi**. Pour le dépasser avec un nombre entier de
 ### Q2
 #### Solution
 
-La résolution standard de **300 dpi** dépasse le seuil de 291,06 dpi. À 300 mm, **l’œil ne distingue plus deux points voisins** selon le critère retenu.
+Pour la fonction FP1 (DT2), on retient une résolution standard de **300 dpi**, supérieure au seuil de 291,06 dpi. La tête KPE-57-12GBH2-STA offre précisément 300 dpi d’après DT14. À 300 mm, **l’œil ne distingue plus deux points voisins** selon le critère retenu.
 
 ### Q3
 #### Solution
@@ -95,18 +96,18 @@ Il faut donc **3,67 tours du moteur pour un tour du rouleau**.
 ### Q7
 #### Solution
 
-S1 désigne les engrenages à denture droite, S2 les poulies et la courroie crantées, S3 les poulies et la courroie poly-V. Chaque case donne la note puis sa contribution après multiplication par le coefficient $K$.
+S1 désigne les engrenages à denture droite, S2 les poulies et la courroie crantées, S3 les poulies et la courroie poly-V. Le critère C4 évalue la simplicité de la chaîne pour le rapport de transmission recherché. Chaque case donne la note puis sa contribution après multiplication par le coefficient $K$.
 
 ```text
 Critère                    K      S1       S2       S3
 C1  Précision              3     1 → 3    4 → 12   2 → 6
 C2  Silence                2     1 → 2    4 → 8    4 → 8
-C3  Facilité de réglage    1     4 → 4    3 → 3    3 → 3
+C3  Facilité de réglages   1     4 → 4    3 → 3    3 → 3
 C4  Simplicité             1     4 → 4    3 → 3    3 → 3
 Total pondéré                       13        26      20
 ```
 
-On retient **S2, la transmission par courroie crantée**. Elle obtient les meilleures notes en précision et en silence. Ses six points d’avance sur S3 proviennent de la précision, critère de poids maximal. L’engrènement des dents permet de synchroniser le rouleau avec le moteur.
+On retient **S2, la transmission par courroie crantée**. Elle obtient la meilleure note en précision et fait jeu égal avec S3 en silence. Ses six points d’avance sur S3 proviennent de la précision, critère de poids maximal. L’engrènement des dents permet de synchroniser le rouleau avec le moteur.
 
 ## Commande du moteur pas à pas et de la tête d’impression
 
@@ -130,12 +131,12 @@ Chaque phase demande **14 fois** le courant admissible d’une sortie. **Une int
 #### Solution
 
 ```text
-Grandeur                 Besoin      Maximum admissible
+Grandeur                 Besoin      Limite absolue (DT18)
 Courant par phase        0,42 A            2,0 A
 Tension d’alimentation     24 V             36 V
 ```
 
-Le courant par phase et la tension d’alimentation restent tous deux inférieurs aux limites du composant. **L’interface convient** pour ces deux critères.
+Le circuit BD63847EFV fonctionne entre 19 et 28 V, avec un courant de sortie limité à 1,7 A par phase dans les conditions thermiques prévues par le constructeur. À 24 V et 0,42 A par phase, **l’interface convient** pour ces deux critères.
 
 ### Q11
 #### Solution
@@ -153,13 +154,13 @@ Trigonométrique      NL1       NL1        NL1
 
 Les deux signaux sont au repos à 1. La durée active se mesure entre le passage à 0 et le retour à 1.
 
-- **`LATCH` actif à NL0 durant 70 ns** pour mémoriser les données d’une ligne.
-- **`STROBE` actif à NL0 durant 2 ms** pour chauffer les points sélectionnés et permettre la sublimation.
+- **`LATCH` actif à NL0 durant au moins 70 ns** (DT15) pour mémoriser les données d’une ligne.
+- **`STROBE` actif à NL0 durant typiquement 2 ms** (DT14) pour chauffer les points sélectionnés et permettre la sublimation.
 
 ### Q13
 #### Solution
 
-Le compteur $n$ commence à 0. Les indices 0 à 289 sont envoyés sur `DATA IN 2`, puis les indices 290 à 673 sur `DATA IN 1`.
+Le compteur $n$ commence à 0. Les indices 0 à 289 sont envoyés sur `DATA IN 2` (290 valeurs), puis les indices 290 à 673 sur `DATA IN 1` (384 valeurs). Dans le DR2, les deux tests de dépassement sont donc $n>289$ et $n>673$.
 
 ```text
 Début gestion_impression
@@ -189,14 +190,16 @@ Début gestion_impression
 Fin gestion_impression
 ```
 
-La boucle émet **674 impulsions d’horloge**, dont 290 pour les données de la première plage et 384 pour celles de la seconde. Après le transfert série, une seule impulsion de `LATCH` valide la ligne en parallèle, puis `STROBE` commande l’impression.
+Dans le DR2, la boucle émet **674 impulsions d’horloge**, dont 290 pour les données de la première plage et 384 pour celles de la seconde. Après le transfert série, une seule impulsion de `LATCH` valide la ligne en parallèle, puis `STROBE` commande l’impression.
+
+Les 20 ns et 10 ns du DR2 sont les temps minimaux de préparation et de maintien de la donnée. Lors de l’exécution, il faut aussi respecter la limite de 16 MHz, le rapport cyclique de 50 % ± 5 % et les 50 ns au moins entre le dernier front d’horloge et l’activation de `LATCH` (DT15).
 
 ## Signal SLEEP et alimentation du ventilateur
 
 ### Q14
 #### Solution
 
-Dans la situation étudiée, la commande `SLEEP` doit être portée **au niveau logique haut (NL1)**. Ce niveau désactive la veille si la commande est active à 0 et l’active si la commande est active à 1. Le document donne le niveau demandé sans préciser cette polarité.
+D’après les courbes de TD4, lorsque `SLEEP` vaut 5 V (NL1), U32 est alimenté et le ventilateur reçoit 12 V. Lorsque `SLEEP` vaut 0 V (NL0), la tension aux bornes du ventilateur tombe à environ 0 V. **Pour faire tourner le ventilateur, il faut donc placer `SLEEP` à NL1.**
 
 ### Q15
 #### Solution
@@ -241,7 +244,7 @@ La simulation mécanique donne pour la came un couple résistant maximal de **31
 ### Q19
 #### Solution
 
-L’entrée $e$ est l’arbre du moteur à courant continu, la sortie $s$ est la came. Le rapport des vitesses et le rendement de l’ensemble des deux étages valent respectivement
+L’entrée $e$ est l’arbre du moteur à courant continu, la sortie $s$ est la came. Le rapport des vitesses et le rendement de l’ensemble des deux réducteurs valent respectivement
 
 $$r_{\mathrm{g}}=\frac{1}{19{,}225}\times\frac{1}{5}$$
 
@@ -263,23 +266,23 @@ $$C_{e,\mathrm{requis}}=\frac{310}{19{,}225\times 5\times 0{,}72\times 0{,}80}\ 
 
 $$\boxed{C_{e,\mathrm{requis}}\simeq 5{,}6\ \mathrm{N\,mm}}$$
 
-Le point correspondant se situe dans la zone de fonctionnement continu du moteur, près du rendement optimal d’après la caractéristique rapportée. **Le moteur proposé peut vaincre le couple résistant maximal.**
+Sur la courbe vitesse-couple de DT12, le point à 5,6 N·mm se situe dans la zone de fonctionnement continu. Il n’est pas trop éloigné du rendement optimal du moteur. **Le moteur proposé peut vaincre le couple résistant maximal.**
 
 ### Q20
 #### Solution
 
-Au couple moteur **moyen** de 3,5 N·mm, la caractéristique couple-vitesse donne une vitesse moyenne d’environ **4 700 tr/min**.
+Au couple moteur **moyen** de 3,5 N·mm, la courbe de vitesse $N$ de DT12 donne environ **4 700 tr/min**.
 
 ### Q21
 #### Solution
 
-La vitesse moyenne de la came se déduit du rapport des deux étages.
+La vitesse moyenne de la came se déduit du rapport des deux réducteurs.
 
 $$N_s=r_{\mathrm{g}}N_e$$
 
-$$N_s=\frac{4\,700}{96{,}125}\ \mathrm{tr/min}$$
+$$N_s\simeq\frac{4\,700}{96{,}125}\ \mathrm{tr/min}$$
 
-$$N_s\simeq 48{,}89\ \mathrm{tr/min}$$
+$$N_s\simeq 48{,}9\ \mathrm{tr/min}$$
 
 La vitesse angulaire correspondante vaut
 
@@ -298,23 +301,15 @@ $$\boxed{T_4\simeq 0{,}307\ \mathrm{s}}$$
 ### Q22
 #### Solution
 
-Les durées $T_1$ et $T_6$ interviennent une fois par carte. La séquence allant de $T_2$ à $T_5$ intervient cinq fois.
+Dans l’algorigramme de DT7, les durées $T_1$ et $T_6$ interviennent une fois par carte. La séquence allant de $T_2$ à $T_5$ intervient cinq fois, une fois par panneau Y, M, C, K et O.
 
 $$T_{\mathrm{cycle}}=T_1+5(T_2+T_3+T_4+T_5)+T_6$$
 
-Avec la durée de relevage arrondie de Q21 et les autres durées données en secondes, dont 0,2 s pour $T_5$, on trouve
+Pour la suite de l’étude, on reprend la durée $T_4=0{,}307\ \mathrm{s}$ calculée à la question 21. Avec les autres durées de DT7, on trouve
 
 $$T_{\mathrm{cycle}}=\big[3{,}5+5(0{,}2+2+0{,}307+0{,}2)+2{,}5\big]\ \mathrm{s}$$
 
 $$\boxed{T_{\mathrm{cycle}}=19{,}535\ \mathrm{s}}$$
-
-Pour une cadence minimale $q_{\min}$ de 180 cartes par heure, la durée maximale par carte est
-
-$$T_{\max}=\frac{3\,600}{q_{\min}}$$
-
-$$T_{\max}=20\ \mathrm{s}$$
-
-**Le cycle respecte cette limite**, avec une marge de 0,465 s par carte.
 
 ### Q23
 #### Solution
@@ -327,7 +322,7 @@ $$q=\frac{3\,600}{19{,}535}\ \mathrm{cartes/h}$$
 
 $$\boxed{q\simeq 184{,}3\ \mathrm{cartes/h}}$$
 
-La cadence de **184 cartes entières par heure** est supérieure aux 180 cartes par heure demandées dans DT2. **L’exigence est satisfaite** en couleur simple face.
+On peut terminer **184 cartes en une heure**. La cadence calculée dépasse les 180 cartes par heure de DT2 de 2,4 %, dans la tolérance de ±10 %. **L’exigence est satisfaite** en couleur simple face.
 
 ## Capteur photoélectrique et freinage du tambour
 
@@ -355,10 +350,10 @@ Relier l’anode de la diode émettrice (broche 1) au +5 V par la résistance de
 ### Q25
 #### Solution
 
-On installe un **frein à friction axiale sur la roue R1**, liée au tambour de ruban neuf T1. R1 tourne sur un axe fixe et s’appuie axialement sur une butée. Un patin garni, guidé en translation et immobilisé en rotation par le bâti, est poussé contre une face de R1 par un ressort de compression.
+On installe un **frein à friction axiale sur la roue dentée R1**, en prise avec le tambour de ruban neuf T1. Le frein agit ainsi sur le tambour sans modifier la cassette standard. R1 tourne sur un axe fixe et s’appuie axialement sur une butée. Un patin garni, guidé en translation et immobilisé en rotation par le bâti, est poussé contre une face de R1 par un ressort de compression.
 
 ```text
-                    vers T1
+              engrènement avec T1
                        │
 bâti ┃ butée axiale ┃ R1 ║ patin ← ressort comprimé ┃ bâti
                        ↻      └─ guidage axial sur le bâti
@@ -374,4 +369,4 @@ Le couple s’oppose à la rotation de R1. La précharge du ressort est réglée
 
 À **300 dpi**, la carte avance de **84,7 µm par ligne**. Avec la transmission crantée de facteur de réduction **3,67**, cette avance correspond à un pas entier du moteur. La tête reçoit **674 pixels** avant chaque impulsion de chauffage.
 
-Le moteur de relevage peut fournir les **5,6 N·mm** requis. La levée dure **0,307 s** et le cycle de **19,535 s** permet de dépasser les **180 cartes par heure** demandées. Le capteur fournit deux niveaux logiques distincts et le frein sur R1 maintient le ruban sous tension.
+Le moteur de relevage peut fournir les **5,6 N·mm** requis. La durée de levée calculée est d’environ **0,307 s**. Avec cette durée, le cycle de **19,535 s** permet de dépasser les **180 cartes par heure** demandées. Le capteur fournit deux niveaux logiques distincts et le frein sur R1 maintient le ruban sous tension.
