@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2019/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d56c08aa3ba5e8597e58b4692b06043cc91264e7#diff-d1602ff28fbd432f08f89f040edcb5fd3f127a385cb8e2324480d01662c5a0c3) |
 
 ## Présentation du sujet
 
