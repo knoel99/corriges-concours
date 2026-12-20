@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b33088d1f2f143781d2da807b4103c8dc4936a4d#diff-16b5fc8411433f7f75bd14496211df4d5c865a535247ec8558b3073a8746e4e8) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bce/bce_ecg_maths-approfondies-essec-hec_2024/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e8fbe5c96e4fca7839c4a680d970dcbbf97ef6a8#diff-16b5fc8411433f7f75bd14496211df4d5c865a535247ec8558b3073a8746e4e8) |
 
 ## Partie I — Existence des matrices de Hadamard
 
