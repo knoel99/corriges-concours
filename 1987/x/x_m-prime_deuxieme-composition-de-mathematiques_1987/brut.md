@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_m-prime_deuxieme-composition-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -91,7 +92,7 @@ La cyclicité donne $\mathrm{Tr}(AB)=\mathrm{Tr}(BA)$, tandis que $BA=-AB$. Donc
 
 #### Solution
 
-**I.3.b.** On a $\mathbb C^4=P_u\oplus\Pi_u$. Pour $x\in P_u$ et $y\in\Pi_u$,
+**I.3.b.** On a $\mathbb C^4=P_u\oplus\Pi_u$, car $1\neq-1$ donne $P_u\cap\Pi_u=\{0\}$ et $2+2=4$. Pour $x\in P_u$ et $y\in\Pi_u$,
 
 $$
 u(x+y)=x-y.
@@ -135,7 +136,7 @@ On suppose que $A_1,\ldots,A_4$ sont de carré $I$ et anticommutent deux à deux
 
 #### Solution
 
-**II.1.a.** Chaque $A_p$ forme avec un autre générateur un couple de la partie I. Les matrices $A_5,\ldots,A_{10}$ sont les produits $iA_pA_{p'}$ pour les couples croissants pris dans l’ordre lexicographique. Par I.2.b et I.2.c, **les dix matrices sont de carré $I$, de trace nulle et de valeurs propres $1$ et $-1$, doubles**.
+**II.1.a.** Chaque $A_p$ forme avec un autre générateur un couple de la partie I. Les matrices $A_5,\ldots,A_{10}$ sont les produits $iA_pA_{p'}$ pour les couples croissants pris dans l’ordre lexicographique. Par I.2.a à I.2.c, **les dix matrices sont de carré $I$, de trace nulle et de valeurs propres $1$ et $-1$, doubles**.
 
 ### Q11
 
@@ -308,7 +309,7 @@ B_h\tau(X)A_h&=\tau(X).
 \end{aligned}
 $$
 
-En sommant les trois identités séparément sur $h$, on a $F^2=16F$ pour chacun des trois endomorphismes $F$. **Un polynôme annulateur commun est $X(X-16)$.**
+En sommant chacune des trois identités sur $h$, le premier membre donne $F(F(X))$ et le second $16F(X)$, puisqu’il ne dépend pas de $h$ : on a donc $F^2=16F$ pour chacun des trois endomorphismes $F$. **Un polynôme annulateur commun est $X(X-16)$.**
 
 ### Q21
 
@@ -410,7 +411,7 @@ Seul $k=0$ subsiste d’après III.2.d. Comme $\sigma/16$ est un projecteur de t
 
 **III.3.a.** Par III.2.e et III.2.b, tout $M$ non nul de l’image de $\sigma$ est inversible et vérifie $A_pM=MB_p$. Ainsi $B_p=M^{-1}A_pM$ pour tout $p$.
 
-Réciproquement, ces égalités de similitude s’étendent par produits aux seize matrices. Comme $B_k^2=I$, on a $A_kMB_k=M$ pour chaque $k$. D’où $\sigma(M)=16M$, ce qui place $M$ dans l’image. Cette image est une droite par III.2.f. Si $P$ en est un élément non nul, **l’ensemble des solutions est $\operatorname{Im}\sigma\setminus\{0\}$, soit $\mathbb C^*P$.**
+Réciproquement, ces égalités de similitude s’étendent par produits aux seize matrices. Comme $A_kM=MB_k$ et $B_k^2=I$, on a $A_kMB_k=M$ pour chaque $k$. D’où $\sigma(M)=16M$, ce qui place $M$ dans l’image. Cette image est une droite par III.2.f. Si $P$ en est un élément non nul, **l’ensemble des solutions est $\operatorname{Im}\sigma\setminus\{0\}$, soit $\mathbb C^*P$.**
 
 ### Q26
 
@@ -459,7 +460,8 @@ On calcule
 
 $$
 \begin{aligned}
-V^{-1}A_pV&=\overline Q\,U^{-1}H_pU(\overline Q)^{-1}\\
+V^{-1}A_pV&=\overline Q\,U^{-1}Q^{-1}A_pQU(\overline Q)^{-1}\\
+&=\overline Q\,U^{-1}H_pU(\overline Q)^{-1}\\
 &=\overline Q\,\overline{H_p}(\overline Q)^{-1}\\
 &=\overline{A_p}.
 \end{aligned}
