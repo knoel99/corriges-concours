@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_troisieme-concours_questions-sociales_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4fb23447b65ef258510fd1d95b690e6e747efc79#diff-3c41817ac01a70f21d6a7551fe482aad159ebead0db7c680edc8a764b4a1582a) |
 
 **Problématique** : Comment permettre aux salariés dont le travail a causé une maladie psychique d’accéder à une juste réparation, sans présumer l’origine professionnelle de tout épuisement ni laisser à l’assurance maladie la charge de risques professionnels ?
 
