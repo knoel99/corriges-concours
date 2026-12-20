@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bts/bts_cim_e51-bts-cim-juin-travail-demande-2018_2018/guide.md) |
 
 ## Présentation du sujet
 
-La sous-épreuve E51 de pré-industrialisation du BTS CIM (code 18-CDE5PI-ME1, 4 h, coefficient 2, calculatrice autorisée) porte sur le bras de tangage d’un stabilisateur de téléphone. Le dossier distingue un modèle métallique haut de gamme et une version en plastique destinée à des séries plus grandes. Les DT décrivent le produit et les ressources techniques. Les DR donnent les vues et tableaux à compléter.
+La sous-épreuve E51 de pré-industrialisation du BTS CIM (code 18-CDE5PI-ME1, 4 h, coefficient 2) porte sur le bras de tangage d’un stabilisateur de téléphone. Le dossier distingue un modèle métallique haut de gamme et une version en plastique destinée à des séries plus grandes. Les DT décrivent le produit et les ressources techniques. Les DR donnent les vues et tableaux à compléter.
 
 Les quatorze questions prennent la pièce à différents stades. L’étude 1 compare les matériaux pour les deux versions. L’étude 2 adapte la version plastique à l’injection et à l’assemblage. Les études 3 à 5 suivent le bras métallique, du moule à la reprise sur un montage cinq axes. L’étude 6 évalue l’intérêt économique de cette reprise.
 
@@ -51,7 +52,7 @@ On classe les matériaux par famille, de 4 à 1 pour les alliages et de 2 à 1 p
 
 #### Solution
 
-- **Version métal — alliage de magnésium.** À égalité de score avec le zinc, sa masse volumique est nettement plus faible. À géométrie et volume identiques, il donne donc le bras le plus léger des deux, conformément à la priorité du DT3. Le zinc présente un avantage en gamme au DT12 puisqu’il permet de modifier et d’intégrer le pivot de la géométrie 2, alors que les quatre géométries du bras en magnésium exigent une reprise. Le choix du magnésium privilégie la masse. Une vérification de la limite de 40 g exige le volume réel du bras et la masse volumique de la nuance choisie.
+- **Version métal — alliage de magnésium.** À égalité de score avec le zinc, sa masse volumique est nettement plus faible. À géométrie et volume identiques, il donne donc le bras le plus léger des deux, conformément à la priorité du DT3. Le zinc présente un avantage en gamme au DT12 puisqu’il permet de modifier et d’intégrer le pivot de la géométrie 2, alors que les quatre géométries du bras en magnésium exigent une reprise. Le DR2 renvoie au DT12 pour départager l’égalité, et ce critère désignerait le zinc ; le magnésium est retenu parce que le DT3 place la légèreté en tête des contraintes. Une vérification de la limite de 40 g exige le volume réel du bras et la masse volumique de la nuance choisie.
 - **Version plastique — polyamide (PA).** À égalité avec l’ABS, le PA combine une meilleure note de limite élastique et, selon le DT12, un pivot intégré qui permet de supprimer les roulements. Les avant-trous pour les vis sont moulés et l’axe central est surmoulé.
 
 > [!METHODE]
@@ -329,7 +330,7 @@ $$F=1\,272\ \mathrm{mm/min}$$
 | Neuf taraudages M2 | Taraud machine M2 | 20 | **$f=0{,}4$ mm/tr** | 3 180 | **1 272** |
 
 > [!PIEGE]
-> Le perçage et le taraudage emploient ici une avance par tour. La fraise et l’alésoir ont une avance par dent et demandent donc le facteur $Z$. En fraisage de la portée Ø12 H7, utilisez le diamètre de la fraise Ø10 mm pour la vitesse. Les valeurs 357 et 950 mm/min des deux premières lignes sont préremplies dans le DR10. À partir des fréquences affichées, on retrouve environ 358 et 948 mm/min.
+> Le perçage et le taraudage emploient ici une avance par tour. La fraise et l’alésoir ont une avance par dent et demandent donc le facteur $Z$. En fraisage de la portée Ø12 H7, utilisez le diamètre de la fraise Ø10 mm pour la vitesse. Les valeurs 357 et 950 mm/min des deux premières lignes sont préremplies dans le DR10. À partir des fréquences affichées, on retrouve environ 358 et 948 mm/min. Le calcul direct avec Vc et le diamètre donne 796 tr/min pour l’alésoir (20 m/min, Ø8), et non 790 : l’écart est faible.
 
 ## Étude 6 — Comparaison de rentabilité des procédés
 
