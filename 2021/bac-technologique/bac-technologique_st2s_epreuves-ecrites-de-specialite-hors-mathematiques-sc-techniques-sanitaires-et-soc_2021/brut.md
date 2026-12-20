@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_st2s_epreuves-ecrites-de-specialite-hors-mathematiques-sc-techniques-sanitaires-et-soc_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -46,7 +47,7 @@ Les complémentaires santé peuvent couvrir tout ou partie des frais restant à 
 
 #### Solution
 
-Le tabagisme touche une large part de la population. En France, en 2018, 32,0 % des 18 à 75 ans fument, au moins occasionnellement. Dans cette même population, le tabagisme quotidien concerne 25,4 % des personnes et le tabagisme occasionnel 6,6 %. La prévalence quotidienne est de 28,2 % chez les hommes et de 22,9 % chez les femmes (annexe 1). Elle a reculé, de 29,4 % en 2016 à 26,9 % en 2017 puis à 25,4 % en 2018. La prévalence de l’ensemble du tabagisme reste stable entre 2017 et 2018 (annexes 1 et 4).
+Le tabagisme touche une large part de la population. En France, en 2018, 32,0 % des 18 à 75 ans fument, au moins occasionnellement. Dans cette même population, le tabagisme quotidien concerne 25,4 % des personnes et le tabagisme occasionnel 6,6 %. La prévalence quotidienne est de 28,2 % chez les hommes et de 22,9 % chez les femmes (annexe 1). Elle a reculé, de 29,4 % en 2016 à 26,9 % en 2017 (annexe 4), puis à 25,4 % en 2018 (annexe 1). La prévalence de l’ensemble du tabagisme reste stable entre 2017 et 2018 (annexe 1).
 
 Les conséquences sanitaires sont graves. Le tabagisme provoque notamment des cancers et des maladies cardiovasculaires et respiratoires. Le tabagisme actif est lié à 80 à 90 % des cancers du poumon et constitue la cause principale de la bronchopneumopathie chronique obstructive (BPCO), qui peut évoluer vers une insuffisance respiratoire chronique. Le dossier attribue au tabac environ 73 000 décès annuels en France, soit près d’un décès sur huit. Il s’agit de la première cause de mortalité évitable et d’une cause majeure de décès prématurés. Le ministère évalue à 26 milliards d’euros par an les dépenses de santé imputables au tabac, ce qui représente une charge pour la collectivité (annexes 2 et 4).
 
@@ -58,11 +59,11 @@ Cette gravité et le caractère évitable des conséquences ont conduit à une m
 
 #### Solution
 
-La lutte contre le tabagisme mobilise d’abord la **prévention**. Pour éviter l’entrée dans le tabagisme, particulièrement chez les jeunes, la hausse des prix rend les cigarettes moins accessibles. Elle incite aussi les fumeurs à arrêter. Le paquet neutre, les avertissements sanitaires agrandis et l’interdiction de certains arômes réduisent l’attrait des produits ou rendent les risques plus visibles. L’interdiction de fumer dans les lieux collectifs concernés et dans les aires de jeux pour enfants protège du tabagisme passif. Ce sont des mesures de prévention primaire des effets du tabac (annexes 3 et 4).
+La lutte contre le tabagisme mobilise d’abord la **prévention**. Pour éviter l’entrée dans le tabagisme, particulièrement chez les jeunes, la hausse des prix rend les cigarettes moins accessibles. Elle incite aussi les fumeurs à arrêter. Le paquet neutre, les avertissements sanitaires agrandis et l’interdiction de certains arômes réduisent l’attrait des produits ou rendent les risques plus visibles. L’interdiction de fumer dans les lieux publics et dans les aires de jeux pour enfants protège du tabagisme passif. Ce sont des mesures de prévention primaire des effets du tabac (annexes 3 et 4).
 
 L’**éducation pour la santé** développe les connaissances et la capacité à faire des choix favorables à sa santé. Avec Explo’tabac, la Ligue contre le cancer propose aux établissements accueillant des jeunes de 9 à 13 ans un dispositif qui leur fait explorer les différentes dimensions du tabagisme. Les jeunes réfléchissent aux conséquences de leurs comportements pour eux-mêmes et pour leur entourage (annexe 5). La **promotion de la santé** associe cette capacité à agir à la création d’environnements favorables. Les espaces sans tabac et la mobilisation collective de *Mois sans tabac* en sont des exemples (annexes 3 et 4).
 
-La **restauration de la santé** prend la forme d’une aide au sevrage pour les personnes dépendantes. Le remboursement à 65 % des substituts nicotiniques prescrits, prévu depuis 2018 dans le cadre présenté par le dossier, facilite l’accès à un traitement. Tabac Info Service propose un accompagnement personnalisé par téléphone et par des services numériques. L’aide à l’arrêt permet également de réduire le risque de maladies liées au tabac (annexes 3 et 4).
+La **restauration de la santé** prend la forme d’une aide au sevrage pour les personnes dépendantes. Le remboursement à 65 % des substituts nicotiniques prescrits, prévu depuis 2018 dans le cadre présenté par le dossier, facilite l’accès à un traitement. Tabac Info Service propose un accompagnement personnalisé par téléphone et par des services numériques. L’aide à l’arrêt permet également de réduire le risque de maladies liées au tabac (annexe 2 et connaissances de cours).
 
 La **surveillance épidémiologique** contribue à la veille sanitaire et fournit des données pour orienter et évaluer ces actions. Le baromètre de Santé publique France suit la prévalence du tabagisme. Le graphique de l’Observatoire français des drogues et des toxicomanies fait apparaître, entre 2017 et 2019, une hausse de 7,05 € à 8,78 € du prix du paquet de la marque la plus vendue et un recul des ventes de 44 261 à 37 207 millions de cigarettes. Cette évolution est cohérente avec l’effet dissuasif recherché par la hausse du prix (annexes 1, 3 et 4).
 
