@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 2018 · Corrigé
+# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -47,7 +48,7 @@ Le DT2 attribue une empreinte CO₂ positive au Diamond, au X-57 et à l’Ehang
 
 #### Solution
 
-Le jour, les cellules photovoltaïques fournissent l’énergie nécessaire pour monter de 5 000 m à 10 000 m tout en rechargeant les batteries. La montée accroît l’**énergie potentielle de pesanteur** de l’avion. Au début de la nuit, la descente en vol plané jusqu’à 5 000 m permet de maintenir le vol avec des moteurs au ralenti. **Cette phase réduit l’énergie prélevée sur les batteries** avant le retour au vol en palier.
+Le jour, les cellules photovoltaïques fournissent l’énergie nécessaire pour monter de 5 000 m à 10 000 m tout en rechargeant les batteries. La montée accroît l’**énergie potentielle de pesanteur** de l’avion, que la descente restitue en partie. Au début de la nuit, la descente en vol plané jusqu’à 5 000 m permet de maintenir le vol avec des moteurs au ralenti. **Cette phase réduit l’énergie prélevée sur les batteries** avant le retour au vol en palier.
 
 ### Q1.5
 
@@ -193,7 +194,7 @@ $$
 
 #### Solution
 
-**Le calcul aux rendements optimaux satisfait l’exigence de 65 %.** Avec le DHE008-9 à 4 000 tr/min, l’hélice travaille vers $\gamma\simeq 0{,}045$. Le DT5 donne alors environ 0,78 pour son rendement et le produit des rendements donne environ 0,646 pour la chaîne. **Au point de fonctionnement du montage retenu, le résultat est au voisinage de 65 %**, légèrement en dessous selon cette lecture. Une validation stricte à ce régime demande une valeur plus précise du rendement de l’hélice.
+**Le calcul aux rendements optimaux satisfait l’exigence de 65 %.** Avec le DHE008-9 à 4 000 tr/min, l’hélice travaille vers $\gamma\simeq 0{,}045$. Le DT5 donne alors environ 0,78 pour son rendement et le produit des rendements donne environ 0,646 pour la chaîne. **Au point de fonctionnement du montage retenu, la chaîne reste légèrement sous 65 %** (environ 64,6 % selon cette lecture) : la conformité est acquise au rendement optimal de l’hélice, mais pas démontrée à 444 tr/min sans une lecture plus précise du rendement de l’hélice à ce régime.
 
 ### Q1.13
 
