@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_maths-2_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5eb61471804a2fb96bfabc14a32d30509aa00465#diff-b33b9124b1d919e7696cc22cc7d1dca0d7e1ccd2a1736d9ad74d08bf5af8c0b0) |
 
 ## Présentation du sujet
 
