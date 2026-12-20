@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e51-bts-cim-juin-e51-corrige-2019_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -25,29 +26,17 @@ $$\theta=\frac{360^\circ}{8}$$
 On reproduit donc une branche par rotations successives de **45°**. En vue du plan de joint, les numéros représentent les supports et le point central la carotte.
 
 ```text
-                       ┌─────────┐
-               ╲       │    3    │       ╱
-             ╱   ╲     └────┬────┘     ╱   ╲
-           ╱       ╲        │        ╱       ╲
-         ╱   4   ╱          │          ╲   2   ╲
-       ╱       ╱╲           │           ╱╲       ╲
-         ╲   ╱    ╲         │         ╱    ╲   ╱
-           ╲        ╲       │       ╱        ╱
-                      ╲     │     ╱
- ┌─────┐                ╲   │   ╱                ┌─────┐
- │     │                  ╲ │ ╱                  │     │
- │  5  ├────────────────────●────────────────────┤  1  │
- │     │                  ╱ │ ╲                  │     │
- └─────┘                ╱   │   ╲                └─────┘
-                      ╱     │     ╲
-           ╱        ╱       │       ╲        ╲
-         ╱   ╲    ╱         │         ╲    ╱   ╲
-       ╲       ╲╱           │           ╲╱       ╱
-         ╲   6   ╲          │          ╱   8   ╱
-           ╲       ╱        │        ╲       ╱
-             ╲   ╱     ┌────┴────┐     ╲   ╱
-               ╱       │    7    │       ╲
-                       └─────────┘
+                  3
+                  │
+          4       │       2
+            ╲     │     ╱
+              ╲   │   ╱
+   5 ─────────────●──────────────1
+              ╱   │   ╲
+            ╱     │     ╲
+          6       │       8
+                  │
+                  7
 ```
 
 Chaque rectangle mesure **16 mm dans le sens radial et 24 mm dans le sens tangentiel**. Le canal arrive au milieu du grand côté intérieur. On reporte les cotes de DC1, soit 38 mm du bord de la carotte à la pièce et 1 mm au seuil. Les huit trajets d’alimentation ont la même longueur et la même géométrie.
@@ -317,7 +306,7 @@ Le diamètre extérieur du tube est de 6 mm. L’ajustement entre son alésage e
 ```
 
 - **Détail C.** Loger la tête de la broche, Ø 7 mm et épaisseur 3 mm, dans la semelle arrière. Dégager le passage de sa tige dans la batterie. Retenir la tête du tube, Ø 12 mm et épaisseur 5 mm, entre la plaque porte-éjecteurs et sa contre-plaque.
-- **Détail D.** Guider l’extérieur du tube de Ø 6 mm dans l’empreinte et son alésage de Ø 3,5 mm sur la broche, sur le même axe. Au repos, la face annulaire affleure la surface moulante. La broche dépasse de cette face pour former le lamage. Son extrémité réduite au diamètre $d$ vient au contact de l’empreinte opposée pour laisser le passage ouvert.
+- **Détail D.** Guider l’extérieur du tube de Ø 6 mm dans l’empreinte et son alésage de Ø 3,5 mm sur la broche, sur le même axe. Au repos, la face annulaire affleure la surface moulante. La broche dépasse de cette face pour former le lamage. Son extrémité réduite au diamètre $d$ (à usiner, la broche 628 du catalogue ayant un diamètre constant) vient au contact de l’empreinte opposée pour laisser le passage ouvert.
 - **Éjection.** Après ouverture, le tube avance autour de la broche et pousse sur la couronne d’ABS entourant le trou. Le support se dégage du noyau. Le retour de la batterie rétablit l’affleurement.
 
 ### Q5.4
@@ -382,7 +371,7 @@ Opération et machine       Avant                Après
 
 Sur le diagramme DT12, la verticale à 200 MPa en abscisse fixe la limite de fatigue minimale et l’horizontale à 500 MPa en ordonnée fixe la limite élastique minimale. La zone admissible est à droite de la première et au-dessus de la seconde, frontières comprises.
 
-**On retient un acier inoxydable** dont la nuance et l’état satisfont simultanément ces deux minima. Le domaine des inoxydables recoupe largement la zone admissible.
+**On retient un acier inoxydable** dont la nuance et l’état satisfont simultanément ces deux minima. Le domaine des inoxydables recoupe largement la zone admissible. Les autres familles (aluminium, magnésium, zinc, laiton, bronze) restent sous 500 MPa de limite élastique ou sous 200 MPa de limite de fatigue, au mieux en bordure de la zone.
 
 ## 7 — Concevoir un poste de cambrage
 

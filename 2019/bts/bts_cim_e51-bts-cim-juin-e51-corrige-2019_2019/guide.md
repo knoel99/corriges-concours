@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e51-bts-cim-juin-e51-corrige-2019_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -50,29 +51,17 @@ Le premier axe est horizontal, orienté vers la droite. Le support 1 est représ
 Le croquis représente les huit branches dans le plan de joint. Chaque numéro repère un rectangle solidaire de son rayon lors de la rotation.
 
 ```text
-                       ┌─────────┐
-               ╲       │    3    │       ╱
-             ╱   ╲     └────┬────┘     ╱   ╲
-           ╱       ╲        │        ╱       ╲
-         ╱   4   ╱          │          ╲   2   ╲
-       ╱       ╱╲           │           ╱╲       ╲
-         ╲   ╱    ╲         │         ╱    ╲   ╱
-           ╲        ╲       │       ╱        ╱
-                      ╲     │     ╱
- ┌─────┐                ╲   │   ╱                ┌─────┐
- │     │                  ╲ │ ╱                  │     │
- │  5  ├────────────────────●────────────────────┤  1  │
- │     │                  ╱ │ ╲                  │     │
- └─────┘                ╱   │   ╲                └─────┘
-                      ╱     │     ╲
-           ╱        ╱       │       ╲        ╲
-         ╱   ╲    ╱         │         ╲    ╱   ╲
-       ╲       ╲╱           │           ╲╱       ╱
-         ╲   6   ╲          │          ╱   8   ╱
-           ╲       ╱        │        ╲       ╱
-             ╲   ╱     ┌────┴────┐     ╲   ╱
-               ╱       │    7    │       ╲
-                       └─────────┘
+                  3
+                  │
+          4       │       2
+            ╲     │     ╱
+              ╲   │   ╱
+   5 ─────────────●──────────────1
+              ╱   │   ╲
+            ╱     │     ╲
+          6       │       8
+                  │
+                  7
 ```
 
 Les rectangles 1 et 5 ont leur grand côté vertical. Pour 3 et 7, il est horizontal. Les quatre autres tournent de 45° par rapport aux précédents. Tous les trajets de la carotte aux seuils ont la même longueur et la même section. La distribution est ainsi **géométriquement équilibrée**.
@@ -487,7 +476,7 @@ $$\boxed{D_{\mathrm{lamage}}=3{,}50\ \mathrm{mm}}$$
 
 Le jeu sur le diamètre est de **0,60 mm**. Ce choix conduit à un diamètre du catalogue de broches.
 
-**Jeu de centrage.** La portée située sous la collerette mesure 2,40 mm de diamètre. La coupe DC6 indique un jeu de 0,10 mm au plus sur le côté représenté. Avec $j$ pour jeu radial et $d$ pour petit diamètre du trou, on a
+**Jeu de centrage.** La portée située sous la collerette mesure 2,40 mm de diamètre. Le repère DC6 porte un jeu de 0,10 mm au plus, lu ici comme jeu radial sur la portée, sans direction indiquée sur le dessin. Avec $j$ pour jeu radial et $d$ pour petit diamètre du trou, on a
 
 $$j=\frac{d-D_{\text{portée}}}{2}$$
 
@@ -569,7 +558,7 @@ Sur DR6, on place le dispositif sur un axe de plot, décalé par rapport à la c
 
 **Détail D, extrémité moulante.** En allant de l’extérieur vers l’axe, on rencontre l’empreinte, le diamètre extérieur de 6 mm du tube, son alésage rodé de 3,5 mm puis la broche. Les éléments sont coaxiaux. Le catalogue donne une portée intérieure de guidage de 45 mm à l’avant du tube et un dégagement à Ø 4 mm à l’arrière.
 
-La face annulaire du tube affleure l’empreinte au repos. Le dépassement de la broche de Ø 3,50 mm produit le lamage. Son nez, réduit au petit diamètre $d$ défini en Q5.1, porte contre l’empreinte opposée. Ce contact évite qu’une peau d’ABS ferme le fond du trou.
+La face annulaire du tube affleure l’empreinte au repos. Le dépassement de la broche de Ø 3,50 mm produit le lamage. Son nez, réduit au petit diamètre $d$ défini en Q5.1 (à usiner, la broche 628 du catalogue ayant un diamètre constant), porte contre l’empreinte opposée. Ce contact évite qu’une peau d’ABS ferme le fond du trou.
 
 **Vérification du mouvement.**
 
@@ -680,7 +669,7 @@ L’axe vertical porte la **limite élastique**. À partir de 500 MPa, on conser
 
 $$R_e\geq500\ \mathrm{MPa}$$
 
-Le domaine des **aciers inoxydables** recouvre une partie étendue de l’angle supérieur droit ainsi défini. On retient dans cette famille une nuance et un état pour lesquels les deux conditions sont satisfaites simultanément.
+Le domaine des **aciers inoxydables** recouvre une partie étendue de l’angle supérieur droit ainsi défini. On retient dans cette famille une nuance et un état pour lesquels les deux conditions sont satisfaites simultanément. Les autres familles (aluminium, magnésium, zinc, laiton, bronze) restent sous 500 MPa de limite élastique ou sous 200 MPa de limite de fatigue, au mieux en bordure de cet angle.
 
 > [!PIEGE]
 > Une zone colorée représente une famille de matériaux. Une partie du domaine des inoxydables descend sous 500 MPa. Le nom de la famille ne garantit donc pas, à lui seul, les deux performances.
