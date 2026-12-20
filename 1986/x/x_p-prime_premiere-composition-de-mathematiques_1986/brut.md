@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_p-prime_premiere-composition-de-mathematiques_1986/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1bddb5bb5c6dd3557b8edae9ef884402e4bb2633#diff-9a25db6cf167d8c6ce9d3ef2e50e3a6bd321c83d484cb5f5b43f7fb397f02038) |
 
 ## Présentation du sujet
 
