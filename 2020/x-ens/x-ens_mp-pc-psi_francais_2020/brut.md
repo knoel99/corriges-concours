@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_francais_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/15f24e94cfbed09a518d131c915d24ffe40f6a4e#diff-e7e6af01f298bfa4c6a1ad3c0802deaaf804f0cfa54d85bde9d140539a95c69e) |
 
 **Problématique** : À quelles conditions le partage de la parole donne-t-il aux citoyens prise sur les décisions communes, alors que l’inégalité d’écoute et d’influence peut persister jusque dans une assemblée libre de voter ?
 
