@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_bel_contraction-de-texte-hec_2020/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8e2a115a3cd714fae3684cf6867625ecdcaf03b2#diff-8fa060fa4f224940b28d8d4593f4df80e1851e84b30116e740e5e117d9ccda0a) |
 
 ## Présentation du sujet
 
