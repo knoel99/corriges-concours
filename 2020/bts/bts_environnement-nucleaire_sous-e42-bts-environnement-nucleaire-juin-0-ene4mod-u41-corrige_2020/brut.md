@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4mod-u41-corrige_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -248,7 +249,7 @@ On retrouve l’estimation de **1,5 s** du dossier sous cette hypothèse. Elle d
 ### Q18
 #### Solution
 
-**B.1.1 — Volume d’air disponible.** Pour retrouver le volume annoncé, on interprète les deux pressions comme celles de deux réserves de 6,0 L, l’une à 300 bar et l’autre à 220 bar. Dans le modèle isotherme simplifié du dossier, on ramène les deux quantités d’air à la pression de référence $p_0$ de 1 bar.
+**B.1.1 — Volume d’air disponible.** Pour retrouver le volume annoncé, on interprète les deux pressions comme celles de deux réserves de 6,0 L, l’une à 300 bar et l’autre à 220 bar. Dans un modèle isotherme simplifié, que le dossier n’énonce pas, on ramène les deux quantités d’air à la pression de référence $p_0$ de 1 bar.
 
 $$V'=\frac{V(p_1+p_2)}{p_0}$$
 
@@ -351,7 +352,7 @@ $$R=\frac{R_m}{\rho_{\mathrm{air}}}$$
 
 $$\boxed{R\simeq66\ \mathrm{cm}}$$
 
-Les électrons les plus énergétiques peuvent atteindre 10 cm. À 1 m, leur contribution est négligée.
+Les électrons les plus énergétiques parcourent donc jusqu’à 66 cm : ils atteignent 10 cm, mais pas 1 m, où leur contribution est nulle.
 
 ### Q26
 #### Solution
@@ -488,7 +489,7 @@ $$q=\frac{Q_V}{Q_{V,\mathrm{contour}}}.$$
 
 $$q=\frac{300}{910}$$
 
-Le quotient vaut environ 0,3297. Le document associe **33 % du débit de référence** à **10 % de la course**. Cette correspondance se lit sur la caractéristique en projetant le point de débit relatif sur l’axe des courses. Pour une course totale de 84,0 mm,
+Le quotient vaut environ 0,3297. Le document associe **33 % du débit de référence** à **10 % de la course**. Le dossier donne directement cette correspondance, sans courbe ni interpolation. Pour une course totale de 84,0 mm,
 
 $$h=0{,}10\,h_{\max}$$
 
