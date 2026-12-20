@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens/ens_cycle-master-mathematiques_francais-et-culture-generale_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8645f35129bda2483c9d7224cb37dc15ca260027#diff-4f4bdccc0ec8a79228f771e5360eed6325fe0f6440af7802c37abdfdfd8455cf) |
 
 ## Présentation du sujet
 
