@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/x/x_ta_deuxieme-epreuve-de-mathematiques_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -120,7 +121,7 @@ La fonction strictement positive et lisse
 
 $$r(t)=(t-a)^{\alpha-1}(b-t)^{\beta-1}$$
 
-vérifie $r'=gr$ par dérivation. Il en résulte que $(f/r)'=0$ sur l'intervalle $I$. **Les multiplicateurs sont exactement les fonctions $Cr$ avec $C\in\mathbb R\setminus\{0\}$.**
+vérifie $r'=gr$ par dérivation. Il en résulte que $(f/r)'=0$ sur l'intervalle $I$, donc $f=Cr$ avec $C\neq0$ puisque $f\neq0$. Réciproquement, $(rA)'=r'A+rA'=r(gA+A')=rB$, donc $Cr$ est un multiplicateur d'après II.1 a). **Les multiplicateurs sont exactement les fonctions $Cr$ avec $C\in\mathbb R\setminus\{0\}$.**
 
 ### Q10
 
@@ -138,7 +139,7 @@ La fonction $fA^p$ est lisse sur $I$ et non identiquement nulle, puisque $A$ y e
 
 #### Solution
 
-Pour II.2 b), fixons $n\geq 1$. En itérant Q4, $D^jP_n$ vérifie $E_{n-j}(\alpha+j,\beta+j)$ pour $0\leq j\leq n$. Posons $F_j=fA^j D^jP_n$ et $\mu_j=\lambda_{n-j}(\alpha+j,\beta+j)$ pour ces indices. Pour $0\leq j<n$, la propriété de multiplicateur de $fA^j$ donne, en l'appliquant à $D^jP_n$,
+Pour II.2 b), fixons $n\geq 1$. En itérant Q4, $D^jP_n$ vérifie $E_{n-j}(\alpha+j,\beta+j)$ pour $0\leq j\leq n$. Posons $F_j=fA^j D^jP_n$ et $\mu_j=\lambda_{n-j}(\alpha+j,\beta+j)$ pour ces indices. Pour $0\leq j<n$, la propriété de multiplicateur de $fA^j$ (Q10 pour $j\geq 1$) donne, en l'appliquant à $D^jP_n$,
 
 $$D F_{j+1}=fA^j u_{\alpha+j,\beta+j}(D^jP_n)$$
 
@@ -154,7 +155,7 @@ En effet, pour établir la formule au rang $p+1$, on applique $D^p$ à $DF_{p+1}
 
 #### Solution
 
-Pour II.2 c), appliquons Q11 avec $p=n$ et $f=r$. Comme $P_n$ est unitaire, $D^nP_n=n!$. Il vient
+Pour II.2 c), appliquons Q11 avec $p=n$ et $f=r$, multiplicateur d'après Q9. Comme $P_n$ est unitaire, $D^nP_n=n!$. Il vient
 
 $$\boxed{D^n(rA^n)=k_n rP_n}$$
 
@@ -178,7 +179,7 @@ Chaque produit est unitaire de degré $n$. Par Q12, le coefficient de $t^n$ dans
 
 $$k_n=\sum_{p+q=n}\binom{n}{p}(\alpha+p)_q(\beta+q)_p$$
 
-Cette somme est la dérivée d'ordre $n$ en $v=1$ du produit $v^{\alpha+n-1}v^{\beta+n-1}$, obtenue par Leibniz. En dérivant la puissance $v^{s+2n-2}$, on trouve
+Cette somme est la dérivée d'ordre $n$ en $v=1$ du produit $v^{\alpha+n-1}v^{\beta+n-1}$, obtenue par Leibniz. En dérivant la puissance $v^{s+2n-2}$, dont la dérivée d'ordre $n$ en $v=1$ vaut $(s+2n-2)(s+2n-3)\cdots(s+n-1)$, on trouve
 
 $$\boxed{k_n=(s+n-1)_n}$$
 
