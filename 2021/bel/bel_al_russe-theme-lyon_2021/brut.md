@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_russe-theme-lyon_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8c8395af80180aa1bb395a85a3b6b0cdf1d7a581#diff-d9a2b78fa55891cd7a5d1351c8bb948a4ae11e4621b53f265100a0b1c0ce68c4) |
 
 ## Présentation du sujet
 
