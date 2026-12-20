@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_interne_economie_2018/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f8879e4703e052ddffa85141e4519b644f879ede#diff-12b8ca4053519b02212ae097b1c55f63f5888997dcb43dbc1f2b441877d85577) |
 
 ## Présentation du sujet
 

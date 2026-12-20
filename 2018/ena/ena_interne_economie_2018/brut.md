@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_interne_economie_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f8879e4703e052ddffa85141e4519b644f879ede#diff-4fb373e66e3be70a630678bdc4ece6ec8aa2d9e5874742b71eaed30e03a0ca2a) |
 
 **Problématique** : Comment la France peut-elle préserver le gain qui justifie la prise de risque de l’innovateur, sans permettre au premier innovateur de fermer le marché au suivant ?
 
