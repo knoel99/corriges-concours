@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1987/hec/hec_option-generale_mathematiques-i_1987/brut.md) |
 
 ## Présentation du sujet
 
@@ -51,7 +52,7 @@ En $-1$ et en $1$, elle donne respectivement $(1+\lambda)B(-1)=0$ et $(1-\lambda
 
 Si $-1$ est racine d’ordre $k$, écrivons $B=(X+1)^kA$ avec $A(-1)\ne 0$. Après simplification par $(X+1)^k$, il vient
 $$(X-1)\bigl(kA+(X+1)A'\bigr)=N(X-\lambda)A.$$
-En $-1$, on obtient $2k=N(1+\lambda)$. Ainsi, **pour $\lambda=1$**, $-1$ est racine et $k=N$. Puisque $\deg B=N$, $A$ est constant non nul.
+En $-1$, on obtient $2k=N(1+\lambda)$ (car $A(-1)\ne 0$). Ainsi, **pour $\lambda=1$**, $-1$ est racine et $k=N$. Puisque $\deg B=N$, $A$ est constant non nul.
 
 De même, pour une racine $1$ d’ordre $h$, l’écriture $B=(X-1)^h C$ conduit à
 $$(X+1)\bigl(hC+(X-1)C'\bigr)=N(X-\lambda)C.$$
@@ -131,7 +132,7 @@ C’est la relation (1), avec $p(n,-1)=0$ et $p(n,k)=0$ pour $k>N$. Pour $k=N+1$
 ### Q13
 #### Solution
 
-**II.2(a).** Le coefficient de $X^k$ dans $\sum_{j=0}^N p(n-1,j)f(X^j)$ est, d’après I.1(a), le membre de droite de (1) divisé par $N$, donc $p(n,k)$. Par linéarité de $f$,
+**II.2(a).** Le coefficient de $X^k$ dans $\sum_{j=0}^N p(n-1,j)f(X^j)$ vient de $j=k-1$ (coefficient $\frac{N-k+1}{N}$, d’après I.1(a)) et de $j=k+1$ (coefficient $\frac{k+1}{N}$) : c’est le membre de droite de (1) divisé par $N$, donc $p(n,k)$. Par linéarité de $f$,
 $$\boxed{F_n=f(F_{n-1})}$$
 C’est la relation (2), avec $F_0=X^r$.
 
