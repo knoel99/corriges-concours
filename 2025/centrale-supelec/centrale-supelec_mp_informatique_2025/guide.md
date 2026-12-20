@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a798a806cd1adbbe46bbc5e25d69dc0f58182a03#diff-5778756fda751ad73e003f415b5c9d5f48a9560e160589f747c25b6ec770bbca) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_mp_informatique_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -418,7 +419,7 @@ Les expressions $aa^*bb^*$ pour $L_1$ et $aa^*b$ pour ses minimaux suffisent à 
 
 $$\boxed{\min(L_2)=\{a^i b^j c^i\mid 1\leq j\leq i\}}$$
 
-**(b) Non-régularité.** Supposons $L_2$ régulier et choisissons un automate fini déterministe complet qui le reconnaît. Il existe deux exposants $1\leq r<s$ pour lesquels la lecture des préfixes $a^r$ et $a^s$ depuis l'état initial aboutit au même état. Toute continuation devrait donner le même verdict. Or avec la continuation $bc^r$, le premier mot est admis, le second ne l'est pas : le bloc final de $c$ est trop court pour $s$. C'est une contradiction. Pour $\min(L_2)$, la même continuation fonctionne : $a^rbc^r$ a exactement la forme voulue, $a^sbc^r$ ne l'a pas.
+**(b) Non-régularité.** Supposons $L_2$ régulier et choisissons un automate fini déterministe complet qui le reconnaît. Ses états sont en nombre fini, alors que les préfixes $a^r$ sont en nombre infini. Par le principe des tiroirs, il existe deux exposants $1\leq r<s$ pour lesquels la lecture des préfixes $a^r$ et $a^s$ depuis l'état initial aboutit au même état. Toute continuation devrait donner le même verdict. Or avec la continuation $bc^r$, le premier mot est admis, le second ne l'est pas : le bloc final de $c$ est trop court pour $s$. C'est une contradiction. Pour $\min(L_2)$, la même continuation fonctionne : $a^rbc^r$ a exactement la forme voulue, $a^sbc^r$ ne l'a pas.
 
 > [!METHODE]
 > Pour réfuter l'existence d'un automate fini déterministe, il suffit de disposer d'une infinité de préfixes deux à deux distinguables. Le suffixe qui les distingue peut dépendre du couple de préfixes choisi.
@@ -487,7 +488,7 @@ $$\boxed{(\varepsilon+c)a(ca)^*}$$
 
 #### Solution
 
-Dans l'automate de la figure 5, les étiquettes $a,b$ sont groupées entre 0 et 1 puis entre 1 et 2. Le sens se retrouve grâce au langage donné : il faut pouvoir commencer en 0 sur $a$ **et** sur $b$, puis sortir de 1 sur l'une ou l'autre de ces lettres. Le groupe central autorise le séjour en 1 sur $a,b,c$ ; en particulier les $c$ intérieurs successifs doivent se lire sans quitter cet état. Cela représente le choix non déterministe de la dernière lettre, sur laquelle on va en 2. Toutes les transitions sur $a$, et elles seules, sont marquées.
+Dans l'automate de la figure 5, deux arcs vont de 0 vers 1, l'un sur $b$, l'autre sur $a$, et deux arcs vont de même de 1 vers 2. L'état 1 porte deux boucles, l'une sur $b,c$, l'autre sur $a$. Le langage donné confirme cette lecture : il faut pouvoir commencer en 0 sur $a$ **et** sur $b$, puis sortir de 1 sur l'une ou l'autre de ces lettres. Les boucles autorisent le séjour en 1 sur $a,b,c$ ; en particulier les $c$ intérieurs successifs doivent se lire sans quitter cet état. En 1, sur $a$ ou sur $b$, rester ou partir est un choix non déterministe : on va en 2 sur la dernière lettre. Toutes les transitions sur $a$, et elles seules, sont marquées.
 
 Dans la table ci-dessous, $\widehat q$ signifie « en $q$, sans marque rencontrée », et $q$ « en $q$, marque déjà rencontrée ». **Le seul initial est $\widehat 0$ ; les terminaux sont $0$ et $2$, sans chapeau.**
 
