@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_francais-19-profrdame1_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -72,7 +73,7 @@ Cette dictée aménagée de 20 minutes vaut 10 points. Dans un extrait donné d�
 
 **ses**. Le déterminant possessif est au pluriel avec « nageoires ». Les nageoires sont celles du poisson.
 
-## Bilan
+## Texte complété
 
 Les articles de pêche aussi se vendaient à Pannesac.
 
