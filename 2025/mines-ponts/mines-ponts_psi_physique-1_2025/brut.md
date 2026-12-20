@@ -6,17 +6,18 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b10e535fb1a587a05d1fd4d3de557bac05f48000#diff-8fb883741db00225c8f262fff7524f1b1a75e78e3eacf046d94d9d0f2fb8d648) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/mines-ponts/mines-ponts_psi_physique-1_2025/brut.md) |
 
 ## Présentation du sujet
 
-L'épreuve comporte **25 questions** à traiter en **3 heures, sans calculatrice**. Les réponses aux Q11, Q13, Q14, Q16 à Q19 et Q22 à Q25 se limitent aux lois physiques et à l'analyse des équations. Les calculs de dimensionnement et de performance des armes restent hors du corrigé.
+L'épreuve comporte **25 questions** à traiter en **3 heures, sans calculatrice**. Elle réunit trois problèmes indépendants : un canon à eau (mécanique du point, écoulement en conduite), un canon à poudre (thermodynamique d'un gaz à covolume) et un canon électromagnétique (magnétostatique, induction).
 
 ## Partie I — Canon à eau
 
 ### Q1
 #### Solution
 
-On néglige l'action de l'air. Une particule d'eau issue de $O$ avec la vitesse $v_0$ inclinée de $\theta$ sur l'horizontale a pour coordonnées :
+On néglige l'action de l'air. Dans le référentiel terrestre supposé galiléen, une goutte n'est soumise qu'à son poids : son accélération est $\vec g$. Issue de $O$ avec la vitesse $v_0$ inclinée de $\theta$ sur l'horizontale, elle a pour coordonnées :
 
 $$
 \begin{aligned}
@@ -208,42 +209,74 @@ Pendant la détente, $\delta W<0$. Le gaz très chaud cède vraisemblablement de
 ### Q11
 #### Solution
 
-Sur une surface plane d'aire $A$ soumise à deux pressions uniformes, la résultante normale des forces de pression est
+L'extérieur est vide : seule la pression $P$ des gaz s'exerce sur le culot, d'aire $\pi a^2$. La force de poussée est dirigée selon $+\vec e_x$ et vaut $F_p=\pi a^2P$.
 
-$$\boxed{F_n=A(P_1-P_2)}$$
+Pour les $n$ moles de gaz, $V_m-b=(V-nb)/n$. La loi de Q10 s'écrit donc $P(V-nb)^q=\mathrm{constante}$, et l'état initial $(P_i,V_c)$ fixe la constante. Avec $V(t)=V_c+\pi a^2X(t)$ :
 
-La normale positive est orientée de la face 1 vers la face 2. Dans le vide, la pression sur la seconde face est nulle. Pour un état initial fixé, la loi de Q10 détermine la pression en fonction du seul volume. Comme celui-ci dépend uniquement de $X$, la force est une fonction $F_p(X)$ de la position.
+$$\boxed{F_p(t)=\pi a^2P_i\left(\frac{V_c-nb}{V_c-nb+\pi a^2X(t)}\right)^{q}}$$
+
+La force ne dépend du temps que par l'intermédiaire de la position $X(t)$. Elle décroît à mesure que le projectile avance.
 
 ### Q12
 #### Solution
 
-**Oui, dans le modèle unidimensionnel retenu.** La force de Q11 est une fonction continue de la seule position. Elle dérive de l'énergie potentielle
+**Oui.** Le mouvement est unidimensionnel et, d'après Q11, la force ne dépend que de la position $X$ : ni de la vitesse, ni explicitement du temps. Elle dérive donc d'une énergie potentielle $E_p$ telle que $F_p=-\mathrm dE_p/\mathrm dX$. Pour $q>1$, en la choisissant nulle à l'infini :
 
-$$E_p(X)=-\int_0^X F_p(u)\,\mathrm du.$$
+$$\boxed{E_p(X)=\frac{P_i\,(V_c-nb)^q}{(q-1)\left(V_c-nb+\pi a^2X\right)^{q-1}}}$$
 
-En effet, $F_p(X)=-\mathrm dE_p/\mathrm dX$. Son travail ne dépend donc que des positions initiale et finale.
+Le travail de $F_p$ entre deux positions est égal à la diminution de $E_p$ : il ne dépend que de ces positions. Ce caractère conservatif tient à la loi $P(V)$ de Q10. Le transfert thermique vers les parois n'y fait pas obstacle : il est déjà pris en compte dans l'exposant $q$.
 
 ## II.B — Balistique intérieure
 
 ### Q13
 #### Solution
 
-Dans le référentiel terrestre supposé galiléen, on projette le principe fondamental de la dynamique suivant l'axe de translation. Le poids et les frottements sont négligés et la réaction normale est transversale. Il reste
+Dans le référentiel terrestre supposé galiléen, on applique le principe fondamental de la dynamique au projectile de masse $M$, en translation selon $\vec e_x$. Le poids et les frottements sont négligés et l'extérieur est vide. Il ne reste que la force de poussée de Q11 :
 
-$$\boxed{M\ddot X(t)=F_p\bigl(X(t)\bigr).}$$
+$$\boxed{M\ddot X=\pi a^2P_i\left(\frac{V_c-nb}{V_c-nb+\pi a^2X}\right)^{q}}$$
 
-La position initiale est $X(0)=0$ et le départ se fait au repos, soit $\dot X(0)=0$.
+C'est une équation différentielle du second ordre, non linéaire. Les conditions initiales sont $X(0)=0$ et $\dot X(0)=0$.
 
 ### Q14
 #### Solution
 
-Le quotient $X_0/(\ell+X_0)$ est sans dimension. Ainsi **$X_0$ est une longueur et $p_\infty$ une quantité de mouvement**.
+Posons $X_0=(V_c-nb)/(\pi a^2)$, homogène à une longueur. L'équation de Q13 devient
 
-Pour $q>1$ et $X_0>0$, le quotient élevé à la puissance $q-1$ tend vers zéro lorsque la longueur tend vers l'infini.
+$$M\ddot X=\pi a^2P_i\left(\frac{X_0}{X_0+X}\right)^{q}.$$
 
-$$\boxed{\lim_{\ell\to+\infty}p_s=p_\infty.}$$
+On multiplie par $\dot X$ et on intègre entre le départ ($X=0$, vitesse nulle) et la sortie ($X=\ell$, vitesse $v_s$). C'est le théorème de l'énergie cinétique :
 
-À longueur finie, le facteur sous la racine est strictement inférieur à 1. La limite est donc une borne supérieure, sans être atteinte.
+$$
+\begin{aligned}
+\tfrac12Mv_s^2&=\pi a^2P_iX_0^{\,q}\int_0^\ell\frac{\mathrm dX}{(X_0+X)^q}\\
+&=\frac{\pi a^2P_iX_0}{q-1}\left[1-\left(\frac{X_0}{\ell+X_0}\right)^{q-1}\right].
+\end{aligned}
+$$
+
+L'équation d'état à $t=0^+$ donne $\pi a^2X_0P_i=(V_c-nb)P_i=nRT_i$. Avec $p_s=Mv_s$, on obtient bien
+
+$$p_s=p_\infty\sqrt{1-\left(\frac{X_0}{\ell+X_0}\right)^{q-1}}$$
+
+avec
+
+$$\boxed{X_0=\frac{V_c-nb}{\pi a^2}}$$
+
+$$\boxed{p_\infty=\sqrt{\frac{2MnRT_i}{q-1}}}$$
+
+Comme $q>1$, $p_s$ croît avec $\ell$ et tend vers $p_\infty$ pour $\ell\gg X_0$. **$p_\infty$ est l'impulsion maximale, celle que fournirait un canon infiniment long.**
+
+L'énergie cinétique correspondante s'écrit, avec $q-1=(1+\kappa)(\gamma-1)$ :
+
+$$
+\begin{aligned}
+\frac{p_\infty^2}{2M}&=\frac{nRT_i}{q-1}\\
+&=\frac{nC_{V,m}T_i}{1+\kappa}.
+\end{aligned}
+$$
+
+Dans une détente illimitée, le gaz se refroidit jusqu'à $T\to0$ et cède toute son énergie interne d'agitation thermique $nC_{V,m}T_i$. Le projectile en reçoit la fraction $1/(1+\kappa)$ sous forme de travail. Le reste est cédé aux parois sous forme de chaleur. Pour $\kappa=0$, toute cette énergie est convertie.
+
+$p_\infty$ augmente avec la quantité de gaz produite et avec sa température initiale. Elle ne dépend pas de la géométrie du canon, qui fixe seulement l'échelle de longueur $X_0$.
 
 ## Partie III — Canon électromagnétique
 
@@ -261,52 +294,86 @@ $$\boxed{\vec B(M)=\frac{\mu_0 I}{2\pi r}\,\vec e_\theta}$$
 ### Q16
 #### Solution
 
-Le résultat cinématique général pour une translation depuis le repos à accélération constante $a$ est :
+Le projectile part du repos avec l'accélération constante $a$ :
 
 $$
 \begin{aligned}
 v(t)&=at,\\
-x(t)-x(0)&=\tfrac12at^2.
+X(t)&=\tfrac12at^2.
 \end{aligned}
 $$
 
-La vitesse moyenne sur l'intervalle est la moitié de la vitesse finale. Pour un déplacement $\ell$ depuis le repos, on retient la racine positive de $\ell=a(\Delta t)^2/2$.
+La sortie a lieu lorsque $X(\Delta t)=\ell$, d'où
 
-$$\boxed{\Delta t=\sqrt{\frac{2\ell}{a}}.}$$
+$$\boxed{\Delta t=\sqrt{\frac{2\ell}{a}}}$$
 
-Pour une inclinaison $\theta$ sur l'horizontale, la composante du poids le long du mouvement a pour norme $mg|\sin\theta|$. Son rapport à $ma$ est majoré par $g/a$. L'approximation est donc justifiée quelle que soit l'inclinaison si $g\ll a$.
+La vitesse de sortie est $v_s=a\,\Delta t=\sqrt{2a\ell}$. Or $v_s=p_s/m$, donc
+
+$$\boxed{a=\frac{p_s^2}{2m^2\ell}}$$
+
+Numériquement, $v_s=10/0{,}050=2{,}0\times10^2\ \mathrm{m\,s^{-1}}$. On en déduit $a=8{,}0\times10^2\ \mathrm{m\,s^{-2}}$ et $\Delta t=0{,}25\ \mathrm s$.
+
+Pour un tir incliné, la composante du poids le long du canon a une norme au plus égale à $mg$. Son rapport à $ma$ est majoré par $g/a\simeq1{,}2\times10^{-2}$. **Il est donc légitime de négliger le poids, quelle que soit la direction du tir.**
 
 ### Q17
 #### Solution
 
-Pour un conducteur d'essai dans un champ **extérieur**, la force élémentaire de Laplace est :
+Un élément $\mathrm d\vec l$ d'un conducteur filiforme, orienté dans le sens du courant $I$ et placé dans un champ magnétique $\vec B$, subit la force de Laplace
 
-$$\boxed{\mathrm d\vec F=I\,\mathrm d\vec l\times\vec B_{\rm ext}}$$
+$$\boxed{\mathrm d\vec F=I\,\mathrm d\vec l\wedge\vec B}$$
 
-$\mathrm d\vec l$ est orienté dans le sens conventionnel du courant. Pour un segment droit dans un champ uniforme, l'intégrale est $I\vec l\times\vec B_{\rm ext}$. À normes fixées, la force est maximale lorsque le segment et le champ sont perpendiculaires, car le sinus de l'angle entre eux vaut alors 1.
+Le projectile se comporte comme un conducteur rectiligne de longueur $d$, qui relie les deux rails et que traverse le courant $I$. Dans un champ uniforme, la force résultante a pour norme $IdB|\sin\varphi|$, où $\varphi$ est l'angle entre le courant et le champ. Elle est la plus grande, et dirigée selon l'axe du canon, lorsque $\vec B$ est perpendiculaire au plan des rails : $F=IdB$.
+
+Le principe fondamental de la dynamique, $ma=IdB$, donne alors l'intensité minimale du champ capable de communiquer l'accélération $a$ :
+
+$$\boxed{B_0=\frac{ma}{Id}}$$
 
 ### Q18
 #### Solution
 
-L'énoncé adopte le modèle d'**un seul fil infini**, étudié en Q15. Une superposition des champs de deux fils correspondrait à un autre modèle.
+D'après Q15, le champ d'un fil infini à la distance $r=d/2$ a pour norme $\mu_0I/(2\pi r)$, soit ici
+
+$$B_0=\frac{\mu_0I}{\pi d}.$$
+
+En reportant dans la relation de Q17, on obtient $ma=\mu_0I^2/\pi$. L'écartement $d$ se simplifie :
+
+$$\boxed{I=\sqrt{\frac{\pi ma}{\mu_0}}}$$
+
+Avec $ma=0{,}050\times8{,}0\times10^2=40\ \mathrm N$, on a $I^2\simeq9{,}7\times10^7\ \mathrm{A^2}$, soit
+
+$$\boxed{I\simeq9{,}8\times10^3\ \mathrm A}$$
+
+Il faut un courant de l'ordre de $10\ \mathrm{kA}$. Le champ correspondant vaut $B_0\simeq0{,}41\ \mathrm T$.
 
 ### Q19
 #### Solution
 
-Pour une résistance positive, l'énergie dissipée par effet Joule sur un intervalle est :
-
-$$\boxed{E_J=\int_{t_1}^{t_2}R(t)I(t)^2\,\mathrm dt}$$
-
-Le rendement est le rapport de l'énergie cinétique $E_c$ à l'énergie électrique reçue. À intensité constante, si l'on modélise cette dernière par $RI^2\Delta t$, on obtient
+L'énergie cinétique emportée par le projectile est $E_c=p_s^2/(2m)$. L'énergie électrique nécessaire au tir est assimilée à celle que dissipe la résistance $R$ pendant la durée $\Delta t$, soit $RI^2\Delta t$ à courant constant. Avec Q16 et Q18 :
 
 $$
 \begin{aligned}
-R_u&=\frac{E_c}{I^2\Delta t},\\
-\eta&=\frac{R_u}{R}.
+I^2\Delta t&=\frac{\pi ma}{\mu_0}\sqrt{\frac{2\ell}{a}}\\
+&=\frac{\pi m}{\mu_0}\sqrt{2a\ell}\\
+&=\frac{\pi p_s}{\mu_0}.
 \end{aligned}
 $$
 
-Si $R$ est la seule résistance ohmique, on assimile ainsi l'énergie reçue aux pertes Joule. Cette approximation suppose que ces pertes dominent le bilan. Avec la valeur de $R_u$ indiquée, le rendement est très faible si $R\gg10^{-7}\ \Omega$.
+Le rendement s'écrit donc
+
+$$
+\begin{aligned}
+\eta&=\frac{p_s^2/(2m)}{R\,\pi p_s/\mu_0}\\
+&=\frac{R_u}{R},
+\end{aligned}
+$$
+
+avec
+
+$$\boxed{R_u=\frac{\mu_0p_s}{2\pi m}}$$
+
+Avec les données de III.A, $p_s/m=2{,}0\times10^2\ \mathrm{m\,s^{-1}}$ et cette expression donne $R_u\simeq4\times10^{-5}\ \Omega$. L'énoncé annonce un ordre de grandeur plus petit, $10^{-7}\ \Omega$. La conclusion est la même dans les deux cas.
+
+$R_u$ est très inférieure à la résistance d'un circuit réel. Par exemple, deux rails de cuivre de $25\ \mathrm m$ et de section $1\ \mathrm{cm^2}$ ont déjà une résistance voisine de $10^{-2}\ \Omega$. **Le rendement est donc très faible**, inférieur au pour cent : la quasi-totalité de l'énergie électrique est dissipée par effet Joule, ce qui justifie a posteriori de ne compter que ce terme. Un tel canon n'a d'intérêt que si la résistance du circuit est rendue extrêmement faible.
 
 ## III.B — Modélisation
 
@@ -329,65 +396,95 @@ $$\boxed{E_0=R(X)I+L(X)\dot I+I\frac{\mathrm dL}{\mathrm dX}\dot X.}$$
 ### Q22
 #### Solution
 
-L'énergie stockée dans une inductance linéaire est $E_B=LI^2/2$. En l'absence d'autres pertes que l'effet Joule, on a $\mathcal P_{\rm mec}=E_0I-RI^2-\mathrm dE_B/\mathrm dt$. Multiplions l'équation de Q21 par $I$ et dérivons séparément l'énergie stockée.
+Le projectile, de longueur $d$ entre les rails, est parcouru par le courant $I$ et baigne dans le champ magnétique que crée le circuit lui-même. On suppose ce champ uniforme entre les rails, de norme $B$, et normal au plan du circuit.
+
+D'après Q17, la force de Laplace sur le projectile vaut alors $F=IdB$. Elle est dirigée selon $+\vec e_x$ quel que soit le sens du courant, car $\vec B$ change de sens avec $I$ : elle tend à agrandir le circuit.
+
+Quand le projectile avance de $\mathrm dX$ à courant fixé, la surface du circuit augmente de $d\,\mathrm dX$ et le flux propre de $Bd\,\mathrm dX$. Comme $\Phi=L(X)I$, on a $Bd=I\,\mathrm dL/\mathrm dX$, d'où
+
+$$\boxed{F=I^2(t)\frac{\mathrm dL}{\mathrm dX}}$$
+
+Le poids et les frottements étant négligés, le principe fondamental de la dynamique appliqué au projectile, en projection sur $\vec e_x$, donne l'équation mécanique :
+
+$$\boxed{m\ddot X=I^2\frac{\mathrm dL}{\mathrm dX}}$$
+
+**Remarque.** Cette justification suppose le projectile soumis au champ $B$ tout entier. Un bilan de puissance conduit à une force deux fois plus faible. On multiplie l'équation de Q21 par $I$, puis on retranche la variation de l'énergie magnétique $LI^2/2$. Il reste la puissance mécanique $F\dot X$ :
 
 $$
 \begin{aligned}
-E_0 I-RI^2&=LI\dot I+I^2\dot L,\\
-\frac{\mathrm dE_B}{\mathrm dt}&=LI\dot I+\frac12 I^2\dot L.
+E_0I-RI^2&=LI\dot I+I^2\frac{\mathrm dL}{\mathrm dX}\dot X,\\
+\frac{\mathrm d}{\mathrm dt}\left(\tfrac12LI^2\right)&=LI\dot I+\tfrac12I^2\frac{\mathrm dL}{\mathrm dX}\dot X,\\
+F\dot X&=\tfrac12I^2\frac{\mathrm dL}{\mathrm dX}\dot X.
 \end{aligned}
 $$
 
-Par soustraction, il vient
-
-$$\boxed{\mathcal P_{\rm mec}=\tfrac12 I^2\dot L.}$$
-
-**La formule imprimée en Q22 est incompatible avec ce bilan.** En la multipliant par $\dot X$, on obtiendrait $I^2\dot L$, soit le double de la puissance disponible. Le facteur $1/2$ manque si $L$ est bien l'inductance propre de Q21.
+L'écart vient de ce que le champ décroît de $B$ à zéro à la traversée du projectile : le champ moyen qui agit sur son courant est $B/2$. On conserve dans la suite la forme de l'énoncé.
 
 ### Q23
 #### Solution
 
-Pour un fil homogène de longueur $s$, de section constante $A$ et de conductivité $\gamma$, la loi d'Ohm locale intégrée donne
+L'argument confond la longueur des rails et la longueur parcourue par le courant. Le projectile ferme le circuit à l'abscisse $X(t)$ : le courant quitte un rail à ce niveau et revient par l'autre. La portion des rails située au-delà n'est parcourue par aucun courant et ne contribue pas à la résistance. Seule compte la longueur $X(t)$ parcourue dans chaque rail, qui augmente au cours du tir.
 
-$$\boxed{R_{\rm fil}=\frac{s}{\gamma A}}$$
+Sur cette longueur, chaque rail est un conducteur ohmique homogène de conductivité $\gamma$ et de section $he$, de résistance $X/(\gamma he)$ si le courant est uniformément réparti dans la section. Les deux rails sont en série. Les autres résistances (projectile, générateur, portion fixe d'amenée du courant) sont négligées :
 
-La longueur qui intervient est celle du **trajet parcouru par le courant**. Au-delà du contact mobile, le circuit est ouvert. La longueur totale $\ell$ ne fixe donc pas la résistance. Si les contributions fixes sont négligeables et la section uniforme, la longueur parcourue et la résistance sont proportionnelles à $X$.
+$$R(X)=\frac{2X}{\gamma he}.$$
 
-Dans $R(X)=\rho X$, **$\rho$ s'exprime en $\Omega\,\mathrm{m^{-1}}$**, et non en $\Omega\,\mathrm m$ comme une résistivité.
+La résistance est bien proportionnelle à $X$, avec
+
+$$\boxed{\rho=\frac{2}{\gamma he}}$$
+
+$\rho$ est une résistance linéique, en $\Omega\,\mathrm{m^{-1}}$.
 
 ### Q24
 #### Solution
 
-Dans l'approximation des régimes quasi stationnaires, on peut appliquer le théorème d'Ampère comme pour un solénoïde long. On suppose les courants uniformément répartis sur la hauteur $h$ et symétriques par rapport au plan médian. Le champ lui est alors normal. On le suppose uniforme à l'intérieur et négligeable à l'extérieur, loin des bords.
+**Hypothèses.** On se place dans l'approximation des régimes quasi stationnaires : le théorème d'Ampère s'applique avec le courant $I(t)$. On néglige les effets de bord : les rails sont assimilés à deux plaques parallèles très longues, de grande hauteur devant leur écartement ($h\gg d$). Ils sont parcourus par des courants opposés, uniformément répartis sur la hauteur $h$.
 
-Choisissons un contour rectangulaire traversant un seul conducteur, avec un côté de longueur $s<h$ parallèle au champ intérieur et le côté opposé à l'extérieur. Les côtés transversaux ne contribuent pas à la circulation et le courant enlacé vaut $Is/h$. On obtient donc
+Le plan $z=0$, plan médian des rails, est un plan de symétrie des courants : en ses points, $\vec B$ lui est perpendiculaire, donc porté par $\vec e_z$. Comme pour le solénoïde infini, on prend le champ uniforme entre les rails, de norme $B_0$, et nul à l'extérieur, où les contributions des deux courants opposés se compensent.
 
-$$B_0s\simeq\mu_0 I\frac{s}{h}.$$
+On applique le théorème d'Ampère à un contour rectangulaire situé dans un plan $x=\mathrm{constante}$ et traversé par un seul rail. Deux de ses côtés, de longueur $s<h$, sont parallèles à $\vec e_z$ : l'un entre les rails, l'autre à l'extérieur. Les côtés perpendiculaires à $\vec B$ ne contribuent pas à la circulation, le côté extérieur non plus. Le courant enlacé est la fraction $s/h$ du courant du rail :
 
-Ainsi **$B_0\simeq\mu_0 I/h$**. Cette estimation néglige les effets de bord. La variation d'inductance par unité de longueur s'exprime en $\mathrm{H\,m^{-1}}$.
+$$B_0s=\mu_0I\frac sh.$$
+
+D'où
+
+$$\boxed{B_0\simeq\frac{\mu_0I}{h}}$$
+
+Le flux propre à travers le circuit, de largeur $d$, vaut $B_0\,d\,X$ à une constante près. Avec $\Phi=L(X)I$ :
+
+$$\boxed{\frac{\mathrm dL}{\mathrm dX}=\frac{\mu_0d}{h}}$$
 
 ### Q25
 #### Solution
 
-La première équation $\ddot X=\alpha I^2$ impose
+L'équation mécanique de Q22 et le résultat de Q24 donnent $m\ddot X=\mu_0dI^2/h$, soit
 
-$$\boxed{[\alpha]=\mathrm{m\,s^{-2}\,A^{-2}}}$$
+$$\boxed{\alpha=\frac{\mu_0d}{mh}}$$
 
-En posant $Y=XI$, la seconde équation devient
+Avec la force issue du bilan de puissance (remarque de Q22), $\alpha$ serait deux fois plus petit.
 
-$$Y+\tau\dot Y=\beta.$$
+Dans l'équation électrique de Q21, on prend $R=\rho X$ et $L=\mu_0dX/h$, l'inductance de la partie fixe du circuit étant négligée. Le flux propre est proportionnel au produit $XI$ :
 
-Par homogénéité, $\beta$ s'exprime en $\mathrm{m\,A}$ et **$\tau$ a la dimension d'un temps**. La solution vérifie
+$$E_0=\rho XI+\frac{\mu_0d}{h}\frac{\mathrm d(XI)}{\mathrm dt}.$$
 
-$$Y(t)-\beta=\bigl(Y(0)-\beta\bigr)\mathrm e^{-t/\tau}.$$
+En divisant par $\rho$ et en développant la dérivée du produit, on retrouve la forme de l'énoncé avec $\tau=\mu_0d/(\rho h)$ et $\beta=E_0/\rho$. Avec $\rho=2/(\gamma he)$ :
 
-Ainsi $\tau$ est le temps de relaxation électrique du produit $XI$ vers $\beta$.
+$$
+\boxed{\begin{aligned}
+\tau&=\frac{\mu_0\gamma ed}{2},\\
+\beta&=\frac{\gamma heE_0}{2}.
+\end{aligned}}
+$$
 
-Lorsque l'inductance et la résistance sont proportionnelles à $X>0$, leur rapport est constant. Avec $\Phi=LI$, la loi de maille de Q21 donne
+Les trois constantes sont positives.
 
-$$\Phi+\frac LR\dot\Phi=\frac LR E_0.$$
+Les termes $XI$ et $\tau\,\mathrm d(XI)/\mathrm dt$ ont la même dimension : **$\tau$ est un temps**. C'est le rapport $L(X)/R(X)$, indépendant de $X$ : la constante de temps du circuit inductif et résistif que forment les rails.
 
-Le flux étant proportionnel à $Y$, on reconnaît $\tau=L/R$.
+Le produit $Y=XI$ vérifie $Y+\tau\dot Y=\beta$ avec $Y(0)=0$, donc
+
+$$X(t)I(t)=\beta\left(1-\mathrm e^{-t/\tau}\right).$$
+
+$\tau$ est la durée caractéristique au bout de laquelle la chute de tension dans les rails équilibre la tension du générateur. Pour $t\gg\tau$, on a $\rho XI\simeq E_0$ : le courant décroît comme $1/X$ à mesure que le projectile avance.
 
 ## Bilan
 
