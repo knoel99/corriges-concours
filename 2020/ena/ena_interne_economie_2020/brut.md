@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_interne_economie_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a2c3859f05cb76580f3acbc704d281d73cb9328#diff-d37e2491f48530d65b56d44f6775556961ac0d7f03191e104b1eb060467115a4) |
 
 **Problématique** : Comment donner aux engagements écologiques français et européens des effets durables sur les investissements, sans prescrire chaque choix de production ni faire supporter l’ajustement aux ménages et aux territoires les moins en mesure de s’adapter ?
 
