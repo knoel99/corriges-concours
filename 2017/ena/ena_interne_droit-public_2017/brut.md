@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_interne_droit-public_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b52a48d3e75c10c3672e4e94cc5c50ffbae81a52#diff-9befa85ebfd027568dacd19b6273c2d98fd3079cb02deab392a91ba956ed2faf) |
 
 **Problématique** : Comment donner aux agents des règles de conduite adaptées aux missions du ministère sans créer un régime statutaire parallèle ni décourager l’exercice de leurs droits ?
 
