@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_professionnelle_mathematiques_2018/guide.md) |
 
 ## Présentation du sujet
 
@@ -142,7 +143,7 @@ $$\boxed{(BF)\parallel(CE)}$$
 
 ### Q7
 > [!INDICATION]
-> Repérer deux triangles ayant le sommet A en commun et dont deux côtés sont portés par les parallèles établies en Q6.
+> Repérer deux triangles ayant le sommet A en commun et dont un côté est porté par chacune des deux parallèles établies en Q6.
 
 > [!INDICATION]
 > Quelle fraction de la longueur $AE$ représente $AF$ ?
@@ -153,7 +154,7 @@ $$\boxed{(BF)\parallel(CE)}$$
 
 $$\frac{BF}{CE}=\frac{AF}{AE}$$
 
-Puisque $F$ est le milieu de $[AE]$, on a $AF=\frac{AE}{2}$. Chaque côté du triangle $ABF$ mesure donc la moitié du côté correspondant du triangle $ACE$.
+Puisque $F$ est le milieu de $[AE]$, on a $AF=\frac{AE}{2}$. Le théorème de Thalès donne aussi $\frac{AB}{AC}=\frac{AF}{AE}=\frac12$. Chaque côté du triangle $ABF$ mesure donc la moitié du côté correspondant du triangle $ACE$.
 
 $$
 \begin{aligned}
@@ -426,7 +427,7 @@ On garde le dernier bloc « avancer de 40 ». Les 40 pas correspondent aux quatr
 
 ## Bilan
 
-- **Graphique.** Partir de l’axe qui porte la donnée connue. Les deux traits de lecture se rejoignent sur la courbe.
+- **Graphique.** Partir de l’axe qui porte la donnée connue. Les deux traits de lecture se rejoignent sur la droite.
 - **Géométrie.** Pour calculer une longueur avec Thalès, repérer les côtés correspondants. Pour calculer l’aire, suivre le contour entier et associer à la base sa hauteur.
 - **Proportions.** Pour retrouver un prix initial, diviser le prix soldé par le coefficient de réduction. Pour une remise de 30 %, on divise par 0,70.
 - **Grandeurs.** Comparer des volumes dans la même unité et conserver les valeurs non arrondies pour les calculs suivants.
