@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/ena/ena_archives-des-concours_culture-generale_1988/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/66ceab8e941d247ed22f3f5b5f69295a7d69571d#diff-c13f82fa6199babe9e6b4dfa1fb9a27de1edf614b37cd206247704deec80b4ba) |
 
 **Problématique** : Pourquoi une collectivité attend-elle d’un seul homme son salut, et à quoi reconnaît-on que son intervention lui rend le pouvoir d’agir au lieu de l’en déposséder ? *(Concours externe — L’homme providentiel.)*
 
