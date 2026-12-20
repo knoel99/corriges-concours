@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens-psl/ens-psl_cnel-lettres_litterature-diderot-et-richardson_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ed958c56838a24b431d976d54bd412b8324c10a0#diff-f091dafa713b50ccb941440cf4a5173a77105aadbec972dec4169489ac6cd3a5) |
 
 ## Présentation du sujet
 
