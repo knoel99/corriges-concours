@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_psi_physique-chimie-2_2021/brut.md) |
 
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 4 heures avec calculatrice, étudie la conception d'une éolienne. Les 38 questions portent successivement sur les besoins du parc automobile électrique, la puissance mécanique d'une éolienne Darrieus H, la conversion électromagnétique et la protection des aimants contre la corrosion. Les lectures graphiques non restituées dans l'extraction sont distinguées des résultats calculables.
+L'épreuve, d'une durée de 4 heures avec calculatrice, étudie la conception d'une éolienne. Les 38 questions portent successivement sur les besoins du parc automobile électrique, la puissance mécanique d'une éolienne Darrieus H, la conversion électromagnétique et la protection des aimants contre la corrosion. Les lectures graphiques (documents 3 et 5, figures 6 et 7) sont approximatives et signalées comme telles.
 
 ## Partie I — Enjeux énergétiques
 
@@ -25,11 +26,15 @@ Si $c$ est la consommation électrique à la prise, le **supplément d'énergie 
 $$\boxed{\Delta E=dc=85{,}7\ \mathrm{TWh}\times
 \frac{c}{20\ \mathrm{kWh}/(100\ \mathrm{km})}}.$$
 
-Il s'agit d'une normalisation : la consommation de 20 kWh aux 100 km n'est pas une donnée du document 1. La méthode documentaire qui ne nécessite pas $c$ consiste à intégrer la courbe $p_1(t)$ du document 3 pour un million de voitures. En assimilant le jour représenté à un jour moyen de l'année :
+Il s'agit d'une normalisation : la consommation de 20 kWh aux 100 km n'est pas une donnée du document 1, mais elle se recoupe avec ses données. Les voitures particulières consomment $43{,}8\times0{,}80\times0{,}62\simeq21{,}7$ Mtep de carburant (« plus de 80 % » pour la route : borne basse retenue), soit $21{,}7\times10^6\times42\ \mathrm{GJ}\simeq9{,}1\times10^{17}\ \mathrm J\simeq253$ TWh (1 TWh $=3{,}6\times10^{15}$ J), ce qui représente 47 % de la production de 2019 si l'on ne corrige pas des rendements (borne haute).
+
+Les consommations unitaires donnent un volume voisin, $8{,}3\times10^9$ L d'essence et $1{,}9\times10^{10}$ L de gazole, soit environ 9 kWh par litre. Une chaîne de traction électrique (rendement de l'ordre de 75 %, recharge comprise) consomme environ trois fois moins d'énergie finale qu'une chaîne thermique (de l'ordre de 25 %) : $253/3\simeq85$ TWh, ce qui retrouve la valeur ci-dessus.
+
+Une méthode documentaire qui ne nécessite pas $c$ consiste à intégrer la courbe $p_1(t)$ du document 3 pour un million de voitures. En assimilant le jour représenté à un jour moyen de l'année :
 
 $$\Delta E\simeq 32{,}5\times365\int_0^{24\,\mathrm h}p_1(t)\,\mathrm dt.$$
 
-Les tracés manquent dans l'extraction, ce qui empêche une évaluation par scénario. À l'échelle de normalisation ci-dessus, le besoin représente **environ 16 %** des 537,7 TWh produits en 2019, avant majoration d'environ 2,2 % du besoin pour les pertes de transport. À autres usages et échanges inchangés, il faut produire davantage. Cela suppose de **nouvelles capacités si les marges du parc existant ne suffisent pas** ; la seule production annuelle ne mesure pas ces marges, notamment à l'heure de pointe. L'électricité supplémentaire remplace du carburant : ce n'est pas un supplément égal d'énergie finale tous usages confondus.
+L'aire sous les courbes du document 3 est de l'ordre de 7 GWh par jour pour un million de véhicules (lecture grossière, à ± 15 % près), soit $32{,}5\times365\times7\ \mathrm{GWh}\simeq80$ TWh par an : même ordre de grandeur. Le supplément d'énergie électrique est donc d'environ **85 TWh par an**, soit **environ 16 %** des 537,7 TWh produits en 2019 (≈ 23 % de la production nucléaire, qui fait 70,6 % du total ; ≈ 2,5 fois la production éolienne, 6,3 % du total), avant majoration d'environ 2,2 % du besoin pour les pertes de transport. C'est une puissance moyenne supplémentaire d'environ $85{,}7\ \mathrm{TWh}/8760\ \mathrm h\simeq9{,}8$ GW. **Oui, il faudrait créer de nouvelles unités de production** (sauf à supprimer d'autres usages ou les exportations), et la puissance disponible à l'heure de pointe est une contrainte supplémentaire (Q2). L'électricité supplémentaire remplace du carburant : ce n'est pas un supplément égal d'énergie finale tous usages confondus (l'énergie finale totale diminue d'environ 170 TWh).
 
 ### Q2
 #### Solution
@@ -38,7 +43,11 @@ Soit $p_{1,\max}$ la pointe de la courbe d'un million de voitures, sans pilotage
 
 $$\boxed{P_{\mathrm{cr}}=32{,}5\,p_{1,\max}}.$$
 
-La borne supérieure de l'échelle du document 3, 1 000 MW, correspond à **32,5 GW** pour le parc, et non à une lecture exacte de la pointe. Les annotations signalent une pointe de recharge du soir vers 19 h.
+Sur le document 3, la pointe du soir (vers 19 h) vaut environ 0,86 GW pour le scénario « Forte », 0,69 GW pour « Crescendo » et 0,66 GW pour « Opera » (lectures à ± 0,03 GW près). Dans le cas le plus contraignant,
+
+$$\boxed{P_{\mathrm{cr}}\simeq32{,}5\times0{,}86\ \mathrm{GW}\simeq28\ \mathrm{GW}}$$
+
+(21 à 22 GW pour les deux autres scénarios), soit plus du double de la puissance maximale atteinte en 2019 par tout le parc éolien français (13,3 GW, document 4).
 
 Pour des machines de diamètre $D$ et de puissance nominale $P_n$, disposées en maillage carré au pas $bD$, il faut, **si elles fonctionnent toutes au nominal**, environ $P_{\mathrm{cr}}/P_n$ machines. L'emprise est donc
 
@@ -52,7 +61,15 @@ $$S_{\mathrm{parc}}\simeq 1{,}63\times10^4\ \mathrm{km^2}
 \left(\frac D{100\ \mathrm m}\right)^2
 \frac{2\ \mathrm{MW}}{P_n}.$$
 
-L'échelle de surface ainsi obtenue est d'environ 3 % de la France métropolitaine pour des rapports unitaires ; c'est un espacement de machines, non une surface entièrement artificialisée. Les couples $(D,P_n)$ du document 5 ne sont pas lisibles. Si le critère est l'**énergie annuelle**, la puissance à installer est plutôt $\Delta E/(8760\ \mathrm h\times0{,}247)$, soit environ 40 GW pour 85,7 TWh. **Aucun de ces deux dimensionnements ne garantit la pointe par vent nul** : pilotage de la recharge, stockage, échanges ou autres moyens de production sont nécessaires.
+Pour des rapports unitaires, cela représente environ 3 % de la France métropolitaine ($S_F=550\,000\ \mathrm{km^2}$).
+
+Le document 5 donne par exemple 100 m de diamètre pour 3 MW (éolienne terrestre de 2010) et 150 m pour 10 MW. Avec $P_{\mathrm{cr}}=28$ GW, une machine de 3 MW et $b=10$, il faut environ 9 300 machines occupant chacune $(1\ \mathrm{km})^2$ :
+
+$$\boxed{S_{\mathrm{parc}}\simeq9\times10^3\ \mathrm{km^2}\simeq1{,}7\ \%\ \text{de}\ S_F}.$$
+
+Avec $b=15$, la surface est multipliée par 2,25 : environ 21 000 km², soit 3,8 %. Avec 10 MW et 150 m, on trouve environ 6 300 km² ($b=10$) et 14 000 km² ($b=15$), car le rapport $D^2/P_n$, de l'ordre de 3 000 m² par MW, varie peu d'une machine à l'autre. L'ordre de grandeur est donc de **1 à 4 % du territoire** ; c'est un espacement de machines, non une surface entièrement artificialisée.
+
+Si le critère est l'**énergie annuelle**, la puissance à installer est plutôt $\Delta E/(8760\ \mathrm h\times0{,}247)$, soit environ 40 GW pour 85,7 TWh : environ 13 000 machines de 3 MW, soit $1{,}3\times10^4\ \mathrm{km^2}$ pour $b=10$. **Aucun de ces deux dimensionnements ne garantit la pointe par vent nul** : pilotage de la recharge, stockage, échanges ou autres moyens de production sont nécessaires.
 
 ## Partie II — Conversion énergie éolienne en énergie mécanique – éolienne type Darrieus
 
@@ -118,11 +135,13 @@ La vitesse relative varie de $R\omega-v_0$ à $R\omega+v_0$, soit de 10,6 à 18,
 $$Re=\frac{\rho_{\mathrm{air}}w\ell}{\eta_{\mathrm{air}}}
 \simeq 3{,}2\times10^5\ \text{à}\ 5{,}5\times10^5.$$
 
-Il faut donc utiliser la polaire à $5\times10^5$. Pour le profil symétrique, la portance change de signe avec l'incidence. On assimile sa partie centrale à une droite par l'origine et l'on néglige la traînée devant la **valeur absolue** de la portance aux incidences modérées non nulles. La pente s'estime par $\Delta C_L/\Delta\alpha$, avec $\alpha$ en radians. Le tracé n'est pas lisible, mais la valeur donnée en Q12 fixe cette estimation :
+Il faut donc utiliser la polaire à $5\times10^5$. Pour le profil symétrique, la portance change de signe avec l'incidence. On assimile sa partie centrale à une droite par l'origine et l'on néglige la traînée devant la **valeur absolue** de la portance aux incidences modérées non nulles. La pente s'estime par $\Delta C_L/\Delta\alpha$, avec $\alpha$ en radians.
+
+Sur la courbe à $5\times10^5$ de la figure 6, $C_L$ vaut environ 1,0 pour 10°, soit une pente d'environ 0,10 par degré ($5{,}7\ \mathrm{rad^{-1}}$), voisine de la valeur $2\pi\simeq6{,}28\ \mathrm{rad^{-1}}$ du profil mince ; la valeur donnée en Q12 fixe cette estimation :
 
 $$\boxed{k\simeq6{,}3\ \mathrm{rad^{-1}}\quad (0{,}11\ \text{par degré})}.$$
 
-L'approximation $C_D\ll |C_L|$ n'est pas uniforme : à incidence nulle, $C_L=0$ mais la traînée subsiste. La linéarisation devient aussi discutable à l'approche du décrochage.
+L'incidence reste dans l'intervalle $|\alpha|\leq15{,}2^\circ$ de Q7, où la polaire est quasi linéaire et où $C_D$ (de l'ordre de 0,01) est petit devant $|C_L|$ (jusqu'à 1,2). L'approximation $C_D\ll |C_L|$ n'est pas uniforme : à incidence nulle, $C_L=0$ mais la traînée subsiste. La linéarisation devient aussi discutable à l'approche du décrochage.
 
 ### Q9
 #### Solution
@@ -158,7 +177,7 @@ $$\boxed{\Gamma_z=\kappa\sum_{n=0}^{2} f\left(\theta+\frac{2n\pi}{3}\right)=\kap
 ### Q12
 #### Solution
 
-À vitesse angulaire constante, la moyenne temporelle est la moyenne angulaire. On peut calculer $\langle F\rangle$ sans la figure 7, par moyenne numérique de $3f$ à angles régulièrement espacés sur un tour. Pour $\lambda_0=2{,}4/0{,}63$, on trouve $\langle F\rangle\simeq1{,}58$. Ainsi,
+À vitesse angulaire constante, la moyenne temporelle est la moyenne angulaire. On peut calculer $\langle F\rangle$ sans la figure 7, par moyenne numérique de $3f$ à angles régulièrement espacés sur un tour. Pour $\lambda_0=2{,}4/0{,}63$, on trouve $\langle F\rangle\simeq1{,}58$, en accord avec la courbe $\lambda_0=3{,}8$ de la figure 7, qui oscille entre 1,56 et 1,60. Ainsi,
 
 $$\mathcal P=\frac12\rho_{\mathrm{air}}S k\lambda(1-a)^2v_\infty^3\langle F\rangle.$$
 
@@ -188,7 +207,7 @@ La moyenne $\langle F\rangle$ dépend de $\lambda/(1-a)$. Le résultat est infé
 ### Q15
 #### Solution
 
-La permutation des trois pales laisse le couple invariant après un tiers de tour. Outre la composante continue, les fréquences possibles sont
+La permutation des trois pales laisse le couple invariant après un tiers de tour (la figure 7 montre trois périodes sur 360°). Outre la composante continue, les fréquences possibles sont
 
 $$\boxed{f_m=\frac{3m\omega}{2\pi}=\frac{3m\lambda v_\infty}{2\pi R},\qquad m=1,2,\ldots}.$$
 
@@ -335,7 +354,7 @@ Ici $\omega_r=2\pi\times50\ \mathrm{rad\,s^{-1}}$. Si les **5 kW sont reçus par
 
 $$\boxed{\Gamma_{\mathrm{air}}\simeq+34{,}8\ \mathrm{N\,m}\quad\text{pour les deux enroulements}}.$$
 
-Si « 5 kW » désigne au contraire la **puissance utile totale du générateur**, chaque phase fournit 2,5 kW sous 230 V, soit 10,87 A. Le même bilan donne alors **$+16{,}7\ \mathrm{N\,m}$**.
+Si « 5 kW » désigne au contraire la **puissance utile totale du générateur**, chaque phase fournit 2,5 kW sous 230 V, soit 10,87 A. Le même bilan donne alors **$+16{,}7\ \mathrm{N\,m}$**. Enfin, si un **seul enroulement** est chargé à 5 kW, $(5000+473)/(2\pi\times50)\simeq+17{,}4\ \mathrm{N\,m}$. Le sujet ne précise pas laquelle de ces lectures est visée ; les deux dernières donnent environ $17\ \mathrm{N\,m}$.
 
 ### Q29
 #### Solution

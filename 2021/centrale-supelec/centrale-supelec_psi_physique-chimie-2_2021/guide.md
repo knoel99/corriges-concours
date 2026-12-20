@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_psi_physique-chimie-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -19,11 +20,11 @@ Comment passer d'un vent de vitesse donnée à une puissance électrique utilisa
 
 **Gestion des 4 heures.** Le sujet conseille de ne pas dépasser 20 minutes en partie I. Une répartition possible est ensuite 80 minutes pour le rotor, 75 pour le générateur, 55 pour la chimie et 10 de vérification. La partie II demande du soin sur les angles orientés ; la partie III, sur les phases. Q3, Q13, Q19, Q30 et Q36 sont abordables indépendamment d'une grande partie des calculs qui les précèdent.
 
-**Mode de travail.** Avant de lire une solution, identifier la grandeur cherchée et son unité. En particulier, trois « moyennes » interviennent et ne sont pas interchangeables : moyenne sur l'année, moyenne sur un tour de pale et moyenne sur une période électrique. Les graphes dont les courbes ne sont pas conservées dans le texte sont exploités par formules, sans leur attribuer de lectures fictives.
+**Mode de travail.** Avant de lire une solution, identifier la grandeur cherchée et son unité. En particulier, trois « moyennes » interviennent et ne sont pas interchangeables : moyenne sur l'année, moyenne sur un tour de pale et moyenne sur une période électrique. Les lectures de graphiques (documents 3 et 5, figures 6 et 7) sont approximatives et indiquées comme telles ; les résultats se contrôlent par formules.
 
 ## Partie I — Enjeux énergétiques
 
-Le document 1 décrit un parc de véhicules. Le document 3 décrit une journée de puissance appelée pour **un million** de véhicules. Pour passer à la France entière, on peut partir des kilomètres parcourus, ou de l'aire sous une courbe de charge.
+Le document 1 décrit un parc de véhicules. Le document 3 décrit une journée de puissance appelée pour **un million** de véhicules. Pour passer à la France entière, on peut partir des kilomètres parcourus, de l'énergie des carburants consommés ou de l'aire sous une courbe de charge.
 
 ### Q1
 > [!INDICATION]
@@ -31,6 +32,9 @@ Le document 1 décrit un parc de véhicules. Le document 3 décrit une journée 
 
 > [!INDICATION]
 > À défaut d'une consommation par kilomètre, chercher dans le document 3 une grandeur dont l'intégrale donne la consommation quotidienne.
+
+> [!INDICATION]
+> Le document 1 donne aussi la consommation de carburant (en Mtep et en L/100 km) et le formulaire la valeur de la tep. Convertir en TWh l'énergie des carburants, puis tenir compte du rapport entre les rendements des deux chaînes de traction.
 
 #### Solution
 
@@ -42,15 +46,19 @@ $$d\simeq4{,}285\times10^{11}\ \mathrm{km/an}.$$
 
 $$\boxed{\Delta E_{\mathrm{an}}=4{,}285\,c_{100}\ \mathrm{TWh}}.$$
 
-Cette écriture permet de tester les hypothèses : par exemple, **si** $c_{100}=20$, on trouve 85,7 TWh/an. Il ne s'agit pas d'une consommation spécifiée dans le texte. Les litres de carburant du document 1 ne la déterminent pas : il faudrait notamment connaître les rendements des deux chaînes de traction.
+Cette écriture permet de tester les hypothèses : par exemple, **si** $c_{100}=20$, on trouve 85,7 TWh/an. Il ne s'agit pas d'une consommation spécifiée dans le texte : la méthode suivante la recoupe avec les données du document 1.
 
-**Seconde méthode : par la demande de recharge.** Choisir un scénario, lire sa puissance $p_1$ de deux heures en deux heures, par exemple, et sommer les aires de trapèzes. Si $p_1$ est en MW et le temps en heures, l'intégrale est en MWh. En prolongeant ce jour type sur l'année, on obtient
+**Deuxième méthode : par l'énergie des carburants.** Le document 1 attribue aux voitures particulières $43{,}8\times0{,}80\times0{,}62\simeq21{,}7$ Mtep (80 % pour la route, borne basse de « plus de 80 % »). Avec $1\ \mathrm{tep}=42$ GJ, cela fait $9{,}1\times10^{17}$ J, soit 253 TWh en divisant par $3{,}6\times10^{15}$ J/TWh : sans correction de rendement, c'est 47 % de la production de 2019 (borne haute).
+
+Les consommations unitaires donnent un volume voisin : $12{,}7\times10^{6}\times8935\times0{,}073\simeq8{,}3\times10^{9}$ L d'essence et $19{,}8\times10^{6}\times15910\times0{,}061\simeq1{,}9\times10^{10}$ L de gazole, soit $2{,}75\times10^{10}$ L et environ 9 kWh par litre. À service rendu égal, une chaîne électrique (rendement de l'ordre de 75 %, recharge comprise) consomme environ trois fois moins d'énergie finale qu'une chaîne thermique (de l'ordre de 25 %) : $253/3\simeq85$ TWh, ce qui retrouve la valeur obtenue avec $c_{100}=20$.
+
+**Troisième méthode : par la demande de recharge.** Choisir un scénario, lire sa puissance $p_1$ de deux heures en deux heures, par exemple, et sommer les aires de trapèzes. Si $p_1$ est en MW et le temps en heures, l'intégrale est en MWh. En prolongeant ce jour type sur l'année, on obtient
 
 $$\Delta E_{\mathrm{an}}\simeq (12{,}7+19{,}8)\times365\int_0^{24\,\mathrm h}p_1(t)\,\mathrm dt.$$
 
-L'aire numérique ne peut pas être lue dans l'extraction. En outre, un jour ouvré moyen n'est qu'une approximation pour un week-end ou un jour de grand froid.
+Une lecture grossière des trois courbes donne une aire de l'ordre de 7 GWh par jour pour un million de véhicules (à ± 15 % près), soit $32{,}5\times365\times7\ \mathrm{GWh}\simeq80$ TWh par an : même ordre de grandeur que les deux méthodes précédentes. En outre, un jour ouvré moyen n'est qu'une approximation pour un week-end ou un jour de grand froid.
 
-**Production à mobiliser.** Dans l'exemple à 85,7 TWh, la demande supplémentaire représente $85{,}7/537{,}7\simeq16\,\%$ de la production de référence ; le transport du courant majore encore légèrement l'énergie à produire. Un tel besoin est significatif. Si le parc existant et les échanges n'offrent pas la marge correspondante, **il faut de nouvelles unités**. Un oui ou un non inconditionnel demanderait aussi les marges de puissance disponibles heure par heure.
+**Production à mobiliser.** Les trois méthodes donnent de l'ordre de 85 TWh par an : la demande supplémentaire représente $85{,}7/537{,}7\simeq16\,\%$ de la production de 2019, environ 23 % de sa part nucléaire (70,6 % du total, document 2) et environ 2,5 fois la production éolienne (6,3 % du total) ; le transport du courant majore encore légèrement l'énergie à produire (pertes de 2,2 %). C'est une puissance moyenne supplémentaire d'environ $85{,}7\ \mathrm{TWh}/8760\ \mathrm h\simeq9{,}8$ GW. **Oui, il faudrait créer de nouvelles unités de production**, sauf à supprimer d'autres usages ou les exportations d'électricité. La puissance disponible à l'heure de pointe est une contrainte supplémentaire, étudiée en Q2.
 
 > [!PIEGE]
 > Les TWh de carburant économisés ne sont pas les TWh d'électricité à produire. Et les pertes sur le réseau ne sont pas une réserve d'énergie disponible pour les voitures.
@@ -68,13 +76,13 @@ La simultanéité des recharges est déjà prise en compte dans le profil étudi
 
 $$\boxed{P_{\mathrm{cr}}=32{,}5\,p_{1,\max}}.$$
 
-La graduation de 1 000 MW en haut du graphique donne l'échelle : elle se traduirait par **32,5 GW**. Ce n'est pas une valeur qu'on puisse attribuer à un scénario précis dans le texte fourni. La recharge naturelle du soir, vers 19 h, est contraignante parce qu'elle s'ajoute à la consommation des autres usages. Pour comparaison, le maximum observé de l'ensemble de l'éolien français en 2019 est de 13,33 GW.
+Sur le document 3, la pointe du soir (vers 19 h) vaut environ 0,86 GW pour le scénario « Forte », 0,69 GW pour « Crescendo » et 0,66 GW pour « Opera » (lectures à ± 0,03 GW près). On obtient donc $P_{\mathrm{cr}}\simeq32{,}5\times0{,}86\simeq28$ GW dans le cas le plus contraignant, et 21 à 22 GW pour les deux autres scénarios. La recharge naturelle du soir est contraignante parce qu'elle s'ajoute à la consommation des autres usages. Pour comparaison, le maximum observé de l'ensemble de l'éolien français en 2019 est de 13,33 GW : la pointe de recharge est plus de deux fois supérieure.
 
 **Estimation de surface.** Choisir sur le document 5 une *même* éolienne pour son diamètre $D$ et sa puissance $P_n$. Le nombre de machines à pleine puissance serait $P_{\mathrm{cr}}/P_n$, à arrondir par excès. Avec un pas $bD$, l'aire par machine est approximativement $(bD)^2$. Par conséquent :
 
 $$S_{\mathrm{parc}}\simeq \frac{32{,}5\,p_{1,\max}}{P_n}(bD)^2.$$
 
-Voici cette estimation mise à l'échelle, sans supposer lisibles les inscriptions du document 5 :
+Voici cette estimation mise à l'échelle, valable pour n'importe quelle machine du document 5 :
 
 $$\boxed{S_{\mathrm{parc}}\simeq1{,}63\times10^4\ \mathrm{km^2}
 \frac{p_{1,\max}}{1\ \mathrm{GW}}
@@ -82,14 +90,18 @@ $$\boxed{S_{\mathrm{parc}}\simeq1{,}63\times10^4\ \mathrm{km^2}
 \left(\frac{D}{100\ \mathrm m}\right)^2
 \left(\frac b{10}\right)^2}.$$
 
-Pour des rapports unitaires, cela représenterait près de 3 % des $550\,000\ \mathrm{km^2}$ métropolitains. Le choix du pas importe beaucoup : passer de 10 à 15 diamètres multiplie la surface par 2,25. Il s'agit du territoire couvert par le parc, pas de la surface des fondations.
+Pour des rapports unitaires, cela représenterait près de 3 % des $550\,000\ \mathrm{km^2}$ métropolitains.
+
+Application avec le document 5 : une éolienne terrestre de 2010 a 100 m de diamètre et 3 MW. Pour $P_{\mathrm{cr}}=28$ GW et $b=10$, on compte environ 9 300 machines, chacune occupant $(1\ \mathrm{km})^2$ : $S_{\mathrm{parc}}\simeq9\times10^3\ \mathrm{km^2}$, soit 1,7 % du territoire.
+
+Le choix du pas importe beaucoup : passer de 10 à 15 diamètres multiplie la surface par 2,25, soit $2\times10^4\ \mathrm{km^2}$ ou 3,8 %. Avec une machine de 10 MW et 150 m, on trouve $6\times10^3\ \mathrm{km^2}$ ($b=10$) et $1{,}4\times10^4\ \mathrm{km^2}$ ($b=15$) : le rapport $D^2/P_n$, de l'ordre de 3 000 m² par MW, varie peu d'une machine à l'autre, de sorte que la réponse reste de **1 à 4 % du territoire**. Il s'agit du territoire couvert par le parc, pas de la surface des fondations.
 
 **Deux cahiers des charges différents.** Pour livrer une *énergie annuelle*, il faut diviser la puissance moyenne demandée par le facteur de charge. Avec celui de 2019, cela donne
 
 $$P_{\mathrm{installée,an}}\simeq
 \frac{\Delta E_{\mathrm{an}}}{0{,}247\times8760\ \mathrm h}.$$
 
-On trouverait près de 40 GW installés pour 85,7 TWh/an. Pour *garantir une puissance à 19 h*, cette division ne suffit pas : le facteur de charge est une moyenne, pas une borne inférieure de production. Décaler la recharge, disposer de stockage ou pouvoir appeler d'autres producteurs change donc le dimensionnement.
+On trouverait près de 40 GW installés pour 85,7 TWh/an (environ 13 000 machines de 3 MW, soit $1{,}3\times10^4\ \mathrm{km^2}$ pour $b=10$). Pour *garantir une puissance à 19 h*, cette division ne suffit pas : le facteur de charge est une moyenne, pas une borne inférieure de production. Décaler la recharge, disposer de stockage ou pouvoir appeler d'autres producteurs change donc le dimensionnement.
 
 ## Partie II — Conversion énergie éolienne en énergie mécanique – éolienne type Darrieus
 
@@ -132,11 +144,13 @@ Repères de tracé, en $\mathrm{m\,s^{-1}}$ :
 | Position | $-\vec u$ en composantes $(x,y)$ | $\vec w$ en composantes $(x,y)$ |
 |---|---|---|
 | Droite, $\theta=0$ | $(0;-14{,}4)$ | $(3{,}78;-14{,}4)$ |
+| Haut-droite, $\theta=\pi/4$ (pale $P_1$ de la figure A) | $(10{,}18;-10{,}18)$ | $(13{,}96;-10{,}18)$ |
 | Haut, $\theta=\pi/2$ | $(14{,}4;0)$ | $(18{,}18;0)$ |
 | Gauche, $\theta=\pi$ | $(0;14{,}4)$ | $(3{,}78;14{,}4)$ |
+| Bas-gauche, $\theta=5\pi/4$ | $(-10{,}18;10{,}18)$ | $(-6{,}40;10{,}18)$ |
 | Bas, $\theta=3\pi/2$ | $(-14{,}4;0)$ | $(-10{,}62;0)$ |
 
-Ce tableau fixe l'échelle et le sens des flèches même sans le fond de figure.
+Ce tableau couvre les six positions de pale de la figure A et fixe l'échelle et le sens des flèches.
 
 ### Q5
 > [!INDICATION]
@@ -219,9 +233,11 @@ La courbe à $5\times10^5$ est donc la référence parmi les trois proposées. A
 
 $$k\simeq\frac{\Delta C_L}{(\pi/180)\,\Delta\alpha_{\mathrm{degrés}}}.$$
 
-La valeur de travail fournie en Q12 est **$k=6{,}3\ \mathrm{rad^{-1}}$**, correspondant à une variation de $C_L$ d'environ 0,11 par degré. Elle remplace ici la lecture de pente, non conservée dans l'extraction.
+Sur la courbe à $5\times10^5$ de la figure 6, $C_L$ passe de 0 à environ 1,0 quand l'incidence passe de 0 à 10° : pente de l'ordre de 0,10 par degré, soit $5{,}7\ \mathrm{rad^{-1}}$, voisine de la valeur $2\pi\simeq6{,}28\ \mathrm{rad^{-1}}$ du profil mince.
 
-La traînée est faible devant la portance en module sur l'essentiel de la zone portante modélisée. Deux réserves comptent : à $\alpha=0$, la comparaison relative n'a plus de sens puisque la portance s'annule ; vers les incidences extrêmes, la polaire peut s'écarter de la droite. On utilise donc un **modèle de calcul**, pas une inégalité valable en toute position.
+La valeur de travail fournie en Q12 est **$k=6{,}3\ \mathrm{rad^{-1}}$**, correspondant à une variation de $C_L$ d'environ 0,11 par degré ; on la retient.
+
+La traînée est faible devant la portance en module sur l'essentiel de la zone portante modélisée : pour $|\alpha|\leq15{,}2^\circ$ (Q7), $C_D$ est de l'ordre de $10^{-2}$ alors que $|C_L|$ atteint 1,2. Deux réserves comptent : à $\alpha=0$, la comparaison relative n'a plus de sens puisque la portance s'annule ; vers les incidences extrêmes, la polaire peut s'écarter de la droite. On utilise donc un **modèle de calcul**, pas une inégalité valable en toute position.
 
 ### Q9
 > [!INDICATION]
@@ -257,7 +273,9 @@ Le bras du levier est $R\vec e_r$ et $\vec e_r\times\vec e_\theta=\vec e_z$. Le 
 
 $$\mathcal M_{z,1}=\frac12\rho_{\mathrm{air}}S R k w^2\alpha\sin\alpha.$$
 
-La fonction $f$ annoncée fait apparaître $\cos^2\theta/(\lambda_0+\sin\theta)^2$, c'est-à-dire $\tan^2\alpha$. On utilise donc que, **pour $\alpha$ en radians**, $\sin\alpha$, $\tan\alpha$ et $\alpha$ ont même terme du premier ordre. Ici $|\alpha|\lesssim0{,}27\ \mathrm{rad}$. En conservant le terme principal du produit, $\alpha\sin\alpha\simeq\tan^2\alpha$. Il vient
+La fonction $f$ annoncée fait apparaître $\cos^2\theta/(\lambda_0+\sin\theta)^2$, c'est-à-dire $\tan^2\alpha$.
+
+On utilise donc que, **pour $\alpha$ en radians**, $\sin\alpha$, $\tan\alpha$ et $\alpha$ ont même terme du premier ordre. Ici $|\alpha|\lesssim0{,}27\ \mathrm{rad}$. En conservant le terme principal du produit, $\alpha\sin\alpha\simeq\tan^2\alpha$. Il vient
 
 $$\mathcal M_{z,1}\simeq
 \frac12\rho_{\mathrm{air}}S R k v_0^2
@@ -296,7 +314,7 @@ Pour une rotation uniforme, $\mathrm dt=\mathrm d\theta/\omega$. Sur une périod
 
 $$\langle F\rangle=\frac{3}{2\pi}\int_0^{2\pi}f(\theta)\,\mathrm d\theta.$$
 
-Une évaluation de calculatrice consiste à choisir, par exemple, $m=360$ et à calculer $(3/m)\sum_{j=0}^{m-1} f(2\pi j/m)$. Pour $\lambda_0\simeq3{,}81$, on trouve **1,58**. La courbe n'est ainsi pas indispensable à l'application numérique.
+Une évaluation de calculatrice consiste à choisir, par exemple, $m=360$ et à calculer $(3/m)\sum_{j=0}^{m-1} f(2\pi j/m)$. Pour $\lambda_0\simeq3{,}81$, on trouve **1,58**, ce que confirme la courbe $\lambda_0=3{,}8$ de la figure 7 (entre 1,56 et 1,60). La lecture de la courbe suffit donc aussi pour l'application numérique.
 
 La surface d'une pale vaut $0{,}45\times8{,}0=3{,}60\ \mathrm{m^2}$. Le facteur de moment vaut $\kappa\simeq778\ \mathrm{N\,m}$. Après multiplication par la moyenne, le couple moyen est donc proche de $1{,}23\times10^3\ \mathrm{N\,m}$. Enfin, $\omega=\lambda v_\infty/R=3{,}60\ \mathrm{rad\,s^{-1}}$. D'où
 
@@ -342,7 +360,7 @@ Le nombre de pales est déjà pris en compte dans $F$ ; il ne faut pas remultipl
 
 #### Solution
 
-Le couple ne distingue pas les numéros inscrits sur les pales. Sa période de répétition est donc un tiers du temps d'un tour dans ce modèle à trois pales identiques. La fréquence de passage des pales est $3f_{\mathrm{rot}}$. Plus généralement, la somme des trois contributions déphasées annule les harmoniques de la rotation dont le rang n'est pas multiple de trois. Il reste la moyenne et des composantes possibles aux fréquences
+Le couple ne distingue pas les numéros inscrits sur les pales. Sa période de répétition est donc un tiers du temps d'un tour dans ce modèle à trois pales identiques, ce que montre la figure 7 : trois périodes sur 360°. La fréquence de passage des pales est $3f_{\mathrm{rot}}$. Plus généralement, la somme des trois contributions déphasées annule les harmoniques de la rotation dont le rang n'est pas multiple de trois. Il reste la moyenne et des composantes possibles aux fréquences
 
 $$\boxed{f_m=\frac{3m\lambda v_\infty}{2\pi R},\qquad m\geq1\text{ entier}}.$$
 
@@ -386,7 +404,9 @@ $$2e\,\frac{B_0}{\mu_0}=I.$$
 
 $$\boxed{B_0=\frac{\mu_0 I}{2e}}.$$
 
-En orientant la normale de la première spire suivant $+x$, convention cohérente avec la suite, la règle de la main droite donne $\vec B=+B_0\vec e_r$ dans la moitié $x>0$ et $\vec B=-B_0\vec e_r$ dans la moitié $x<0$. Les frontières sont aux azimuts $\pi/2$ et $3\pi/2$.
+En orientant la normale de la première spire suivant $+x$, convention cohérente avec la suite, la règle de la main droite donne $\vec B=+B_0\vec e_r$ dans la moitié $x>0$ et $\vec B=-B_0\vec e_r$ dans la moitié $x<0$.
+
+Les frontières sont aux azimuts $\pi/2$ et $3\pi/2$.
 
 ### Q18
 > [!INDICATION]
@@ -594,7 +614,9 @@ Avant le changement de nombre de pôles de Q29, $\omega_r=2\pi f\simeq314\ \math
 $$\boxed{\Gamma_{\mathrm{air}}=\frac{2(5000+473)}{2\pi\times50}\ \mathrm{N\,m}
 \simeq+34{,}8\ \mathrm{N\,m}}.$$
 
-**Lecture en puissance globale.** Si le générateur fournit **en tout** 5 kW utiles, chaque résistance reçoit 2,5 kW. Le courant efficace d'une phase est alors 10,87 A. Les pertes totales sont de 236 W, d'où **$\Gamma_{\mathrm{air}}\simeq+16{,}7\ \mathrm{N\,m}$**. La différence entre les lectures porte sur le système auquel on attribue les 5 kW, pas sur la loi mécanique.
+**Lecture en puissance globale.** Si le générateur fournit **en tout** 5 kW utiles, chaque résistance reçoit 2,5 kW. Le courant efficace d'une phase est alors 10,87 A. Les pertes totales sont de 236 W, d'où **$\Gamma_{\mathrm{air}}\simeq+16{,}7\ \mathrm{N\,m}$**.
+
+**Lecture à un seul enroulement chargé.** Si seule la charge de la figure 9 reçoit 5 kW, le même bilan donne $(5000+473)/(2\pi\times50)\simeq+17{,}4\ \mathrm{N\,m}$. Le sujet ne tranche pas entre ces trois lectures ; les deux dernières donnent environ $17\ \mathrm{N\,m}$. La différence entre les lectures porte sur le système auquel on attribue les 5 kW, pas sur la loi mécanique.
 
 > [!PIEGE]
 > Diviser directement les watts utiles par la vitesse angulaire néglige les pertes cuivre ; employer la valeur crête dans $RI^2$ pour la puissance moyenne double ces pertes.
@@ -643,7 +665,9 @@ C'est une masse **contenue** dans le minerai ; aucun rendement industriel d'extr
 
 #### Solution
 
-Le fer élémentaire a le nombre d'oxydation 0. Pour un ion monoatomique, le nombre d'oxydation est sa charge algébrique : $+\mathrm{II}$ pour $\mathrm{Fe^{2+}}$, $+\mathrm{III}$ pour $\mathrm{Fe^{3+}}$. Enfin, dans $\mathrm{Fe_2O_3}$, les trois oxygènes apportent au total $-6$ ; chaque fer est donc au degré $+\mathrm{III}$.
+Le fer élémentaire a le nombre d'oxydation 0. Pour un ion monoatomique, le nombre d'oxydation est sa charge algébrique : $+\mathrm{II}$ pour $\mathrm{Fe^{2+}}$, $+\mathrm{III}$ pour $\mathrm{Fe^{3+}}$.
+
+Enfin, dans $\mathrm{Fe_2O_3}$, les trois oxygènes apportent au total $-6$ ; chaque fer est donc au degré $+\mathrm{III}$.
 
 Pour annoter la figure B, inscrire :
 
@@ -756,7 +780,7 @@ Au potentiel trouvé, il y a bien dissolution : seul le **courant total** est nu
 
 ### Q35
 > [!INDICATION]
-> comparer la conduction ionique d'un film d'eau salée et d'un film d'eau peu minéralisée. Revenir ensuite au courant de corrosion de Q34.
+> Comparer la conduction ionique d'un film d'eau salée et d'un film d'eau peu minéralisée. Revenir ensuite au courant de corrosion de Q34.
 
 #### Solution
 
