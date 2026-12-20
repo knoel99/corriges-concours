@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1994/ena/ena_archives-des-concours_culture-generale_1994/guide.md) |
 
 *Concours externe — « Si l’État est fort, il nous écrase. S’il est faible, nous périssons ».*
 
@@ -48,7 +49,7 @@ Partir de l’expérience de celui que l’État ne protège pas ; se placer ens
 
 #### Solution
 
-- **I.1 — Garantir la réciprocité des engagements.** Chez Hobbes, le problème n’est pas seulement qu’il existe des individus violents : c’est que même un individu pacifique ne peut compter sur la retenue de son voisin. Une puissance tierce change ce calcul. L’argument justifie l’institution d’une autorité effective ; il n’oblige pas à reprendre toute la doctrine hobbesienne de la souveraineté.
+- **I.1 — Garantir la réciprocité des engagements.** Chez Hobbes, le problème n’est pas seulement qu’il existe des individus violents : c’est que même un individu pacifique ne peut compter sur la retenue de son voisin. Une puissance tierce change ce calcul. L’argument justifie l’institution d’une autorité effective ; il n’oblige pas à reprendre toute la doctrine hobbesienne de la souveraineté. Cas contemporain pour l’éprouver : la Somalie depuis la chute de Siad Barre, en janvier 1991, où l’absence de gouvernement livre les plus faibles à ceux qui portent les armes (famine de 1991-1992 ; résolution 794 du Conseil de sécurité, 3 décembre 1992, autorisant l’envoi de troupes pour acheminer les secours).
 - **I.2 — Rendre un droit indépendant de la faveur.** La Sécurité sociale organisée en 1945 illustre une autre capacité publique : imposer des obligations durables qui permettent de mutualiser un risque. Le malade qui remplit les conditions d’ouverture d’un droit n’a pas à convaincre un bienfaiteur de lui venir en aide. Ne pas confondre la garantie que donne l’État au dispositif avec l’administration directe de chaque caisse ou de chaque soin.
 - *Transition* : la continuité administrative qui donne son efficacité à un droit peut être mise au service d’une tout autre fin. Qui répond de cette fin ?
 
@@ -59,7 +60,7 @@ Partir de l’expérience de celui que l’État ne protège pas ; se placer ens
 
 #### Solution
 
-- **II.1 — Une administration efficace peut exécuter une règle injuste.** Le statut des Juifs du 3 octobre 1940 permet à Vichy d’exclure de nombreuses fonctions publiques sur un critère discriminatoire. Le fait que la France ait subi la défaite n’empêche nullement l’exclusion de produire ses effets sur un fonctionnaire déterminé. Distinguer l’instrument administratif, la fin qui lui est assignée et l’absence de protection effective de la personne visée.
+- **II.1 — Une administration efficace peut exécuter une règle injuste.** Le statut des Juifs du 3 octobre 1940 permet à Vichy d’exclure de nombreuses fonctions publiques les personnes que ce texte désigne, sur un critère discriminatoire. Le fait que la France ait subi la défaite n’empêche nullement l’exclusion de produire ses effets sur un fonctionnaire déterminé. Distinguer l’instrument administratif, la fin qui lui est assignée et l’absence de protection effective de la personne visée.
 - **II.2 — La tutelle réduit aussi la capacité d’agir.** Tocqueville décrit en 1840 un danger propre à des sociétés démocratiques : des citoyens peuvent consentir à ce qu’on les décharge si bien des affaires communes qu’ils perdent la pratique de la liberté. La distinction utile est entre **soutenir** une initiative collective et **se substituer** à ceux qui pourraient la prendre.
 - *Transition* : si deux États de même taille peuvent faire un usage aussi différent de leurs moyens, la réponse n’est pas à chercher dans une quantité moyenne de puissance.
 
@@ -82,6 +83,7 @@ Partir de l’expérience de celui que l’État ne protège pas ; se placer ens
 |---|---|---|
 | Déclaration des droits de l’homme et du citoyen, 1789, art. 12 | La force publique est instituée pour une fin qui limite l’usage que peuvent en faire ses dépositaires. | Introduction |
 | Thomas Hobbes, *Léviathan*, 1651 | Faute de garantie commune, prendre seul le parti de la paix expose à la violence d’autrui. | I.1 |
+| Somalie, chute de Siad Barre (janvier 1991) ; Conseil de sécurité, résolution 794 (3 décembre 1992) | Dans un pays sans gouvernement effectif, la protection des plus faibles dépend de ceux qui portent les armes. | I.1 |
 | France, ordonnance du 4 octobre 1945 | La contrainte de mutualisation peut accroître la sécurité et l’indépendance des assurés. | I.2 |
 | Vichy, loi du 3 octobre 1940 ; Alexis de Tocqueville, *De la démocratie en Amérique*, second volet, 1840 | Distinguer deux atteintes à la liberté : l’exclusion imposée et le dessaisissement progressif des citoyens. | II.1 et II.2, sans assimiler les régimes |
 | Conseil d’État, *Benjamin*, 19 mai 1933 | La possibilité de maintenir l’ordre autrement retire sa justification à une interdiction. | III.2 |
@@ -162,7 +164,7 @@ Le premier mouvement porte sur une opinion en train de se former ; le deuxième 
 
 #### Solution
 
-- **II.1 — Le coût de la dissidence.** Chez Tocqueville, l’emprise de la majorité touche la pensée : anticiper l’isolement peut suffire à décourager la contradiction. Le silence des dissidents est ensuite interprété comme un accord. Ce mécanisme ne suppose ni censure officielle ni manipulation concertée ; il est donc possible même sous des institutions libres.
+- **II.1 — Le coût de la dissidence.** Chez Tocqueville, l’emprise de la majorité touche la pensée : anticiper l’isolement peut suffire à décourager la contradiction. On peut en déduire un mécanisme : le silence des dissidents est pris pour un accord. Il ne suppose ni censure officielle ni manipulation concertée ; il est donc possible même sous des institutions libres.
 - **II.2 — Une mesure dépend de la question posée.** La critique de Bourdieu ne consiste pas à nier que les citoyens pensent. Elle vise notamment le passage de réponses sollicitées sur un problème défini par d’autres à l’affirmation que le pays veut telle politique. Un échantillon peut être convenablement construit et la question ne laisser aucune place à l’alternative qui importe au répondant. Le remède n’est pas de supprimer les enquêtes : il faut borner l’usage qu’on peut en faire.
 - *Transition* : même une mesure fidèle et même une majorité bien informée laissent entière une question de droit politique : quand et sous quelle forme une préférence devient-elle une décision pour tous ?
 
@@ -253,7 +255,7 @@ Commencer par chercher ce qui réfute un verdict de faillite générale. Examine
 #### Solution
 
 - **I.1 — Changer la destination ordinaire d’une classe d’âge.** La loi Haby de 1975 et la mise en place du collège unique à partir de 1977 illustrent le passage vers une formation secondaire commune. Un élève qui aurait autrefois cessé ses études devient un collégien dont les progrès ou les difficultés sont visibles. La comparaison entre deux classes d’un même niveau scolaire n’est donc pas automatiquement une comparaison entre deux générations.
-- **I.2 — Examiner les diplômes effectivement obtenus.** L’ordre de grandeur change : environ un bachelier sur cinq jeunes d’une génération en 1970, environ un sur deux en 1992, toutes séries confondues. La création du baccalauréat professionnel en 1985 donne à cette progression un sens qualitatif : d’autres parcours peuvent aboutir à un diplôme de bachelier. Cela établit une ouverture ; cela ne mesure pas, à soi seul, une compétence identique chez tous les titulaires.
+- **I.2 — Examiner les diplômes effectivement obtenus.** L’ordre de grandeur change : environ un jeune sur cinq d’une génération est bachelier en 1970, environ un sur deux en 1992, toutes séries confondues. La création du baccalauréat professionnel en 1985 donne à cette progression un sens qualitatif : d’autres parcours peuvent aboutir à un diplôme de bachelier. Cela établit une ouverture ; cela ne mesure pas, à soi seul, une compétence identique chez tous les titulaires.
 - *Transition* : accéder au même niveau d’études, obtenir un diplôme et acquérir le pouvoir de choisir la suite de sa formation ne sont pas trois manières de dire la même chose.
 
 ### Partie II — La démocratisation de l’entrée laisse subsister des inégalités de savoir et de choix
