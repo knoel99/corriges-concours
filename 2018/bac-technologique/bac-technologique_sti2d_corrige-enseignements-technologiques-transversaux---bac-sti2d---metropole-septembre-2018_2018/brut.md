@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7bf3eed724f79c8eb09c896741fd146d69a5ac82#diff-67328ad083493bdba4fa05b6d94d79f849ec7b1db2c542f1937b1aca00524a18) |
 
 ## Présentation du sujet
 
