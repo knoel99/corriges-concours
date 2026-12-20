@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_stl_mathematiques-metropole-la-reunion-candidats-libres-sti2d-stl_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -190,7 +191,7 @@ Sur le document réponse DR 1, on complète les quatre flèches suivantes.
 | Batterie → moteur électrique | Électrique |
 | Moteur électrique → hélice | Mécanique |
 
-Sur le DR, la forme d’énergie stockée figure à l’intérieur des réservoirs. Le mode de transfert figure sur les flèches.
+Sur le DR, la forme d’énergie de chaque source est écrite dans son cercle : énergie nucléaire pour le Soleil, énergie chimique pour la batterie. Le mode de transfert est à écrire sur les pointillés près de chaque flèche.
 
 ### Q1.3
 
@@ -788,7 +789,7 @@ Le point $A$ du diagramme a pour abscisse un pH voisin de $7{,}31$, inférieur �
 
 #### Solution
 
-L’hyperventilation favorise l’élimination du dioxyde de carbone et diminue la concentration de la forme acide dissoute $\mathrm{H_2O,CO_2(aq)}$. À concentration d’ions hydrogénocarbonate supposée inchangée, le quotient de la relation (1) augmente et le pH monte. **Dans le modèle du sujet, ce mécanisme peut rapprocher le pH de l’intervalle normal.**
+L’hyperventilation favorise l’élimination du dioxyde de carbone et diminue la concentration de la forme acide dissoute $\mathrm{H_2O,CO_2(aq)}$. À concentration d’ions hydrogénocarbonate supposée inchangée, le quotient de la relation (1) augmente et le pH monte. **Elle peut donc être recommandée : dans le modèle du sujet, elle rapproche le pH de l’intervalle normal.**
 
 Retrouver exactement le point $N$ demanderait aussi de ramener la concentration d’ions hydrogénocarbonate à sa valeur normale.
 

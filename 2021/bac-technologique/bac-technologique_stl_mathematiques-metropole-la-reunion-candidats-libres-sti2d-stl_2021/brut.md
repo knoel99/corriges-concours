@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_stl_mathematiques-metropole-la-reunion-candidats-libres-sti2d-stl_2021/brut.md) |
 
 ## Présentation du sujet
 
 Le document 21-TLPCMAME2 est l’épreuve de spécialité Physique-Chimie et Mathématiques de la série STL. Elle dure trois heures. La calculatrice en mode examen actif ou la calculatrice sans mémoire est autorisée. Le document réponse de la page 13 est à rendre avec la copie.
 
-Les deux premiers exercices étudient la cinétique de décomposition des ions hypochlorite et le vol d’un avion solaire. À l’exercice 3, le candidat choisit quatre des six questions de mathématiques. À l’exercice 4, il choisit entre l’étude de l’acide D-gluconique et d’une biopile (A) et celle du tampon sanguin (B). Les six questions de l’exercice 3 et les deux options de l’exercice 4 sont corrigées ici.
+Les deux premiers exercices étudient la cinétique de décomposition des ions hypochlorite et le vol d’un avion solaire. À l’exercice 3, le candidat choisit quatre des six questions de mathématiques. À l’exercice 4, il choisit entre l’étude de l’acide D-gluconique et d’une biopile (A) et celle du tampon sanguin (B). Toutes les questions sont corrigées ici : les deux premiers exercices, les six questions de l’exercice 3 et les deux options de l’exercice 4.
 
 ## Exercice 1 — Pouvoir virucide d’une eau de Javel
 
@@ -472,7 +473,7 @@ Le point $A$ du diagramme a pour abscisse un pH voisin de $7{,}31$, inférieur �
 
 #### Solution
 
-L’hyperventilation favorise l’élimination du dioxyde de carbone et diminue la concentration de la forme acide dissoute $\mathrm{H_2O,CO_2(aq)}$. À concentration d’ions hydrogénocarbonate supposée inchangée, le quotient de la relation (1) augmente et le pH monte. **Dans le modèle du sujet, ce mécanisme peut rapprocher le pH de l’intervalle normal.**
+L’hyperventilation favorise l’élimination du dioxyde de carbone et diminue la concentration de la forme acide dissoute $\mathrm{H_2O,CO_2(aq)}$. À concentration d’ions hydrogénocarbonate supposée inchangée, le quotient de la relation (1) augmente et le pH monte. **Elle peut donc être recommandée : dans le modèle du sujet, elle rapproche le pH de l’intervalle normal.** Pour retrouver exactement le point $N$, il faudrait aussi ramener la concentration en ions hydrogénocarbonate à sa valeur normale, soit environ $24\ \mathrm{mmol\,L^{-1}}$.
 
 ## Bilan
 
