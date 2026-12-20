@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8cf55d5fefe782c270c2c23127778ddc722c4fc3#diff-494be516f9ad7c2c52ff167b7c1ef32980670f5ec9b8dfd267f6051fc245baa6) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_maths-2_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -300,6 +301,7 @@ Les produits scalaires des colonnes de $A$ donnent
 $$A^\top A=\begin{pmatrix}n&\sum_i a_i\\ \sum_i a_i&\sum_i a_i^2\end{pmatrix}.$$
 Son déterminant est $n\sum_i a_i^2-(\sum_i a_i)^2$, soit $n S_{a,a}$ par Q37 appliquée à $b=a$. Il est strictement positif par Q39. **La matrice est inversible**, d’inverse
 $$(A^\top A)^{-1}=\frac{1}{nS_{a,a}}\begin{pmatrix}\sum_i a_i^2&-\sum_i a_i\\-\sum_i a_i&n\end{pmatrix}.$$
+En effet, le produit de $A^\top A$ par la matrice entre parenthèses vaut $nS_{a,a}I_2$ : ses deux coefficients diagonaux sont égaux au déterminant et les deux autres sont nuls.
 
 ### Q41
 #### Solution
@@ -315,7 +317,9 @@ $$\boxed{\alpha_1=m_b-\alpha_2 m_a}.$$
 ### Q42
 #### Solution
 
-Les couples $(a_i,b_i)$ sont $(2,1),(1,2),(1,1),(-1,0),(-3,1)$. Les moyennes sont $m_a=0$ et $m_b=1$. Comme $m_a=0$, on a $S_{a,a}=\sum_i a_i^2=16$ et $S_{a,b}=\sum_i a_i b_i=2$. Par Q41 et Q36, **le minimum est atteint uniquement au point**
+Les couples $(a_i,b_i)$ sont $(2,1),(1,2),(1,1),(-1,0),(-3,1)$. Les $a_i$ ne sont pas tous égaux, donc $a$ n’est pas colinéaire à $u$ et les résultats de la partie C s’appliquent.
+
+Les moyennes sont $m_a=0$ et $m_b=1$. Comme $m_a=0$, on a $S_{a,a}=\sum_i a_i^2=16$ et $S_{a,b}=\sum_i a_i b_i=2$. Par Q41 et Q36, **le minimum est atteint uniquement au point**
 $$\boxed{(\alpha_1,\alpha_2)=(1,1/8)}.$$
 
 ### IV – Espérance des estimateurs de l’argmin
