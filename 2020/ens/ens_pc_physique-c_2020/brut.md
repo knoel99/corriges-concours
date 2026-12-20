@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ens/ens_pc_physique-c_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -203,7 +204,7 @@ $$t_1 = \sqrt{\frac{2z_0}{g_L}}$$
 
 $$t_2 = \sqrt{\frac{2z_0\,(1+\delta\alpha_{\text{eq}})}{g_L}}$$
 
-Un écart entre les durées de chute mesurerait $\delta\alpha_{\text{eq}}$ ; leur égalité observée le borne. Sur Terre, le frottement de l'air, qui dépend de la forme et de la masse, masquerait l'effet : la plume tomberait beaucoup plus lentement.
+Un écart entre les durées de chute mesurerait $\delta\alpha_{\text{eq}}$ ; leur égalité observée le borne. Sur Terre, le frottement de l'air, dont l'effet sur la chute dépend de la forme et de la masse de l'objet, masquerait cet écart : la plume tomberait beaucoup plus lentement.
 
 ### Q13
 
@@ -259,7 +260,9 @@ $$x(t) = \dot x_0\,t$$
 
 $$y(t) = \dot y_0\,t - \frac{gt^2}{2}$$
 
-Au sommet, atteint à l'instant $t_h = \dot y_0/g$, la vitesse est horizontale : $v_h = \dot x_0$. La hauteur vaut $h = \dot y_0^2/(2g)$. Le point revient en $y = 0$ à $t_L = 2\dot y_0/g$, à l'abscisse $L = \dot x_0\,t_L$. On en tire $t_L = L/v_h$, puis $\dot y_0 = gL/(2v_h)$ :
+Au sommet, atteint à l'instant $t_h = \dot y_0/g$, la vitesse est horizontale : $v_h = \dot x_0$. La hauteur vaut $h = \dot y_0^2/(2g)$.
+
+Le point revient en $y = 0$ à $t_L = 2\dot y_0/g$, à l'abscisse $L = \dot x_0\,t_L$. On en tire $t_L = L/v_h$, puis $\dot y_0 = gL/(2v_h)$ :
 
 $$\boxed{t_L = \frac{L}{v_h}}$$
 
@@ -297,7 +300,11 @@ Les rayons de courbure diffèrent d'un facteur $10^4$ : dans l'espace, deux traj
 
 #### Solution
 
-On prend $\dot x_0 = v_h$. Dans l'espace $(x, y, ct)$, la trajectoire est l'ensemble des points $(v_ht,\ y(t),\ ct)$ pour $0\le t\le t_L$. Comme $x$ et $ct$ sont tous deux proportionnels au temps, elle est contenue dans le plan vertical qui contient la droite horizontale $x = (v_h/c)\,ct$. Ce plan fait avec le plan $(ct, y)$ l'angle $\arctan(v_h/c)$. Cet angle vaut $1{,}7\times10^{-8}$ rad pour la balle de volley et $1{,}7\times10^{-6}$ rad pour la balle de fusil.
+On prend $\dot x_0 = v_h$. Dans l'espace $(x, y, ct)$, la trajectoire est l'ensemble des points $(v_ht,\ y(t),\ ct)$ pour $0\le t\le t_L$.
+
+Comme $x$ et $ct$ sont tous deux proportionnels au temps, elle est contenue dans le plan vertical qui contient la droite horizontale $x = (v_h/c)\,ct$.
+
+Ce plan fait avec le plan $(ct, y)$ l'angle $\arctan(v_h/c)$. Cet angle vaut $1{,}7\times10^{-8}$ rad pour la balle de volley et $1{,}7\times10^{-6}$ rad pour la balle de fusil.
 
 Dans ce plan, on repère le point par sa hauteur $y$ et par l'abscisse $s = \sqrt{x^2 + c^2t^2}$, qui croît uniformément : $s = t\sqrt{c^2 + v_h^2}$. La trajectoire y est une parabole de même hauteur $h$ et de base $L' = t_L\sqrt{c^2+v_h^2}\simeq c\,t_L$.
 
@@ -413,7 +420,7 @@ $$\begin{aligned}
 $$\boxed{\Delta t = \sqrt{\frac{3\pi}{32\,G\rho_0}}}$$
 
 - $\Delta t$ ne dépend que de la densité initiale, en $(G\rho_0)^{-1/2}$ : plus la boule est dense, plus l'effondrement est rapide.
-- Il ne dépend du rayon $R$ et de la masse totale qu'à travers la densité, ni de la position initiale du grain : tous les grains arrivent au centre au même instant, ce qui est cohérent avec la conservation de l'homogénéité (Q21).
+- Il ne dépend du rayon $R$ et de la masse totale qu'à travers la densité, et il ne dépend pas de la position initiale du grain : tous les grains arrivent au centre au même instant, ce qui est cohérent avec la conservation de l'homogénéité (Q21).
 - Il ne dépend pas de la masse $m$ des grains, qui s'élimine parce que masse inerte et masse grave sont égales : c'est une autre manifestation du principe d'équivalence.
 
 Ordre de grandeur : pour la masse volumique moyenne du Soleil, $3M_\odot/(4\pi R_\odot^3)\approx1{,}4\times10^3\ \mathrm{kg\,m^{-3}}$, on trouve $\Delta t\approx2\times10^3\ \mathrm s$, environ une demi-heure.
@@ -509,15 +516,17 @@ $$\boxed{v_\theta(r) = \sqrt{\frac{4\pi G\rho_0R^3}{3\,r}}}$$
 
 La courbe croît linéairement depuis l'origine : c'est une rotation d'ensemble rigide, de vitesse angulaire uniforme $\sqrt{4\pi G\rho_0/3}$. Elle atteint son maximum $v_{\max} = R\sqrt{4\pi G\rho_0/3}$ en $r = R$, avec une rupture de pente, puis décroît comme $v_{\max}\sqrt{R/r}$ (décroissance képlérienne).
 
-| $r/R$ | $0$ | $0{,}5$ | $1$ | $2$ | $4$ | $9$ |
-|---|---|---|---|---|---|---|
-| $v_\theta/v_{\max}$ | $0$ | $0{,}5$ | $1$ | $0{,}71$ | $0{,}5$ | $0{,}33$ |
+| $r/R$ | $0$ | $0{,}5$ | $1$ | $2$ | $4$ |
+|---|---|---|---|---|---|
+| $v_\theta/v_{\max}$ | $0$ | $0{,}5$ | $1$ | $0{,}71$ | $0{,}5$ |
 
 ### Q32
 
 #### Solution
 
-Le bulbe est une boule centrale. Sa densité varie peu à l'intérieur du rayon de cœur $R_b = 75\ \mathrm{pc}$, décroît ensuite en $\tilde r^{-2}$, puis s'annule rapidement au-delà du rayon de coupure $R_{\text{cut}} = 2\ \mathrm{kpc}$. Le disque est une galette très mince : sa densité décroît exponentiellement avec la hauteur $|z|$ (échelle $z_d = 300\ \mathrm{pc}$) et avec le rayon (échelle $R_d = 3\ \mathrm{kpc}$). Il s'étend jusqu'à environ $5R_d$, soit $15$ à $20\ \mathrm{kpc}$.
+Le bulbe est une boule centrale. Sa densité varie peu à l'intérieur du rayon de cœur $R_b = 75\ \mathrm{pc}$, décroît ensuite en $\tilde r^{-2}$, puis s'annule rapidement au-delà du rayon de coupure $R_{\text{cut}} = 2\ \mathrm{kpc}$.
+
+Le disque est une galette très mince : sa densité décroît exponentiellement avec la hauteur $|z|$ (échelle $z_d = 300\ \mathrm{pc}$) et avec le rayon (échelle $R_d = 3\ \mathrm{kpc}$). Il s'étend jusqu'à environ $5R_d$, soit $15$ à $20\ \mathrm{kpc}$.
 
 Vue par la tranche (échelles indicatives) :
 
@@ -582,7 +591,7 @@ Lecture de la figure 2 :
 - NGC 3198 : la vitesse croît jusqu'à environ 150 km/s vers 7 kpc, passe par un léger maximum (environ 160 km/s vers 13 kpc), puis reste voisine de 150 km/s jusqu'à 38 kpc ;
 - NGC 2403 : la vitesse atteint environ 120 km/s vers 5 kpc, puis reste entre 125 et 135 km/s jusqu'à 18 kpc.
 
-La montée centrale est compatible avec le modèle, tant que la masse intérieure croît vite (Q31). Le plateau ne l'est pas. Pour des galaxies semblables à la nôtre, presque toute la matière visible est contenue dans une quinzaine de kiloparsecs, et la vitesse devrait ensuite décroître en $r^{-1/2}$ (Q34). Entre 10 et 40 kpc, celle de NGC 3198 devrait diminuer de moitié ; elle reste constante.
+La montée centrale est compatible avec le modèle, tant que la masse intérieure croît vite (Q31). Le plateau ne l'est pas. Pour des galaxies semblables à la nôtre, presque toute la matière visible est contenue dans une quinzaine de kiloparsecs, et la vitesse devrait ensuite décroître en $r^{-1/2}$ (Q34). Entre 15 et 38 kpc, celle de NGC 3198 devrait être divisée par $\sqrt{38/15}\approx1{,}6$ ; elle reste voisine de 150 km/s.
 
 **Les courbes observées ne sont pas compatibles avec une masse réduite à la matière visible.** Une vitesse constante impose, d'après Q30, $M_{\text{int}}(r) = v_\theta^2\,r/G$ : la masse intérieure croît proportionnellement à $r$ bien au-delà du disque lumineux.
 
@@ -760,7 +769,9 @@ $$\begin{aligned}
 
 #### Solution
 
-Justification. Les étoiles ne subissent pas de collision : chacune conserve son énergie verticale par unité de masse $\frac12v_z^2 + \Phi(z)$ (Q44). On considère, par unité de surface du plan, les étoiles de type $i$ qui traversent le plan $z = 0$ en montant. Leur vitesse est comprise entre $v_0$ et $v_0 + \mathrm dv_0$, assez grande pour atteindre l'altitude $z$. Pendant $\mathrm dt$, il en passe
+Justification. Les étoiles ne subissent pas de collision : chacune conserve son énergie verticale par unité de masse $\frac12v_z^2 + \Phi(z)$ (Q44).
+
+On considère, par unité de surface du plan, les étoiles de type $i$ qui traversent le plan $z = 0$ en montant. Leur vitesse est comprise entre $v_0$ et $v_0 + \mathrm dv_0$, assez grande pour atteindre l'altitude $z$. Pendant $\mathrm dt$, il en passe
 
 $$\mathrm dN_0 = \bar\rho_i[0,v_0]\,\mathrm dv_0\,v_0\,\mathrm dt$$
 
@@ -1036,7 +1047,9 @@ Non. Dans ce modèle, $a_\Lambda$ ne s'annule à aucun instant fini : il ne tend
 
 #### Solution
 
-On considère un Univers plat contenant **de la matière** ($w = 0$) **et de l'énergie noire** ($w = -1$), sans échange d'énergie entre elles. D'après Q56, la densité de matière $u_m$ varie comme $a^{-3}$, et celle de l'énergie noire, $u_\Lambda$, est constante. La première équation de Friedmann porte sur la densité totale. On pose $u_c = 3c^2H_0^2/(8\pi G)$, densité totale actuelle d'après (13). Les fractions actuelles $\Omega_m = u_m(t_0)/u_c$ et $\Omega_\Lambda = u_\Lambda/u_c$ ont pour somme $1$. Avec $x = a/a_0$ et $\tau = H_0t$ :
+On considère un Univers plat contenant **de la matière** ($w = 0$) **et de l'énergie noire** ($w = -1$), sans échange d'énergie entre elles. D'après Q56, la densité de matière $u_m$ varie comme $a^{-3}$, et celle de l'énergie noire, $u_\Lambda$, est constante.
+
+La première équation de Friedmann porte sur la densité totale. On pose $u_c = 3c^2H_0^2/(8\pi G)$, densité totale actuelle d'après (13). Les fractions actuelles $\Omega_m = u_m(t_0)/u_c$ et $\Omega_\Lambda = u_\Lambda/u_c$ ont pour somme $1$. Avec $x = a/a_0$ et $\tau = H_0t$ :
 
 $$\left(\frac{\mathrm dx}{\mathrm d\tau}\right)^2 = \frac{\Omega_m}{x} + \Omega_\Lambda\,x^2$$
 
