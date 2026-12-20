@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_interne_questions-sociales_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f83cfb7df3fa61593fbc44770a3b6983a4a1ff59#diff-233611963c23ae22a6bd331a454a54b05bf959360cccadd71c4de8f66aa303fa) |
 
 **Problématique** : Comment conserver les bénéfices du travail à distance expérimenté pendant la crise sans reporter sur les agents présents ni sur les usagers les difficultés d’organisation du service ?
 
