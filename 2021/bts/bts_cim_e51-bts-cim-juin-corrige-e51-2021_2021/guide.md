@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/23e5cc5290430c2208f4e9f55ccf7ca3ad8661c6#diff-14199e3fd32b2c1450e770c2e050730e6f4128c08c1b4603314ef3157925cda2) |
 
 ## Présentation du sujet
 
