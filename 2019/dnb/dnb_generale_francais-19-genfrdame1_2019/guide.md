@@ -5,12 +5,15 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_francais-19-genfrdame1_2019/guide.md) |
 
 ## Présentation du sujet
 
-Cette dictée aménagée de 20 minutes vaut 10 points. Le passage, adapté du *Premier Homme* d’Albert Camus, suit des enfants qui courent vers un champ et font halte près d’une fontaine. En écoutant le texte, le candidat choisit une forme par blanc parmi les trois proposées et la recopie. Les dix blancs sont numérotés dans l’ordre du texte.
+Cette dictée aménagée de 20 minutes vaut 10 points. Le passage, adapté du *Premier Homme* d’Albert Camus, suit des enfants qui courent vers un champ et font halte près d’une fontaine. En écoutant le texte, le candidat choisit une forme par blanc parmi les trois proposées et la recopie. Le corrigé numérote les dix blancs (Q1 à Q10) dans l’ordre du texte ; le sujet ne les numérote pas.
 
 À l’écoute, appuyez-vous sur les mots voisins du blanc. À la relecture, vérifiez les accords entre mots éloignés et testez les homophones par remplacement.
+
+La difficulté est moyenne : tous les blancs relèvent du programme de collège, et les formes proposées se prononcent souvent de la même façon. Le temps est compté, vingt minutes pour dix choix : ne vous attardez pas sur un blanc, notez une forme et réservez la vérification à la relecture.
 
 ## Dictée aménagée
 
@@ -27,6 +30,9 @@ On écrit « Dès qu’ils **étaient** au complet ». Le sujet « ils » impose
 
 > [!METHODE]
 > À l’imparfait, les terminaisons sont « -ais », « -ais », « -ait », « -ions », « -iez » et « -aient », dans l’ordre des personnes. Plusieurs se prononcent de la même façon.
+
+> [!PIEGE]
+> « Était », « étaient » et « été » se confondent presque à l’oreille. Le son ne tranche pas : c’est le sujet, et la nature du mot (verbe conjugué ou participe passé), qui décident.
 
 ### Q2
 
@@ -92,7 +98,7 @@ On écrit « essayant de **s’attraper** ». La construction « essayer de » a
 On écrit « non loin de leur école, **à** quatre ou cinq rues de là ». Comme dans « à cinq mètres », la préposition introduit une distance.
 
 > [!METHODE]
-> Le remplacement par « avait » ou « avais » aide à reconnaître le verbe « avoir ». Ici, le test échoue. La préposition « à » porte un accent grave.
+> Le remplacement par « avait » ou « avais » aide à reconnaître le verbe « avoir » : si la phrase tient avec l’une de ces formes, le blanc est ce verbe. Sinon, identifiez la classe du mot avant d’écrire.
 
 ### Q8
 
@@ -102,6 +108,9 @@ On écrit « non loin de leur école, **à** quatre ou cinq rues de là ». Comm
 #### Solution
 
 On écrit « à quatre ou cinq rues de **là** ». Le mot « là » est un adverbe de lieu. Dans « de là », il indique le point de repère à partir duquel on compte les rues.
+
+> [!PIEGE]
+> « La », « las » et « là » se prononcent de la même façon. Le piège est d’écrire « la » par réflexe : c’est un article, qui appelle un nom, alors que « las » est un adjectif (« fatigué »). Regardez ce qui suit le blanc.
 
 ### Q9
 
@@ -119,7 +128,10 @@ On écrit « le bassin, depuis longtemps **bouché** ». Le participe passé est
 
 #### Solution
 
-On écrit « rempli jusqu’à **ras** bord ». Dans la locution « à ras bord », « ras » se termine par un « s ». Le niveau de l’eau atteint le bord du bassin. On retrouve cette idée dans « couper à ras du sol ».
+On écrit « rempli jusqu’à **ras** bord ». Dans la locution « à ras bord », « ras » signifie « au niveau de ». Le niveau de l’eau atteint le bord du bassin. On retrouve cette idée dans « couper à ras du sol ».
+
+> [!PIEGE]
+> « Ras », « raz » et « rat » se prononcent tous de la même façon : l’oreille ne départage rien. Le sens de la locution décide, pas le son. « Raz » figure dans « raz-de-marée », et « rat » désigne un rongeur.
 
 ## Texte complété
 
