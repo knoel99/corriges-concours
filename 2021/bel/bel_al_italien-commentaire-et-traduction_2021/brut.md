@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-Dans cet extrait d’*Artemisia* (1947) d’Anna Banti, deux fillettes se retrouvent à Rome de part et d’autre d’un précipice. Le commentaire en italien porte sur les deux scènes, du goûter offert sur le rebord d’une fenêtre à la dernière rencontre d’octobre. La version française va de « Cecilia Nari, figlia di signori » (l. 1) à « lo incrina appena. » (l. 21).
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_italien-commentaire-et-traduction_2021/brut.md) |
 
 **Problématique** · Come mai Artemisia avverte «per la prima volta» l’esistenza di un dirupo a lei così familiare proprio mentre racconta a Cecilia che le insegnano la prospettiva?
 
@@ -43,7 +40,7 @@ A Cecilia basta un sospiro perché accorra la nutrice, «da servente di dama» (
 
 Alla domanda «Hai visto?» il racconto finisce dunque per rispondere con ciò che ha visto Artemisia. La lezione di prospettiva che Cecilia le ha dato a sua insaputa lascia un margine d’errore. Artemisia può aver frainteso la smorfia dell’amica. Ma la distanza che ora la ferisce ha la consistenza del palazzo e della casupola che appartengono alla stessa famiglia. Nel momento in cui Artemisia decide di non indossare mai più il vestito, le due parole «per Cecilia» (r. 57) danno infine la misura di quanto le stesse a cuore piacere proprio a lei.
 
-## Traduction en français
+## Traduction en français des lignes 1 à 21
 
 ### Q2
 #### Solution
@@ -51,7 +48,3 @@ Alla domanda «Hai visto?» il racconto finisce dunque per rispondere con ciò c
 Cecilia Nari, fille de gens de qualité qui avaient leur palais via Paolina, et Artemisia Gentileschi, fille aînée d’Orazio, peintre pisan établi à Rome, avaient fait connaissance. La fenêtre des vastes combles où se trouve la chambre de Cecilia fait saillie au-dessus d’un escarpement à pic qu’Artemisia atteint en descendant par bonds de la Trinità, où elle habite une masure. Propriété des Nari, justement. Sur la butte qui borde cet à-pic, Artemisia s’arrête, et elle n’a pas peur de tendre le bras par-dessus le précipice pour cueillir, sur le rebord de travertin, le goûter que lui offre chaque jour cette petite demoiselle malade. Laquelle sourit — sourit comme Angelica — et s’amuse à avoir peur qu’Artemisia ne tombe, tandis que celle-ci fait la fanfaronne et danse et saute et avance au-dessus du gouffre d’abord la jambe droite, puis la gauche. « Tu as vu ? » Tout à coup, elle s’accroupit parmi les pierres et l’herbe rêche et mange sa pizza ou ses petits biscuits en forme d’anneau, les yeux fixés sur Cecilia, à qui elle fait en silence des signes d’adieu, comme si elle s’éloignait en barque. Après, la conversation commence.
 
 « Madame ma mère est sortie », dit Cecilia d’une voix aiguë, criarde, en soulevant les petits os de sa poitrine. Et l’hirondelle qui plonge à la recherche de son nid sous la gouttière ne crie pas autrement. Artemisia écoute avec la plus grande attention, mais elle dodeline de la tête tout en mâchant, comme si elle pensait à tout autre chose. « Elle est sortie en carrosse, poursuit Cecilia. Elle va à la Pace. » Autant de fêtes à Rome, autant d’occasions pour les deux fillettes de savourer ensemble le goût d’une liberté solitaire et mélancoliquement aventureuse. Cecilia ne peut bouger, et qui donc emmènerait Artemisia en promenade ? Ce sont des jours où même les servantes, même les religieuses courent aux illuminations et aux foires et où le palais Nari, vide de haut en bas, vaut pour la petite recluse ce que vaut, pour la vagabonde, toute la colline du Pincio rustique et poussiéreux. Le silence monte des brins d’herbe jusqu’au ciel sans nuages. Le grincement du grand fauteuil de Cecilia le fêle à peine.
-
-## Bilan
-
-**Il dirupo che rende possibile lo spettacolo di Artemisia diventa, sotto il suo sguardo di pittrice, la misura della distanza sociale fra le amiche.** Del primo gioco rimane, nell’addio, il gesto rovesciato di una bambina che ora volta le spalle a chi voleva incantare.
