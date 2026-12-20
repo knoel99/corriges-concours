@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bac-technologique/bac-technologique_sti2d_mathematiques-metropole-antilles-guyane_2025/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b14a9840ff157dc77e60f289b1736b548264fcb0#diff-5337906808dab31a7d8e5faa85ebb7c5eb4dc180b7ca7ec09aa0754bc844304b) |
 
 ## Présentation du sujet
 
