@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-sti2d-de-sept-2015-au-format-pdf_2015/brut.md) |
 
 ## Présentation du sujet
 
@@ -42,7 +43,7 @@ Pour un diamètre $d$ de 0,375 m, la section est
 
 $$S=\frac{\pi d^2}{4}$$
 
-Sa valeur est d’environ 0,11045 m². Le DT3 donne 81 % pour le collecteur, 91 % pour le diffuseur rond et 98 % pour le convoyeur court. Le flux transmis vaut
+Sa valeur est d’environ 0,11045 m². Le DT3 donne 81 % pour le collecteur, 91 % pour le diffuseur rond et 98 % pour un convoyeur de 0,60 à 1,20 m (les trois lignes correspondantes du DT3 donnent 98 % pour 375 mm). Le flux transmis vaut
 
 $$F_t=E_{\mathrm{ext}}\,S\,T_1\,T_2\,\eta$$
 
@@ -73,9 +74,9 @@ La figure 2 du DT1 montre que la zone du séjour qui était la plus sombre attei
 
 $$\Delta E = (51-34)\ \mathrm{kWh}$$
 
-**L’économie annuelle est de 17 kWh**, soit environ un tiers de la consommation d’éclairage initiale. La durée d’éclairage artificiel baisse de 687 h et la durée de confort augmente de 423 h. La lumière est captée en toiture, ce qui préserve l’absence d’ouverture côté rue dans le séjour.
+**L’économie annuelle est de 17 kWh**, soit environ un tiers de la consommation d’éclairage initiale. La durée d’éclairage artificiel baisse de 687 h et la durée de confort augmente de 423 h. Les cases mensuelles de consommation des DT4 et DT5 totalisent 45 et 27 kWh, et non 51 et 34 kWh comme les cases annuelles : l’économie de 17 kWh retient ces dernières, la somme mensuelle donnerait 18 kWh. La lumière est captée en toiture, ce qui préserve l’absence d’ouverture côté rue dans le séjour.
 
-## Partie 2 — Le chauffe-eau solaire individuel (CESI) – Atlantic Solerio
+## Partie 2 — Le chauffe-eau solaire individuel (CESI)
 
 ### Q2.1
 
@@ -200,7 +201,7 @@ Sur l’axe du DR3, 2012 correspond à la première année comptabilisée. Place
 
 Le coût du chauffe-eau électrique classique est donné par
 
-$$C_{\mathrm{élec}}(x)=950+359{,}32x$$
+$$C_{\text{élec}}(x)=950+359{,}32x$$
 
 Le surcoût initial de 1 550 € est compensé par une économie annuelle de 252,20 €, soit au bout d’environ **6,15 ans**. Sur le DR3, le CESI à appoint électrique devient moins coûteux vers **2018** que le chauffe-eau électrique classique et vers **2027** que le chauffe-eau au gaz. La droite du CESI à appoint gaz a une pente plus faible, de 57,68 €/an. Elle passe sous celle du CESI électrique vers **2021–2022**, selon la lecture du graphique.
 
@@ -214,7 +215,7 @@ Sur les deux graphiques du DT8, les barres correspondant à l’**utilisation** 
 
 #### Solution
 
-Le solaire réduit la dépense annuelle d’énergie et permet au CESI électrique de devenir moins coûteux que les deux chauffe-eau classiques dans le scénario du DT7. L’investissement initial est plus élevé, un appoint reste nécessaire une partie de l’année et le CESI à appoint gaz devient moins coûteux à long terme.
+Le solaire réduit la dépense annuelle d’énergie et permet au CESI électrique de devenir moins coûteux que le chauffe-eau électrique à partir de 2018 et que le chauffe-eau gaz à partir de 2027, dans le scénario du DT7. L’investissement initial est plus élevé, un appoint reste nécessaire une partie de l’année et le CESI à appoint gaz devient moins coûteux à long terme.
 
 Dans la comparaison du DT8, le CESI électrique présente **les plus faibles émissions de CO₂ équivalent**. En consommation d’énergie primaire non renouvelable, il se classe **troisième sur quatre**, devant le chauffe-eau électrique classique, derrière les deux solutions au gaz.
 
@@ -285,7 +286,7 @@ Pour une même durée de marche, le régime minimal consomme **45 % d’énergie
 
 #### Solution
 
-Le transfert peut aussi se faire **du ballon vers le capteur**. En situation de fort ensoleillement, la pompe peut d’abord évacuer la chaleur du capteur vers le ballon, sous la limite de sécurité de 85 °C du ballon. Quand le capteur devient ensuite plus froid que le ballon, la circulation peut extraire de la chaleur du ballon et la dissiper par le capteur. Le sens du transfert thermique est alors inversé.
+**Non.** Le transfert peut aussi se faire **du ballon vers le capteur**. En situation de fort ensoleillement, la pompe peut d’abord évacuer la chaleur du capteur vers le ballon, sous la limite de sécurité de 85 °C du ballon. Quand le capteur devient ensuite plus froid que le ballon, la circulation peut extraire de la chaleur du ballon et la dissiper par le capteur. Le sens du transfert thermique est alors inversé.
 
 ### Q2.19
 
@@ -311,6 +312,8 @@ Si aucune de ces gardes ne s’applique, le système revient à l’acquisition,
 | 2 | 55 °C | 43 °C | **Production d’eau chaude sanitaire.** L’écart de 12 °C dépasse le seuil de démarrage et le ballon est sous sa consigne. Pompe en marche à 100 %, transfert vers le ballon. |
 | 3 | 121 °C | 65 °C | **Gestion des surchauffes.** Le capteur franchit 120 °C et le ballon est sous 85 °C. La pompe démarre pour refroidir le capteur. |
 | 4 | 67 °C | 70 °C | **Refroidissement.** Le ballon dépasse 65 °C et le capteur est plus froid de 3 °C. La pompe se met en marche à l’entrée du macro-état pour refroidir le ballon. |
+
+Dans le macro-état de refroidissement, le DT11 prévoit d’abord un pompage à 100 %. Sa garde d’arrêt interne (Tbal < 85 °C) est déjà vraie à 70 °C : la durée de pompage ne se déduit pas de ce seul couple de températures.
 
 ### Q2.21
 
