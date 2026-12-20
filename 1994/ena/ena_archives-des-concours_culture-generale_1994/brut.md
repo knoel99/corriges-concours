@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1994/ena/ena_archives-des-concours_culture-generale_1994/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e7c73e432369ddf1be2fb986e791748fc203ef82#diff-82fcaf42647c0e410a5739950ee9fd8749058c122d80751ce2a6fabeb028d311) |
 
 *Concours externe — « Si l’État est fort, il nous écrase. S’il est faible, nous périssons ».*
 
