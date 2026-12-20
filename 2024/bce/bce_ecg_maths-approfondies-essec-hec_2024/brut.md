@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b33088d1f2f143781d2da807b4103c8dc4936a4d#diff-16b5fc8411433f7f75bd14496211df4d5c865a535247ec8558b3073a8746e4e8) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bce/bce_ecg_maths-approfondies-essec-hec_2024/brut.md) |
 
 ## Partie I — Existence des matrices de Hadamard
 
@@ -208,12 +209,12 @@ def test_hadamard(M):
                     return -1
         for j in range(0, n - 1):
             for k in range(j + 1, n):
-                if np.dot(np.array(M[:, j], dtype=int), M[:, k]) != 0:
+                if np.dot(M[:, j], M[:, k]) != 0:
                     return 0
     return 1
 ```
 
-Une fois la forme carrée et les coefficients vérifiés, les deux dernières boucles testent toutes les paires $j<k$. La conversion d’une colonne en `int` évite un dépassement de capacité lorsque les entrées sont par exemple codées sur huit bits.
+Une fois la forme carrée et les coefficients vérifiés, les deux dernières boucles testent toutes les paires $j<k$. Les coefficients étant entiers, chaque produit scalaire est calculé exactement, ce qui rend fiable la comparaison à $0$.
 
 Le programme atteint donc le dernier `return 1` exactement pour les matrices de Hadamard.
 
@@ -275,7 +276,9 @@ La somme est nulle si et seulement si chaque terme est nul. Comme $p_k>0$ pour t
 
 #### Solution
 
-Posons $\mu_i=\mathbb E(Z_i)$ et $\sigma_i=\sqrt{\mathbb V(Z_i)}$. La somme $\sum_k p_k(Z_i(\omega_k)-\mu_i)^2$ est strictement positive, car $Z_i$ prend au moins deux valeurs et tous les poids sont positifs. Ainsi $\sigma_i>0$.
+Posons $\mu_i=\mathbb E(Z_i)$ et $\sigma_i=\sqrt{\mathbb V(Z_i)}$. Par transfert, $\mathbb V(Z_i)$ est la somme des termes $(z-\mu_i)^2\,\mathbb P(Z_i=z)$ pour $z\in Z_i(\Omega)$. Ces termes sont positifs ou nuls.
+
+Comme $Z_i$ prend au moins deux valeurs, l’une d’elles diffère de $\mu_i$. Elle est prise avec une probabilité strictement positive, puisque tout événement non vide est de probabilité non nulle. Ainsi $\sigma_i>0$.
 
 La linéarité de l’espérance et la formule de la variance d’une transformation affine donnent les conditions équivalentes
 
@@ -298,12 +301,20 @@ On a donc $X_i=(Z_i-\mu_i)/\sigma_i$. On note $x_i$ le vecteur de ses valeurs su
 
 #### Solution
 
-Avec $v_k=V(\omega_k)$ et $w_k=W(\omega_k)$, la formule de l’espérance sur un univers fini donne
+Notons $v_k=V(\omega_k)$ et $w_k=W(\omega_k)$. La probabilité $\mathbb P(V=x)$ est la somme des $p_k$ sur les issues où $V$ prend la valeur $x$. Chaque issue est comptée pour une seule valeur. En regroupant les termes dans la définition de l’espérance, on obtient
 
 $$
 \begin{aligned}
-\mathbb E(V)&=\sum_{k=1}^n p_k v_k\cdot 1\\
-&=\boxed{\langle v,u_0\rangle},\\
+\mathbb E(V)&=\sum_{x\in V(\Omega)}x\,\mathbb P(V=x)\\
+&=\sum_{k=1}^n p_k v_k\cdot 1\\
+&=\boxed{\langle v,u_0\rangle}.
+\end{aligned}
+$$
+
+La variable $VW$ vaut $v_kw_k$ en $\omega_k$. Le même calcul donne donc
+
+$$
+\begin{aligned}
 \mathbb E(VW)&=\sum_{k=1}^n p_k v_k w_k\\
 &=\boxed{\langle v,w\rangle}.
 \end{aligned}
@@ -458,7 +469,7 @@ $$
 \boxed{Y=1+\sum_{k=1}^{n-1}X_k^2}.
 $$
 
-**(e)** Calculons de deux façons l’espérance du produit $X_iY$. Par définition de $Y$,
+**(e)** Calculons de deux façons l’espérance du produit $X_iY$. Par la Q17 et la définition de $Y$,
 
 $$
 \begin{aligned}
