@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_francais-18-genfrrme1_2018/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb61908f702b6376585cc23c06e2d178b7594498#diff-f9d5d028109cb18914b137d79c63bc7ad4a9ba9e4bfa69184ff6e194a381df03) |
 
 ## Sujet 1 — Sujet d’imagination
 

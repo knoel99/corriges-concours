@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/dnb/dnb_generale_francais-18-genfrrme1_2018/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb61908f702b6376585cc23c06e2d178b7594498#diff-aa9a6f8e70da6e01fba4fb95dba2ff323ec450e75b4897a9b574a98849d85375) |
 
 ## Présentation du sujet
 
