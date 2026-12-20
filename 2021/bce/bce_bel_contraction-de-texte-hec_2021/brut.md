@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bce/bce_bel_contraction-de-texte-hec_2021/brut.md) |
 
 **Problématique** : Comment, dès le premier regard échangé en classe, le dialogue entre le maître et ses élèves peut-il conduire chacun à se découvrir ?
 

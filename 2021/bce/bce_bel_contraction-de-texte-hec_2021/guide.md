@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bce/bce_bel_contraction-de-texte-hec_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -108,7 +109,7 @@ Ainsi, les méthodes les plus rudimentaires réussissent au professeur estimé q
 #### Solution
 
 - **III.1 — Une parole élaborée en commun.** Le maître et la classe contribuent ensemble à la leçon, mais leurs rôles restent différents. L’enfant reporte sur son maître la confiance absolue qu’il accordait à ses parents. Le professeur doit répondre de la vérité alors qu’il se sait faillible.
-- **III.2 — Le sens du salut.** Même un professeur médiocre reçoit l’hommage de la classe. Ce geste vise ce qu’il représente, la sagesse, la culture et les plus hautes possibilités humaines. Chaque leçon renouvelle une attente qui la dépasse.
+- **III.2 — Le sens du salut.** Même un professeur médiocre reçoit l’hommage de la classe. Ce geste vise ce qu’il représente, la sagesse, la culture et les plus hautes valeurs humaines. Chaque leçon renouvelle une attente qui la dépasse.
 - **III.3 — Une épreuve réciproque.** Le professeur devant l’amphithéâtre se demande ce que les étudiants attendent de lui et ce qu’il attend d’eux. La formule de Hofmannsthal dit qu’une rencontre peut transformer chacun. La référence à Heidegger précise en quoi la question est métaphysique. Elle met en jeu celui qui la pose. L’angoisse de l’adulte éclaire ainsi les larmes de l’enfant.
 - **III.4 — Revenir aux horaires.** L’éducation peut se poursuivre quand l’enseignement fait défaut ou lui fait obstacle. Les horaires assurent la vie de la communauté et ménagent des occasions de rencontre, sans en fixer l’effet. La découverte de soi survit à l’oubli des connaissances particulières.
 
