@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_tsi_maths-1_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -103,7 +104,7 @@ $$\boxed{\binom{n+1}{k+1}=\binom{n}{k}+\binom{n}{k+1}.}$$
 
 Le premier coefficient de $S_{k+1}$ est $\binom{k+1}{k+1}$. Avec l’indice décalé, il correspond à $n=k$. À ce rang aussi, l’identité de Pascal est vraie : elle se lit $1=1+0$ grâce à la convention $\binom{k}{k+1}=0$.
 
-Fixons $|x|<1$. La convergence absolue permet de séparer les sommes :
+Fixons $x$ tel que $|x|<1$. La convergence absolue permet de séparer les sommes :
 $$
 \begin{aligned}
 S_{k+1}(x)
@@ -204,7 +205,7 @@ $$\boxed{\mathbb P(N\leq n)=1-\left(\frac56\right)^n.}$$
 
 #### Solution
 
-Une fois l’événement $\{N=n\}$ réalisé, la seconde série est constituée de $n$ nouveaux lancers du dé. Ils sont indépendants et la probabilité d’une face blanche est toujours $p$. Si $k\leq n$, il faut choisir les $k$ positions des faces blanches ; chaque choix impose $k$ succès et $n-k$ échecs. Si $k>n$, l’événement est impossible. D’où la **loi binomiale conditionnelle** :
+Une fois l’événement $\{N=n\}$ réalisé, la seconde série est constituée de $n$ nouveaux lancers du dé. Ils sont indépendants et la probabilité d’une face blanche est toujours $p$. Si $k\leq n$, il faut choisir les $k$ positions des faces blanches. Chaque choix impose $k$ succès et $n-k$ échecs. Si $k>n$, l’événement est impossible. D’où la **loi binomiale conditionnelle** :
 $$
 \mathbb P(X=k\mid N=n)=
 \begin{cases}
@@ -295,7 +296,7 @@ $$
 $$
 
 > [!METHODE]
-> On peut contrôler ce nombre à partir de l’expérience : pour $N=n$, le nombre moyen de succès est $np$. En pondérant ces moyennes par les probabilités des valeurs de $N$, on retrouve $p\,\mathbb E(N)=1$.
+> Pour $k\geq1$, on peut écrire $\mathbb P(X=k)=(1-r)\big[(1-r)r^{k-1}\big]$. Le facteur entre crochets est la masse en $k$ d’une loi géométrique de paramètre $1-r$. Dans la somme qui définit $\mathbb E(X)$, la valeur 0 ne contribue pas. On obtient donc $1-r$ fois l’espérance de cette loi, soit $(1-r)/(1-r)=1$.
 
 ### Q15
 > [!INDICATION]
@@ -344,7 +345,7 @@ La période est 2 : le mode d’indice $n$ a donc pour pulsation $\omega_n=n\pi$
 
 #### Solution
 
-Le sinus est impair. Si $F$ est paire, le produit $F(t)\sin(n\pi t)$ est impair et ses intégrales sur $[-1,0]$ et $[0,1]$ se compensent. Cela donne **$b_n(F)=0$ pour $n\geq1$.**
+Le sinus est impair. Si $F$ est paire, le produit $F(t)\sin(n\pi t)$ est impair. Ses intégrales sur $[-1,0]$ et $[0,1]$ se compensent. Cela donne **$b_n(F)=0$ pour $n\geq1$.**
 
 Le cosinus est pair. Si $F$ est impaire, le produit $F(t)\cos(n\pi t)$ est impair et son intégrale est nulle. Il reste à traiter le coefficient constant : l’intégrale de $F$ est nulle pour la même raison. Ainsi **$a_n(F)=0$ pour tout $n\geq0$.**
 
@@ -356,7 +357,7 @@ Le cosinus est pair. Si $F$ est impaire, le produit $F(t)\cos(n\pi t)$ est impai
 
 Si $F$ est paire, l’égalité $F(-x)=F(x)$ donne par dérivation $-F'(-x)=F'(x)$. C’est la définition de l’imparité de $F'$.
 
-Si $F$ est impaire, on part de $F(-x)=-F(x)$ ; cette fois, la dérivation donne $-F'(-x)=-F'(x)$, donc $F'$ est paire. **Une dérivation inverse la parité ; deux dérivations la rétablissent.**
+Si $F$ est impaire, on part de $F(-x)=-F(x)$. La dérivation donne $-F'(-x)=-F'(x)$, donc $F'$ est paire. **Une dérivation inverse la parité ; deux dérivations la rétablissent.**
 
 ### Q19
 > [!INDICATION]
@@ -481,9 +482,11 @@ L’objectif est de partir d’un profil défini seulement sur la barre, donc su
 
 #### Solution
 
-**Construction.** Sur $[0,1]$, on garde $f$. Pour $-1\leq x<0$, on pose $H(x)=-f(-x)$, et pour $0\leq x\leq1$, $H(x)=f(x)$. La valeur $f(0)=0$ est compatible avec l’imparité en 0. Les deux extrémités du motif valent zéro puisque $f(1)=0$.
+**Construction.** Pour $0\leq x\leq1$, on pose $H(x)=f(x)$. Pour $-1\leq x<0$, on pose $H(x)=-f(-x)$. La valeur $f(0)=0$ est compatible avec l’imparité en 0. Les deux extrémités du motif valent zéro puisque $f(1)=0$.
 
-Pour $x\in\mathbb R$, écrivons $x=2m+s$ avec $m\in\mathbb Z$ et $s\in[-1,1]$, puis posons $F(x)=H(s)$. Si deux écritures sont possibles, leurs restes sont $1$ et $-1$, qui donnent la même valeur. La fonction est donc définie partout. Ajouter 2 à $x$ ne change pas la valeur ; pour $-x$, on peut choisir le reste $-s$, et $H(-s)=-H(s)$. Le prolongement a donc les deux propriétés requises.
+Écrivons un réel quelconque sous la forme $x=2m+s$, avec $m\in\mathbb Z$ et $s\in[-1,1]$. Posons $F(x)=H(s)$. Si deux écritures sont possibles, leurs restes sont $1$ et $-1$, qui donnent la même valeur. La fonction est donc définie partout.
+
+Ajouter 2 à $x$ ne change pas la valeur. Pour $-x$, on peut choisir le reste $-s$, et $H(-s)=-H(s)$. Le prolongement a donc les deux propriétés requises.
 
 **Unicité.** Deux prolongements admissibles coïncident sur $[0,1]$ avec $f$, puis sur $[-1,0]$ par imparité, puis sur toute la droite par périodicité. **Il y a exactement un prolongement.**
 
@@ -506,13 +509,13 @@ On reporte ensuite **le motif entier par les translations de vecteurs $(2m,0)$**
 
 #### Solution
 
-Comme $f$ est de classe $C^1$ sur $[0,1]$, l’arc initial possède des demi-tangentes à ses extrémités, de pentes $f'(0)$ et $f'(1)$ prises du côté intérieur à l’intervalle.
+Comme $f$ est de classe $C^1$ sur $[0,1]$, l’arc initial possède des demi-tangentes à ses extrémités. Leurs pentes sont $f'(0)$ et $f'(1)$, avec les dérivées prises du côté intérieur à l’intervalle.
 
 - **À l’abscisse 0**, le demi-tour autour de l’origine fournit la demi-tangente de gauche à partir de celle de droite. Toute droite passant par le centre du demi-tour est conservée : les deux demi-tangentes sont donc sur la même droite, de pente $f'(0)$.
 - **À l’abscisse 1**, l’application $(x,y)\mapsto(2-x,-y)$ envoie l’arc de gauche sur celui de droite. C’est le demi-tour de centre $(1,0)$. Il conserve de même la droite portant la demi-tangente de pente $f'(1)$.
 - **À l’abscisse $-1$**, la translation de vecteur $(-2,0)$ envoie le raccord en 1 sur le raccord en $-1$ sans modifier la pente.
 
-Les pentes demandées sont donc **$f'(0)$ en 0, $f'(1)$ en 1 et $f'(1)$ en $-1$**. Aucune de ces pentes n’a besoin d’être nulle.
+En 0, la pente est donc **$f'(0)$**. En 1 et en $-1$, elle vaut **$f'(1)$**. Aucune de ces pentes n’a besoin d’être nulle.
 
 ## II.C — L’équation de la chaleur
 
@@ -579,7 +582,7 @@ Toutes les hypothèses de II.B sont réunies pour $g_t$. **Il existe donc un uni
 
 #### Solution
 
-La fonction $G_t$ est continue et de classe $C^1$ sur $\mathbb R$ ; elle satisfait en particulier l’hypothèse « continue et $C^1$ par morceaux » du rappel iii). La somme de sa série de Fourier coïncide donc avec elle en **tout** point.
+La fonction $G_t$ est continue et de classe $C^1$ sur $\mathbb R$. Elle satisfait en particulier l’hypothèse « continue et $C^1$ par morceaux » du rappel iii). La somme de sa série de Fourier coïncide donc avec elle en **tout** point.
 
 La moyenne et tous les coefficients de cosinus sont nuls par imparité. En choisissant pour $\beta_n(t)$ le coefficient de sinus $b_n(G_t)$, on obtient
 $$\boxed{G_t(x)=\sum_{n=1}^{\infty}\beta_n(t)\sin(n\pi x)\qquad(x\in\mathbb R).}$$
@@ -604,7 +607,7 @@ $$
 
 #### Solution
 
-La dérivée seconde $G_t''$ est de classe $C^1$, car $G_t$ est de classe $C^3$. Elle reste 2-périodique et est impaire puisque deux dérivations rétablissent la parité initiale. Le rappel iii) assure que $G_t''$ est égale en tout point à sa propre série de Fourier, où seuls les sinus subsistent.
+Comme $G_t$ est de classe $C^3$, sa dérivée seconde est de classe $C^1$. Elle reste 2-périodique et est impaire puisque deux dérivations rétablissent la parité initiale. Le rappel iii) assure que $G_t''$ est égale en tout point à la somme de sa propre série de Fourier, où seuls les sinus subsistent.
 
 Pour $n\geq1$, deux applications de Q19 donnent
 $$
@@ -626,13 +629,22 @@ $$\boxed{G_t''(x)=-\pi^2\sum_{n=1}^{\infty}n^2\beta_n(t)\sin(n\pi x).}$$
 
 #### Solution
 
-Sur la barre, $G_t$ prolonge le profil $g_t$, donc $U(t,x)=u(t,x)$ pour tout $(t,x)\in\Delta$. À $x$ fixé dans $[0,1]$, l’égalité est vraie à tout instant : on peut employer la représentation admise de $\partial_t U$ pour $\partial_t u$. À $t$ fixé, la dérivée spatiale seconde de $u$ est représentée sur $[0,1]$ par $G_t''$, calculée en Q35.
+Sur la barre, $G_t$ prolonge le profil $g_t$. On a donc $U(t,x)=u(t,x)$ sur $\Delta$. À $x$ fixé dans $[0,1]$, l’égalité est vraie à tout instant. On peut employer la représentation admise de $\partial_t U$ pour $\partial_t u$. À temps fixé, la dérivée spatiale seconde de $u$ sur $[0,1]$ est représentée par $G_t''$, calculée en Q35.
 
 En substituant ces deux expressions dans $\partial_tu=\partial_x^2u$, on trouve sur $\Delta$ :
 $$\boxed{\sum_{n=1}^{\infty}\beta_n'(t)\sin(n\pi x)=-\pi^2\sum_{n=1}^{\infty}n^2\beta_n(t)\sin(n\pi x).}$$
 
 > [!METHODE]
-> L’identification des coefficients est admise pour la suite. On peut en voir la raison : à $t$ fixé, les majorations de l’énoncé et de Q25 donnent la convergence uniforme en $x$ des deux séries. On peut multiplier par $\sin(m\pi x)$ puis intégrer terme à terme sur $[0,1]$. Par orthogonalité, seul le terme $n=m$ subsiste de chaque côté, avec le même facteur $1/2$.
+> L’identification des coefficients est admise pour la suite. Pour la retrouver, fixons $t$ et posons $d_n=\beta_n'(t)+n^2\pi^2\beta_n(t)$. La série $\sum |d_n|$ converge d’après l’énoncé et Q25 appliquée à $G_t$. L’égalité de Q36 dit que la série des $d_n\sin(n\pi x)$ a une somme nulle sur $[0,1]$.
+>
+> Sa somme partielle $S_N(x)=\sum_{n=1}^N d_n\sin(n\pi x)$ est donc, en valeur absolue, majorée par $\sum_{n>N}|d_n|$. Pour $N\geq m\geq1$, multiplions la somme partielle par $\sin(m\pi x)$ et intégrons sur $[0,1]$. Par orthogonalité des sinus, seul le terme d’indice $m$ contribue. On en déduit
+> $$
+> \begin{aligned}
+> \frac{|d_m|}{2}&=\left|\int_0^1 S_N(x)\sin(m\pi x)\,\mathrm dx\right|\\
+> &\leq\sum_{n>N}|d_n|.
+> \end{aligned}
+> $$
+> Le reste tend vers 0 quand $N$ tend vers l’infini, donc $d_m=0$.
 
 ### Q37
 > [!INDICATION]
