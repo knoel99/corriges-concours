@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_mp_arabe_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -40,7 +41,7 @@ Donner à chaque paragraphe une question à résoudre. Distinguer ce que rapport
 
 | Document | Apport à la synthèse |
 |---|---|
-| 1. خالد بريش, **الأوبئة والوقاية منها عند الأطباء العرب**, القدس العربي, 12 mars 2020 | L’auteur défend une profession organisée. Reconnaître les ingrédients d’un remède ne suffit pas pour le préparer. L’article passe de la formation des praticiens à l’organisation de la prévention. |
+| 1. خالد بريش, **الأوبئة والوقاية منها عند الأطباء العرب**, القدس العربي, 12 mars 2020 | L’auteur défend une profession organisée et juge injuste l’attribution aux médecins anciens des recettes qui circulent : la facilité de préparation n’est qu’apparente, car seuls ceux qui connaissent la médecine et les bases de la pharmacie savent les préparer. L’article passe de la formation des praticiens à l’organisation de la prévention. |
 | 2. حسن الوزاني, **الوباء ضيف ثقيل على المؤرخين**, وكالة الحدث الإخبارية, 14 mars 2020 | Le récit des morts subites semble contemporain. Le lecteur apprend ensuite qu’il s’agit d’une catastrophe du XIXe siècle. Cette surprise introduit la question de la mémoire des épidémies. |
 | 3. طوني فرنسيس, **أين العمل العربي المشترك في مواجهة الوباء ؟**, إندبندنت عربي, 20 avril 2020 | L’article loue certaines initiatives nationales. Son ironie vise le contraste entre le mandat régional de la Ligue et les bénéficiaires immédiats de ses décisions. Il propose de financer la recherche et de coordonner la production. |
 | 4. ناصر الجعفري, **فيروس كورونا في الوطن العربي**, Tomato Cartoon, 29 février 2020 | Le personnage s’arc-boute contre une porte qui cède. Il se couvre la bouche et sa pancarte parle pour lui. Dans **فينا**, le suffixe **نا** donne une voix collective à cet homme seul. |
@@ -50,20 +51,22 @@ Donner à chaque paragraphe une question à résoudre. Distinguer ce que rapport
 **Plan détaillé**
 
 - **I. Que reste-t-il de l’expérience passée ?** Le visiteur du dessin donne un sens concret au titre du document 2. Les recettes circulent sans le savoir nécessaire pour les préparer. Les travaux historiques recensés restent rares au regard des pertes décrites par le chroniqueur marocain.
-- **II. Qui transforme une observation en consigne ?** Les médecins étudient les circonstances de la contagion. Les juristes débattent de la licéité du départ et de la quarantaine. Un prédicateur peut aussi relayer des consignes médicales. Ce détail du premier article nuance la critique des écrits religieux dans le second.
+- **II. Qui transforme une observation en consigne ?** Les médecins anciens étudient les circonstances de la contagion. Les juristes marocains débattent de la licéité du départ et de la quarantaine. Un prédicateur peut aussi relayer des consignes médicales. Ce détail du premier article nuance la critique des écrits religieux dans le second.
 - **III. Jusqu’où porte l’action collective ?** Comparer les réserves des documents 2 et 3 sur l’usage des chiffres. Rapprocher ensuite les lettres envoyées aux villes des réunions annulées par la Ligue. L’introduction montrait l’effort physique du personnage, la conclusion explique son isolement.
+
+L’introduction part du dessin, pose la problématique et annonce ces trois étapes. Deux paragraphes traitent ensuite chacune d’elles.
 
 **Synthèse rédigée**
 
 **حين يطرق الوباء باب العرب**
 
-قبل أن يشبّه حسن الوزاني الوباء بضيف يثقل على المؤرخين، كان ناصر الجعفري قد رسم هذا الضيف على عتبة الدار. ففي رسمه المنشور في 29 فبراير 2020، يسند رجل بظهره باباً ينفرج تحت ضغط فيروس كورونا، ويغطي فمه بيده. وعلى صدره لافتة يرجو فيها الزائر أن ينصرف، إذ يكفي أهل الدار ما بهم. فكيف يبدو العالم العربي قليل الحيلة أمام كورونا وله في مواجهة الأوبئة خبرة تمتد قروناً؟
+قبل أن يشبّه حسن الوزاني الوباء بضيف يثقل على المؤرخين، كان ناصر الجعفري قد رسم هذا الضيف على عتبة الدار. ففي رسمه المنشور في 29 فبراير 2020، يسند رجل بظهره باباً ينفرج تحت ضغط فيروس كورونا، ويغطي فمه بيده. وعلى صدره لافتة يرجو فيها الزائر أن ينصرف، إذ يكفي أهل الدار ما بهم. فكيف يبدو العالم العربي قليل الحيلة أمام كورونا وله في مواجهة الأوبئة خبرة تمتد قروناً؟ ويقتضي الجواب النظر فيما بقي من خبرة الماضي، ثم في تحويل الملاحظة إلى تدبير وقائي، ثم في حدود العمل الجماعي اليوم.
 
-للماضي حضور ملتبس في هذه المواجهة. فبينما كانت المختبرات تسعى إلى اكتشاف لقاح، راجت على مواقع التواصل وصفات نسبها مروجوها إلى كبار الأطباء العرب. ويكشف خالد بريش عن مفارقة في هذا الاحتفاء بالتراث، إذ يسهل على قارئ كتب الطب أن يتعرف إلى مكونات دواء مركّب، فيما يتطلب إعداده دراية بالصيدلة لا يكتسبها بمجرد الاطلاع على الكتاب. وقد غاب عمّن يتخيل طبيب الأمس بائع أعشاب على قارعة الطريق أن للطب مدارس كان الطلاب يقصدونها من بعيد ويخضعون فيها لامتحانات نظرية وعملية.
+للماضي حضور ملتبس في هذه المواجهة. فبينما كانت المختبرات تسعى إلى اكتشاف لقاح، راجت على مواقع التواصل وصفات نُسبت إلى كبار الأطباء العرب. ويرى خالد بريش في هذه النسبة ظلماً لهم، فسهولة تحضير الوصفات ظاهرية، ولا يحسن إعدادها إلا العارفون بالطب وأسس الصيدلة. وقد غاب عمّن يتخيل طبيب الأمس بائع أعشاب على قارعة الطريق أن للطب مدارس كان الطلاب يقصدونها من بعيد ويخضعون فيها لامتحانات نظرية وعملية.
 
-وإذا كان بريش يستعيد جانباً من المعرفة حجبه شيوع تلك الصورة، فإن الوزاني يتساءل عمّا حفظته كتب التاريخ من تجربة المجتمعات مع المرض. ففي مشهد ينقله عن المؤرخ المغربي العربي بن عبد القادر المشرفي، يخرج العمال إلى الحقول فلا يعود إلى أهله سالماً إلا القليل منهم. ومع أن وصف المشرفي للموت المفاجئ في منتصف القرن التاسع عشر يكاد ينطبق على مشاهد الحاضر، فإن حجم الفاجعة لا ينعكس في عدد المؤلفات التي تناولت الأوبئة. ففي معجم يغطي سبعة قرون من التأليف المغربي لم يحصِ الوزاني سوى ستة مؤلفات في الموضوع. ويربط هذه الندرة بضآلة الحيّز الذي خُصّص لدراسة التاريخ في تكوين العلماء قياساً إلى ما خُصّص للنحو والفقه.
+وإذا كان بريش يستعيد جانباً من المعرفة حجبه شيوع تلك الصورة، فإن الوزاني يتساءل عمّا حفظته كتب التاريخ من تجربة المجتمعات مع المرض. ففي مشهد ينقله عن المؤرخ المغربي العربي بن عبد القادر المشرفي، يخرج العمال إلى الحقول فلا يعود إلى أهله سالماً إلا القليل منهم. ومع أن وصف المشرفي للموت المفاجئ في منتصف القرن التاسع عشر يكاد ينطبق على مشاهد الحاضر، فإن حجم الفاجعة لا ينعكس في عدد المؤلفات التي تناولت الأوبئة. فمعجم ابن زيدان، الذي يغطي سبعة قرون من التأليف المغربي، لا يورد في الموضوع سوى ستة مؤلفات. ويربط الوزاني هذه الندرة بضآلة الحيّز الذي خُصّص لدراسة التاريخ في تكوين العلماء قياساً إلى ما خُصّص للنحو والفقه.
 
-ويتضح اختلاف مشاغل الأطباء والفقهاء عند النظر في مسألة العدوى. فقد ربط الأطباء، بحسب بريش، بين تغيّر أحوال الجو ومرض أعداد كبيرة من الناس في وقت واحد، وفسروا تفاوت الأفراد في قابلية الإصابة باختلاف أمزجتهم وتوازن أخلاطهم. ولاحظ لسان الدين بن الخطيب أن تجنّب مخالطة المرضى يقي من بعض الأمراض دون سواها. أما في الكتابات التي تناولها الوزاني ففسّرت طائفة من الكتّاب الوباء بالعقاب الإلهي. ودار جدل طويل حول جواز مغادرة البلد الموبوء بين دعاة الاحتياط والقائلين بوجوب التسليم بالقدر. وذهب المؤرخ الناصري إلى تحريم الحجر الصحي الذي تعرّف إليه المغاربة من خلال ما كتبه سفراؤهم.
+ويتضح اختلاف مشاغل الأطباء والفقهاء عند النظر في مسألة العدوى. فقد ربط الأطباء القدامى، بحسب بريش، بين تغيّر أحوال الجو ومرض أعداد كبيرة من الناس في وقت واحد، وفسروا تفاوت الأفراد في قابلية الإصابة باختلاف أمزجتهم وتوازن أخلاطهم. ولاحظ لسان الدين بن الخطيب أن تجنّب مخالطة المرضى يقي من بعض الأمراض دون سواها. أما في الكتابات المغربية التي تناولها الوزاني ففسّرت طائفة من الكتّاب الوباء بالعقاب الإلهي. ودار جدل طويل حول جواز مغادرة البلد الموبوء بين دعاة الاحتياط والقائلين بوجوب التسليم بالقدر. وذهب المؤرخ الناصري إلى تحريم الحجر الصحي الذي تعرّف إليه المغاربة من خلال ما كتبه سفراؤهم.
 
 على أن للخطاب الديني نفسه موقعاً في تنظيم الوقاية الذي يصفه بريش. فمتى ظهرت بوادر الوباء انتقل الخبر من الولاة إلى شيوخ الأطباء الذين راسلوا زملاءهم في الأمصار، وبلغ التنبيه خطباء المساجد عن طريق القضاة والمفتين. وكان المحتسبون يراقبون عمل الأطباء والصيادلة ونظافة الأسواق، في حين تناولت إرشادات الأطباء تهوية البيوت وإعداد الطعام. هكذا وجدت ملاحظة ما يحدث في محيط الإنسان سبيلها إلى تدبير شؤون المدينة وحياة الأسرة معاً.
 
@@ -73,13 +76,13 @@ Donner à chaque paragraphe une question à résoudre. Distinguer ce que rapport
 
 هكذا يكتسب انفراد الرجل ببابه في رسم الجعفري دلالة أخرى. فبين خبرة يضيع بعضها في طريقة تناقلها ومؤسسات يتعثر عملها المشترك، تنكشف عند حلول الضيف الثقيل صعوبة تحويل التجارب المتفرقة إلى استعداد جماعي يسبق وصوله.
 
-*(642 mots)*
+*(654 mots)*
 
 > [!METHODE]
 > Dans le passage sur les chiffres, **ولئن … فإنّ …** rapproche deux mises en garde. La première vise le relâchement des précautions, la seconde la passivité du spectateur. Le nom qui suit **فإنّ** signale le changement de point de vue.
 
 > [!PIEGE]
-> Les six ouvrages proviennent d’un répertoire de la production marocaine couvrant sept siècles. Le chiffre voisin de cinquante concerne les titres arabes recensés depuis les débuts de l’imprimerie. La synthèse retient le premier chiffre et précise son périmètre.
+> Les six ouvrages sont ceux que recense le dictionnaire d’Ibn Zidane, répertoire de la production marocaine couvrant sept siècles : c’est lui qui les compte, الوزاني le cite. Le chiffre voisin de cinquante concerne les titres arabes recensés depuis les débuts de l’imprimerie. La synthèse retient le premier chiffre, l’attribue au dictionnaire et précise son périmètre.
 
 **Rappel de cours sur le nombre en arabe**
 
@@ -154,4 +157,4 @@ Dans **أن يسأل مَن سيدفع له أجر ذلك الأسبوع** (« d
 
 Dans chaque mouvement de la synthèse, repérer la phrase qui rapproche deux sources. Dans la tribune, souligner une proposition personnelle et distinguer l’objection examinée de la réponse qu’on lui apporte.
 
-Le décompte par mots séparés par des espaces donne **642 mots en A** et **566 en B** hors titres. Les deux titres ajoutent chacun cinq mots. Les conjonctions et prépositions attachées à un mot restent avec lui, comme dans **والتباعد** et **بتمديده**.
+Le décompte par mots séparés par des espaces donne **654 mots en A** et **566 en B** hors titres. Les deux titres ajoutent chacun cinq mots. Les conjonctions et prépositions attachées à un mot restent avec lui, comme dans **والتباعد** et **بتمديده**.
