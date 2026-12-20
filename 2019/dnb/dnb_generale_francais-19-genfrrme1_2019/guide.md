@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_generale_francais-19-genfrrme1_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -219,7 +220,7 @@ Ces rencontres élargissent mon expérience bien au-delà des personnes que je c
 > Un résumé de film peut prendre toute la place dans un paragraphe. Retenez la scène qui porte votre argument et consacrez quelques phrases à l’effet qu’elle produit sur vous.
 
 > [!PIEGE]
-> Quand une œuvre rapporte un souvenir incertain, conservez cette nuance. La formule « il croit se rappeler » dit comment Perec accède à la scène du quai.
+> Quand une œuvre rapporte un souvenir incertain, conservez cette nuance. La formule « il me semble » dit comment Perec accède à la scène du quai.
 
 ### Rappels de cours
 
