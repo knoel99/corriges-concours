@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3c6dc7e6d6e5b2ca4b4b4d9bd9e9ff2812486bde#diff-40d0f606e91a2c7f69728a457db7014499bbbb5bb72b1a89876086df40c2e0ca) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens/ens_mp-mpi_informatique-fondamentale_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -16,12 +17,12 @@
 - **Partie I — Semi-groupes (Q1–Q7)** : définitions de base (élément neutre, idempotent, morphisme), le semi-groupe de transition $T(X)$ où la loi $\#$ compose dans l'ordre inverse de $\circ$, l'exemple fil rouge $\Psi_a : \{a,b\}^* \to (\mathbb{B}, \oplus)$ qui vaut la parité du nombre de $a$, et le lien automates finis–semi-groupes finis ($L = \psi^{-1}(F')$), prototype du lemme 1 (un langage est régulier ssi c'est l'image réciproque d'un sous-ensemble d'un semi-groupe fini par un morphisme). Notions du programme : structures algébriques, automates finis déterministes, langages réguliers.
 - **Partie II — Forêts de factorisation (Q8–Q10)** : définition inductive des arbres de factorisation d'un mot pour un morphisme $\varphi : \Sigma^+ \to S$ ; la règle 2 (deux enfants) est inconditionnelle, la règle 3 (au moins trois enfants) exige que toutes les images $\varphi$ des enfants soient égales et idempotentes. Exemples sur $\Psi_a$. Énoncé du théorème 1 : si $S$ est fini, tout mot non vide admet un arbre de factorisation de hauteur $\le 3|S|$, calculable en temps linéaire.
 - **Partie III — Cas des groupes (Q11–Q18)** : preuve de la borne de hauteur du théorème 1 pour $S = \mathbb{Z}/k\mathbb{Z}$ par récurrence sur $p = |P(w)|$ (nombre de valeurs des préfixes stricts) ; construction d'arbres de hauteur $\le 3p$. Notions : arithmétique modulaire, récurrence, arbres.
-- **Partie IV — Semi-groupe de Brandt (Q19–Q25)** : étude de $B_n = \{0_n\} \cup \{M_{i,j}\}$ avec la multiplication matricielle ; idempotents, cas $\varphi(a) = M_{1,2}$, $\varphi(b) = M_{2,1}$, décomposition d'un mot selon les occurrences d'un facteur $ab$, et borne de hauteur dépendant du seul alphabet pour les mots d'image non nulle. Notions : matrices, produits de matrices élémentaires.
+- **Partie IV — Semi-groupe de Brandt (Q19–Q25)** : étude de $\mathcal{B}_n = \{0_n\} \cup \{M_{i,j}\}$ avec la multiplication matricielle ; idempotents, cas $\varphi(a) = M_{1,2}$, $\varphi(b) = M_{2,1}$, décomposition d'un mot selon les occurrences d'un facteur $ab$, et borne de hauteur dépendant du seul alphabet pour les mots d'image non nulle. Notions : matrices, produits de matrices élémentaires.
 - **Partie V — Recherche infixe (Q26–Q34)** : le problème $\text{RECHERCHE-INFIXE}_L$ (décider, pour une liste de paires $(i,j)$, si $w[i..j] \in L$) ; solution naïve en $O(|Q|\,|w|^2 + n)$ par programmation dynamique sur un AFD, puis solution en $O(|w| + |I|)$ grâce aux forêts de factorisation et à la descente `CalculePhi` dans l'arbre. Notions : complexité, récurrence sur la hauteur d'un arbre, programmation dynamique.
 
 **Difficulté et gestion du temps** : 4 h pour 34 questions, soit environ 7 minutes par question en moyenne. Les parties I, II et V sont les plus abordables (Q1–Q7, Q8–Q10, Q26–Q28, Q32–Q34 sont quasiment immédiates) ; les parties III et IV demandent de bien comprendre la construction de Q17 et le rôle des valeurs de préfixes. **Questions à ne pas manquer** : Q1, Q4–Q7 (semi-groupes), Q8–Q10 (arbres), Q12–Q17 (récurrence), Q19–Q22 (Brandt), Q26–Q27, Q29–Q34 (complexité). En Q13 et Q29, partir des définitions pour initialiser les deux récurrences.
 
-**Lecture du sujet.** On note $\#$ la composition dans l'ordre de lecture, $f\#g=g\circ f$. En Q26, le tableau $T_w$ est l'objet à calculer. En Q31, le test de la ligne 15 de la figure 1 est rectifié conformément au commentaire. La ligne 18 est conservée.
+**Lecture du sujet.** La loi de $T(X)$, que le sujet imprime comme un point-virgule gras, est notée ici $\#$ : $f\#g=g\circ f$ (composition dans l'ordre de lecture). En Q26, le tableau $T_w$ est l'objet à calculer. En Q31, le test de la ligne 15 de la figure 1 est rectifié conformément au commentaire. La ligne 18 est conservée.
 
 ## Partie I — Semi-groupes
 
@@ -47,7 +48,7 @@ $$\boxed{\text{l'élément neutre, s'il existe, est unique}}$$
 > Pour « id est neutre » : écrire la définition de $f \# g = g \circ f$ avec $f = \mathrm{id}$ ou $g = \mathrm{id}$. Pour « g idempotent » : remarquer que $g$ est constante. Pour « g non neutre » : tester $g \# f$ et comparer à $f$.
 
 #### Solution
-Pour tout $h \in T(X)$ : $\mathrm{id} \# h = h \circ \mathrm{id} = h$ et $h \# \mathrm{id} = \mathrm{id} \circ h = h$, donc **id est neutre**.
+Pour tout $s \in T(X)$ : $\mathrm{id} \# s = s \circ \mathrm{id} = s$ et $s \# \mathrm{id} = \mathrm{id} \circ s = s$, donc **id est neutre**.
 
 $g$ est constante égale à $a$ : pour tout $x$, $g(g(x)) = g(x)$, donc $g \# g = g \circ g = g$ : **g est idempotent**.
 
@@ -58,7 +59,7 @@ $g \# f = f \circ g$, et $(f \circ g)(b) = f(g(b)) = f(a) = b$ alors que $f(b) =
 > Utiliser la Q2 pour les produits qui font intervenir l'identité. Où vont $a$ et $b$ après deux applications de $f$ ? D'où vient l'associativité ?
 
 #### Solution
-$B = \{\mathrm{id}, f\}$ est stable pour $\#$. Pour tout $h\in B$, $\mathrm{id}\#h = h\#\mathrm{id} = h$ et $f\#f = f \circ f = \mathrm{id}$. Table :
+$\mathbb{B} = \{\mathrm{id}, f\}$ est stable pour $\#$. Pour tout $s\in \mathbb{B}$, $\mathrm{id}\#s = s\#\mathrm{id} = s$ et $f\#f = f \circ f = \mathrm{id}$. Table :
 
 $$
 \begin{array}{c|cc}
@@ -68,7 +69,7 @@ f & f & \mathrm{id}
 \end{array}
 $$
 
-$\#$ est associative (restriction de la loi de $T(X)$) et $\mathrm{id} \in B$ en est le neutre : **$(B, \#)$ est un semi-groupe**.
+$\#$ est associative (restriction de la loi de $T(X)$) et $\mathrm{id} \in \mathbb{B}$ en est le neutre : **$(\mathbb{B}, \#)$ est un semi-groupe**.
 
 Sa table est celle du OU exclusif $\oplus$ (id $\leftrightarrow$ 0, f $\leftrightarrow$ 1).
 
@@ -131,7 +132,7 @@ Si $w \in L$, alors $\delta^*(q_0, w) \in F$. Comme $\psi(w)(q_0) = \delta^*(q_0
 
 $$\boxed{L \subseteq \psi^{-1}(F')}$$
 
-Avec Q6 : $L = \psi^{-1}(F')$, ce qui est le sens « facile » du lemme 1.
+Avec Q6 : $L = \psi^{-1}(F')$. Comme $T(Q)$ est fini, cela établit le sens direct du lemme 1 (tout langage régulier est de cette forme).
 
 ## Partie II — Forêts de factorisation
 
@@ -300,7 +301,7 @@ Supposons d'abord $\ell\ge 2$.
 Si $\ell = 1$ : $w = xy$ (règle 2), $h(w) \le 1 + 3(p-1) = 3p-2 \le 3p$. **H(p) est vraie.**
 
 > [!METHODE]
-> Construction-clé à retenir : pour fusionner des blocs de même valeur idempotente $e$, on crée un nœud à $k \ge 3$ enfants (règle 3) ; pour raccrocher les bouts restants, des nœuds binaires (règle 2, toujours licite). Chaque « étage » de cette construction ajoute au plus 1 à la hauteur, et la récurrence sur $|P|$ ajoute au plus 3 par unité de $p$.
+> Construction-clé à retenir : pour fusionner des blocs de même valeur idempotente $e$, on crée un nœud à au moins trois enfants (règle 3) ; pour raccrocher les bouts restants, des nœuds binaires (règle 2, toujours licite). Chaque « étage » de cette construction ajoute au plus 1 à la hauteur, et la récurrence sur $|P|$ ajoute au plus 3 par unité de $p$.
 
 ### Q18
 > [!INDICATION]
@@ -315,9 +316,9 @@ On a établi la borne de hauteur du théorème 1 pour les groupes cycliques cons
 
 ## Partie IV — Semi-groupe de Brandt
 
-Cette partie cherche une borne de hauteur pour les mots d'image non nulle dans le semi-groupe de Brandt. L'énoncé définit $B_n = \{0_n\} \cup \{M_{i,j}\}$ avec la multiplication matricielle ; $M_{i,j}$ a un 1 en position $(i,j)$ et des 0 ailleurs ; la règle (2) dit $M_{i,j} M_{k,\ell} = M_{i,\ell}$ si $j = k$, $0_n$ sinon.
+Cette partie cherche une borne de hauteur pour les mots d'image non nulle dans le semi-groupe de Brandt. L'énoncé définit $\mathcal{B}_n = \{0_n\} \cup \{M_{i,j}\}$ avec la multiplication matricielle ; $M_{i,j}$ a un 1 en position $(i,j)$ et des 0 ailleurs ; la règle (2) dit $M_{i,j} M_{k,\ell} = M_{i,\ell}$ si $j = k$, $0_n$ sinon.
 
-Conséquence : $0_n$ est absorbant, et un produit de matrices de $B_n$ est non nul seulement si les indices se chaînent. **Astuce utile** : si $\varphi(w) \neq 0_n$, toutes les images des préfixes non vides de $w$ sont non nulles et partagent la même ligne.
+Conséquence : $0_n$ est absorbant, et un produit de matrices de $\mathcal{B}_n$ est non nul seulement si les indices se chaînent. **Astuce utile** : si $\varphi(w) \neq 0_n$, toutes les images des préfixes non vides de $w$ sont non nulles et partagent la même ligne.
 
 ### Q19
 > [!INDICATION]
@@ -328,7 +329,7 @@ Conséquence : $0_n$ est absorbant, et un produit de matrices de $B_n$ est non n
 - $M_{i,i}^2 = M_{i,i}$ (règle (2) avec $j = k = i$) : idempotent ;
 - $M_{i,j}^2 = 0_n \neq M_{i,j}$ si $i \neq j$ : non idempotent.
 
-$$\boxed{\{x\in B_n\mid x^2=x\}=\{0_n\}\cup\{M_{i,i}\mid i\in\{1,\ldots,n\}\}}$$
+$$\boxed{\{x\in \mathcal{B}_n\mid x^2=x\}=\{0_n\}\cup\{M_{i,i}\mid i\in\{1,\ldots,n\}\}}$$
 
 ### Q20
 > [!INDICATION]
@@ -384,7 +385,9 @@ Pour $x = M_{p,q}$ : $AxB = M_{i,j}M_{p,q}M_{k,\ell}$ vaut $M_{i,\ell}$ si $j = 
 
 Si $x = 0_n$, $AxB = 0_n$. Donc $AxB \in \{0_n, M_{A,B}\}$.
 
-Si $BA \neq 0_n$ : $B A = M_{k,\ell}M_{i,j} \neq 0_n$ si et seulement si $\ell = i$, donc $M_{A,B} = M_{i,\ell} = M_{i,i}$, idempotent d'après Q19.
+Si $BA \neq 0_n$, alors $A$ et $B$ sont non nulles ($0_n$ est absorbant), donc de la forme précédente.
+
+Or $B A = M_{k,\ell}M_{i,j} \neq 0_n$ si et seulement si $\ell = i$, donc $M_{A,B} = M_{i,\ell} = M_{i,i}$, idempotent d'après Q19.
 
 > [!METHODE]
 > Lorsque le produit est non nul, sa ligne est imposée par la matrice de gauche et sa colonne par celle de droite. C'est cette condition de non-nullité qu'il faudra vérifier en Q23.
@@ -400,7 +403,7 @@ Si $BA \neq 0_n$ : $B A = M_{k,\ell}M_{i,j} \neq 0_n$ si et seulement si $\ell =
 #### Solution
 La factorisation $w = a(b u_1 a)\cdots(b u_k a)(b u_{k+1})$ donne $\varphi(w) = \varphi(a)\varphi(bu_1a)\cdots\varphi(bu_ka)\varphi(bu_{k+1})$.
 
-Dans $B_n$ un produit est nul dès qu'un facteur est nul ; comme $\varphi(w) \neq 0_n$, chaque $\varphi(b u_i a) \neq 0_n$. Posons $A=\varphi(b)$ et $B=\varphi(a)$.
+Dans $\mathcal{B}_n$ un produit est nul dès qu'un facteur est nul ; comme $\varphi(w) \neq 0_n$, chaque $\varphi(b u_i a) \neq 0_n$. Posons $A=\varphi(b)$ et $B=\varphi(a)$.
 
 La Q22 s'applique dans les deux cas, sans avoir à définir $\varphi(\varepsilon)$.
 
@@ -466,7 +469,7 @@ $$\boxed{\le 5 + \max(h_1, \dots, h_{k+1})}$$
 > Comme en partie III, compter les images des préfixes stricts. Dans un produit non nul de matrices élémentaires, de quelles lettres dépendent la ligne et la colonne de l'unique coefficient non nul ?
 
 > [!INDICATION]
-> Pour reprendre Q17, étudier les solutions $X\in B_n$ de $M_{r,c}X=M_{r,c'}$. Que se passe-t-il si $c'=c$ ? Et pour les préfixes situés entre deux occurrences de la même valeur ?
+> Pour reprendre Q17, étudier les solutions $X\in \mathcal{B}_n$ de $M_{r,c}X=M_{r,c'}$. Que se passe-t-il si $c'=c$ ? Et pour les préfixes situés entre deux occurrences de la même valeur ?
 
 #### Solution
 Soit $w$ tel que $\varphi(w)\ne 0_n$. Tout facteur non vide a une image non nulle, car $0_n$ est absorbant. Notons $P(w)$ l'ensemble des images de ses préfixes stricts non vides, comme en partie III.
@@ -479,7 +482,7 @@ Montrons par récurrence la propriété $H'(p)$ analogue à celle de la partie I
 
 Supposons $p\ge 1$, $H'(p-1)$ vraie et $1\le |P(w)|\le p$. Choisissons $t=M_{r,c}\in P(w)$. Comme en Q17, coupons $w=xv_1\cdots v_{\ell-1}y$ après chaque préfixe strict de valeur $t$.
 
-La règle (2) donne le fait utile pour cette récurrence. Pour $X\in B_n$, un produit non nul de la forme suivante détermine $X$.
+La règle (2) donne le fait utile pour cette récurrence. Pour $X\in \mathcal{B}_n$, un produit non nul de la forme suivante détermine $X$.
 
 $$
 \begin{aligned}
@@ -579,7 +582,7 @@ $\mathrm{Val}(e) = \Psi_a(ab) = 1$ ; $\mathrm{Val}(f) = \Psi_a(a) = 1$ ; $\mathr
 > Que vaut $\mathrm{Indices}(n) = (I,J)$ pour une feuille $n$ ? Quelles valeurs peuvent prendre $(i,j)$ avec $I \le i \le j \le J$ ? Quelle ligne de l'algorithme est alors atteinte ?
 
 #### Solution
-Une feuille correspond à une lettre : $\mathrm{Indices}(n) = (I, J)$ avec $I = J$. Pour $I \le i \le j \le J$, on a $i = j = I = J$.
+Seule la règle 1 produit un nœud sans enfants, donc une feuille correspond à une lettre : $\mathrm{Indices}(n) = (I, J)$ avec $I = J$. Pour $I \le i \le j \le J$, on a $i = j = I = J$.
 
 La ligne 3 ($i = I$ et $j = J$) est satisfaite et l'algorithme renvoie $\mathrm{Val}(n) = \varphi(w[I..J]) = \varphi(w[i..j])$. Donc $\mathrm{HR}_w(n)$ est vraie pour toute feuille $n$.
 
@@ -643,7 +646,9 @@ $$\boxed{v_f\cdot\mathrm{Val}(\mathrm{Enfant}(n,\ell+1))\cdot v_g=\varphi(w[i..j
 > Poser $C(h)$ = temps max d'un appel sur un nœud de hauteur $\le h$. Un appel fait $O(1)$ de travail plus au plus 2 appels récursifs (lignes 13–14) sur des enfants de hauteur $\le h-1$. Résoudre la récurrence.
 
 #### Solution
-Notons $C(h)$ le temps maximal d'un appel sur un nœud de hauteur au plus $h$. Chaque appel effectue un travail local borné par une constante $c$, même si le nœud a beaucoup d'enfants, grâce à Q31. Il appelle récursivement au plus deux enfants (ligne 8 ou lignes 13 et 14). Ainsi $C(0)\le c$ et $C(h)\le 2C(h-1)+c$ pour $h\ge 1$.
+Notons $C(h)$ le temps maximal d'un appel sur un nœud de hauteur au plus $h$. Hors appels récursifs, chaque appel effectue un travail local borné par une constante $c$ : les fonctions d'accès et les produits dans $S$ sont en temps constant, et la ligne 18 ne lit qu'une valeur même si le nœud a beaucoup d'enfants (Q31).
+
+Chaque appel lance au plus deux appels récursifs, sur des enfants du nœud (ligne 8, ou lignes 13 et 14). Ainsi $C(0)\le c$ et $C(h)\le 2C(h-1)+c$ pour $h\ge 1$.
 
 Au niveau $d$ de l'arbre des appels, il y a au plus $2^d$ appels. En sommant sur les niveaux, on obtient
 
