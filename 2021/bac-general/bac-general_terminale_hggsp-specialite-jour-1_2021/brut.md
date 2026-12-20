@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-Le sujet du 7 juin 2021 dure quatre heures. Le candidat choisit **une dissertation sur deux** et **une étude critique sur deux**, chacune sur 10 points. Il indique les deux numéros choisis sur sa copie. La calculatrice et le dictionnaire sont interdits. Les quatre options sont corrigées ci-dessous.
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_hggsp-specialite-jour-1_2021/brut.md) |
 
 ## Sujet 1 — Quels sont les moyens pour construire la paix depuis 1648 ?
 
@@ -82,7 +79,7 @@ Les réponses états-uniennes aux enjeux environnementaux résultent de l’inte
 
 **Problématique** : Pourquoi la transmission du patrimoine suscite-t-elle des conflits sur la propriété des œuvres et sur les transformations d’un paysage urbain ?
 
-Attribuer une valeur patrimoniale à une œuvre ou à un paysage conduit à décider qui peut en disposer et de quelle manière le transmettre. Le premier document est un extrait de l’entretien accordé par Hartwig Fischer, alors directeur du British Museum, à Giannis Andritsopoulos pour le quotidien grec *Ta Nea*, le 26 janvier 2019. Il porte sur la demande grecque de retour des sculptures du Parthénon conservées à Londres. Le second associe le titre d’un article de France 3 Paris Île-de-France du 23 janvier 2015 à une vue du projet de tour Triangle dans le XVe arrondissement. Une demande de restitution et une controverse d’aménagement posent ainsi la même question de la légitimité à décider de ce qui est transmis. Comment les justifications avancées et les échelles de décision font-elles de ces deux enjeux patrimoniaux des objets de conflit ?
+Attribuer une valeur patrimoniale à une œuvre ou à un paysage conduit à décider qui peut en disposer et de quelle manière le transmettre. Le premier document est un extrait de l’entretien accordé par Hartwig Fischer, alors directeur du British Museum, à Giannis Andritsopoulos pour le quotidien grec *Ta Nea*, le 26 janvier 2019. Il porte sur la demande grecque de retour des sculptures du Parthénon conservées à Londres. Le second associe le titre d’un article de France 3 Paris Île-de-France du 23 janvier 2015 à une vue du projet de tour Triangle dans le XVe arrondissement. Une demande de restitution et une controverse d’aménagement posent ainsi la même question de la légitimité à décider de ce qui est transmis. Pourquoi la transmission du patrimoine suscite-t-elle des conflits sur la propriété des œuvres et sur les transformations d’un paysage urbain ?
 
 * * *
 
@@ -125,7 +122,3 @@ La liste des chercheurs cités par Pierre Curie donne aussi une échelle interna
 * * *
 
 La classe représentée par Asselineau rappelle que la formation dépend de possibilités d’accès à l’instruction, inégalement distribuées au XIXe siècle. Les recherches présentées par Pierre Curie montrent que la production scientifique mobilise des compétences, des institutions et des échanges au-delà d’un seul laboratoire. L’accès aux lieux d’apprentissage élargit le nombre des personnes susceptibles de contribuer. La collaboration et la diffusion des résultats permettent à ces contributions de former un savoir cumulatif.
-
-## Bilan
-
-Pour la dissertation, les exemples servent à expliquer l’efficacité et les limites de moyens de paix ou les choix d’acteurs environnementaux. Pour l’étude critique, chaque conclusion découle d’indices attribués à leur source, confrontés aux autres documents et éclairés par des connaissances contextualisées.
