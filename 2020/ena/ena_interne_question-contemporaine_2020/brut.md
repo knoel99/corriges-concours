@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_interne_question-contemporaine_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d402851148c52f851f51b3c288549036395e4d8#diff-a9855a49b2758103586b5151a7abd0ab936947c4a5edaf68738605726905cd22) |
 
 **Problématique** : De quelle force l’État doit-il disposer pour que les citoyens puissent agir en commun sans perdre la maîtrise de ce qui est décidé en leur nom ?
 
