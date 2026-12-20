@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bce/bce_ecs_culture-generale-emlyon-hec_2020/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/050881b7a6bf2447995a573410b5b5e1afa2b107#diff-58727e82e22035a1607bb7a1dfd1190f90f013a17c01233cdf9da966e67b40eb) |
 
 ## Présentation du sujet
 
