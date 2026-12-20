@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_interne_economie_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2a7a8931d26321c52dc2fb2966e326ae1888f962#diff-ababc8427ab21d68e5125cb2b82fa3daadc7156dc243c96a72e47f093c7c4ae2) |
 
 **Problématique** : Comment lever les obstacles qui limitent en France l’emploi des femmes et l’utilisation de leurs qualifications, et quel levier évaluer avant de le généraliser ?
 
