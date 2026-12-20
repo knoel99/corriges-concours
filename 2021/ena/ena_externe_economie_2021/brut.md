@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ena/ena_externe_economie_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b8054fec9b0483ab3aa0d352958301b6aec1fe5#diff-67602bb203b813d68bee9412dc8ac84380d378f111b560569de7b17c977bcd83) |
 
 **Problématique** : Dans quelle mesure le ralentissement des gains de productivité restreint-il les choix de niveau de vie, et comment la France peut-elle desserrer cette contrainte sans confondre prospérité et production par heure travaillée ?
 

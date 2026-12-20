@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ena/ena_externe_economie_2021/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b8054fec9b0483ab3aa0d352958301b6aec1fe5#diff-4cba74b8c15815f38c1d2f1373c9b93cfce833d639f02c939b291f489dd39fb1) |
 
 ## Présentation du sujet
 
