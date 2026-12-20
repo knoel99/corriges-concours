@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp_espagnol_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -22,7 +23,7 @@ L’épreuve écrite de quatre heures porte sur les mobilisations chiliennes d�
 
 En uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, cuando el Senado aprobó la congelación de las tarifas del transporte público, Alvarado captó desde lo alto la multitud que ocupaba las calles de la capital. ¿Por qué seguía creciendo la protesta si el Gobierno había cedido en la cuestión del pasaje?
 
-La pintada cobra sentido a la luz del relato de *Actualidad RT*. El 6 de octubre, la tarifa del metro en hora punta había pasado de 800 a 830 pesos. Los estudiantes se organizaron para saltar los torniquetes sin pagar. Al refuerzo policial en las estaciones siguieron los primeros enfrentamientos. En pocos días, los disturbios obligaron a cerrar toda la red y muchos santiaguinos tuvieron que desplazarse a pie. Mientras en la capital resonaban las cacerolas, la movilización se extendía a otras regiones.
+La pintada cobra sentido a la luz del relato de *Actualidad RT*. El 6 de octubre, la tarifa del metro en hora punta había pasado de 800 a 830 pesos. Los estudiantes iniciaron la «evasión masiva»: saltar barreras sin pagar. Al refuerzo policial en las estaciones siguieron los primeros enfrentamientos. En pocos días, los disturbios obligaron a cerrar toda la red y muchos santiaguinos tuvieron que desplazarse a pie. Mientras en la capital resonaban las cacerolas, la movilización se extendía a otras regiones.
 
 Otra consigna, recogida por RT, contrapone los treinta pesos del alza a treinta años de agravios. En esas décadas, Chile se convirtió en un referente económico regional, un «oasis» en palabras del presidente Sebastián Piñera. Ana María Rouro explica en *BBC News Mundo* que, tras el retorno a la democracia en 1990, los sucesivos gobiernos mantuvieron el rumbo económico trazado por los *Chicago boys* durante la dictadura de Augusto Pinochet. A la apertura al capital extranjero y a la privatización de servicios básicos se añadieron reformas de la enseñanza pública y seguros de salud y desempleo que contribuyeron a reducir la pobreza.
 
