@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_externe_droit-public_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/879bd8947e3654d1ed3405337ca713059b06d7c6#diff-a3c5effbcc1ae210ccceb906eff2a0ed062b3bb7465c6c31af1d0693b93a1836) |
 
 **Problématique** : Comment le droit peut-il garantir la loyauté du fonctionnaire envers l’intérêt général sans lui retirer le discernement qui lui permet de savoir quand obéir, se déporter ou donner l’alerte ?
 
