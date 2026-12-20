@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_premiere-epreuve-de-mathematiques_1985/guide.md) |
 
 ## Présentation du sujet
 
@@ -116,7 +117,7 @@ $$
 (\mu y)'(x)=\frac{\operatorname{sgn}(p(x))}{\mu(x)}.
 $$
 
-Pour vérifier la primitive sur les intervalles extérieurs, le signe de l'argument du logarithme peut être positif ou négatif, mais cet argument ne s'annule pas. En divisant sa dérivée par lui-même, on trouve
+Pour vérifier la primitive sur les intervalles extérieurs, le signe de l'argument du logarithme peut être positif ou négatif, mais cet argument ne s'annule pas. En divisant la dérivée de cet argument par l'argument lui-même, on trouve
 
 $$
 \frac{d}{dx}\ln|x+1+\sqrt{p(x)}| =\frac{1+(x+1)/\sqrt{p(x)}}{x+1+\sqrt{p(x)}}.
@@ -151,7 +152,7 @@ La constante réelle $C$ se choisit indépendamment sur chaque intervalle. Les f
 
 #### Solution
 
-De chaque côté de zéro, la primitive choisie en II.1 tend vers zéro et $\mu(x)$ tend vers zéro. Pour que $y$ reste bornée, il faut que $\mu(x)y(x)$ tende vers zéro, donc que $C=0$. Les seules candidates sont
+De chaque côté de zéro, $\mu(x)$ tend vers zéro, tandis que $\mu(x)y(x)$, égal à $C+\arccos(1+x)$ à gauche ou à $C+\ln(1+x+\sqrt{x(x+2)})$ à droite, tend vers $C$. Pour que $y$ reste bornée, il faut que $\mu(x)y(x)$ tende vers zéro, donc que $C=0$. Les seules candidates sont
 
 $$
 \boxed{u(x)=\frac{\arccos(1+x)}{\sqrt{-x(x+2)}}}.
@@ -328,7 +329,7 @@ La série de terme $a_n(-2)^n=d_n$ diverge vers $+\infty$. Le quotient $d_{n+1}/
 
 #### Solution
 
-La fonction $\phi$ est continue en zéro et résout $(E)$ sur $]-2,2[$. Sur $]-2,0[$ et $]0,2[$, les constantes d'intégration de II.1 sont nulles par continuité en zéro. Les restrictions de $\phi$ coïncident donc avec celles de $f$. Les deux fonctions valent $1$ en zéro, d'où
+La fonction $\phi$ est continue en zéro et résout $(E)$ sur $]-2,2[$. Sur $]-2,0[$ et $]0,2[$, les constantes d'intégration de II.1 sont nulles, par le même argument qu'en II.2 ($\mu$ tend vers zéro et $\phi$ reste bornée près de zéro). Les restrictions de $\phi$ coïncident donc avec celles de $f$. Les deux fonctions valent $1$ en zéro, d'où
 
 $$
 \boxed{f=\phi\text{ sur }]-2,2[}.
@@ -337,7 +338,7 @@ $$
 En prolongeant $\phi$ en $2$ par la somme de la série convergente, le théorème d'Abel admis dans l'énoncé donne aussi $\phi(2)=f(2)$.
 
 > [!METHODE]
-> L'unicité latérale s'applique aussi sur un intervalle tronqué comme $]0,2[$. Le calcul du facteur intégrant vaut sur cet intervalle, et la borne en zéro impose la même constante. Cette observation permet d'identifier la série à la solution explicite.
+> L'unicité latérale s'applique aussi sur un intervalle tronqué comme $]0,2[$. Le facteur intégrant $\mu$ reste le même sur cet intervalle, et la borne en zéro impose de nouveau $C=0$. Cette observation permet d'identifier la série à la solution explicite.
 
 ## Quatrième partie
 
@@ -346,7 +347,7 @@ En prolongeant $\phi$ en $2$ par la somme de la série convergente, le théorèm
 ### Q1
 
 > [!INDICATION]
-> Utiliser la dérivée de la série de $phi$. Relier le facteur extérieur $-x$ à l'argument $-x/2$ pour identifier le coefficient de chaque puissance.
+> Utiliser la dérivée de la série de $\phi$. Relier le facteur extérieur $-x$ à l'argument $-x/2$ pour identifier le coefficient de chaque puissance.
 
 > [!INDICATION]
 > Pour obtenir une expression explicite, isoler le terme contenant la dérivée dans l'équation différentielle et utiliser les expressions de II.2.
@@ -405,7 +406,7 @@ $$
 ### Q2
 
 > [!INDICATION]
-> Dans le produit par $x/2$, le terme de degré $n$ vient du terme de degré précédent de $phi(-x/2)$. Simplifier les factorielles.
+> Dans le produit par $x/2$, le terme de degré $n$ vient du terme de degré précédent de $\phi(-x/2)$. Simplifier les factorielles.
 
 > [!INDICATION]
 > Pour couvrir tout le domaine de convergence de $V$, examiner l'extrémité où la série converge conditionnellement.
@@ -455,7 +456,7 @@ $$
 > Comparer le terme général de la série dérivée de $W$ à celui de $V$. Intégrer ensuite à partir de zéro.
 
 > [!INDICATION]
-> Les numérateurs dans les deux expressions de $phi$ sont des fonctions dont les dérivées font apparaître les dénominateurs. Rechercher des primitives qui exploitent cette structure.
+> Les numérateurs dans les deux expressions de $\phi$ sont des fonctions dont les dérivées font apparaître les dénominateurs. Rechercher des primitives qui exploitent cette structure.
 
 #### Solution
 

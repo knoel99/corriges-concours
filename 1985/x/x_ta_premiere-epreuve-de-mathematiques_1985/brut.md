@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_premiere-epreuve-de-mathematiques_1985/brut.md) |
 
 ## Présentation du sujet
 
@@ -94,7 +95,7 @@ La constante réelle $C$ se choisit indépendamment sur chaque intervalle. Les f
 ### Q2
 #### Solution
 
-De chaque côté de zéro, la primitive choisie en II.1 tend vers zéro et $\mu(x)$ tend vers zéro. Pour que $y$ reste bornée, il faut que $\mu(x)y(x)$ tende vers zéro, donc que $C=0$. Les seules candidates sont
+De chaque côté de zéro, $\mu(x)$ tend vers zéro, tandis que $\mu(x)y(x)$, égal à $C+\arccos(1+x)$ à gauche ou à $C+\ln(1+x+\sqrt{x(x+2)})$ à droite, tend vers $C$. Pour que $y$ reste bornée, il faut que $\mu(x)y(x)$ tende vers zéro, donc que $C=0$. Les seules candidates sont
 
 $$
 \boxed{u(x)=\frac{\arccos(1+x)}{\sqrt{-x(x+2)}}}.
@@ -214,7 +215,7 @@ La série de terme $a_n(-2)^n=d_n$ diverge vers $+\infty$. Le quotient $d_{n+1}/
 ### Q2
 #### Solution
 
-La fonction $\phi$ est continue en zéro et résout $(E)$ sur $]-2,2[$. Sur $]-2,0[$ et $]0,2[$, les constantes d'intégration de II.1 sont nulles par continuité en zéro. Les restrictions de $\phi$ coïncident donc avec celles de $f$. Les deux fonctions valent $1$ en zéro, d'où
+La fonction $\phi$ est continue en zéro et résout $(E)$ sur $]-2,2[$. Sur $]-2,0[$ et $]0,2[$, les constantes d'intégration de II.1 sont nulles, par le même argument qu'en II.2 ($\mu$ tend vers zéro et $\phi$ reste bornée près de zéro). Les restrictions de $\phi$ coïncident donc avec celles de $f$. Les deux fonctions valent $1$ en zéro, d'où
 
 $$
 \boxed{f=\phi\text{ sur }]-2,2[}.
