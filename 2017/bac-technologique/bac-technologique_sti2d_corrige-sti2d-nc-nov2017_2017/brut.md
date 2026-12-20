@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc-nov2017_2017/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/64ee7489f726f986e50f9877afecf6ad5c1e6ba8#diff-1fc0e670c2fa3a64f07eddcff44bae2ed6d5eaa4bd8cbe8a696837867c8a6892) |
 
 ## Présentation du sujet
 
