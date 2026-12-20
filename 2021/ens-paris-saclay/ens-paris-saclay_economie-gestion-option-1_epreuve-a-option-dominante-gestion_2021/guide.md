@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-gestion_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0ba9c35256bae49f4e975562539ee94925abf5b7#diff-a339d09fc09481c8e3a621c37352c1d986d12da09b05a492556ba75c49cdfac1) |
 
 ## Présentation du sujet
 
