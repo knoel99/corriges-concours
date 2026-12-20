@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1984/hec/hec_option-generale_mathematiques-i_1984/guide.md) |
 
 ## Présentation du sujet
 
@@ -15,9 +16,9 @@ Problème d'analyse en deux parties (concours HEC, option générale, session 19
 - **Partie I — Convergence de $I_n(x)$ vers $\Gamma(x)$ (Q1 à Q4)** : pour $n\in\mathbb{N}^*$, on définit sur $[0,n]$ les fonctions $f_n(t)=(1-\frac tn)^n$, $g_n(t)=e^{-t}-(1-\frac tn)^n$ et $h_n(t)=e^t g_n'(t)$. On étudie d'abord les variations de $h_n$ puis de $g_n$ (Q1), on majore le maximum $g_n(x_n)$ par $\frac{1}{ne}$ (Q2), puis pour $x>0$ on étudie la convergence des intégrales $I_n(x)=\int_0^n f_n(t)t^{x-1}dt$ et $\Gamma(x)=\int_0^{+\infty}e^{-t}t^{x-1}dt$ (Q3.a), on encadre $\Gamma(x)-I_n(x)$ (Q3.b), et l'on en déduit $I_n(x)\to\Gamma(x)$ (Q4). Notions : étude de fonctions, inégalité $1-u\le e^{-u}$, intégrales impropres, majoration uniforme, argument en $\frac{\varepsilon}{2}$. C'est la formule intégrale de la fonction Gamma d'Euler, retrouvée via la limite $(1-\frac tn)^n\to e^{-t}$.
 - **Partie II — Équivalents de produits et formules classiques (Q1 à Q5)** : la formule de Stirling $n!\sim(\frac ne)^n\sqrt{2\pi n}$ étant admise, on introduit pour $\alpha>0$ les produits $P_n(\alpha)=(\alpha+1)(2\alpha+1)\cdots((n-1)\alpha+1)$ et les intégrales $J_n(\alpha)=\int_0^1(1-t^\alpha)^n dt$. Une récurrence par intégration par parties (Q1) donne $J_n(\alpha)$ explicitement en fonction de $P_n(\alpha)$ (Q2) ; un changement de variable relie $J_n$ à $I_n$ (Q3), d'où un équivalent de $P_n(\alpha)$. Les produits $Q_n(p,x)=x(x+p)\cdots(x+(n-1)p)$ s'expriment à l'aide de $P_n$ (Q4), et l'identité $Q_n(2,x)Q_n(2,x+1)=Q_{2n}(1,x)$ (Q5.a) mène, par passage à la limite, à la **formule de duplication de Legendre** (Q5.b), à $\Gamma(\frac12)=\sqrt\pi$ et à l'**intégrale de Gauss** $\int_0^{+\infty}e^{-t^2}dt=\frac{\sqrt\pi}{2}$ (Q5.c). Notions : intégration par parties, changements de variable, équivalents de suites, Stirling, passage à la limite dans un produit.
 
-**Difficulté et gestion du temps** : problème classique de longueur moyenne (deux parties dépendantes seulement par la partie I réutilisée en II.3 et II.5.b). Les questions rapides à ne pas manquer : I.2 (majoration courte), II.1 (IPP directe), II.5.a (produit terme à terme), II.5.c (valeurs connues). Les questions qui demandent du soin : I.1 (tableau de variations, unicité de $x_n$), I.3.b (découpage de l'intégrale), I.4 (argument en $\varepsilon$), II.5.b (passage à la limite avec Stirling). En cas de blocage, ne pas hésiter à passer à la question suivante : II.2 et II.4 se traitent indépendamment de II.3.
+**Difficulté et gestion du temps** : problème classique de longueur moyenne (deux parties dépendantes seulement par la partie I réutilisée en II.3 et II.5.b). Les questions rapides à ne pas manquer : I.2 (majoration courte), II.1 (IPP directe), II.5.a (produit terme à terme), II.5.c (valeurs connues). Les questions qui demandent du soin : I.1 (tableau de variations, unicité de $x_n$), I.3.b (découpage de l'intégrale), I.4 (argument en $\varepsilon$), II.5.b (passage à la limite avec Stirling). En cas de blocage, ne pas hésiter à passer à la question suivante : II.2 et l'expression de $Q_n$ (II.4) se traitent indépendamment de II.3 ; seul l'équivalent de II.4 s'appuie sur II.3.
 
-**Limite de la source** : l'extraction du sujet est dégradée (symboles perdus : le signe $\Gamma$, le paramètre $\alpha$, plusieurs signes $\le$ et $-$). Les définitions retenues sont celles qu'impose la cohérence interne des questions (voir la revue). Le sujet ne comporte aucune figure.
+**Limite de la source** : l'extraction du sujet est dégradée (symboles perdus : le signe $\Gamma$, le paramètre $\alpha$, plusieurs signes $\le$ et $-$). Les définitions retenues sont celles qu'impose la cohérence interne des questions, et le PDF officiel les confirme. Le sujet ne comporte aucune figure.
 
 ## Partie I — Des variations de $g_n$ à la limite $I_n(x)\to\Gamma(x)$
 
@@ -301,7 +302,7 @@ Après simplification par $x+2n$ :
 
 $$\frac{I_{2n}(x)}{I_n(\frac x2)\,I_n(\frac{x+1}{2})}=\frac{(2n)!\,(2n)^x\,(x+1+2n)}{4^{n+1}(n!)^2 n^{x+\frac12}}$$
 
-Faisons tendre $n\to+\infty$. D'après la partie I (Q4) : $I_{2n}(x)\to\Gamma(x)$, $I_n(\frac x2)\to\Gamma(\frac x2)$, $I_n(\frac{x+1}{2})\to\Gamma(\frac{x+1}{2})$. Pour le second membre, Stirling donne $\frac{(2n)!}{(n!)^2}\sim\frac{4^n}{\sqrt{\pi n}}$, et l'on a $x+1+2n\sim 2n$, $(2n)^x=2^x n^x$, donc :
+Faisons tendre $n\to+\infty$. D'après la partie I (Q4) : $I_{2n}(x)\to\Gamma(x)$, $I_n(\frac x2)\to\Gamma(\frac x2)$, $I_n(\frac{x+1}{2})\to\Gamma(\frac{x+1}{2})$ (car $\Gamma>0$ sur $]0,+\infty[$, le dénominateur a une limite non nulle et le quotient converge). Pour le second membre, Stirling donne $\frac{(2n)!}{(n!)^2}\sim\frac{4^n}{\sqrt{\pi n}}$, et l'on a $x+1+2n\sim 2n$, $(2n)^x=2^x n^x$, donc :
 
 $$\frac{(2n)!\,(2n)^x\,(x+1+2n)}{4^{n+1}(n!)^2 n^{x+\frac12}}\sim\frac{4^n}{\sqrt{\pi n}}\cdot\frac{2^x n^x\cdot 2n}{4\cdot 4^n\,n^{x+\frac12}}$$
 
@@ -311,7 +312,7 @@ On obtient la **formule de duplication de Legendre** :
 
 $$\boxed{\Gamma(x)=\frac{2^{x-1}}{\sqrt{\pi}}\,\Gamma\!\left(\frac x2\right)\Gamma\!\left(\frac{x+1}{2}\right)}$$
 
-**(c)** Pour $x=1$, sachant $\Gamma(1)=1$ :
+**(c)** Pour $x=1$, avec $\Gamma(1)=\int_0^{+\infty}e^{-t}\,dt=1$ :
 
 $$\Gamma(1)=\frac{2^{0}}{\sqrt{\pi}}\,\Gamma\!\left(\frac12\right)\Gamma(1)$$
 
@@ -358,4 +359,4 @@ $$\boxed{\int_0^{+\infty}e^{-t^2}\,dt=\frac{\sqrt{\pi}}{2}}$$
 
 **Questions classiques transposables** : I.1–I.2 (fonction auxiliaire, maximum unique et sa majoration), I.3–I.4 (limite d'intégrales dépendant de $n$ par majoration uniforme + queue convergente), II.1 (récurrence par IPP), II.3 (changement de variable faisant coïncider deux intégrales), II.5 (identité de produits et passage à la limite vers une formule fonctionnelle).
 
-**Limites** : extraction OCR du sujet dégradée (symboles $\Gamma$, $\alpha$, signes $\le$ et $-$ perdus) ; définitions reconstruites et contrôlées par cohérence interne (voir la revue). Aucune figure dans le sujet ; rien n'a été inventé au-delà de cette reconstruction forcée.
+**Limites** : extraction texte du sujet dégradée (symboles $\Gamma$, $\alpha$, signes $\le$ et $-$ perdus) ; définitions reconstruites, contrôlées par cohérence interne et confirmées sur le PDF officiel. Aucune figure dans le sujet ; rien n'a été inventé au-delà de cette reconstruction forcée.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1984/hec/hec_option-generale_mathematiques-i_1984/brut.md) |
 
 ## Présentation du sujet
 
@@ -24,7 +25,7 @@ L'étude des variations de $h_n$ (Q1) donne celles de $g_n$ et un maximum unique
 
 Notions mobilisées : étude de fonctions et tableaux de variation, inégalité $1-u\le e^{-u}$, intégration par parties et changements de variable, convergence des intégrales impropres, équivalents de suites, formule de Stirling, passage à la limite.
 
-**Limite de la source** : l'extraction du sujet est dégradée (symboles perdus : le signe $\Gamma$, le paramètre $\alpha$, plusieurs signes $\le$ et $-$). Les définitions retenues sont celles qu'impose la cohérence interne des questions ; elles sont détaillées dans la revue. Le sujet ne comporte aucune figure.
+**Limite de la source** : l'extraction du sujet est dégradée (symboles perdus : le signe $\Gamma$, le paramètre $\alpha$, plusieurs signes $\le$ et $-$). Les définitions retenues sont celles qu'impose la cohérence interne des questions, et le PDF officiel les confirme. Le sujet ne comporte aucune figure.
 
 ## Partie I
 
@@ -217,7 +218,7 @@ Après simplification par $x+2n$ :
 
 $$\frac{I_{2n}(x)}{I_n(\frac x2)\,I_n(\frac{x+1}{2})}=\frac{(2n)!\,(2n)^x\,(x+1+2n)}{4^{n+1}(n!)^2 n^{x+\frac12}}$$
 
-Faisons tendre $n\to+\infty$. D'après la partie I (Q4) : $I_{2n}(x)\to\Gamma(x)$, $I_n(\frac x2)\to\Gamma(\frac x2)$, $I_n(\frac{x+1}{2})\to\Gamma(\frac{x+1}{2})$. Pour le second membre, Stirling donne $\frac{(2n)!}{(n!)^2}\sim\frac{4^n}{\sqrt{\pi n}}$, et l'on a $x+1+2n\sim 2n$, $(2n)^x=2^x n^x$, donc :
+Faisons tendre $n\to+\infty$. D'après la partie I (Q4) : $I_{2n}(x)\to\Gamma(x)$, $I_n(\frac x2)\to\Gamma(\frac x2)$, $I_n(\frac{x+1}{2})\to\Gamma(\frac{x+1}{2})$ (car $\Gamma>0$ sur $]0,+\infty[$, le dénominateur a une limite non nulle et le quotient converge). Pour le second membre, Stirling donne $\frac{(2n)!}{(n!)^2}\sim\frac{4^n}{\sqrt{\pi n}}$, et l'on a $x+1+2n\sim 2n$, $(2n)^x=2^x n^x$, donc :
 
 $$\frac{(2n)!\,(2n)^x\,(x+1+2n)}{4^{n+1}(n!)^2 n^{x+\frac12}}\sim\frac{4^n}{\sqrt{\pi n}}\cdot\frac{2^x n^x\cdot 2n}{4\cdot 4^n\,n^{x+\frac12}}$$
 
@@ -227,7 +228,7 @@ On obtient la **formule de duplication de Legendre** :
 
 $$\boxed{\Gamma(x)=\frac{2^{x-1}}{\sqrt{\pi}}\,\Gamma\!\left(\frac x2\right)\Gamma\!\left(\frac{x+1}{2}\right)}$$
 
-**(c)** Pour $x=1$, sachant $\Gamma(1)=1$ :
+**(c)** Pour $x=1$, avec $\Gamma(1)=\int_0^{+\infty}e^{-t}\,dt=1$ :
 
 $$\Gamma(1)=\frac{2^{0}}{\sqrt{\pi}}\,\Gamma\!\left(\frac12\right)\Gamma(1)$$
 
@@ -249,4 +250,4 @@ $$\boxed{\int_0^{+\infty}e^{-t^2}\,dt=\frac{\sqrt{\pi}}{2}}$$
 - **Partie II** : l'intégration par parties donne la récurrence $(1+n\alpha)J_n=n\alpha J_{n-1}$ et $J_n(\alpha)=\frac{\alpha^n n!}{(1+n\alpha)P_n(\alpha)}$ ; les changements de variable $t=nu$ puis $s=u^{1/\alpha}$ relient $I_n$ et $J_n$ ($I_n(x)=\frac{n^x}{x}J_n(\frac1x)$) ; avec Stirling, $P_n(\alpha)\sim\frac{\sqrt{2\pi}\alpha^{n-1}}{\Gamma(1+1/\alpha)}\frac{n^{n+1/\alpha-1/2}}{e^n}$ et $Q_n(p,x)=x^n P_n(\frac px)$. L'identité $Q_n(2,x)Q_n(2,x+1)=Q_{2n}(1,x)$, passée à la limite avec Stirling, redonne la formule de duplication de Legendre $\Gamma(x)=\frac{2^{x-1}}{\sqrt\pi}\Gamma(\frac x2)\Gamma(\frac{x+1}{2})$, d'où $\Gamma(\frac12)=\sqrt\pi$ et l'intégrale de Gauss $\frac{\sqrt\pi}{2}$.
 - **Pré-requis à revoir** : étude de fonctions et tableaux de variation, inégalité de convexité $1-u\le e^{-u}$, intégration par parties et changements de variable, convergence des intégrales impropres (comparaison, équivalents en 0 et en $+\infty$), équivalents de suites et formule de Stirling, passage à la limite dans des produits.
 - **Questions classiques transposables** : limite de $(1-\frac tn)^n$, encadrement d'une différence d'intégrales par une queue convergente et une majoration uniforme, récurrence par intégration par parties, changement de variable dans une intégrale dépendant d'un paramètre, identité de produits et passage à la limite (Legendre).
-- **Limites** : extraction OCR du sujet dégradée (symboles $\Gamma$, $\alpha$, signes $\le$ et $-$ perdus) ; définitions reconstruites et contrôlées par cohérence interne (voir la revue). Aucune figure dans le sujet ; rien n'a été inventé au-delà de cette reconstruction forcée.
+- **Limites** : extraction texte du sujet dégradée (symboles $\Gamma$, $\alpha$, signes $\le$ et $-$ perdus) ; définitions reconstruites, contrôlées par cohérence interne et confirmées sur le PDF officiel. Aucune figure dans le sujet ; rien n'a été inventé au-delà de cette reconstruction forcée.
