@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Corrigé — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 2018 · Corrigé
+# Bac technologique STI2D — Corrigé — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -53,7 +54,7 @@ Les émissions du DT2 sont de 0,33, 0,12, 0,05 et 0 kg de CO₂ par kilomètre d
 #### Solution
 
 
-Le jour, la production solaire permet de monter de 5 000 à 10 000 m tout en rechargeant les batteries. L’altitude acquise permet ensuite de planer environ quatre heures en début de nuit. En descendant vers 5 000 m, l’avion vole avec ses moteurs au ralenti. **Le vol plané réduit l’énergie prélevée sur les batteries et donc la capacité à embarquer.**
+Le jour, la production solaire permet de monter de 5 000 à 10 000 m tout en rechargeant les batteries. L’altitude acquise permet ensuite de planer environ quatre heures en début de nuit. En descendant vers 5 000 m, l’avion vole avec ses moteurs au ralenti. **Le vol plané réduit l’énergie prélevée sur les batteries et donc la capacité de batteries à embarquer.**
 
 ### Q1.5
 
@@ -118,7 +119,7 @@ $$\boxed{\frac{C_{\mathrm{bat}}-E_{\mathrm{c,n}}}{C_{\mathrm{bat}}}\simeq 32{,}9
 #### Solution
 
 
-Sur le DT5, le sommet de la courbe correspond à $\gamma\simeq0{,}05$ et $\eta_{\mathrm h}\simeq0{,}80$. Avec $V_a$ en km·h⁻¹, $d$ en mètres et $N_{\mathrm h}$ en tr·min⁻¹, comme le prévoit la relation de l’énoncé, on obtient
+Sur le DT5, le sommet de la courbe correspond à $\gamma\simeq0{,}05$ et $\eta_{\mathrm h}\simeq0{,}80$. Le DT1 fixe $V_a=70$ km·h⁻¹ et $d=3{,}50$ m. Avec $V_a$ en km·h⁻¹, $d$ en mètres et $N_{\mathrm h}$ en tr·min⁻¹, comme le prévoit la relation de l’énoncé, on obtient
 
 $$N_{\mathrm h}=\frac{V_a}{d\gamma}$$
 
@@ -159,7 +160,7 @@ Avec les rendements retenus dans le bilan, la valeur obtenue dépasse la valeur 
 #### Solution
 
 
-**Le rendement de référence de la chaîne, 66,3 %, satisfait l’exigence de 65 %.** Il utilise le rendement maximal de l’hélice. Avec le réducteur 9:1 et le moteur à 4 000 tr·min⁻¹, l’hélice tourne vers 444 tr·min⁻¹. Le DT5 indique alors un rendement d’hélice d’environ 0,78, ce qui donne un rendement global voisin de 65 %, sans établir avec précision le franchissement du seuil à ce régime. L’efficacité de la chaîne dépend des rendements de chaque composant et de l’adaptation de leurs vitesses.
+**Au rendement de référence, la chaîne atteint 66,3 %, ce qui satisfait l’exigence de 65 %.** Ce calcul suppose le rendement maximal de l’hélice. Avec le réducteur 9:1 et le moteur à 4 000 tr·min⁻¹, l’hélice tourne vers 444 tr·min⁻¹. Le DT5 indique alors un rendement d’hélice d’environ 0,78, soit un rendement global d’environ 64,6 %, juste sous le seuil. La conformité n’est donc pas démontrée à ce régime. Pour la garantir, il faut améliorer le rendement de chaque composant (contrôleur, moteur, réducteur, hélice) et adapter leurs vitesses de rotation.
 
 ### Q1.13
 
