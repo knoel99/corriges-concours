@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9f01037fa3fdcac86afc26afb0786671683ca0ca#diff-f550371c069bbe17116db75d5e7058c85cd62fafe3587d72ce322acb482eba6c) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_sciences-industrielles_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -425,7 +426,7 @@ Les deux reports verticaux sur le document réponse donnent environ $2{,}9$ et $
 | Phase $-135^\circ$ | 2,89 | $+35{,}5$ dB | 0 dB |
 | Phase $-180^\circ$ | 21,7 | $+3{,}6$ dB | $-31{,}9$ dB |
 
-D’où **$K_i\simeq10^{-35{,}5/20}\simeq0{,}0168$** dans la convention de l’énoncé, et **une marge de gain d’environ $32\ \mathrm{dB}$**. Pour contrôler la seconde abscisse, les retards du LC et de l’estimateur doivent totaliser $90^\circ$ en plus des $90^\circ$ de l’intégrateur. On retrouve alors $\omega_{-180}=1/\sqrt{LC+L/(R_c\omega_f)}$.
+D’où **$K_i\simeq10^{-35{,}5/20}\simeq0{,}0168\ \mathrm{V\,W^{-1}}$** dans l’unité de l’énoncé, et **une marge de gain d’environ $32\ \mathrm{dB}$**. Pour contrôler la seconde abscisse, les retards du LC et de l’estimateur doivent totaliser $90^\circ$ en plus des $90^\circ$ de l’intégrateur. On retrouve alors $\omega_{-180}=1/\sqrt{LC+L/(R_c\omega_f)}$.
 
 ### Q22
 > [!INDICATION]
@@ -658,6 +659,8 @@ En lisant le vecteur fourni et en y réintégrant $Y_{6P}=+14\ \mathrm{kN}$ :
 **Le maximum est $56\ \mathrm{kN}$ dans $T_4$.** La réponse demandée est la norme, donc une valeur positive.
 
 Il existe un défaut de cohérence dans les données transcrites : la somme selon $\vec z_1$ des efforts annoncés vaut $0{,}7(37+37)=51{,}8\ \mathrm{kN}$ d’après la troisième ligne de $F$, alors que l’action extérieure n’a pas de composante selon cet axe. Il ne s’agit pas d’un effet d’arrondi. On utilise pour Q34–Q35 le résultat numérique que l’énoncé demande d’exploiter ; on ne peut pas en déduire que la matrice imprimée a été vérifiée.
+
+La figure 15 suggère l’origine de cet écart. Les tubes 5 et 7 rejoignent le même point d’ancrage depuis $C$ et depuis $A$, de part et d’autre de $B$ : leurs composantes selon $\vec z_1$ devraient être de signes opposés. Avec $-0{,}7\,Y_{7P}$ pour le tube 7, la troisième ligne donne $Y_{5P}=Y_{7P}$, ce que vérifient les deux valeurs fournies. Il s’agit donc vraisemblablement d’une coquille de signe de l’énoncé, sans conséquence sur le classement ni sur le tube le plus chargé.
 
 ### Q35
 > [!INDICATION]
