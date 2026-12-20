@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_m-prime_deuxieme-composition-de-mathematiques_1985/guide.md) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ Le poids est borné et monotone en $t$ sur chaque segment, ce qui assure l’exi
 
 La partie I repose sur la comparaison d’intégrandes et le choix d’une troncature. Les questions I.1 et I.5 sont des points d’entrée rapides. Dans I.2, la suite des masses sur des intervalles disjoints donne des exemples adaptés à n’importe quelle vitesse de croissance de $\lambda$.
 
-En partie II, prenez le temps d’établir la formule de II.1.b, qui est utilisée dans les deux questions de continuité. Les trois exemples suivants permettent de distinguer domaine de convergence, convergence absolue et limite de la transformée au bord. En partie III, consacrez l’essentiel du temps au contrôle de la queue de l’intégrale en III.1.b. Les deux contre-exemples réutilisent ensuite le calcul de II.3.
+En partie II, prenez le temps d’établir la formule de II.1.b, qui est utilisée dans les deux questions de continuité. Les trois exemples suivants permettent de distinguer domaine de convergence, convergence absolue et limite de la transformée au bord. En partie III, consacrez l’essentiel du temps au contrôle de la queue de l’intégrale en III.1.b. Les deux contre-exemples réutilisent ensuite le calcul de II.3. Le sujet est long (douze questions, vingt-huit items), et sa difficulté croît d’une partie à l’autre.
 
 Chaque partie reprend la numérotation de l’énoncé à partir de 1. Les lettres a, b et c désignent les sous-questions à l’intérieur d’une même solution.
 
@@ -136,7 +137,8 @@ L’estimation précédente en $b$ donne la convergence uniforme des $F_A$ sur $
 $$\boxed{\lim_{x\downarrow a}\varphi(x)=+\infty}.$$
 
 > [!PIEGE]
-> L’intégrale impropre au paramètre $a$ reste à construire. La quantité que l’on fait tendre vers $F_A(a)$ à ce stade est l’intégrale arrêtée en $A$. La positivité permet ensuite de faire croître $A$.
+> Erreur fréquente : faire tendre $x$ vers $a$ directement dans l’intégrale impropre, ce qui suppose déjà la convergence en $a$, c’est-à-dire ce qu’il faut démontrer.
+> On passe à la limite seulement sur les intégrales arrêtées $F_A$, continues, dont la valeur en $a$ est majorée par $M$ ; la positivité fait ensuite croître $A$.
 
 ### Q5
 
@@ -187,13 +189,13 @@ Le critère de Cauchy donne un test de divergence complémentaire. Si $\int_0^{+
 
 #### Solution
 
-**a.** Pour $y>0$, posons $k_y(t)=y\lambda'(t)e^{-y\lambda(t)}$. Ce poids est positif ou nul. Il est l’opposé de la dérivée de $t\mapsto e^{-y\lambda(t)}$, d’où
+**a.** Pour $y>0$, posons $k_y(t)=y\lambda'(t)e^{-y\lambda(t)}$. Ce poids est positif ou nul, car $\lambda$ est croissante et donc $\lambda'\ge0$. Il est l’opposé de la dérivée de $t\mapsto e^{-y\lambda(t)}$, d’où
 
 $$\int_0^{+\infty} k_y(t)\,dt=e^{-y\lambda(0)}.$$
 
 Comme $|Gk_y|\le\|G\|_\infty k_y$, **$\psi(y)=\int_0^{+\infty}G(t)k_y(t)\,dt$ converge absolument**.
 
-**b.** Soit $x\in E$. La fonction $G_x(T)=F_T(x)$ est continûment dérivable, bornée et de limite $\varphi(x)$. Pour $y>0$, l’intégration par parties donne
+**b.** Soit $x\in E$. La fonction $G_x(T)=F_T(x)$ est continûment dérivable, bornée et de limite $\varphi(x)$. Pour $y>0$, l’intégration par parties donne (le terme en $t=0$ est nul, car $G_x(0)=F_0(x)=0$)
 
 $$F_A(x+y)=G_x(A)e^{-y\lambda(A)}+\int_0^A G_x(t)k_y(t)\,dt.$$
 
@@ -234,7 +236,7 @@ Cette quantité tend vers zéro lorsque $y\downarrow0$. Comme $e^{-y\lambda(0)}\
 
 **c.** Si $x_0$ est intérieur à $E$, choisissons $b\in E$ avec $b<x_0$. Écrivons $x=b+y$.
 
-Prenons $y$ dans un voisinage de $x_0-b$ où $y\ge\delta>0$. D’après II.1.b, $\varphi(b+y)$ est la limite des intégrales tronquées de $G_bk_y$, continues en $y$. Pour la queue, on dispose de l’estimation uniforme suivante.
+Prenons $y$ dans un voisinage de $x_0-b$ où $y\ge\delta>0$. D’après II.1.b, $\varphi(b+y)$ est la limite des intégrales tronquées de $G_bk_y$, continues en $y$ (le noyau dépend continûment du paramètre et reste borné sur les segments). Pour la queue, on dispose de l’estimation uniforme suivante.
 
 $$\left|\int_A^{+\infty}G_b(t)k_y(t)\,dt\right|\le\|G_b\|_\infty e^{-\delta\lambda(A)}.$$
 
