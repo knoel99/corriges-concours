@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a04d25121cfc0bd27afc9e9580b6ce2753534b34#diff-65cb6f3d54b8ad7f362c0fc59c793335693cf88121026b65b6a73fb39fffc5e9) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/mines-ponts/mines-ponts_mpi_informatique-2_2025/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1cee1027011b95ad3d23f3fb45adb0855f4f9f0c#diff-65cb6f3d54b8ad7f362c0fc59c793335693cf88121026b65b6a73fb39fffc5e9) |
 
 ## Présentation du sujet
 
