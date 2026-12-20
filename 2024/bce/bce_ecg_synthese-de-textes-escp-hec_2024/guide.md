@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f2b3366f7c2a7cf53ffa47a072b965dbefb69a7c#diff-2851942f82075f34275dba82d60d34565a1c6852d923be37326193e986176ad1) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bce/bce_ecg_synthese-de-textes-escp-hec_2024/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f1afb52edca8415defaf0754d524b091ceacdf9#diff-2851942f82075f34275dba82d60d34565a1c6852d923be37326193e986176ad1) |
 
 ## Présentation du sujet
 
