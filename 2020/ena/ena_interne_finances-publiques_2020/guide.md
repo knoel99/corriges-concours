@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_interne_finances-publiques_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -13,10 +14,10 @@ L’épreuve dure **trois heures**, coefficient 3. Chacune des trois réponses d
 | Question | Points et dossier | Travail à faire au brouillon |
 |---|---|---|
 | Q1 — À quoi servent les lois de finances rectificatives ? | 7 points, documents 1 à 5 | Distinguer la modification d’une autorisation de la révision d’une prévision ; aligner les trois prévisions pour 2020. |
-| Q2 — Peut-on « verdir » le budget de la France ? | 6 points, documents 6 à 8 | Choisir une dépense fiscale et examiner la décision que sa cotation pourrait modifier. |
-| Q3 — Les départements peuvent-ils faire face à leurs dépenses ? | 7 points, documents 9 et 10 | Calculer la marge de fonctionnement avant de commenter le solde des totaux. |
+| Q2 — Peut-on « verdir » le budget de la France ? | 6 points, documents 6 à 8 | Lire l’arbre du document 7 jusqu’aux cotations, puis choisir une dépense fiscale et examiner la décision que sa cotation pourrait modifier. |
+| Q3 — Les départements peuvent-ils faire face à leurs dépenses ? | 7 points, documents 9 et 10 | Calculer la marge de fonctionnement avant de commenter le solde des totaux, puis classer les quatre courbes du document 10. |
 
-Une répartition possible est de réserver 15 minutes à la lecture, 55 minutes à la Q1, 45 à la Q2, 55 à la Q3 et 10 à la relecture. Deux points d’entrée sont immédiatement accessibles : la dernière ligne des articles liminaires en Q1 et les deux colonnes de fonctionnement en Q3. Pour chaque chiffre relevé, noter **de qui il s’agit, à quelle date et dans quelle unité**. Les montants d’un budget primitif, notamment, ne sont pas des dépenses constatées.
+Une répartition possible est de réserver 15 minutes à la lecture, 55 minutes à la Q1, 45 à la Q2, 55 à la Q3 et 10 à la relecture. Trois points d’entrée sont immédiatement accessibles : la dernière ligne des articles liminaires en Q1, l’arbre de décision du document 7 en Q2 et les deux colonnes de fonctionnement en Q3. Pour chaque chiffre relevé, noter **de qui il s’agit, à quelle date et dans quelle unité**. Les montants d’un budget primitif, notamment, ne sont pas des dépenses constatées.
 
 ### Q1
 > [!INDICATION]
@@ -43,7 +44,7 @@ Trois usages en découlent. Le premier consiste à **ajuster la gestion** : annu
 | Mesures exceptionnelles et temporaires | −0,1 | −0,4 | −1,7 |
 | **Solde effectif prévu** | **−2,2** | **−3,9** | **−9,1** |
 
-Entre mars et avril, la dégradation du solde prévu est de **5,2 points de PIB**, dont 4,0 points de dégradation de la composante conjoncturelle. La baisse d’activité pèse notamment sur les recettes fiscales et sociales ; les aides exceptionnelles ont aussi un coût. Les chiffres étant arrondis, il faut conserver le solde publié de −9,1 en avril, et non le « corriger » en additionnant ses composantes arrondies. Surtout, cet article liminaire décrit les comptes de toutes les administrations publiques : il n’ouvre pas de crédits pour les départements ou la sécurité sociale.
+Entre mars et avril, la dégradation du solde prévu est de **5,2 points de PIB**, dont 4,0 points de dégradation de la composante conjoncturelle. La baisse d’activité pèse notamment sur les recettes fiscales et sociales ; les aides exceptionnelles ont aussi un coût. Les chiffres étant arrondis, il faut conserver le solde publié de −9,1 en avril, et non le « corriger » en additionnant ses composantes arrondies. Surtout, cet article liminaire décrit les comptes de toutes les administrations publiques : il n’ouvre pas de crédits pour les départements ou la sécurité sociale. Un troisième collectif, voté le 30 juillet 2020 (loi n° 2020-935), porte ensuite la prévision à −11,4 points de PIB : trois lois de finances rectificatives en moins de cinq mois ont servi à réviser le diagnostic au rythme de l’information disponible.
 
 **Le deuxième collectif ne prouve pas que le premier était insincère.** Le 17 mars, le HCFP avait identifié deux hypothèses vulnérables : un mois de confinement et un rétablissement rapide de la demande française et étrangère. Le 14 avril, les rentrées fiscales et sociales, le recours aux dispositifs d’aide et d’éventuelles mesures nouvelles restent incertains. La dette publique passerait, dans le scénario alors examiné, de 98 points de PIB en 2019 à 115 en 2020. Même le solde structurel, censé écarter les effets de la conjoncture et des mesures temporaires, dépend d’une estimation du PIB potentiel et du caractère effectivement temporaire des dépenses.
 
@@ -60,7 +61,7 @@ Le HCFP éclaire le vote par un avis ; il ne vote pas le budget et ne juge pas s
 > À quoi reconnaîtrait-on, dans le PLF, la différence entre un budget mieux décrit et une décision effectivement changée ? Raisonner sur un avantage fiscal plutôt que sur le seul budget du ministère de l’environnement.
 
 > [!INDICATION]
-> Dans le document 8, comparer les lignes « Périmètre retenu », « Nature » et « Comptabilisation partielle ou totale ». Deux classements peuvent-ils légitimement donner des montants différents pour une même politique ?
+> Dans le document 7, suivre l’arbre jusqu’à chaque cotation : quelle est la première question posée, et que remarque-t-on dans l’ordre des cotations ? Dans le document 8, comparer ensuite les lignes « Périmètre retenu », « Nature » et « Comptabilisation partielle ou totale ». Deux classements peuvent-ils légitimement donner des montants différents pour une même politique ?
 
 > [!INDICATION]
 > Suivre la réforme possible d’un avantage sur les carburants : quelle situation prendre comme référence, quels acteurs supporteraient le coût de la réforme et quelle observation permettrait ensuite d’en apprécier l’effet ?
@@ -78,11 +79,23 @@ La démarche annoncée en 2019 pour le PLF 2021 (document 6) et le rapport prév
 | OAT verte | Les dépenses éligibles de l’État associées à une émission de dette verte, avec un dispositif d’évaluation ; ce n’est pas un examen des dépenses nuisibles du budget. |
 | Panorama des investissements d’I4CE | L’investissement, et non l’ensemble du fonctionnement, dans tous les secteurs institutionnels, pas seulement les administrations publiques. |
 
-**Deuxième condition : rendre explicites les conventions de cotation.** Le document 7 annonce un arbre de décision pour les dépenses budgétaires et fiscales ; ses embranchements ne sont pas lisibles dans l’extrait. La démarche utilisable consiste à identifier l’action financée, préciser à quelle alternative on la compare, puis examiner séparément six objectifs : atténuation du changement climatique, adaptation, biodiversité, gestion de l’eau, économie circulaire et déchets, lutte contre les pollutions. L’échelle proposée par l’IGF et le CGEDD va de −1 à +3 par objectif. Il faut conserver les effets de signes opposés et distinguer l’absence d’information de la neutralité. Ainsi, pour le nucléaire, la faiblesse des émissions en exploitation ne fait pas disparaître l’enjeu de gestion des déchets.
+Aucun de ces instruments, ni les trois autres recensés au document 8 (jaune « Protection de la nature et de l’environnement », compte de l’environnement du SDES, expérience irlandaise), ne couvre les six objectifs ; seule l’OAT verte prévoit un processus d’évaluation détaillé. La méthode de l’IGF et du CGEDD cherche à dépasser ce morcellement.
+
+**Deuxième condition : rendre explicites les conventions de cotation.** Le document 7 est un arbre de décision, appliqué à chaque dépense budgétaire ou fiscale. Sa première question est : la dépense a-t-elle un objectif environnemental ? Les branches conduisent à cinq cotations :
+
+| Branche de l’arbre | Qualification | Cotation |
+|---|---|---:|
+| Objectif ou service environnemental, à long terme | Verte durablement | **3** |
+| Pas d’objectif environnemental, mais un impact positif | Verte indirectement | **2** |
+| Objectif environnemental à court terme, avec un risque de verrou technologique | Verte moins durablement | **1** |
+| Pas de dégradation de l’environnement | Neutre | **0** |
+| Effet direct négatif, ou comportements négatifs induits | Défavorable | **−1** |
+
+Cette cotation s’applique à chacun des six objectifs des documents 6 et 8 : atténuation du changement climatique, adaptation, biodiversité, gestion de l’eau, économie circulaire et déchets, lutte contre les pollutions. Quatre conventions pèsent sur les résultats. L’échelle est asymétrique : un seul degré de défaveur (−1) contre trois de faveur, si bien que les cotations ne s’additionnent pas et que l’écart entre 3 et 1 mesure une durabilité, non une quantité de dommage évité. La cotation 1 reste inférieure à la cotation 2 : un objectif environnemental poursuivi à court terme, au risque d’enfermer dans une technologie, est jugé moins durablement vert qu’un effet seulement indirect. Ensuite, une dépense peut être favorable à un objectif et défavorable à un autre : il faut conserver ces signes opposés plutôt que les moyenner, et distinguer l’absence d’information de la neutralité. Ainsi, pour le nucléaire, la faiblesse des émissions en exploitation ne fait pas disparaître l’enjeu de gestion des déchets (document 6). Enfin, le classement suppose de préciser à quelle alternative on compare l’action financée.
 
 Sur le budget 2019, le test repère 35 Md€ favorables à au moins un objectif, dont 9,7 Md€ liés à l’énergie et à l’industrie. Il recense aussi 25 Md€ défavorables à au moins un objectif, dont 20 Md€ entièrement défavorables ; les exonérations ou taux réduits de TICPE sur les carburants atteignent 12,2 Md€. Ces résultats désignent des mesures à examiner en priorité. Ils ne disent ni combien coûterait la réparation des dommages, ni quelle économie procurerait l’abrogation immédiate de tous les dispositifs concernés.
 
-**Troisième condition : faire intervenir l’évaluation avant l’arbitrage et la vérifier après exécution.** Prenons le cas d’un carburant à taux réduit. Le choix n’est pas limité à maintenir l’avantage ou à l’abolir du jour au lendemain. On peut annoncer un calendrier de réduction, financer une solution de transport de remplacement et aider, pendant l’adaptation, les ménages ou les professionnels les plus exposés. Une aide indépendante des litres consommés protège mieux le revenu sans annuler le signal-prix. Le Parlement dispose alors d’options dont il peut comparer le coût budgétaire, l’effet attendu sur les émissions et l’incidence sociale ou territoriale.
+**Troisième condition : faire intervenir l’évaluation avant l’arbitrage et la vérifier après exécution.** Le document 6 en donne l’enjeu : la directrice du Budget y voit un dispositif politique qui doit éviter au législateur de prendre des mesures néfastes, et les ONG demandent un calendrier progressif de suppression des subventions défavorables. Prenons le cas d’un carburant à taux réduit. Le choix n’est pas limité à maintenir l’avantage ou à l’abolir du jour au lendemain. On peut annoncer un calendrier de réduction, financer une solution de transport de remplacement et aider, pendant l’adaptation, les ménages ou les professionnels les plus exposés. Une aide indépendante des litres consommés protège mieux le revenu sans annuler le signal-prix. Le Parlement dispose alors d’options dont il peut comparer le coût budgétaire, l’effet attendu sur les émissions et l’incidence sociale ou territoriale.
 
 Après exécution, il faut confronter les résultats aux attentes : consommations observées, émissions, effets sur d’autres objectifs tels que l’artificialisation des sols. Par exemple, si une rénovation aurait eu lieu sans subvention, ses gains énergétiques ne sont pas tous attribuables à l’aide. **Verdir est donc possible, mais suppose une décision et une évaluation de ses effets ; publier une annexe ne supprime aucune dépense défavorable.**
 
@@ -100,7 +113,7 @@ Après exécution, il faut confronter les résultats aux attentes : consommation
 > Rapprocher ensuite la marge obtenue de l’écart entre dépenses et recettes d’investissement. Quelles informations supplémentaires faudrait-il pour porter un jugement sur la dette ou sur l’équilibre légal d’un budget ?
 
 > [!INDICATION]
-> Pour passer du constat au risque, examiner ce qui détermine le nombre de bénéficiaires d’une prestation et ce qui détermine le produit d’une recette. Ces deux évolutions seraient-elles favorables au budget au même moment ?
+> Pour passer du constat au risque, lire dans le document 10 quel poste progresse le plus et à quel moment sa pente change, puis examiner ce qui détermine le nombre de bénéficiaires d’une prestation et ce qui détermine le produit d’une recette. Ces deux évolutions seraient-elles favorables au budget au même moment ?
 
 #### Solution
 
@@ -119,7 +132,16 @@ Il existe donc une marge de fonctionnement aux deux dates ; elle n’est pas ent
 
 Ce rapprochement ne prouve pas qu’il faudrait emprunter exactement 3,7 Md€, ni que les budgets sont illégaux. Il faut connaître le traitement des emprunts dans la série, les éventuels résultats reportés et le détail du financement. Un virement entre sections répartit l’autofinancement mais ne crée pas de recette supplémentaire pour l’ensemble du budget. Pour juger un département particulier, il faudrait ses comptes exécutés, son épargne **nette** du remboursement du capital et son encours de dette. La comparaison dans le temps demande aussi de vérifier le champ des données : les recettes d’investissement présentées passent de 9,7 Md€ en 2015 à 2,7 Md€ en 2016 sans explication détaillée dans le tableau. Plus généralement, les compétences évoluent, comme avec le transfert de transports départementaux aux régions ; la série ne mesure pas à elle seule un effort d’économie à périmètre constant.
 
-**Le troisième test est la résistance à une hausse des besoins sociaux.** Le département est chef de file de l’action sociale. Le document 10 distingue les dépenses d’insertion et d’allocations liées au RSA, au RMI et au RSO, l’aide sociale à l’enfance, l’aide aux personnes handicapées et celle aux personnes âgées. Les allocations ACTP et PCH des personnes de 60 ans ou plus sont rattachées ici au handicap et exclues de la série « personnes âgées ». Le champ va jusqu’en 2018 et exclut Mayotte. Pour une dépense $D$, l’indice de l’année $t$ est $100\,D_t/D_{2010}$ : son écart à 100 donne la variation en pourcentage depuis 2010, non le poids de la prestation dans le budget. L’extrait conserve les axes et la légende, pas les tracés ; aucune hiérarchie chiffrée des évolutions n’en ressort.
+**Le troisième test est la résistance à une hausse des besoins sociaux.** Le département est chef de file de l’action sociale. Le document 10 distingue les dépenses d’insertion et d’allocations liées au RSA, au RMI et au RSO, l’aide sociale à l’enfance, l’aide aux personnes handicapées et celle aux personnes âgées. Les allocations ACTP et PCH des personnes de 60 ans ou plus sont rattachées ici au handicap et exclues de la série « personnes âgées ». Le champ va jusqu’en 2018 et exclut Mayotte. Pour une dépense $D$, l’indice de l’année $t$ est $100\,D_t/D_{2010}$ : son écart à 100 donne la variation en pourcentage depuis 2010, non le poids de la prestation dans le budget. Le graphique permet de hiérarchiser les postes ; les valeurs ci-dessous sont lues sur les courbes, à un ou deux points près.
+
+| Poste (indice en 2018, base 100 en 2010) | Lecture graphique | Hausse depuis 2010 |
+|---|---:|---:|
+| Insertion et allocations liées au RSA, au RMI et au RSO | ≈ 141 | ≈ +41 % |
+| Aide sociale aux personnes handicapées (ACTP et PCH des 60 ans ou plus incluses) | ≈ 131 | ≈ +31 % |
+| Aide sociale à l’enfance | ≈ 121 | ≈ +21 % |
+| Aide sociale aux personnes âgées (hors ACTP et PCH des 60 ans ou plus) | ≈ 114 | ≈ +14 % |
+
+La chronologie compte autant que le classement. L’insertion monte de 100 à environ 134 entre 2010 et 2015, puis ralentit ; elle dépasse le handicap vers 2013. Le handicap progresse régulièrement. L’enfance marque un palier en 2013-2014, puis repart, avec la hausse annuelle la plus forte entre 2017 et 2018. Les personnes âgées évoluent le plus lentement jusqu’en 2015, puis accélèrent en 2016 et 2017. Le rapprochement avec le document 9 est instructif, sous réserve que celui-ci porte sur des prévisions et le document 10 sur des dépenses constatées : les dépenses de fonctionnement inscrites reculent de 60,3 Md€ en 2014 à 58,1 Md€ en 2018 alors que chaque série sociale progresse, ce qui suppose que les autres dépenses de fonctionnement ont reculé davantage encore, vraisemblablement pour partie du fait de transferts de compétences.
 
 La contrainte économique tient à ce que l’assemblée départementale ne peut pas ajuster un droit individuel comme elle reporterait un chantier. Si davantage de personnes remplissent les conditions du RSA, la charge peut augmenter en récession ; le vieillissement affecte les besoins d’APA indépendamment du cycle économique. Du côté des recettes, les DMTO sont sensibles aux ventes immobilières. **Une dépense qui augmente quand une recette se contracte réduit deux fois la marge de fonctionnement.** C’est un risque pour 2020, non un résultat d’exécution que démontreraient des séries arrêtées en 2018 ou 2019.
 
