@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2015/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f7d0686aa581d6dbb05269e6d4a2031c82bb090f#diff-3622e9139beb878e9cecce8f3b913b0d0a19d92c420fce21412329056520e600) |
 
 ## Présentation du sujet
 
