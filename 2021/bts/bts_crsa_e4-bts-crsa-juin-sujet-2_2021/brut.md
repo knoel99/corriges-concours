@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-2_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -51,7 +52,7 @@ On conserve la valeur non arrondie de $t$ et on multiplie les vitesses en mm/s p
 | A | 63,5 | 333,5 | 78,74 | **4,72** |
 | B | 68 | 338 | 79,81 | **4,79** |
 
-Pour B, le calcul en m/min donne $\frac{338\times850}{60\,000}$, soit environ 4,7883 m/min. **Le réglage commun de 5 m/min convient aux deux formats.**
+Pour B, le calcul en m/min donne $\frac{338\times850}{60\,000}$, soit environ 4,7883 m/min. Les éléments de correction officiels écrivent 4,78 m/min, valeur tronquée à deux décimales ; l’arrondi au centième est 4,79. **Le réglage commun de 5 m/min convient aux deux formats.**
 
 ### Q3
 

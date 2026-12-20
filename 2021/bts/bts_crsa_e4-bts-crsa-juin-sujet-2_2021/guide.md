@@ -5,21 +5,22 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-2_2021/guide.md) |
 
 ## Présentation du sujet
 
-L’épreuve E4, « Conception préliminaire d’un système automatique », dure **4 h 30** et a pour coefficient **3**. Une conditionneuse reçoit deux formats de savons. Elle doit suivre la cadence de fabrication, remplir les boîtes et permettre un contrôle par échantillonnage. Toute l’étude dépend de deux contraintes, le temps entre deux arrivées et la place disponible pour le transfert.
+L’épreuve E4, « Conception préliminaire d’un système automatique », dure **4 h 30** et a pour coefficient **3**. Une conditionneuse reçoit deux formats de savons. Elle doit suivre la cadence de fabrication, remplir les boîtes et permettre un contrôle par échantillonnage. Deux contraintes structurent l’étude : le temps entre deux arrivées et la place disponible pour le transfert.
 
 Les neuf pages disponibles portent le titre *Éléments de correction* et la référence 2106-CSE4CSA-C. La numérotation Q1 à Q19 et les schémas sont visibles sur le PDF. Les Q7 à Q10 renvoient ensemble au document réponses 3. Pour se repérer, on suit l’ordre des figures 1 à 3, puis du tableau de synthèse.
 
-| Questions | Travail à mener | Temps conseillé |
+| Questions | Travail à mener | Temps indicatif (proposition) |
 |---|---|---:|
 | Q1 à Q6 | Passer de la cadence au temps disponible, puis organiser les opérations de contrôle. | 75 min |
 | Q7 à Q10 | Comparer trois implantations à partir des points que doit atteindre le préhenseur. | 55 min |
 | Q11 à Q14 | Étudier les protections, établir les coûts et choisir le robot et la préhension. | 60 min |
 | Q15 à Q19 | Dimensionner le convoyeur de caisses et compléter les liaisons de commande. | 50 min |
 
-Il reste 15 min pour lire le dossier et 15 min pour relire les réponses. Les conversions des Q1 à Q3, le chiffrage de Q12 et le pas maximal de Q16 sont abordables indépendamment des tracés. Les deux difficultés principales sont la lecture des temps libres en Q6 et le choix de la dimension de caisse à utiliser en Q16 et Q17.
+Cette répartition est une proposition du rédacteur : les éléments de correction ne fixent aucun temps par question. Il reste 15 min pour lire le dossier et 15 min pour relire les réponses. Les conversions des Q1 à Q3, le chiffrage de Q12 et le pas maximal de Q16 sont abordables indépendamment des tracés. Les deux difficultés principales sont la lecture des temps libres en Q6 et le choix de la dimension de caisse à utiliser en Q16 et Q17.
 
 ## Cadence et regroupement des savons
 
@@ -178,7 +179,7 @@ $$
 **La boucle de remplissage reprend toujours au transfert d’une rangée.** L’intercalaire intervient uniquement si une couche est achevée et si une autre doit être constituée.
 
 > [!METHODE]
-> Vérifier le tracé en suivant trois cas. Au milieu d’une couche, le robot reprend une rangée. À la fin d’une couche intermédiaire, il dépose une feuille. À la fin de la dernière couche, il récupère le couvercle. Chaque retour doit conduire à l’action correcte sans rouvrir la boîte.
+> Vérifier le tracé en suivant trois cas. Au milieu d’une couche, le robot reprend une rangée. À la fin d’une couche intermédiaire, il dépose un intercalaire. À la fin de la dernière couche, il récupère le couvercle. Chaque retour doit conduire à l’action correcte sans rouvrir la boîte.
 
 ### Q5
 
@@ -643,7 +644,7 @@ API
 
 ## Bilan
 
-**Les résultats à relier.** À 850 savons par heure et 5 m/min, une rangée de cinq savons B se forme en 21,18 s. Le temps libre le plus long du chronogramme n’est que de 10 s. Les trois synoptiques se répartissent donc sur trois rangées. Le poste retenu utilise un robot polyarticulé collaboratif à 26 000 € TTC et un préhenseur à ventouses. Le convoyeur à rouleaux au pas de 90 mm occupe 2 160 mm et sa commande doit gérer quatre zones.
+**Les résultats à relier.** À 850 savons par heure et 5 m/min, une rangée de cinq savons B se forme en 21,18 s. Le plus long des trois temps libres étudiés, celui de la rangée 3, n’est que de 10 s. Les trois synoptiques se répartissent donc sur trois rangées. Le poste retenu utilise un robot polyarticulé collaboratif à 26 000 € TTC et un préhenseur à ventouses. Le convoyeur à rouleaux au pas de 90 mm occupe 2 160 mm et sa commande doit gérer quatre zones.
 
 **Trois méthodes à réutiliser.**
 
