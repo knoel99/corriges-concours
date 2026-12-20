@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -87,7 +88,7 @@ Dans le catalogue DT3, le vérin **DE70120100** a un alésage de 120 mm et une c
 
 #### Solution
 
-Le bateau réel peut subir trois translations (cavalement, embardée et pilonnement) et trois rotations (roulis, tangage et lacet). **La fidélité mécanique est partielle**, puisque le simulateur reproduit le seul tangage. Le mouvement de la cabine, la vidéo de la mer, le vent, le tonnerre, les éclairs et les paquets d’eau renforcent ensemble l’impression de tempête. **L’attraction permet ainsi au visiteur d’en ressentir les sensations.**
+Le bateau réel peut subir trois translations (cavalement, embardée et pilonnement) et trois rotations (roulis, tangage et lacet). **La fidélité mécanique est partielle**, puisque le simulateur reproduit le seul tangage. Le mouvement de la cabine, la vidéo de la mer, le vent, le tonnerre, les éclairs et les paquets d’eau renforcent ensemble l’impression de tempête. **L’attraction répond donc en partie à la fonction du cas d’utilisation : elle fait ressentir les sensations d’une tempête, mais son mouvement reste limité au tangage.**
 
 ## Partie 2 — Étude du bassin des mérous et murènes (Méditerranée)
 
@@ -109,7 +110,7 @@ $$V_{\mathrm{hebdo}}=\frac{5}{100}\times2\,300\ \mathrm{m^3}$$
 
 $$\boxed{V_{\mathrm{hebdo}}=115\ \mathrm{m^3}}$$
 
-Avec environ 38,33 m³ par citerne, le corrigé de référence retient trois allers-retours hebdomadaires. La distance hebdomadaire vaut donc $3\times2\times10\ \mathrm{km}$, soit 60 km. Le facteur d’émission du camion est $1{,}218\ \mathrm{kg\ de\ CO_2/km}$.
+Avec environ 38,33 m³ par citerne, la réponse retient trois allers-retours hebdomadaires. La distance hebdomadaire vaut donc $3\times2\times10\ \mathrm{km}$, soit 60 km. Le facteur d’émission du camion est $1{,}218\ \mathrm{kg\ de\ CO_2/km}$.
 
 $$m_{\mathrm{an}}=52\times60\times1{,}218\ \mathrm{kg\ de\ CO_2}$$
 
@@ -171,7 +172,7 @@ Le temps de filtration nominal est **inférieur à 97 minutes**.
 
 #### Solution
 
-Le filtre à sable retient des particules et peut se colmater. Il faut donc le décolmater par lavage, ce qui produit de l’eau de mer usée. La circulation forcée mobilise aussi de l’énergie pour le pompage. Le bassin étant peu végétalisé, l’absorption des nitrates par les plantes et les algues contribue peu à l’épuration. Le traitement technique et le renouvellement de l’eau compensent cette faible régulation naturelle. **L’eau de mer usée doit être traitée avant son rejet vers le réseau d’eaux usées de la métropole.**
+Le filtre à sable retient des particules et peut se colmater. Il faut donc le décolmater par lavage, ce qui produit de l’eau de mer usée. La circulation forcée mobilise aussi de l’énergie pour le pompage, et l’eau de mer neuve arrive par camion-citerne, ce qui ajoute des déplacements de camions. Le bassin étant peu végétalisé, l’absorption des nitrates par les plantes et les algues contribue peu à l’épuration. Le traitement technique et le renouvellement de l’eau compensent cette faible régulation naturelle. **L’eau de mer usée doit être traitée avant son rejet vers le réseau d’eaux usées de la métropole.**
 
 ### Q2.8
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -160,7 +161,7 @@ Pour la course de **1 000 mm**, le modèle d'alésage 100 mm est insuffisant. L'
 
 Le mécanisme reproduit seulement le **tangage**. En mer, un navire peut connaître trois translations, le pilonnement, l'embardée et le cavalement, ainsi que trois rotations, le lacet, le tangage et le roulis. La reproduction du mouvement réel complet est donc partielle.
 
-La fonction recherchée est de faire **ressentir les sensations d'une tempête sur un bateau**. Le tangage est perceptible et se combine avec la vidéo de mer agitée, le vent, les paquets d'eau sur les hublots, les éclairs et le tonnerre. L'attraction remplit cette fonction par l'association du mouvement et de la mise en scène.
+La fonction recherchée est de faire **ressentir les sensations d'une tempête sur un bateau**. Le tangage est perceptible et se combine avec la vidéo de mer agitée, le vent, les paquets d'eau sur les hublots, les éclairs et le tonnerre. L'attraction remplit **en partie** cette fonction : la mise en scène renforce l'effet, mais le mouvement se réduit au seul tangage.
 
 ## Partie 2 — Étude du bassin des mérous et murènes (Méditerranée)
 
@@ -203,7 +204,7 @@ La capacité affichée de la citerne est de $38{,}33\,\mathrm{m^3}$. Pour estime
 
 $$\frac{V_{\mathrm{hebdo}}}{V_{\mathrm{citerne}}}=\frac{115}{38{,}33}$$
 
-Ce quotient est très proche de 3. Le corrigé source traite la capacité affichée comme une valeur arrondie et retient **trois livraisons par semaine**.
+Ce quotient est très proche de 3. La capacité affichée est traitée comme une valeur arrondie, et l'on retient **trois livraisons par semaine**.
 
 Pour chaque livraison, le camion parcourt 10 km à l'aller et 10 km au retour.
 
@@ -365,7 +366,7 @@ Le matériel à employer pour remplir cette fonction dans le bassin A3 est **une
 
 L'alimentation est triphasée. On utilise donc le tracé des pompes **AV triphasées**. Sur le graphique, on reporte le débit demandé, **$30\,\mathrm{m^3\,h^{-1}}$**, en abscisse et la HMT de **$2{,}5\,\mathrm m$** en ordonnée. À ce débit, la courbe de l'AV 250 passe au-dessus de la hauteur demandée. Les autres modèles triphasés représentés ont un domaine de débit inférieur. On retient donc **l'AV 250 triphasée, 400 V, référence 58 50 210**.
 
-Le repère $29\,\mathrm{m^3\,h^{-1}}$ tracé sur la figure du corrigé source se lit comme une annotation graphique. La valeur à employer pour le choix reste le débit de $30\,\mathrm{m^3\,h^{-1}}$ fixé par l'énoncé.
+La valeur à employer pour le choix reste le débit de $30\,\mathrm{m^3\,h^{-1}}$ fixé par l'énoncé.
 
 > [!METHODE]
 > Pour sélectionner une pompe, associer le débit à la hauteur exigée. Une valeur de débit maximal annoncée pour la série seule ne suffit pas. Dans une étude plus poussée, le point de fonctionnement réel se trouve à l'intersection de la courbe de la pompe avec celle du réseau hydraulique.
@@ -404,7 +405,7 @@ $$\eta_v=\frac{\Phi_v}{P_{\mathrm{abs}}}$$
 
 La carte de la **surface de l'eau** du DT11 indique un maximum de **5 760** et un minimum de **162**, tous deux donnés en **lm** par le dossier. L'unité de l'éclairement au sens photométrique est le lux, c'est-à-dire le lumen par mètre carré. On conserve ici l'unité portée par le document pour le relevé.
 
-Les deux extrêmes concernent des zones différentes de la même surface. La profondeur du bassin, $2{,}25\,\mathrm m$, intervient dans une autre comparaison. Au cours de sa propagation, une partie de la lumière est absorbée ou diffusée par l'eau. Le fond reçoit donc moins de lumière que la surface.
+Les deux extrêmes concernent des zones différentes de la même surface. Ces relevés sont faits à la surface, à $2{,}25\,\mathrm m$ au-dessus du fond. Au cours de sa propagation, une partie de la lumière est absorbée ou diffusée par l'eau. Le fond reçoit donc moins de lumière que la surface.
 
 Les zones éclairées améliorent l'observation des poissons. Les zones d'ombre contribuent à reproduire la diversité des conditions du milieu naturel et offrent des possibilités de retrait aux poissons.
 
