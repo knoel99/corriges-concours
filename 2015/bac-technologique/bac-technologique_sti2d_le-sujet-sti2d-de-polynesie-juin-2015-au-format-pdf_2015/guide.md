@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-sti2d-de-polynesie-juin-2015-au-format-pdf_2015/guide.md) |
 
 ## Présentation du sujet
 
@@ -50,7 +51,7 @@ Les deux navires sont **amphidromes**. Leur avant et leur arrière sont symétri
 
 #### Solution
 
-Le « Ferry-boat » reprend **les proportions et les dimensions du « César », sa silhouette symétrique, ses couleurs, la forme de son toit et ses grandes surfaces vitrées**. Le contraste entre la coque claire et le bandeau sombre des baies reste visible sur les deux photographies. Les matériaux peuvent donc changer tout en préservant l’apparence d’ensemble.
+Le « Ferry-boat » reprend **les proportions et les dimensions du « César », sa silhouette symétrique, ses couleurs, la forme de son toit et ses grandes surfaces vitrées**. Les photographies illustrent ces correspondances. Les matériaux peuvent donc changer tout en préservant l’apparence d’ensemble.
 
 ### Q3
 
