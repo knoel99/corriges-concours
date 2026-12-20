@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-sujet_2015/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0b689df18bc2e0718847f725027a1a8df0f19d91#diff-f498a556fdf953d583cf5c99a898fc5762a8ddde1ccfbcea1355358085857cda) |
 
 ## Présentation du sujet
 
