@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-production-corrige-2017_2017/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63bbfce68b834e9172a9f51f45d673f8ffc1d54f#diff-62db0f20b057b48ec7565ee35c76aa466df8eaf55b5f3affc781685e808ac592) |
 
 ## Présentation du sujet
 
