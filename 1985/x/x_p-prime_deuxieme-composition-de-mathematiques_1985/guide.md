@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_p-prime_deuxieme-composition-de-mathematiques_1985/guide.md) |
 
 ## Présentation du sujet
 
@@ -177,12 +178,12 @@ On note $\alpha_n$ la suite des exposants et $S_N(x)$ la somme pondérée jusqu'
 La positivité donne $S_N(x)\le S(x)$ pour tout $N$. Quand $x\to0^+$, cette inégalité donne à $N$ fixé
 
 $$
-S_N(0)\le \ell.
+S_N(0)\le \beta.
 $$
 
-La série de terme $u_n$ converge donc, et sa somme $S$ vérifie $S\le\ell$.
+La série de terme $u_n$ converge donc, et sa somme $S$ vérifie $S\le\beta$.
 
-Comme $\alpha_n\ge 0$, on a $S(x)\le S$ pour tout $x>0$. En passant à la limite, on obtient $\ell\le S$. **La somme vaut donc $\ell$.**
+Comme $\alpha_n\ge 0$, on a $S(x)\le S$ pour tout $x>0$. En passant à la limite, on obtient $\beta\le S$. **La somme vaut donc $\beta$.**
 
 > [!METHODE]
 > Les sommes partielles ordinaires croissent avec leur nombre de termes. On les majore d'abord par le passage à la limite en $x$ sur une somme finie. Ensuite seulement on utilise la somme de la série ordinaire pour contrôler la série pondérée. Cet ordre de preuve évite de présupposer la convergence à établir.
