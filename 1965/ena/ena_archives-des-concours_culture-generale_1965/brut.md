@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1965/ena/ena_archives-des-concours_culture-generale_1965/brut.md) |
 
 **Premier concours — La liberté et l’égalité vous paraissent-elles compatibles dans le monde actuel ?**
 
@@ -52,7 +53,7 @@ Au-dehors, la décolonisation retire à des États européens une autre préroga
 
 Ce serait cependant mal compter la puissance que de porter seulement au passif des États les compétences qu’ils exercent désormais en commun. Par le traité de Paris de 1951, la France, la République fédérale d’Allemagne, l’Italie et les trois pays du Benelux ont soumis le charbon et l’acier à des règles communes. Pour la France et l’Allemagne fédérale, l’accès à des ressources essentielles cesse ainsi de dépendre de la prétention de chacune à contrôler celles de l’autre. Avec la Communauté économique européenne, instituée à Rome en 1957, l’enjeu devient aussi extérieur. Dans les négociations tarifaires du GATT ouvertes à Genève en 1964, les Six peuvent négocier l’accès à un marché en voie d’unification. Pour leur interlocuteur, une concession portant sur ce marché a plus de prix qu’un abaissement isolé de droits de douane. Une discipline acceptée entre voisins se traduit au-dehors par un pouvoir de négociation.
 
-À Genève encore, le laboratoire du CERN illustre une autre manière de compter dans le monde. Le synchrotron à protons entré en service en 1959 met à la disposition des chercheurs un instrument dont la charge est partagée entre plusieurs pays. Cette Europe scientifique comprend le Royaume-Uni, qui n’appartient pas à la CEE. On rencontre donc, dans la même ville, une Europe qui négocie et une Europe qui cherche : elles n’ont pas les mêmes membres. Aucune n’a reçu mandat de décider d’une politique étrangère pour le continent. En écartant en 1954 le projet de Communauté européenne de défense, l’Assemblée nationale française avait déjà marqué la distance entre l’acceptation de règles économiques communes et celle d’engagements militaires communs.
+Aux portes de Genève encore, le laboratoire du CERN illustre une autre manière de compter dans le monde. Le synchrotron à protons entré en service en 1959 met à la disposition des chercheurs un instrument dont la charge est partagée entre plusieurs pays. Cette Europe scientifique comprend le Royaume-Uni, qui n’appartient pas à la CEE. On rencontre donc, à quelques kilomètres de distance, une Europe qui négocie et une Europe qui cherche : elles n’ont pas les mêmes membres. Aucune n’a reçu mandat de décider d’une politique étrangère pour le continent. En écartant en 1954 le projet de Communauté européenne de défense, l’Assemblée nationale française avait déjà marqué la distance entre l’acceptation de règles économiques communes et celle d’engagements militaires communs.
 
 * * *
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1965/ena/ena_archives-des-concours_culture-generale_1965/guide.md) |
 
 **Premier concours — La liberté et l’égalité vous paraissent-elles compatibles dans le monde actuel ?**
 
@@ -96,6 +97,7 @@ On établit d’abord pourquoi une liberté commune présuppose l’égalité et
 | Boycottage des autobus de Montgomery, Alabama, 1955-1956 | Les intéressés peuvent agir collectivement contre une règle inégalitaire. | I.2 : ne pas confondre cette lutte locale et la loi fédérale de 1964. |
 | Jean-Jacques Rousseau, *Du contrat social*, 1762, livre II, chapitre XI | Le degré d’inégalité pertinent est celui qui compromet l’indépendance personnelle. | II.1 : interpréter le contrat, sans prêter à Rousseau un projet d’identité des fortunes. |
 | Alexis de Tocqueville, *De la démocratie en Amérique*, second tome, 1840 | L’égalité des conditions peut s’accompagner de passivité politique devant un pouvoir tutélaire. | II.2 : exposer un risque, non une fatalité. |
+| Fermeture de la frontière à Berlin, août 1961 | Une promesse d’émancipation s’éprouve à une liberté précise : celle de quitter le territoire. | II.2 : en tirer un critère, sans faire du mur la conséquence logique de l’égalité. |
 | Ordonnance française du 4 octobre 1945 ; Conseil d’État, *Barel*, 28 mai 1954 | Une garantie sociale réduit une dépendance matérielle ; un recours protège contre l’arbitraire politique. | III : distinguer la ressource dont on dispose et la procédure qui permet de défendre un droit. |
 
 ## Introduction et conclusion rédigées
@@ -105,7 +107,7 @@ On établit d’abord pourquoi une liberté commune présuppose l’égalité et
 
 #### Solution
 
-**Introduction.** Aux États-Unis, le *Civil Rights Act* du 2 juillet 1964 interdit notamment aux hôteliers auxquels il s’applique de refuser un voyageur en raison de sa couleur. Il restreint une faculté du propriétaire ; il rend pourtant au voyageur la liberté fort ordinaire de choisir où passer la nuit. Laquelle de ces deux libertés faudrait-il défendre contre l’égalité ? Être libre, c’est pouvoir conduire sa vie et participer aux affaires communes sans dépendre d’une volonté arbitraire. Or être l’égal d’autrui peut signifier posséder les mêmes droits, avoir une possibilité comparable d’en user, ou encore disposer des mêmes biens. Ces exigences ne sont pas équivalentes. L’égalité donne aux libertés leur caractère de droits communs ; mais ni le libre jeu des intérêts ni le nivellement des conditions n’en assurent l’exercice. Reste à savoir quelle action publique peut le garantir.
+**Introduction.** Aux États-Unis, le *Civil Rights Act* du 2 juillet 1964 interdit notamment aux hôteliers auxquels il s’applique de refuser un voyageur en raison de sa couleur. Il restreint une faculté du propriétaire ; il rend pourtant au voyageur la liberté fort ordinaire de choisir où passer la nuit. Laquelle de ces deux libertés faudrait-il défendre contre l’égalité ? Être libre, c’est pouvoir conduire sa vie et participer aux affaires communes sans dépendre d’une volonté arbitraire. Or être l’égal d’autrui peut signifier posséder les mêmes droits, avoir une possibilité comparable d’en user, ou encore disposer des mêmes biens. Ces exigences ne sont pas équivalentes. Dans un monde où les régimes politiques se distinguent volontiers par la valeur qu’ils proclament servir d’abord, il importe de juger sur les institutions plutôt que sur les devises. L’égalité donne aux libertés leur caractère de droits communs ; mais ni le libre jeu des intérêts ni le nivellement des conditions n’en assurent l’exercice. Reste à savoir quelle action publique peut le garantir.
 
 **Conclusion.** La liberté et l’égalité me paraissent donc compatibles, à condition que l’une ne serve pas de dispense à l’autre. L’égalité des droits et certaines garanties matérielles protègent la liberté contre la dépendance ; les libertés de choisir, de s’associer et de contester empêchent que cette protection ne tourne à la tutelle. L’épreuve décisive n’est pas de savoir si tous ont obtenu la même chose, mais si celui qui a le moins conserve le pouvoir de dire non, y compris à l’État qui lui vient en aide.
 
