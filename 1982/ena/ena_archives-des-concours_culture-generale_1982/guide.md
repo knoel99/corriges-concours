@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1982/ena/ena_archives-des-concours_culture-generale_1982/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/517d22b9f33a34055894ca964869afa0e2591be9#diff-37746739ab7a66ea3332fc1d8a8d8c28ec0e969cdacee35ca3f6842b6cb46bf5) |
 
 ## Présentation du sujet
 

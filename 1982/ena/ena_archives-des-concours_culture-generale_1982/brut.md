@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1982/ena/ena_archives-des-concours_culture-generale_1982/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/517d22b9f33a34055894ca964869afa0e2591be9#diff-62ac5484fe4cc97e8261a5fef541f21b60717060828bf6e9a9bd24c51200f6f6) |
 
 *Premier concours externe — L’irrationnel dans les sociétés contemporaines.*
 
