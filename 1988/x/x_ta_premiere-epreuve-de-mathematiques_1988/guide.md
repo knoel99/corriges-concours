@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_ta_premiere-epreuve-de-mathematiques_1988/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93729269aef6f6e96a6c70344a9d808ca617be3f#diff-241c998fc6d9f3130efbfa272ce1b54dfb3427a33efd2cd79ec3666141b8f1f6) |
 
 ## Présentation du sujet
 
