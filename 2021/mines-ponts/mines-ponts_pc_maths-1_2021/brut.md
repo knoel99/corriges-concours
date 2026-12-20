@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_pc_maths-1_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63938170cc985217a7596d463538ec9df03cc5b6#diff-bcb9bc24ca4ee9b1828cc954048310e214a2c79b1497825a530a29ce1453c99c) |
 
 ## Présentation du sujet
 
