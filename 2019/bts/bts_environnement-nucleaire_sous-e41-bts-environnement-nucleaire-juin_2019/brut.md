@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_environnement-nucleaire_sous-e41-bts-environnement-nucleaire-juin_2019/brut.md) |
 
 ## Présentation du sujet
 
-La sous-épreuve U4.1 « Pré-étude et modélisation » dure quatre heures et a un coefficient de 3. Elle étudie le remplacement d’un générateur de vapeur dans un centre nucléaire de production d’électricité. Une machine orbitale et un sas ventilé sont prévus pour chacune des deux branches du circuit primaire à découper. Les sept parties portent sur le transformateur d’appoint, la protection contre un point chaud, la dosimétrie, le bruit, la ventilation du sas et les contrôles de contamination.
+La sous-épreuve U4.1 « Pré-étude et modélisation » dure quatre heures et a un coefficient de 3. Elle étudie le remplacement d’un générateur de vapeur dans un centre nucléaire de production d’électricité. Une machine orbitale et un sas ventilé sont prévus pour chacune des deux branches du circuit primaire à découper. Les sept parties portent sur le transformateur d’appoint, la distribution triphasée, la protection contre un point chaud, la dosimétrie, le bruit, la ventilation du sas et les contrôles de contamination.
 
 ## Partie 1 — Contrôle de dimensionnement du transformateur d’appoint
 
@@ -42,7 +43,7 @@ $$\boxed{\eta_d\simeq 79{,}0\ \%}$$
 
 #### Solution
 
-Pour retrouver le bilan demandé en Q1.5, on prend les $55\ \mathrm{kW}$ indiqués comme puissance moteur à l’annexe 3 pour la puissance active absorbée. Le facteur de puissance vaut $\cos\varphi_m=0{,}92$.
+L’annexe 3 indique une « puissance moteur » de $55\ \mathrm{kW}$. On la prend ici comme puissance active absorbée, la lecture qui redonne les $116\ \mathrm{kW}$ de la question 1.5. Le facteur de puissance vaut $\cos\varphi_m=0{,}92$.
 
 $$\boxed{P_m=55\ \mathrm{kW}}$$
 
@@ -86,7 +87,7 @@ $$\boxed{S_t\simeq126\ \mathrm{kVA}}$$
 
 #### Solution
 
-Dans le modèle de dimensionnement du sujet, les deux chantiers représentent 60 % du besoin apparent total. La puissance nominale minimale, coefficient de sécurité compris, est donc
+L’énoncé exprime cette part en besoin énergétique. On la traite ici comme une part du besoin apparent total, hypothèse de dimensionnement non écrite dans le sujet : les deux chantiers représentent 60 % du besoin apparent total. La puissance nominale minimale, coefficient de sécurité compris, est donc
 
 $$S_{\min}=1{,}5\,\frac{S_t}{0{,}60}$$
 
@@ -123,6 +124,9 @@ $$\Delta m=27m_p+32m_n-m_{\mathrm{Co}}$$
 $$\Delta m=(27\times1{,}007277+32\times1{,}008665-58{,}93319)\ \mathrm u$$
 
 $$\boxed{\Delta m\simeq0{,}54057\ \mathrm u}$$
+
+> [!PIEGE]
+> Le sujet appelle $58{,}93319$ u « masse du noyau », mais cette valeur est en réalité celle de l’atome de $^{59}\mathrm{Co}$, électrons compris. Avec la masse nucléaire, soit $58{,}93319-27\times0{,}00054858\approx58{,}91838$ u, on obtient $\Delta m\approx0{,}55538$ u, $E_\ell\approx517$ MeV, soit environ $8{,}77$ MeV par nucléon. Le corrigé suit l’énoncé.
 
 ### Q2.1.4
 
@@ -459,7 +463,9 @@ $$V_{\mathrm{SAS}}\frac{\mathrm dC}{\mathrm dt}=-Q_V C$$
 
 $$C(t)=C(0)\exp\!\left(-\frac{Q_Vt}{V_{\mathrm{SAS}}}\right)$$
 
-Pour $t=0{,}50\ \mathrm h$, le rapport $Q_Vt/V_{\mathrm{SAS}}$ vaut environ $7{,}08$.
+Avec $C(0)=61\,000\ \mathrm{Bq\,m^{-3}}$ (mesure de fin de découpe) et $t=0{,}50\ \mathrm h$, le rapport $Q_Vt/V_{\mathrm{SAS}}$ vaut environ $7{,}08$.
+
+$$C(0{,}50\ \mathrm h)\simeq61\,000\,\mathrm e^{-7{,}08}\ \mathrm{Bq\,m^{-3}}$$
 
 $$\boxed{C(0{,}50\ \mathrm h)\simeq51\ \mathrm{Bq\,m^{-3}}}$$
 
