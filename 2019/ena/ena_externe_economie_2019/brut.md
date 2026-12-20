@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_externe_economie_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8b73dc64a2a98f4b9e89bb8469bf95c20e568a24#diff-4504b96cc9d45902bba6bb60ba4ee89ea7e47d9aef6a231db20a30cbd8635ee6) |
 
 **Problématique** : Comment les pouvoirs publics peuvent-ils utiliser leur capacité d’emprunt pour stabiliser l’activité et financer l’avenir, sans que le refinancement de leur dette ou la prise en charge de pertes privées ne finisse par leur dicter leurs choix ?
 
