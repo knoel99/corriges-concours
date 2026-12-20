@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/personnels-de-direction/personnels-de-direction_interne_sujet-de-l-preuve-crite-du-concours-interne-de-personnels-de-direction-de-2021-474551_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cfdf41b5eaf311ab3b60ecd255f4d3d523814ac7#diff-8c0316671be4c0ece8a79f0083159e808f51f58ee0777462d84558ce7c8611e3) |
 
 ## Présentation du sujet
 
