@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-montage-2017-sujet_2017/guide.md) |
 
 ## Présentation du sujet
 
@@ -119,7 +120,7 @@ Les mesures se rapportent à 2 000 lx, 3 200 K et une cible de réflectance 89,9
 
 #### Solution
 
-L’annexe 1 donne **62 dB** pour l’AJ-PX5000G et l’annexe 2 **59 dB** pour l’AG-HPX610, avec le renvoi au mode LOW LIGHT. Le rapport le plus élevé correspond au bruit le plus faible à signal égal. **L’AJ a l’avantage de 3 dB sur les valeurs publiées.**
+L’annexe 1 donne **62 dB** pour l’AJ-PX5000G et l’annexe 2 **59 dB** pour l’AG-HPX610, les deux valeurs étant relevées en mode standard. Le rapport le plus élevé correspond au bruit le plus faible à signal égal. **L’AJ a l’avantage de 3 dB sur les valeurs publiées.**
 
 Pour des amplitudes efficaces, le rapport en décibels vaut $20\log_{10}(S/B)$. À signal utile égal, les 3 dB d’écart correspondent à un rapport d’amplitudes de bruit d’environ $10^{3/20}$, soit 1,41. Le gain de sensibilité d’un mode de prise de vues peut s’accompagner de davantage de bruit.
 
@@ -690,7 +691,7 @@ Pour cette référence, Avid précise aussi qu’une mémoire prévue pour 2 133
 
 #### Solution
 
-Les **32 Go** installés correspondent à la configuration standard Avid de huit barrettes de 4 Go. La fiche HP annonce **jusqu’à 1 To de DDR4 ECC** pour la Z840. Elle indique huit logements mémoire avec un processeur et seize avec deux. Les 32 Go ne constituent donc pas le plafond de la gamme.
+Les **32 Go** installés correspondent à la configuration standard Avid de huit barrettes de 4 Go. Elle vise deux processeurs (annexe 13) ; avec un seul, comme le décrit l’énoncé, elle n’est pas prévue. La fiche HP annonce **jusqu’à 1 To de DDR4 ECC** pour la Z840. Elle indique huit logements mémoire avec un processeur et seize avec deux. Les 32 Go ne constituent donc pas le plafond de la gamme.
 
 Davantage de RAM permet de conserver plus d’images, de tampons et de données d’effets en mémoire et de **réduire les échanges avec le disque** lorsque les applications saturent la mémoire disponible.
 
