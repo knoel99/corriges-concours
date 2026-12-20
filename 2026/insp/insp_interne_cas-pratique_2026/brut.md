@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/327653e4e8adb78a7dbbc897d67af1b7b2c062fb#diff-77ec90d50bb256b814592fbe1ad212df6f491ed8a67e4bcee99cdfe60d8bf6fb) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/insp/insp_interne_cas-pratique_2026/brut.md) |
 
 **Ministère X — Secrétariat général**
 
@@ -22,7 +23,7 @@ L’audit de la direction de la modernisation administrative, les entretiens ré
 | Dimension | Éléments qui commandent la décision |
 |---|---|
 | Atouts | Les agents restent attachés aux missions ; les réseaux savent traiter de forts volumes et ont déjà mutualisé certaines activités. Plus de 80 correspondants RH sont identifiés ; la feuille de route est validée. |
-| Faiblesses | Sur 47 processus, 19 sont lourds ; un recrutement contractuel peut comporter 18 validations. Les outils imposent des ressaisies ; la DNUM relève 21 % d’incohérences dans les données. L’audit des mobilités de 2024-2025 relève un délai moyen de mutation de 6,5 mois et un taux d’abandon de 18 %. |
+| Faiblesses | Le pilotage est éclaté entre DRH, DNUM, DAF et réseaux, sans doctrine RH partagée. Sur 47 processus, 19 sont lourds ; un recrutement contractuel peut comporter 18 validations. Les outils imposent des ressaisies ; la DNUM relève 21 % d’incohérences dans les données. L’audit des mobilités de 2024-2025 relève un délai moyen de mutation de 6,5 mois et un taux d’abandon de 18 %. |
 | Opportunités | Les expériences interministérielles permettent de reprendre des solutions éprouvées : déployer par étapes, former les managers, imposer des règles communes. Le FTAP et le programme 352 ouvrent des possibilités de cofinancement. |
 | Menaces | À cinq ans, 11 200 départs en retraite sont prévus, dont 3 900 dans les filières RH et support. La concurrence du privé sur les métiers numériques et la baisse de 1,1 % du plafond d’emplois en 2027 réduisent les possibilités de remplacement. La fatigue des équipes menace la continuité pendant la transition. |
 
@@ -32,7 +33,7 @@ L’audit de la direction de la modernisation administrative, les entretiens ré
 
 **Simplification et déconcentration.** La DRH et les pilotes réécriront trois circuits : mobilité interne, recrutement contractuel, positions statutaires. Pour chacun, une fiche accessible aux agents précisera pièces utiles, décideur, délai annoncé et voie de contact. Pour une mobilité ordinaire au sein du réseau, un dossier unique sera instruit localement ; l’autorité habilitée décidera et notifiera sans nouvel examen central. Le recrutement restera soumis à la disponibilité du poste et des crédits. Une matrice validée juridiquement fixera pour chaque acte le signataire, ses limites et les cas réservés à la centrale, notamment les arbitrages entre réseaux. Le contrôle exhaustif redondant sera remplacé par un contrôle ciblé a posteriori ; les contrôles préalables obligatoires seront maintenus.
 
-**Transformation numérique.** La DRH définira les usages ; la DNUM construira un référentiel unique agents/postes, réutilisable sans ressaisie et interopérable avec les systèmes budgétaires et métiers. Avec 1 600 jours-personnes mobilisables sur les 4 000 recensés, priorité à la gestion administrative et à la paie, aux postes, aux mobilités et recrutements prioritaires, ainsi qu’au portail manager dans sa version essentielle. Les maquettes serviront à vérifier l’usage avant développement. La DNUM prévoira habilitations par rôle, respect du RGPD, nettoyage des doublons, rapprochement des résultats de paie et possibilité de retour au système antérieur. Aucun outil local ne sera retiré avant validation de la reprise de ses données et du service rendu.
+**Transformation numérique.** La DRH définira les usages ; la DNUM construira un référentiel unique agents/postes, réutilisable sans ressaisie et interopérable avec les systèmes budgétaires et métiers. Avec 1 600 jours-personnes mobilisables sur les 4 000 recensés, priorité à la gestion administrative et à la paie, aux postes, aux mobilités et recrutements, ainsi qu’au portail manager dans sa version essentielle. Les maquettes serviront à vérifier l’usage avant développement. La DNUM prévoira habilitations par rôle, respect du RGPD, nettoyage des doublons, rapprochement des résultats de paie et possibilité de retour au système antérieur. Aucun outil local ne sera retiré avant validation de la reprise de ses données et du service rendu.
 
 * * *
 
@@ -48,7 +49,7 @@ Les deux réseaux appliqueront un protocole commun sans être classés l’un pa
 
 | Échéance | Livrable et décision |
 |---|---|
-| Décembre 2026 | Vérifier la désignation et la disponibilité des référents, les acquis du séminaire de novembre, les supports et l’installation des outils d’essai. Arrêter les mesures de départ, les critères de succès et les règles de repli. |
+| Décembre 2026 | Vérifier la désignation et la disponibilité des référents, les acquis du séminaire de novembre, les supports et l’installation des outils d’essai. Fixer les mesures de référence, les critères de succès et les règles de repli. |
 | Janvier 2027 | Lancement officiel et activation du PMO le 1er ; début des essais le 2. Proposer au ministre une présentation du schéma d’organisation cible et du plan triennal. Ouvrir l’assistance juridique, la hotline SIRH et l’espace documentaire. |
 | 15 février et mars | Premier retour d’expérience le 15 février. La DAF chiffre dès février les besoins pour le PLF 2028. Pour l’arbitrage ministériel de mars : doctrine de délégation, cartographie et architecture cible, maquettes, plan de migration, calendrier de développement et budget rapproché. |
 | Avril et juin | Bilan intermédiaire en avril et correction des circuits ; bilan final en juin. Installer au niveau ministériel les responsabilités, la doctrine et le tableau de bord communs ; décider pour chaque mesure de poursuivre, modifier ou arrêter. |
