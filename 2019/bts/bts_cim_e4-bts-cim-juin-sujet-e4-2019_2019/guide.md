@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e4-bts-cim-juin-sujet-e4-2019_2019/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4b29b72867851813583659a895e9bea218ec81dc#diff-9b4e12115913f1cce67b22089f2de28bfcd9b88f285dcb442395b7f164a79e23) |
 
 ## Présentation du sujet
 
