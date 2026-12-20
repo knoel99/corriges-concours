@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_anglais-theme-lyon_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -34,7 +35,7 @@ Their parents had long since traded the old mansions of pink stone, ramshackle a
 
 But they had not relinquished their claim to the city. They had turned their family homes into shopping arcades, multi-storey car parks, cinemas, ice-cream parlours or restaurants serving steaks grilled *gaucho*-style.
 
-In the heart of this crumbling city, amid these potholed streets, these open sewers, Don Thomas had founded the Emporio, a centre for research and higher education devoted to the humanities and the pursuit of knowledge.
+In the heart of this crumbling city, amid these potholed streets, these open sewers, Don Thomas had founded the Emporio, a centre for research and higher education devoted to the human sciences and the pursuit of knowledge.
 
 Thomas Moises was not born into any of those great families of strawberry farmers and avocado growers who held the whole Valley in their hands. He was the last scion of a long line of scholars and local dignitaries who had supplied the State with judges, schoolmasters and parish priests, and who had managed to weather wars and revolutions and keep power at arm’s length. He came not from the Valley but from Quitupan, a mountain village at the headwaters of the Tepalcatepec River.
 
@@ -48,7 +49,7 @@ The first time I met him, in his office at the Emporio, I was received with a ki
 
 **Les noms de famille.** Après *the*, le pluriel du patronyme désigne les membres de la famille. On ajoute *-s* à *Escalante* et *-es* à *Olmos*, qui se termine déjà par un *s*. L’apostrophe de *the Escalantes’ house* marquerait le possessif. La liste reste une phrase nominale ouverte sur les points de suspension.
 
-**La construction absolue.** Dans *the gleaming bodywork emblazoned with flames* et *his small feet shod in immaculately polished black shoes*, chaque participe a son propre sujet. Pour retrouver ce lien, rétablir au brouillon deux propositions complètes, *the bodywork was emblazoned* et *his small feet were shod*. *Shod* est le participe passé de *shoe*, « chausser ».
+**La construction absolue.** Dans les deux constructions absolues, *emblazoned* a pour sujet *the gleaming bodywork* et *shod* a pour sujet *his small feet*. Pour retrouver ce lien, rétablir au brouillon deux propositions complètes, *the bodywork was emblazoned* et *his small feet were shod*. *Shod* est le participe passé de *shoe*, « chausser ».
 
 > [!METHODE]
 > Réduire la phrase des villas à *Their parents had traded the old mansions for villas*. Dans *trade A for B*, on cède A et on obtient B. Rattacher *ramshackle and magnificent* aux anciennes demeures. Après *for*, laisser la liste courir jusqu’à *a heart, a guitar, a strawberry*. La fraise qui a fait la fortune des familles finit par donner sa forme à une piscine.
@@ -69,4 +70,4 @@ The first time I met him, in his office at the Emporio, I was received with a ki
 
 ## Bilan
 
-Vérifier les changements de génération et de temps avec le français sous les yeux. Puis lire en anglais la deuxième phrase et celle du costume. La même construction fait briller les carrosseries et les souliers. L’accumulation des motifs peints sur les voitures amuse. Le soin apporté à une paire de chaussures émeut.
+Vérifier les changements de génération et de temps avec le français sous les yeux. Puis lire en anglais la deuxième phrase et celle du costume. La même construction fait briller les carrosseries et les souliers. L’accumulation des motifs sur les carrosseries amuse. Le soin apporté à une paire de chaussures émeut.
