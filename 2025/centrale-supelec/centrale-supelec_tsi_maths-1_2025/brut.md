@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93988a5004e8cb70ace516ad5d0b7ab1d8d608d3#diff-430dcb0206b13a5dd0c95758e89a0f39dd920e4b8bc878959a603e9b9d04f0d5) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_maths-1_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -49,7 +50,7 @@ $$\boxed{\|u+v\|\le\|u\|+\|v\|}$$
 ### Q4
 #### Solution
 
-Appliquée à $u=(u+v)-v$, l’inégalité triangulaire donne $\|u\|-\|v\|\le\|u+v\|$. En échangeant $u$ et $v$, on obtient la majoration de la différence opposée. Ainsi,
+Appliquée à $u=(u+v)-v$, l’inégalité triangulaire donne $\|u\|-\|v\|\le\|u+v\|$, car $\|-v\|=\|v\|$ d’après Q1. En échangeant $u$ et $v$, on obtient la majoration de la différence opposée. Ainsi,
 $$\boxed{\big|\,\|u\|-\|v\|\,\big|\le\|u+v\|}$$
 
 ### II – Tout minimum est un point critique
@@ -160,7 +161,7 @@ Le dernier membre tend vers $+\infty$ lorsque $\|(x,y)\|\to+\infty$. Avec la con
 ### Q17
 #### Solution
 
-En un minimum, les deux dérivées de Q15 sont nulles. Posons $w_i=n_i/d_i>0$. L’équation en $y$ s’écrit $(w_1+w_2)y=0$, donc $y=0$. L’équation en $x$ donne
+En un minimum, les deux dérivées de Q15 sont nulles d’après Q6. Posons $w_i=n_i/d_i>0$. L’équation en $y$ s’écrit $(w_1+w_2)y=0$, donc $y=0$. L’équation en $x$ donne
 $$x=\frac{w_1x_1+w_2x_2}{w_1+w_2}.$$
 Cette moyenne à poids strictement positifs est strictement comprise entre les abscisses distinctes $x_1$ et $x_2$. **$M$ appartient donc au segment $[M_1M_2]$ et est distinct de ses extrémités.**
 
@@ -359,7 +360,7 @@ Ainsi un minimum impose aussi la positivité de $M$. Réciproquement, pour $M$ p
 
 D’après Q21, la hauteur du plan tangent au-dessus de $u$ est
 $$\boxed{z(u)=f(u_n)+\langle\nabla f(u_n)\mid u-u_n\rangle}$$
-Posons $g=\nabla f(u_n)\ne 0$. Pour $\|w\|=1$, on a
+Posons $g=\nabla f(u_n)\ne 0$. Pour $\|w\|=1$, l’inégalité de Cauchy-Schwarz donne $\langle g\mid w\rangle\ge-\|g\|$. Comme $r>0$,
 $$
 \begin{aligned}
 z(u_n+rw)&=f(u_n)+r\langle g\mid w\rangle\\

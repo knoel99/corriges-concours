@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93988a5004e8cb70ace516ad5d0b7ab1d8d608d3#diff-9bddb3f36e3bc07c9675c1b5c04c8396a1601d75dcdaa1eabdeedb6786923790) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_maths-1_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -77,7 +78,9 @@ La racine carrée est croissante sur $[0,+\infty[$ ; on obtient **l’inégalit�
 
 #### Solution
 
-Dans l’identité $u=(u+v)+(-v)$, l’inégalité triangulaire donne $\|u\|\le\|u+v\|+\|v\|$. En isolant $\|u+v\|$, on obtient la minoration par $\|u\|-\|v\|$. L’identité $v=(u+v)+(-u)$ fournit la minoration par $\|v\|-\|u\|$. Or le maximum d’un réel et de son opposé est sa valeur absolue. Donc
+Dans l’identité $u=(u+v)+(-v)$, l’inégalité triangulaire donne $\|u\|\le\|u+v\|+\|-v\|$, et $\|-v\|=\|v\|$ d’après Q1. En isolant $\|u+v\|$, on obtient la minoration par $\|u\|-\|v\|$.
+
+L’identité $v=(u+v)+(-u)$ fournit de même la minoration par $\|v\|-\|u\|$. Or le maximum d’un réel et de son opposé est sa valeur absolue. Donc
 $$\boxed{\|u+v\|\ge\big|\,\|u\|-\|v\|\,\big|}$$
 
 > [!METHODE]
@@ -227,9 +230,9 @@ Les segments du trajet sont alors normaux à $P$. Le trajet se trouve dans un pl
 
 Pour $M=(x,y,0)$, notons
 $$d_i(x,y)=\sqrt{(x-x_i)^2+y^2+z_i^2}.$$
-C’est la longueur $A_iM$. Le point $A_i$ est strictement d’un côté du plan : $z_i\ne 0$. Le radicand est donc minoré par $z_i^2>0$. La composition avec la racine carrée est de classe $C^1$ sur tout le domaine, et la somme pondérée $f=n_1d_1+n_2d_2$ également.
+C’est la longueur $A_iM$. Le point $A_i$ est strictement d’un côté du plan : $z_i\ne 0$. Le radicande est donc minoré par $z_i^2>0$. La composition avec la racine carrée est de classe $C^1$ sur tout le domaine, et la somme pondérée $f=n_1d_1+n_2d_2$ également.
 
-Pour la dérivée en $x$, le facteur $2(x-x_i)$ du radicand se divise par $2d_i$. Pour la dérivée en $y$, le numérateur correspondant est $2y$. D’où
+Pour la dérivée en $x$, la dérivée partielle $2(x-x_i)$ du radicande se divise par $2d_i$. Pour la dérivée en $y$, le numérateur correspondant est $2y$. D’où
 $$
 \begin{aligned}
 \partial_x f(x,y)&=n_1\frac{x-x_1}{d_1}+n_2\frac{x-x_2}{d_2},\\
@@ -316,7 +319,7 @@ Le sujet prend pour définition de la convexité une propriété des plans tange
 
 Si $f$ est strictement convexe et $u\ne v$, la définition donne une inégalité stricte, donc a fortiori large. Quand $u=v$, le déplacement $u-v$ est nul et les deux membres de l’inégalité de convexité valent $f(v)$. On a ainsi vérifié la **convexité pour tous les couples**.
 
-Réciproquement, si $f$ est constante, le gradient est nul et chaque inégalité de convexité est une égalité. Celle-ci ne peut être stricte, même en choisissant deux points distincts. Une fonction constante est donc un contre-exemple à la réciproque.
+Pour la réciproque, prenons $f$ constante : le gradient est nul et chaque inégalité de convexité est une égalité. Celle-ci ne peut être stricte, même en choisissant deux points distincts. Une fonction constante est donc un contre-exemple à la réciproque.
 
 ### Q21
 > [!INDICATION]
@@ -617,7 +620,7 @@ Si le test réussit, $f$ est convexe. D’après Q22, toute solution de $Mu=n$ r
 - Si $T>0$ et $p=0$, les minimiseurs forment une droite lorsque le système est compatible. Sinon, l’ensemble est vide.
 - Si $T=0$ et $p=0$, tout point de $\mathbb R^2$ convient lorsque $n=0$. Sinon, l’ensemble est vide.
 
-Dans l’avant-dernier cas, la matrice a rang un. Dans le dernier, ses deux valeurs propres sont nulles et elle est diagonalisable, donc $M=0$. Le cas $T=0$ avec $p>0$ ne peut pas se présenter pour deux valeurs propres réelles.
+Dans l’avant-dernier cas, la matrice est de rang un. Dans le dernier, ses deux valeurs propres sont nulles et elle est diagonalisable, donc $M=0$. Le cas $T=0$ avec $p>0$ ne peut pas se présenter pour deux valeurs propres réelles.
 
 > [!PIEGE]
 > Un déterminant nul n’est pas à lui seul un motif de rejet : une fonction quadratique peut avoir toute une droite de points de minimum.
@@ -637,7 +640,7 @@ Ici $M>0$ désigne une **constante de Lipschitz du gradient**, et non la matrice
 
 Notons $g_n=\nabla f(u_n)$. La hauteur du plan tangent en $u_n$ est
 $$\boxed{z(u)=f(u_n)+\langle g_n\mid u-u_n\rangle}$$
-Pour un déplacement $rw$ de longueur $r$, avec $r>0$ fixé et $w$ unitaire, cette hauteur devient $f(u_n)+r\langle g_n\mid w\rangle$. Or $\langle g_n\mid w\rangle\ge-\|g_n\|$.
+Pour un déplacement $rw$ de longueur $r$, avec $r>0$ fixé et $w$ unitaire, cette hauteur devient $f(u_n)+r\langle g_n\mid w\rangle$. Or l’inégalité de Cauchy-Schwarz donne, pour ce vecteur unitaire, $\langle g_n\mid w\rangle\ge-\|g_n\|$.
 
 Si $g_n\ne 0$, la borne inférieure est atteinte lorsque $w$ est colinéaire à $g_n$ et de sens opposé. La condition de norme impose alors
 $$\boxed{w=-g_n/\|g_n\|}$$
