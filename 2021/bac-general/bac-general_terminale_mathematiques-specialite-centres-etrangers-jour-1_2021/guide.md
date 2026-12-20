@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_mathematiques-specialite-centres-etrangers-jour-1_2021/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d9cd1ddf0ca6851eed364229d2a165bef7a24d9#diff-bef0d64aeb4115c99253da82e5eb68322b72ad4e28071f371c7cdaa36c414378) |
 
 ## Présentation du sujet
 
