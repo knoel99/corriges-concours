@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -212,7 +213,7 @@ Sur le diagramme de blocs internes DR1, les traits à repasser sont les suivants
 |---|---|---|
 | Bleu | Information de température | Consigne → tableau de commande. Sonde extérieure → carte de gestion du chauffage. Départ d’eau → sonde de départ → carte de gestion du chauffage. |
 | Vert | Matière | Entrée des granulés → silo journalier → vis de dosage → vis anti-retour de flammes → chambre de combustion. |
-| Orange ou jaune | Énergie | Chambre de combustion → échangeur de chaleur, sur la liaison « Chaleur ». |
+| Orange ou jaune (rouge dans l'énoncé complet, p. 7/36) | Énergie | Chambre de combustion → échangeur de chaleur, sur la liaison « Chaleur ». |
 
 Les ordres de rotation des vis sont des informations de commande. Le flux de chaleur suit une liaison distincte de celle des fumées chaudes.
 

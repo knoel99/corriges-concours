@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -283,7 +284,7 @@ $$
 
 Le silo ECO200P du DT5 offre, suivant son réglage, de 3,2 à 4,6 m³ et de 2,1 à 3,1 t. **Il convient dans une configuration offrant au moins 4,11 m³ et permettant de stocker 2,47 t.** Le réglage minimal serait insuffisant.
 
-Le réglage minimal ne permettrait de placer que $3{,}2\times600$ kg, soit 1 920 kg à la masse volumique du DT4. Au volume maximal, on pourrait placer $4{,}6\times600$ kg, soit 2 760 kg. Cette dernière masse satisfait le besoin saisonnier tout en restant sous la limite mécanique de 3,1 t.
+Le réglage minimal ne permettrait de placer que $3{,}2\times600$ kg, soit 1 920 kg à la masse volumique du DT4 ; la fiche DT5 indique 2,1 t pour ce même réglage. Au volume maximal, on pourrait placer $4{,}6\times600$ kg, soit 2 760 kg. Cette dernière masse couvre le besoin saisonnier et reste sous les 3,1 t de tonnage indiqués par la fiche DT5.
 
 ### Q3.5
 > [!INDICATION]
@@ -357,7 +358,7 @@ Sur le diagramme de blocs internes DR1, les traits à repasser sont les suivants
 |---|---|---|
 | Bleu | Information de température | Consigne → tableau de commande. Sonde extérieure → carte de gestion du chauffage. Départ d’eau → sonde de départ → carte de gestion du chauffage. |
 | Vert | Matière | Entrée des granulés → silo journalier → vis de dosage → vis anti-retour de flammes → chambre de combustion. |
-| Orange ou jaune | Énergie | Chambre de combustion → échangeur de chaleur, sur la liaison « Chaleur ». |
+| Orange ou jaune (rouge dans l'énoncé complet, p. 7/36) | Énergie | Chambre de combustion → échangeur de chaleur, sur la liaison « Chaleur ». |
 
 Les ordres de rotation des vis sont des informations de commande. Le flux de chaleur suit une liaison distincte de celle des fumées chaudes.
 
