@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/dnb/dnb_professionnelle_francais-25-profrdme1_2025/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/79cdd00cbabdb64318bcb788c1d823e3ebb2bd99#diff-60f987de95c986ded2413dac9412cea6849aa6ed1a3f427dbc9992db8394d5da) |
 
 ## Présentation du sujet
 
