@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_espagnol_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -20,7 +21,7 @@ Cette épreuve de quatre heures, sans dictionnaire ni outil de traduction, compo
 
 **Del alza del metro a la crisis del modelo chileno**
 
-En octubre de 2019, una subida del precio del metro de Santiago desencadena una protesta que se extiende a otras ciudades de Chile. El crecimiento y la reducción de la pobreza sustentaban la imagen de oasis en América Latina que difundía el presidente Sebastián Piñera. Los reportajes de Actualidad RT, El País y BBC News Mundo, junto con las fotografías de Reuters, muestran cómo aquella protesta lleva a cuestionar los resultados sociales del modelo chileno y la manera en que el Gobierno responde al descontento.
+En octubre de 2019, una subida del precio del metro de Santiago desencadena una protesta que se extiende a otras ciudades de Chile. El crecimiento y la reducción de la pobreza sustentaban la imagen de oasis en América Latina que difundía el presidente Sebastián Piñera. Los reportajes de Actualidad RT, El País y BBC News Mundo, junto con las fotografías de Reuters, muestran cómo aquella protesta saca a la luz las desigualdades del modelo chileno y lleva a cuestionar la respuesta del Gobierno al descontento.
 
 La redacción de Actualidad RT sitúa el comienzo de la movilización en el paso de 800 a 830 pesos en las horas punta. Los estudiantes se organizan para entrar en el metro sin pagar y, al extenderse las protestas, el cierre de las estaciones trastorna los desplazamientos por la capital. La suspensión del alza deja en pie las reclamaciones sobre el costo de la educación, los bajos salarios y las pensiones. Las fotografías de Iván Alvarado para Reuters, fechadas el 20 y el 21 de octubre, muestran los restos de autobuses calcinados y, desde lo alto en el segundo caso, a una multitud que ocupa un amplio espacio urbano.
 

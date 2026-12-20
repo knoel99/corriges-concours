@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_espagnol_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -52,7 +53,7 @@ Les quatre documents constituent le dossier de la synthèse. Le titre doit annon
 
 **Del alza del metro a la crisis del modelo chileno**
 
-En octubre de 2019, una subida del precio del metro de Santiago desencadena una protesta que se extiende a otras ciudades de Chile. El crecimiento y la reducción de la pobreza sustentaban la imagen de oasis en América Latina que difundía el presidente Sebastián Piñera. Los reportajes de Actualidad RT, El País y BBC News Mundo, junto con las fotografías de Reuters, muestran cómo aquella protesta lleva a cuestionar los resultados sociales del modelo chileno y la manera en que el Gobierno responde al descontento.
+En octubre de 2019, una subida del precio del metro de Santiago desencadena una protesta que se extiende a otras ciudades de Chile. El crecimiento y la reducción de la pobreza sustentaban la imagen de oasis en América Latina que difundía el presidente Sebastián Piñera. Los reportajes de Actualidad RT, El País y BBC News Mundo, junto con las fotografías de Reuters, muestran cómo aquella protesta saca a la luz las desigualdades del modelo chileno y lleva a cuestionar la respuesta del Gobierno al descontento.
 
 La redacción de Actualidad RT sitúa el comienzo de la movilización en el paso de 800 a 830 pesos en las horas punta. Los estudiantes se organizan para entrar en el metro sin pagar y, al extenderse las protestas, el cierre de las estaciones trastorna los desplazamientos por la capital. La suspensión del alza deja en pie las reclamaciones sobre el costo de la educación, los bajos salarios y las pensiones. Las fotografías de Iván Alvarado para Reuters, fechadas el 20 y el 21 de octubre, muestran los restos de autobuses calcinados y, desde lo alto en el segundo caso, a una multitud que ocupa un amplio espacio urbano.
 
@@ -69,7 +70,7 @@ El alcance del desarrollo chileno, celebrado por sus indicadores económicos, qu
 *(641 mots)*
 
 > [!METHODE]
-> Pour confronter les documents, partir d’une idée puis attribuer chaque élément qui l’éclaire. Les verbes *recoger un testimonio*, *remontarse a* et *poner de relieve* aident à distinguer témoignage, explication historique et interprétation.
+> Pour confronter les documents, partir d’une idée puis attribuer chaque élément qui l’éclaire. Les verbes *recoger un testimonio*, *remontar … a* et *vincular … con* aident à distinguer témoignage, explication historique et interprétation.
 
 > [!PIEGE]
 > La photographie de foule est datée du 21 octobre. La date du 25 octobre et le chiffre officiel de participation se rapportent à la marche racontée par Montes. Le cadrage photographique renseigne sur l’occupation de l’espace.
@@ -95,7 +96,7 @@ L’éditorial du 3 novembre 2019 présente une lecture libérale du développem
 
 | Argument de Vargas Llosa | Point à discuter |
 | --- | --- |
-| La croissance et l’élargissement des classes moyennes récompensent une politique économique poursuivie par des gouvernements démocratiques de différentes orientations. | Reconnaître ces acquis, puis examiner ce qu’un revenu moyen permet d’inférer sur la sécurité économique des ménages. |
+| La croissance et l’élargissement des classes moyennes résultent d’une politique économique poursuivie par des gouvernements démocratiques de différentes orientations. | Reconnaître ces acquis, puis examiner ce qu’un revenu moyen permet d’inférer sur la sécurité économique des ménages. |
 | La crise ressemble à celle des gilets jaunes. Elle traduit l’impatience des classes moyennes dans un système que l’auteur juge ouvert à tous. | Examiner le rôle du prix des déplacements dans les deux cas et tester la portée de l’analogie au regard de la diversité des participants et de leurs revendications. |
 | L’égalité des chances suppose de réformer l’éducation, la santé et les pensions. | Discuter les modalités d’accès et de financement qui rendraient ces réformes effectives. |
 | L’auteur écarte l’idée d’un mouvement chilien mis en marche par le chavisme. | Revenir aux revendications propres au Chili et expliquer comment le respect de la légalité s’applique à la gestion des violences et au droit de manifester. |
@@ -125,7 +126,7 @@ Chile puede aprovechar los recursos que le ha dado el crecimiento para hacer fre
 *(564 mots)*
 
 > [!METHODE]
-> Pour construire une réponse, attribuer une affirmation, énoncer son jugement, puis le justifier par un exemple ou une conséquence. *A mi juicio* marque la prise de position. Le conditionnel, comme dans *ampliaría las oportunidades*, présente un effet attendu. On emploie le subjonctif après *para que* et l’accent sur *cómo* dans l’interrogation indirecte *explicar cómo se financiarán las medidas*.
+> Pour construire une réponse, attribuer une affirmation, énoncer son jugement, puis le justifier par un exemple ou une conséquence. *A mi juicio* marque la prise de position. Le conditionnel, comme dans *ampliaría las oportunidades*, présente un effet attendu. On emploie le subjonctif après *para que* et l’on accentue *cómo* dans l’interrogation indirecte (*explicar cómo se financiarán las medidas*).
 
 > [!PIEGE]
 > *Igualdad de oportunidades* désigne les conditions qui ouvrent ou ferment l’accès à un parcours. Pour l’appliquer à l’éducation, examiner à quel stade une difficulté intervient, par exemple pendant la scolarité, au moment de l’admission à l’université ou pendant le financement des études.
