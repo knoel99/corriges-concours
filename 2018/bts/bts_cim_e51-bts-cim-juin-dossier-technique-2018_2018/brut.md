@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/bts/bts_cim_e51-bts-cim-juin-dossier-technique-2018_2018/brut.md) |
 
 ## Présentation du sujet
 
@@ -20,11 +21,11 @@ On classe les domaines de DT7 à DT9 sur l’axe vertical, critère par critère
 
 | Critère | Ti | Zn (Zamak) | Mg | Al (Alpax) | PA | ABS |
 |---|---:|---:|---:|---:|---:|---:|
-| Limite élastique | 4 | 3 | 1 | 2 | 2 | 1 |
-| Masse volumique | 2 | 1 | 4 | 3 | 1 | 2 |
+| Limite élastique | 5 | 4 | 3 | 4 | 2 | 1 |
+| Masse volumique | 2 | 1 | 4 | 3 | 5 | 5 |
 | Usinabilité | 1 | 4 | 4 | 3 | 2 | 2 |
-| Coulabilité | 1 | 4 | 3 | 3 | 2 | 2 |
-| **Poids total** | **8** | **12** | **12** | **11** | **7** | **7** |
+| Coulabilité | 2 | 4 | 3 | 3 | 1 | 1 |
+| **Poids total** | **10** | **13** | **14** | **13** | **10** | **9** |
 
 La différence de masse volumique entre les deux polymères est faible. L’ordre retenu correspond à la position centrale des domaines. Le titane domine en limite élastique et le magnésium en légèreté parmi les métaux.
 
@@ -32,17 +33,17 @@ La différence de masse volumique entre les deux polymères est faible. L’ordr
 
 #### Solution
 
-DT12 départage les ex æquo. **L’alliage de zinc (Zamak) est retenu pour la version métal.** La géométrie 2 devient un pivot intégré sans roulements. Le magnésium requiert une reprise sur chacune des quatre géométries. Le Zamak conserve les reprises 1, 3 et 4.
+**L’alliage de magnésium est retenu pour la version métal.** Il obtient le total le plus élevé (14), devant le zamak et l’aluminium (13). Il se moule en chambre chaude (DT6, § 4-3) et exige une reprise sur chacune des quatre géométries, comme la gamme de référence de DT12 et DT13. Le zamak est écarté par la masse, comme indiqué ci-dessous.
 
-**Le polyamide (PA) est retenu pour la version plastique.** Les deux polymères admettent des avant-trous moulés pour vis auto-formeuses, ainsi que le surmoulage de la cloche, de l’aimant et de l’axe central. Le PA permet en plus d’intégrer le pivot sans roulements, conformément à l’évolution de l’étude 2.
+**Le polyamide (PA) est retenu pour la version plastique.** Il totalise 10 contre 9 pour l’ABS. Les deux polymères admettent des avant-trous moulés pour vis auto-formeuses, ainsi que le surmoulage de la cloche, de l’aimant et de l’axe central. Le PA permet en plus d’intégrer le pivot sans roulements, conformément à l’évolution de l’étude 2.
 
-Ces choix issus de la pondération restent soumis à la masse maximale de 40 g. Pour le volume net $V$ du bras et la masse volumique $\rho$ de l’alliage ou du polymère choisi, la vérification s’écrit
+La masse maximale de 40 g (DT3) se vérifie par la relation suivante, où $V$ est le volume de matière du bras et $\rho$ la masse volumique du matériau :
 
 $$
 \rho V \le 40\,\mathrm{g}
 $$
 
-Le volume net de chaque définition reste à établir pour valider la masse et les parois doivent rester entre 1 et 2 mm.
+Ordre de grandeur, pour une emprise d’environ 60 × 45 mm, une hauteur d’environ 20 mm (lecture approchée de DT4) et une paroi de 1,5 mm (DT3) : le volume de matière avoisine 10 cm³. Le zamak (environ 7 g/cm³) donne environ 72 g, il est donc exclu. L’aluminium donne environ 28 g et le magnésium environ 19 g : les deux respectent la limite. Le magnésium, plus léger que l’aluminium, est retenu : c’est ce qu’exige la consigne « le plus léger possible » (DT3). Nervures et bossages ne sont pas comptés ; le volume net reste à établir sur le dessin de définition.
 
 ## Étude 2 — Modifications du sous-ensemble de tangage en version plastique
 
@@ -320,4 +321,4 @@ $$
 
 ## Bilan
 
-Le départage conduit au Zamak et au PA, sous réserve de la vérification de masse. La version plastique intègre un pivot glissant et des éléments surmoulés. La gamme de référence métal assure les reprises sur deux orientations en conservant la mise en position du bras. Le gain de 7 € par pièce couvre l’investissement 5 axes à partir de 17 143 bras.
+Le choix conduit au magnésium (total le plus élevé, masse respectée) et au PA (pivot intégré). La version plastique intègre un pivot glissant et des éléments surmoulés. La gamme de référence métal assure les reprises sur deux orientations en conservant la mise en position du bras. Le gain de 7 € par pièce couvre l’investissement 5 axes à partir de 17 143 bras.
