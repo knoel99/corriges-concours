@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_m-prime_premiere-composition-de-mathematiques_1985/brut.md) |
 
 ## Présentation du sujet
 
@@ -110,7 +111,7 @@ Le second membre est nul, donc $Lx\in X$. D’autre part, si $u=\sum_{j=0}^{p-1}
 
 $$(T^{p-1-j_0}e^*)(u)=a_{j_0}e^*(L^{p-1}e)$$
 
-Cette valeur est non nulle, donc $u\notin X$. Comme les dimensions de $\mathcal B$ et $X$ sont complémentaires, **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
+Cette valeur est non nulle, donc $u\notin X$. Ainsi $\mathcal B\cap X=\{0\}$, et $\dim\mathcal B+\dim X=p+(n-p)=n$ : **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
 
 ### Q4d
 

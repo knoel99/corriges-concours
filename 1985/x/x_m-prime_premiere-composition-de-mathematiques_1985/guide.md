@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_m-prime_premiere-composition-de-mathematiques_1985/guide.md) |
 
 ## Présentation du sujet
 
@@ -12,17 +13,15 @@ Cette épreuve de quatre heures porte sur les endomorphismes d’un espace vecto
 
 - La partie I étudie la croissance des noyaux d’un endomorphisme nilpotent. Elle caractérise ses sous-espaces stables lorsque son noyau est une droite, puis utilise le dual pour obtenir un supplément stable dans le cas général.
 - La partie II part de la relation $[A,B]=\alpha B$. La règle du produit conduit à la nilpotence de $B$. Lorsque $B$ est de rang $n-1$, une même base permet de diagonaliser $A$ et d’écrire $B$ comme un décalage.
-- La partie III calcule le spectre de $A$ et la matrice de $C$ lorsque $B$ est de rang $n-1$. Elle termine en retrouvant ce rang à partir de l’absence de sous-espace stable commun propre non nul, lorsque $\alpha=2$.
+- La partie III calcule le spectre de $A$ et la matrice de $C$ lorsque $B$ est de rang $n-1$. Elle termine en retrouvant ce rang lorsque $\alpha=2$, sous l’hypothèse que $\{0\}$ et $E$ sont les seuls sous-espaces stables communs.
 
-Les questions I.1, II.1a–b et II.2c donnent des points d’appui rapides. I.4b–c demande de bien distinguer vecteurs et formes linéaires. Pour la dernière question, il faut réunir la nilpotence, le déplacement des valeurs propres et la stabilité commune. Sur quatre heures, vise environ 1 h 15 pour I, 1 h pour II et 1 h 30 pour III, puis réserve 15 minutes à la relecture des indices et des signes. Essaie chaque question, ouvre une indication si tu bloques, puis reprends la recherche avant de lire la solution.
+Vingt-cinq sous-questions, dont douze en I, sept en II et six en III ; la difficulté croît d’une partie à l’autre, III combinant les trois relations. Les questions I.1, II.1a–b et II.2c donnent des points d’appui rapides. I.4b–c demande de bien distinguer vecteurs et formes linéaires. Pour la dernière question, il faut réunir la nilpotence, le déplacement des valeurs propres et la stabilité commune. Sur quatre heures, vise environ 1 h 15 pour I, 1 h pour II et 1 h 30 pour III, puis réserve 15 minutes à la relecture des indices et des signes. Essaie chaque question, ouvre une indication si tu bloques, puis reprends la recherche avant de lire la solution.
 
 ## Partie I
 
 On note $p$ l’indice de nilpotence de $L$, $K_i=\ker L^i$ et $J_i=\operatorname{Im} L^i$ pour $i\ge 0$.
 
-Le théorème du rang relie le noyau et l’image d’une application linéaire. Si un sous-espace est inclus dans un autre de même dimension, ils sont égaux. Pour une restriction, le domaine est le sous-espace choisi et le noyau s’obtient par intersection avec le noyau initial. Ces trois faits suffisent pour I.1–I.3.
-
-Dans I.4, l’annulateur d’une famille de formes linéaires est l’intersection de leurs noyaux. Le transposé agit sur une forme $\varphi$ par précomposition. L’évaluation d’une forme itérée sur un vecteur itéré se ramène donc à une seule puissance de $L$.
+Le théorème du rang, le fait qu’un sous-espace inclus dans un autre de même dimension lui soit égal, et le noyau d’une restriction (intersection avec le noyau initial) suffisent pour I.1–I.3. I.4 ajoute l’annulateur et le transposé : l’évaluation d’une forme itérée sur un vecteur itéré se ramène à une seule puissance de $L$.
 
 ### Q1a
 
@@ -182,7 +181,7 @@ Le second membre est nul, donc $Lx\in X$. D’autre part, si $u=\sum_{j=0}^{p-1}
 
 $$(T^{p-1-j_0}e^*)(u)=a_{j_0}e^*(L^{p-1}e)$$
 
-Cette valeur est non nulle, donc $u\notin X$. Comme les dimensions de $\mathcal B$ et $X$ sont complémentaires, **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
+Cette valeur est non nulle, donc $u\notin X$. Ainsi $\mathcal B\cap X=\{0\}$, et $\dim\mathcal B+\dim X=p+(n-p)=n$ : **$X$ est stable par $L$ et $E=\mathcal B\oplus X$**.
 
 > [!METHODE]
 > Un choix quelconque de vecteurs complétant la base de $\mathcal B$ donne un supplémentaire vectoriel. Le choix par l’annulateur garantit la stabilité, parce que la famille des formes utilisée pour définir $X$ est stable par $T$.
@@ -205,11 +204,7 @@ Chaque sous-espace obtenu possède une base formée par une chaîne d’itérés
 
 ## Partie II
 
-On note $[U,V]=UV-VU$. Les endomorphismes $A,B$ et le réel $\alpha$ sont non nuls et vérifient $[A,B]=\alpha B$.
-
-Pour évaluer un polynôme en $B$, on remplace son indéterminée par $B$ et son terme constant par un multiple de l’identité. Les puissances de $B$ commutent entre elles. Le produit entre endomorphismes quelconques conserve en revanche l’ordre de composition.
-
-Une base adaptée à une suite croissante de sous-espaces stables donne une matrice triangulaire supérieure. Le polynôme caractéristique se lit alors sur la diagonale, et la restriction à un sous-espace engendré par les premiers vecteurs se lit sur le bloc supérieur gauche.
+On note $[U,V]=UV-VU$ ; $A$, $B$ et $\alpha$ sont non nuls et vérifient $[A,B]=\alpha B$. Les puissances de $B$ commutent entre elles, mais le produit d’endomorphismes quelconques dépend de l’ordre de composition. Une base adaptée à une suite croissante de sous-espaces stables de dimensions $1,2,\ldots,n$ donne une matrice triangulaire supérieure : le polynôme caractéristique se lit sur la diagonale, et la restriction à un sous-espace engendré par les premiers vecteurs se lit sur le bloc supérieur gauche.
 
 ### Q1a
 
@@ -335,9 +330,7 @@ $$\boxed{\operatorname{Mat}_{\mathcal E}(B)=\begin{pmatrix}\mathbf{0}&u_1&\cdots
 
 ## Partie III
 
-Les endomorphismes $A,B,C$ et les réels $\alpha,\beta$ sont non nuls. On suppose $[A,B]=\alpha B$, $[A,C]=\beta C$ et $[B,C]=A$.
-
-La trace est la somme des coefficients diagonaux et satisfait $\operatorname{tr}(UV)=\operatorname{tr}(VU)$. Une matrice diagonale a pour rang le nombre de coefficients diagonaux non nuls. Dans une base de vecteurs propres associés à des valeurs distinctes, chaque espace propre est une droite.
+Les endomorphismes $A,B,C$ et les réels $\alpha,\beta$ sont non nuls, avec $[A,B]=\alpha B$, $[A,C]=\beta C$ et $[B,C]=A$. Les outils sont la trace, qui satisfait $\operatorname{tr}(UV)=\operatorname{tr}(VU)$, et le rang d’une matrice diagonale, égal à son nombre de coefficients non nuls. Dans une base de vecteurs propres associés à des valeurs distinctes, chaque espace propre est une droite.
 
 ### Q1
 
@@ -411,7 +404,7 @@ Le calcul du troisième commutateur fournit un contrôle des signes. À l’entr
 
 D’après I.3b appliquée à $B$, tout sous-espace de dimension $0<r<n$ stable par $B$ vaut $\ker B^r=\operatorname{Vect}(e_1,\ldots,e_r)$. Or $Ce_r=c_re_{r+1}$ est extérieur à ce sous-espace, car $c_r\ne 0$. **Les seuls sous-espaces stables simultanément par $A,B,C$ sont $\{0\}$ et $E$.**
 
-L’obstruction provient déjà du couple $(B,C)$. Le sous-espace candidat contient tout le début de la chaîne dans la base $(e_1,\ldots,e_n)$. Les coefficients non nuls de $C$ le prolongent alors d’un rang, ce qui exclut tout sous-espace propre non nul stable par les deux.
+L’obstruction provient déjà du couple $(B,C)$. Le sous-espace candidat contient tout le début de la chaîne dans la base $(e_1,\ldots,e_n)$. Les coefficients non nuls de $C$ le prolongent alors d’un rang, ce qui exclut tout sous-espace stable par les deux, distinct de $\{0\}$ et de $E$.
 
 ### Q3a
 
@@ -444,7 +437,7 @@ Comme $C^{q-1}\ne 0$, le noyau de droite est strictement inclus dans $E$. L’en
 Dans la somme, le facteur indépendant de $j$ apporte $i$ copies de $C^{i-1}A$. Les entiers $i-1-j$ parcourent de $i-1$ à $0$, donc leur somme est $i(i-1)/2$. Cela donne le terme correctif $-i(i-1)C^{i-1}$.
 
 > [!PIEGE]
-> Au rang de nilpotence, le produit obtenu est nul et le facteur $C^{q-1}$ est non nul. Le raisonnement passe par l’image du facteur de droite et reste valable lorsque $C^{q-1}$ a un noyau non trivial.
+> Un produit nul n’impose pas qu’un facteur soit nul : ici $C^{q-1}$ n’est pas inversible, on ne peut donc pas simplifier par lui. C’est pour cela que le raisonnement passe par l’image de $A-(q-1)I$, incluse dans $\ker C^{q-1}$.
 
 ### Q3b
 
@@ -452,7 +445,7 @@ Dans la somme, le facteur indépendant de $j$ apporte $i$ copies de $C^{i-1}A$. 
 > Pars du vecteur propre de Q3a. Applique $B$ tant que le résultat est non nul, puis construis une chaîne en appliquant $C$ au dernier vecteur obtenu.
 
 > [!INDICATION]
-> Montre que l’espace engendré par cette chaîne est stable par les trois endomorphismes. Pour déterminer les coefficients de $B$, utilise aussi l’identité de Q3a au premier terme nul de la chaîne.
+> Montre que l’espace engendré par cette chaîne est stable par les trois endomorphismes. Pour déterminer les coefficients de $B$, utilise aussi l’identité de Q3a sur le premier vecteur de la chaîne, celui que $B$ annule.
 
 #### Solution
 
