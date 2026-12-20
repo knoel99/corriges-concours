@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_pc_espagnol_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ En octobre 2019, des Chiliens contestent un modèle économique souvent donné e
 
 **El progreso chileno, a prueba en las calles de Santiago**
 
-En el frontal de uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, el mismo fotógrafo captó desde lo alto una multitud que ocupaba las avenidas de la capital. El pie de foto sitúa el modelo económico chileno en el centro de la protesta. ¿Por qué siguieron llenándose las calles tras la suspensión del alza del pasaje?
+En la carrocería de uno de los autobuses calcinados que Iván Alvarado fotografió para Reuters en Santiago de Chile el 20 de octubre de 2019 se lee «EVADE». Al día siguiente, el mismo fotógrafo captó desde lo alto una multitud que ocupaba las avenidas de la capital. El pie de foto sitúa el modelo económico chileno en el centro de la protesta. ¿Por qué siguieron llenándose las calles tras la suspensión del alza del pasaje?
 
 Según la redacción de *Actualidad RT*, el pasaje del metro de Santiago había subido de 800 a 830 pesos en hora punta. Los estudiantes se organizaron para saltar los torniquetes sin pagar. Tras los primeros enfrentamientos con la policía, el cierre de la red paralizó la capital. Mientras se multiplicaban los incendios y los saqueos, sonaban las cacerolas. Ni el despliegue militar bajo el estado de emergencia ni el toque de queda lograron contener las protestas, que se extendieron a otras regiones. Tampoco bastó con suspender el alza. A los treinta pesos del aumento, una consigna oponía treinta años de malestar.
 
@@ -61,7 +62,7 @@ Tras anunciar conversaciones con la oposición, Piñera pidió perdón, present�
 
 Les dix questions de l’article d’*Actualidad RT* du 21 octobre servent d’intertitres. Les clichés d’Iván Alvarado pour Reuters permettent de les réunir autour de la persistance du mouvement après le gel de la hausse.
 
-Le 20 octobre, le photographe cadre des bus calcinés à hauteur de rue. L’impératif *evade* prend son sens à la lecture de RT. Dans le métro, *la evasión del pago* désigne la fraude qui consiste à voyager sans payer. Le lendemain, la vue plongeante donne à voir la foule. C’est la légende qui désigne la cible économique de la contestation.
+Le 20 octobre, le photographe cadre des bus calcinés à hauteur de rue. L’impératif *evade* prend son sens à la lecture de RT. Dans le document 1, *la «evasión masiva»* désigne l’action des étudiants : passer au métro sans payer. Le lendemain, la vue plongeante donne à voir la foule. C’est la légende qui désigne la cible économique de la contestation.
 
 Le 26 octobre, Rocío Montes livre dans *El País* un reportage sur la marche de la veille. Le 29, Ana María Rouro replace la crise dans le temps long pour *BBC News Mundo*. L’écart entre les dates explique que Montes évoque un remaniement à venir et que Rouro puisse déjà en faire état.
 
@@ -104,7 +105,7 @@ Le 26 octobre, Rocío Montes livre dans *El País* un reportage sur la marche de
 
 Me habría gustado acompañar a Mario Vargas Llosa en el viaje que evoca en «El enigma chileno» (*El País*, 3 de noviembre de 2019). El escritor volvió maravillado de ver cómo pueblos antes olvidados se habían convertido en ciudades prósperas. En una de ellas me habría detenido a la salida de un colegio para preguntar a los padres por qué lo habían elegido. ¿Cuántos me habrían hablado del proyecto educativo y cuántos me habrían contestado que era el único a su alcance? Sospecho que en la distancia entre esas dos respuestas se esconde buena parte del enigma.
 
-Comparto la admiración de Vargas Llosa por lo que consiguieron los chilenos en democracia. El escritor hace bien en recordar cuánto debe la apertura económica del país a los gobiernos de la Concertación. También me parece acertado que busque un término de comparación en los chalecos amarillos franceses. Quien ha conseguido salir de la pobreza tiene mucho que perder. Basta con que suba el coste de ir a trabajar para que una familia que empezaba a ahorrar vuelva a tener dificultades para llegar a fin de mes.
+Comparto la admiración de Vargas Llosa por lo que consiguieron los chilenos en democracia. El escritor hace bien en recordar cuánto debe el éxito del modelo económico a los gobiernos de la Concertación. También me parece acertado que busque un término de comparación en los chalecos amarillos franceses. Quien ha conseguido salir de la pobreza tiene mucho que perder. Basta con que suba el coste de ir a trabajar para que una familia que empezaba a ahorrar vuelva a tener dificultades para llegar a fin de mes.
 
 «En Chile nadie está excluido del sistema», afirma el escritor. Ahí discrepo. Pensemos en dos jóvenes que se presentan al mismo examen de ingreso en la universidad. El corrector desconoce sus apellidos. Uno lleva años preparando la prueba con profesores particulares. El otro dedica las tardes a trabajar para ayudar en casa. Por escrupulosa que sea la corrección, ¿quién se atrevería a atribuir la diferencia entre sus notas al esfuerzo de cada cual? Sin que haya mediado un solo enchufe, la renta de los padres ya ha decidido de cuánto tiempo dispone cada hijo para estudiar.
 
@@ -126,7 +127,7 @@ Volvería a la puerta de aquel colegio con una pregunta más. Si mañana perdier
 
 - **Prolonger le voyage de Vargas Llosa (184 mots).** La scène imaginée devant l’école invite à s’interroger sur la prospérité de la ville. La comparaison avec les gilets jaunes aide à comprendre comment une hausse du coût des trajets peut fragiliser le budget d’un ménage qui a récemment échappé à la pauvreté.
 - **Discuter la portée de *nadie* (178 mots).** Dans l’exemple de l’examen anonyme, le correcteur ne peut favoriser un candidat en raison de son nom. Pourtant, bien avant la correction, le temps disponible pour étudier dépend déjà des revenus familiaux. Le cas du soutien gratuit, organisé à un horaire inaccessible, explique pourquoi une bourse pourrait être plus efficace.
-- **Examiner les limites du mérite (205 mots).** La situation d’une retraitée introduit une exigence de dignité à un âge où la promesse d’ascension sociale perd son sens. La proposition de financement ouvre une discussion sur les choix collectifs. Le retour à la porte de l’école donne au lecteur un critère concret pour juger du progrès.
+- **Examiner les limites du mérite (205 mots).** La situation d’une retraitée introduit une exigence de dignité à un âge où la promesse d’ascension sociale perd son sens. La proposition de financement ouvre une discussion sur les choix collectifs. Le paragraphe sur le Venezuela approuve que Vargas Llosa écarte l’hypothèse d’un pilotage par Caracas, mais lui demande de ne pas brandir la menace d’une « seconde Venezuela » contre les critiques du modèle ; il présente la révision de l’accord d’il y a trente ans par la génération suivante comme un signe de vitalité démocratique. Le retour à la porte de l’école donne au lecteur un critère concret pour juger du progrès.
 
 > [!METHODE]
 > Avant de retenir une objection, se demander si l’auteur pourrait la reprendre à son compte. *La educación pública necesita más recursos* reste compatible avec sa thèse. *¿De qué le sirve a un alumno una clase gratuita a la que no puede asistir?* oblige à préciser à partir de quel moment un élève est effectivement inclus.
