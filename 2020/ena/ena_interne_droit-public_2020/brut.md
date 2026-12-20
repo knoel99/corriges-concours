@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_interne_droit-public_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4e5a31e3bda40788d2201fcd3688bcdb1a01b944#diff-2073d03877630aa4f192783724ea2da261e3801d5c2bf1db54583b1a9ae00882) |
 
 **Problématique** : Comment assurer une réaction préfectorale homogène aux empiètements sur les polices spéciales de l’État sans traiter toute intervention municipale dans la même matière comme une illégalité à déférer au juge ?
 
