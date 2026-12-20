@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_troisieme-concours_questions-sociales_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e26398d9aac1983a9bef6792bf98bc5df6afd46e#diff-a85d6ceaf8939395cb74a3823c94dc24eb7e9e35b9a07df99aa6bbe49385f39c) |
 
 **Problématique** : Comment faire de la vigilance sur chaque chantier un moyen de protéger les salariés, la concurrence et les finances sociales, sans entraver les prestations transfrontalières régulières ?
 
