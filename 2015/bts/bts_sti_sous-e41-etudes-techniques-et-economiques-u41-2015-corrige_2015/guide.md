@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-corrige_2015/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e9732db701c3573367da45df62fc581ec96afcbf#diff-92f81e71b333d137df1d81d7c5067a7c810456f79d299550ae58665dc9734c09) |
 
 ## Présentation du sujet
 
