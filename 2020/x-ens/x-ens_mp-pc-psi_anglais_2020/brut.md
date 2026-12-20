@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_anglais_2020/brut.md) |
 
 **Problématique** : How far do employment prospects explain the retreat from the humanities, and what does that retreat put at stake in North American universities?
 
@@ -26,7 +27,7 @@ Writing in *The Atlantic*, Benjamin Schmidt identifies a turning point after the
 
 David Deming puts the prospect of higher earnings to the test in *The New York Times*. Among full-time workers aged 23 to 25 in 2017, graduates in computer science and engineering earned an average of 37 percent more than those in history or the social sciences. That head start helps explain the appeal of technical degrees. By age 40, however, some groups, including history and social science majors, have caught up. Deming links this shift to the need to renew specialist skills and to the tendency of graduates in the liberal arts to enter fields such as management and law. Stanford's expansion of machine learning courses illustrates the pace of change. New graduates can arrive with training their predecessors have to acquire on the job.
 
-The 2018 survey by the National Association of Colleges and Employers highlights the demand for some of those skills. All responding employers classed critical thinking and problem solving as essential, while 56.8 percent gave recent graduates a high rating in that area. For digital technology, the two figures were much closer, at 68.8 and 66.3 percent, respectively. Deming points to close reading and discussion as ways of developing abilities employers value. The survey shows how important employers think those abilities are, while his wage comparisons show why the return on a degree may take time to emerge.
+The 2018 survey by the National Association of Colleges and Employers compares what employers need with how proficient they find recent graduates. All responding employers classed critical thinking and problem solving as essential, while 56.8 percent gave recent graduates a high rating in that area. For digital technology, the two figures were much closer, at 68.8 and 66.3 percent, respectively. Deming points to close reading and discussion as ways of developing abilities employers value. The survey shows how important employers think those abilities are, while his wage comparisons show why the return on a degree may take time to emerge.
 
 * * *
 
@@ -36,7 +37,7 @@ For Kilgour, earnings and employers' needs capture only part of the value of stu
 
 The documents connect a decline in humanities majors to a particular way of thinking about the future. A strong start in the labor market is one measure of a degree. Its value over a working life and its capacity to widen participation in a shared culture are others.
 
-*(657 mots)*
+*(645 mots)*
 
 * * *
 
@@ -61,7 +62,3 @@ A budget committee might ask why it should keep small seminars open when laborat
 The case for public funding goes beyond the needs of the companies that hire graduates. A city should be able to rely on graduates who know how to test a model, listen to residents and explain whose needs a decision serves. Papazian's technological Renaissance will be worth having if universities equip students to take responsibility for those decisions as well as for the tools that make them possible.
 
 *(532 mots)*
-
-## Bilan
-
-Le dossier rapporte le recul des inscriptions à des choix d’études guidés par le premier emploi. Les trajectoires de carrière et l’accès à une culture commune éclairent la portée de ces choix. Le texte d’opinion montre comment les humanités peuvent infléchir les objectifs d’un projet technique à partir des besoins de ses usagers.

@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp-pc-psi_anglais_2020/guide.md) |
 
 ## Présentation du sujet
 
-En quatre heures, il faut rédiger en anglais deux compositions. La partie A demande une synthèse titrée de 600 à 675 mots, sans commentaire personnel, à partir de trois articles et d’un graphique. La partie B demande un texte d’opinion de 500 à 600 mots en réponse à Mary A. Papazian. Dictionnaire et traductrice sont interdits. Le dossier rapproche des données surtout américaines et le témoignage de Maggie Kilgour à Montréal.
+En quatre heures, il faut rédiger en anglais deux compositions. La partie A demande une synthèse titrée de 600 à 675 mots, sans commentaire personnel, à partir de trois articles et d’un graphique. La partie B demande un texte d’opinion de 500 à 600 mots en réponse à Mary A. Papazian. Dictionnaire et traductrice sont interdits. La consigne appelle l’éditorial de la partie B « document numéroté 5 » ; son feuillet porte l’intitulé « B – Document 1 ». Le dossier rapproche des données surtout américaines et le témoignage de Maggie Kilgour à Montréal.
 
 Le guidé présente un plan possible pour chaque exercice. On peut réserver 2 h à la synthèse, 1 h 40 au texte d’opinion et 20 minutes à la relecture. Au premier passage, relever pour chaque chiffre la population, la période et le phénomène mesuré.
 
@@ -21,7 +22,7 @@ Le guidé présente un plan possible pour chaque exercice. On peut réserver 2 h
 
 #### Solution
 
-Dans le *Montreal Gazette*, Kilgour rappelle que les frères Molson ont financé en 1857 une chaire de langue et de littérature anglaises, la première chaire de recherche dotée à McGill. L’essor de l’anglais accompagne l’accès aux études de nouveaux publics. Certains étudiants qu’elle interroge persistent malgré les pressions et cherchent à comprendre des problèmes collectifs. La chronique défend le temps que l’université accorde à la lecture et à la critique.
+Dans le *Montreal Gazette*, Kilgour rappelle que les frères Molson ont financé en 1857 une chaire de langue et de littérature anglaises, la première chaire de recherche dotée à McGill. L’essor de l’anglais accompagne l’accès aux études de nouveaux publics. Certains étudiants qu’elle interroge persistent malgré les pressions et cherchent à comprendre des problèmes collectifs. La chronique défend l’université comme un espace nécessaire de critique, d’innovation et de pensée libre, que les seuls résultats utilitaires ne doivent pas dicter.
 
 ### Document 2 — David Deming, *In the Salary Race, Engineers Sprint but English Majors Endure*, 20 septembre 2019
 
@@ -39,7 +40,7 @@ Dans *The New York Times*, Deming compare des actifs à plein temps de 23 à 25 
 
 #### Solution
 
-Dans *The Atlantic*, Schmidt décrit une baisse durable des effectifs après la crise de 2008. L’histoire a perdu environ 45 % de ses étudiants depuis le pic de 2007 et l’anglais près de la moitié depuis la fin des années 1990. Schmidt avance une hypothèse liée aux débouchés anticipés. Dans les académies militaires, où un emploi attend les diplômés, les effectifs en humanités restent proches de ceux de 2008. Les études ethniques, de genre et culturelles résistent, tout comme les humanités dans les universités historiquement noires qu’il évoque.
+Dans *The Atlantic*, Schmidt décrit une baisse durable des effectifs après la crise de 2008. Le nombre d’étudiants qui choisissent l’histoire comme spécialité (*majors*) a baissé d’environ 45 % depuis le pic de 2007, et celui des *majors* d’anglais de près de la moitié depuis la fin des années 1990. Schmidt avance une hypothèse liée aux débouchés anticipés. Dans les académies militaires, où un emploi attend les diplômés, les effectifs en humanités restent proches de ceux de 2008. Les études ethniques, de genre et culturelles résistent, tout comme les humanités dans les universités historiquement noires qu’il évoque.
 
 > [!METHODE]
 > **Rappel de langue.** *A major* désigne une spécialisation ou, dans *history majors*, les étudiants qui l’ont choisie. *Fell by 45 percent* indique l’ampleur de la baisse. *Fell to 45 percent* indique le niveau atteint.
@@ -51,16 +52,20 @@ Dans *The Atlantic*, Schmidt décrit une baisse durable des effectifs après la 
 
 #### Solution
 
-Le graphique de la page 8 du PDF présente deux proportions parmi les employeurs répondants. Dans la première série, ils jugent une compétence essentielle ou absolument essentielle. Dans la seconde, ils jugent les diplômés récents très ou extrêmement compétents.
+Le graphique de la page 8 du PDF, intitulé *Need vs. Proficiency on Career Readiness Competencies, by Percent of Respondents*, présente deux proportions parmi les employeurs répondants (*percent of respondents*). Dans la première série (*considered essential*), ils jugent une compétence essentielle ou absolument essentielle, soit 4 ou 5 sur une échelle de cinq, pour que les diplômés entrent sur le marché du travail. Dans la seconde (*rated proficient*), ils jugent les diplômés récents très ou extrêmement compétents, soit 4 ou 5 sur la même échelle. Le tableau reprend les huit compétences du graphique, de la plus souvent jugée essentielle à la moins souvent jugée essentielle.
 
-| Compétence | Jugée essentielle | Maîtrise jugée élevée |
-| --- | ---: | ---: |
-| Esprit critique et résolution de problèmes | 100 % | 56,8 % |
-| Travail en équipe et collaboration | 97,8 % | 70,1 % |
-| Communication orale et écrite | 90,3 % | 44,8 % |
-| Technologies numériques | 68,8 % | 66,3 % |
+| Compétence | Jugée essentielle | Maîtrise jugée élevée | Écart (points) |
+| --- | ---: | ---: | ---: |
+| Esprit critique et résolution de problèmes (*critical thinking/problem solving*) | 100 % | 56,8 % | 43,2 |
+| Travail en équipe et collaboration (*teamwork/collaboration*) | 97,8 % | 70,1 % | 27,7 |
+| Professionnalisme et éthique de travail (*professionalism/work ethic*) | 94,5 % | 44,2 % | 50,3 |
+| Communication orale et écrite (*oral/written communications*) | 90,3 % | 44,8 % | 45,5 |
+| Technologies numériques (*digital technology*) | 68,8 % | 66,3 % | 2,5 |
+| Leadership (*leadership*) | 55,9 % | 32,2 % | 23,7 |
+| Gestion de carrière (*career management*) | 41,3 % | 26,1 % | 15,2 |
+| Ouverture internationale et multiculturelle (*global/multi-cultural fluency*) | 22,6 % | 31,8 % | −9,2 |
 
-L’écart est de 43,2 points pour l’esprit critique et la résolution de problèmes, contre 2,5 points pour le numérique. Cette mesure de la maîtrise perçue complète le propos de Deming sur les priorités des employeurs. Elle concerne les diplômés récents dans leur ensemble.
+L’écart (première colonne moins seconde) est de 43,2 points pour l’esprit critique et la résolution de problèmes, contre 2,5 points pour le numérique. Il atteint 50,3 points pour le professionnalisme et l’éthique de travail, et il est négatif pour l’ouverture internationale et multiculturelle, seule compétence dont la maîtrise élevée (31,8 %) est plus souvent citée que le caractère essentiel (22,6 %). Cette mesure de la maîtrise perçue complète le propos de Deming sur les priorités des employeurs. Elle concerne les diplômés récents dans leur ensemble.
 
 ## Problématique
 
@@ -132,7 +137,7 @@ Writing in *The Atlantic*, Benjamin Schmidt identifies a turning point after the
 
 David Deming puts the prospect of higher earnings to the test in *The New York Times*. Among full-time workers aged 23 to 25 in 2017, graduates in computer science and engineering earned an average of 37 percent more than those in history or the social sciences. That head start helps explain the appeal of technical degrees. By age 40, however, some groups, including history and social science majors, have caught up. Deming links this shift to the need to renew specialist skills and to the tendency of graduates in the liberal arts to enter fields such as management and law. Stanford's expansion of machine learning courses illustrates the pace of change. New graduates can arrive with training their predecessors have to acquire on the job.
 
-The 2018 survey by the National Association of Colleges and Employers highlights the demand for some of those skills. All responding employers classed critical thinking and problem solving as essential, while 56.8 percent gave recent graduates a high rating in that area. For digital technology, the two figures were much closer, at 68.8 and 66.3 percent, respectively. Deming points to close reading and discussion as ways of developing abilities employers value. The survey shows how important employers think those abilities are, while his wage comparisons show why the return on a degree may take time to emerge.
+The 2018 survey by the National Association of Colleges and Employers compares what employers need with how proficient they find recent graduates. All responding employers classed critical thinking and problem solving as essential, while 56.8 percent gave recent graduates a high rating in that area. For digital technology, the two figures were much closer, at 68.8 and 66.3 percent, respectively. Deming points to close reading and discussion as ways of developing abilities employers value. The survey shows how important employers think those abilities are, while his wage comparisons show why the return on a degree may take time to emerge.
 
 * * *
 
@@ -142,7 +147,7 @@ For Kilgour, earnings and employers' needs capture only part of the value of stu
 
 The documents connect a decline in humanities majors to a particular way of thinking about the future. A strong start in the labor market is one measure of a degree. Its value over a working life and its capacity to widen participation in a shared culture are others.
 
-*(657 mots)*
+*(645 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -153,7 +158,7 @@ The documents connect a decline in humanities majors to a particular way of thin
 
 #### Solution
 
-Dans *The Sacramento Bee*, la présidente de San Jose State University s’appuie sur l’expérience de son université publique dans la Silicon Valley pour défendre les compétences numériques et le financement des humanités. Elle invoque les besoins des entreprises, comme comprendre ses clients ou bâtir une culture de travail éthique. Léonard de Vinci et Francis Bacon illustrent la fécondité des rapprochements entre arts et sciences. Ses questions sur les lieux et les projets du campus invitent à enseigner la coopération et la communication par la pratique.
+Dans *The Sacramento Bee*, la présidente de San Jose State University répond à ceux qui jugent que les compétences transversales des humanités ne préparent qu’à vendre des chaussures et qui voudraient réduire le financement public de ces filières au profit des filières scientifiques et techniques (*STEM*). Elle commence par concéder l’importance des compétences numériques, en s’appuyant sur l’expérience de son université publique dans la Silicon Valley, puis défend la place des humanités. Elle invoque les besoins des entreprises, comme comprendre leurs clients ou bâtir une culture de travail éthique. Léonard de Vinci et Francis Bacon illustrent la fécondité des rapprochements entre arts et sciences. Ses questions sur les lieux et les projets du campus invitent à enseigner la coopération et la communication par la pratique.
 
 ### Position et plan
 
