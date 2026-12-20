@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-sti2d-de-sept-2015-au-format-pdf_2015/brut.md) |
 
 ## Présentation du sujet
 
@@ -49,7 +50,7 @@ Dix tubes fournissent 34 000 lm et onze en fournissent 37 400. Il faut donc **11
 
 #### Solution
 
-Pour le diamètre de 375 mm et le diffuseur rond du DT3, le collecteur transmet 81 % du flux et le diffuseur 91 %. La partie droite de 0,60 m a un rendement de 98 %. La section du conduit vaut
+Pour le diamètre de 375 mm et le diffuseur rond du DT3, le collecteur transmet 81 % du flux et le diffuseur 91 %. La partie droite de 0,60 m, cotée sous la toiture sur l’implantation du DT3, a un rendement de 98 %. La section du conduit vaut
 
 $$S=\frac{\pi D^2}{4}$$
 
@@ -85,7 +86,7 @@ Pour 2 695 h d’occupation annuelle, les colonnes « Annuel » des DT4 et DT5 d
 | Taux de confort | 41 % | 57 % | +16 points |
 | Consommation | 51 kWh | 34 kWh | −17 kWh |
 
-L’autonomie augmente chaque mois. Elle atteint 87 % en juin et juillet, mais seulement 21 % en janvier. L’éclairage électrique reste nécessaire, notamment en hiver.
+Avec les conduits, l’autonomie dépasse celle du séjour sans conduit chaque mois. Elle atteint 87 % en juin et juillet, mais seulement 21 % en janvier. L’éclairage électrique reste nécessaire, notamment en hiver. Les colonnes mensuelles ne redonnent pas ces totaux : additionnées, elles font 45 kWh sans conduit et 27 kWh avec conduits. Le bilan retient donc les colonnes « Annuel », 51 et 34 kWh.
 
 $$E_{\text{économisée}}=E_{\mathrm{sans}}-E_{\mathrm{avec}}$$
 
@@ -216,7 +217,7 @@ $$C_{\text{électrique}}(x)=950+359{,}32x$$
 
 $$C_{\mathrm{CESI}}(x)=2\,500+107{,}12x$$
 
-Sur le DR3, la droite du CESI à appoint électrique relie les points de la dernière colonne.
+Sur le graphique du DR3, la droite du CESI à appoint électrique relie les points de 2012 et de 2032 de la colonne « CESI à appoint électrique » du tableau ci-dessous.
 
 | Année | Chauffe-eau électrique | CESI à appoint électrique |
 |---|---:|---:|
@@ -349,7 +350,7 @@ Une heure de fonctionnement à vitesse minimale économise donc environ **36 Wh*
 **Non.** Le DT10 montre que la pompe protège aussi les capteurs et refroidit le ballon.
 
 - Le ballon chargé à 65 °C, la production ordinaire s’arrête. À 120 °C au capteur, la pompe redémarre par cycles pour faire baisser sa température d’environ 10 °C. Une partie de la chaleur se dissipe dans les tuyaux, le reste chauffe le ballon. La fonction s’interrompt si le ballon atteint 85 °C.
-- Vers 20 h, les capteurs devenus plus froids permettent de rejeter de la chaleur **du ballon vers l’extérieur**. L’eau du ballon revient vers sa consigne.
+- En fin de journée, quand la température du capteur redescend sous 85 °C (repère 3 du DT10), la pompe repart et les capteurs, plus froids, permettent de rejeter de la chaleur **du ballon vers l’extérieur**. L’eau du ballon revient vers sa consigne.
 
 ### Q2.19
 
@@ -378,7 +379,7 @@ En partant de l’acquisition, on applique les conditions du DR4 aux températur
 | 3 | 121 °C / 65 °C | **Gestion des surchauffes, pompe en marche.** Le capteur dépasse 120 °C et le ballon est sous 85 °C. La circulation refroidit le capteur. |
 | 4 | 67 °C / 70 °C | **Refroidissement du ballon, pompe commandée à 100 % à l’entrée.** Le ballon dépasse 65 °C et le capteur est à moins de 68 °C. Le ballon cède de la chaleur. |
 
-Au point 4, la condition interne d’arrêt `[Tbal<85°C]` du DT11 est déjà vraie à 70 °C. Sa lecture littérale conduit à un **arrêt immédiat après la commande de marche**. Le DR4 fixe bien l’entrée en refroidissement, mais cette condition du DT11 ne permet pas d’expliquer le cycle prolongé du DT10.
+Au point 4, la condition interne d’arrêt `[Tbal<85°C]` du DT11 est déjà vraie à 70 °C. Sa lecture littérale conduit à un **arrêt immédiat après la commande de marche**. Le DR4 fixe bien l’entrée en refroidissement, mais cette condition du DT11 ne permet pas d’expliquer le cycle prolongé du DT10. Le repère 3 du DT10 va dans le sens de la marche : la pompe se met en route pour refroidir le ballon quand le capteur passe sous 85 °C, et à 67 °C il est sous ce seuil.
 
 ### Q2.21
 

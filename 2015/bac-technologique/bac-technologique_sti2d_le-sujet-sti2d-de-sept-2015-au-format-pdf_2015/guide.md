@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-sti2d-de-sept-2015-au-format-pdf_2015/guide.md) |
 
 ## Présentation du sujet
 
@@ -174,7 +175,7 @@ Les deux scénarios portent sur 2 695 h d’occupation. Sur les graphiques horai
 | Taux de confort | 41 % | 57 % | 16 points de plus |
 | Électricité consommée | 51 kWh | 34 kWh | 17 kWh de moins |
 
-L’autonomie s’améliore chaque mois. En juin, elle passe de 50 à 87 %. En janvier, elle ne passe que de 8 à 21 %. L’éclairage artificiel demeure utile, en particulier au début et à la fin des journées d’hiver.
+Avec les conduits, l’autonomie est meilleure chaque mois. En juin, elle passe de 50 à 87 %. En janvier, elle ne passe que de 8 à 21 %. L’éclairage artificiel demeure utile, en particulier au début et à la fin des journées d’hiver.
 
 Le gain annuel s’obtient par différence des consommations.
 
@@ -191,7 +192,7 @@ $$g\approx 33{,}3\,\%$$
 **Les conduits réduisent d’un tiers la consommation d’éclairage du séjour et augmentent le temps de confort.**
 
 > [!PIEGE]
-> Un passage de 27 à 53 % représente 26 points d’autonomie. L’économie d’énergie se calcule séparément, à partir des kWh des colonnes annuelles. Les consommations mensuelles affichées en nombres entiers ne redonnent pas ces totaux.
+> Un passage de 27 à 53 % représente 26 points d’autonomie. L’économie d’énergie se calcule séparément, à partir des kWh des colonnes annuelles. Les consommations mensuelles affichées en nombres entiers ne redonnent pas ces totaux : additionnées, elles font 45 kWh sans conduit et 27 kWh avec conduits.
 
 ## Partie 2 — Le chauffe-eau solaire individuel (CESI) – ATLANTIC SOLERIO
 
@@ -432,7 +433,7 @@ $$C_{\text{électrique}}(x)=950+359{,}32x$$
 
 $$C_{\mathrm{CESI}}(x)=2\,500+107{,}12x$$
 
-Sur le DR3, placer les points de 2012 et de 2032 de la dernière colonne et les relier à la règle. Le point de 2022 permet de contrôler la pente.
+Sur le graphique du DR3, placer les points de 2012 et de 2032 de la colonne « CESI à appoint électrique » du tableau ci-dessous et les relier à la règle. Le point de 2022 permet de contrôler la pente.
 
 | Année | Années écoulées | Chauffe-eau électrique | CESI à appoint électrique |
 |---|---:|---:|---:|
@@ -679,7 +680,7 @@ La modulation réduit la consommation lorsque l’apport solaire faiblit. L’ar
 
 1. **Ballon déjà chaud.** Hors mode absence, le ballon a atteint 65 °C. La production s’arrête alors que le capteur continue à s’échauffer.
 2. **Refroidissement des capteurs.** Quand le capteur atteint 120 °C, la pompe repart. La température du capteur baisse d’environ 10 °C, vers 110 °C. Le graphique montre quatre cycles. Une partie de l’énergie se dissipe dans les tuyaux, le reste élève la température du ballon au-dessus de sa consigne habituelle. La charge de protection cesse si le ballon atteint 85 °C.
-3. **Refroidissement du ballon.** Vers 20 h, le capteur est devenu plus froid que le ballon. L’eau glycolée peut alors recevoir de la chaleur au niveau du serpentin et la rejeter à l’extérieur par les capteurs. La température du ballon redescend vers 65 °C hors mode absence, ou vers 45 °C avec ce mode.
+3. **Refroidissement du ballon.** En fin de journée, quand la température du capteur redescend sous 85 °C (repère 3 du DT10), la pompe repart et le capteur est devenu plus froid que le ballon. L’eau glycolée peut alors recevoir de la chaleur au niveau du serpentin et la rejeter à l’extérieur par les capteurs. La température du ballon redescend vers 65 °C hors mode absence, ou vers 45 °C avec ce mode.
 
 La pompe continue à faire circuler le fluide dans la même boucle. C’est **le sens du transfert thermique** qui change quand le capteur devient plus froid que le ballon.
 
@@ -727,7 +728,7 @@ Si les trois gardes sont fausses, le système reprend les mesures avec la pompe 
 | 3 | 121 °C / 65 °C | La production ordinaire est exclue. Le capteur franchit 120 °C et le ballon est encore sous la limite de 85 °C. | **Gestion des surchauffes, pompe en marche.** La circulation évacue une partie de la chaleur du capteur. |
 | 4 | 67 °C / 70 °C | Le ballon dépasse 65 °C. La limite de comparaison vaut 68 °C. Le capteur à 67 °C est en dessous. | **Refroidissement du ballon, pompe à 100 % à l’entrée.** Le fluide peut transporter la chaleur vers le capteur. |
 
-**Précision pour le point 4.** Le DR4 détermine sans ambiguïté l’entrée en refroidissement. Le DT11 commande d’abord la marche à 100 %, puis indique `[Tbal<85°C]` pour passer à l’arrêt. À 70 °C, cette condition est déjà vraie. En exécutant littéralement le diagramme, la commande de marche est donc immédiatement suivie de l’arrêt. Le cycle prolongé dessiné dans le DT10 ne peut pas être justifié avec cette seule condition.
+**Précision pour le point 4.** Le DR4 détermine sans ambiguïté l’entrée en refroidissement. Le DT11 commande d’abord la marche à 100 %, puis indique `[Tbal<85°C]` pour passer à l’arrêt. À 70 °C, cette condition est déjà vraie. En exécutant littéralement le diagramme, la commande de marche est donc immédiatement suivie de l’arrêt. Le cycle prolongé dessiné dans le DT10 ne peut pas être justifié avec cette seule condition. Le repère 3 du DT10 va dans le sens de la marche : la pompe se met en route pour refroidir le ballon quand le capteur passe sous 85 °C, et à 67 °C il est sous ce seuil.
 
 > [!METHODE]
 > Dans un diagramme hiérarchique, distinguer les conditions qui font entrer dans un macro-état, l’action de son premier état interne et la condition qui met fin à cette action. Cette lecture permet de localiser précisément une incohérence.
