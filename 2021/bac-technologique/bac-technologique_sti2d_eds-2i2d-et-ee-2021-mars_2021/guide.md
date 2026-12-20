@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-technologique/bac-technologique_sti2d_eds-2i2d-et-ee-2021-mars_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -172,7 +173,7 @@ Pour une paroi verticale donnant sur l’extérieur, le flux est horizontal. Le 
 
 $$R_{\mathrm{tot}}=R_{se}+R_{\mathrm{chaux}}+R_{\mathrm{chanvre}}+R_{si}$$
 
-$$\boxed{R_{\mathrm{tot}}\simeq 2{,}70\,\mathrm{m^2\cdot K\cdot W^{-1}}}$$
+$$\boxed{R_{\mathrm{tot}}\simeq 2{,}699\,\mathrm{m^2\cdot K\cdot W^{-1}}}$$
 
 ### Q2.4
 
@@ -270,7 +271,7 @@ Le DR2 se complète en ajoutant les pertes par les murs aux trois valeurs fourni
 
 #### Solution
 
-Le DT10 donne **41 025 kWh** de déperditions simulées, contre **36 687 kWh** au DR2, soit environ 37 000 kWh. L’écart est d’environ **4 300 kWh**. Les échanges par les portes et fenêtres, dont les surfaces sont assimilées au mur en Q2.5, ainsi que les pertes par renouvellement de l’air (ventilation et infiltrations) peuvent contribuer à cet écart.
+Le DT10 donne **41 025 kWh** de déperditions simulées, contre **36 687 kWh** au DR2, soit environ 37 000 kWh. L’écart est d’environ **4 300 kWh**. Les échanges par les portes et fenêtres, dont les surfaces ont été négligées en Q2.5, ainsi que les pertes par renouvellement de l’air (ventilation et infiltrations) peuvent contribuer à cet écart.
 
 > [!METHODE]
 > La largeur d’une flèche donne une indication visuelle de son importance. La valeur chiffrée identifie le flux auquel on peut comparer le total du DR2. Les besoins thermiques nets correspondent à ce qu’il faut fournir après prise en compte des gains utiles.
@@ -648,7 +649,7 @@ $$\boxed{\eta_{\mathrm{pompe}}\simeq 75\,\%}$$
 ### QB.5
 
 > [!INDICATION]
-> Comparez le rendement au seuil fixé dans la mise en situation de la partie spécifique. Précisez à quel fonctionnement s’applique la comparaison.
+> Comparez le rendement au seuil fixé dans le cahier des charges du travail demandé. Précisez à quel fonctionnement s’applique la comparaison.
 
 #### Solution
 
