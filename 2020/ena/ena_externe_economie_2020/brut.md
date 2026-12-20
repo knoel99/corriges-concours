@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_externe_economie_2020/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dcd38600a3cdb3c51bfb327b7fb5e2b2ba64e6f7#diff-1bb1818c0e3fdf05234724f008221b87f6a8affcb3765c4c3e82e4f797a4208e) |
 
 **Problématique** : À quelles conditions modifier le gain privé attaché à une décision permet-il d’obtenir un résultat collectif qui ne se serait pas produit sans l’incitation ?
 
