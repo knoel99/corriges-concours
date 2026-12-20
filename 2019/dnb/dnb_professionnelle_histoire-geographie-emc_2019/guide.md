@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_histoire-geographie-emc_2019/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/106b724d00af09baa439bcca6260b535510fe428#diff-6f0480f75193becf285cc42dd1037ade69dd2776f6af5c5df138384cd778f0bb) |
 
 ## Présentation du sujet
 
