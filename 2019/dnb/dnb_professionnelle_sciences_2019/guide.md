@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_sciences_2019/guide.md) |
 
 ## Présentation du sujet
 
-L’épreuve dure une heure et vaut 50 points. Les deux disciplines sont à traiter sur la même copie, à raison de 30 minutes et 25 points chacune. La calculatrice est autorisée. Les quatre questions de SVT demandent de lire des documents et de justifier l’intérêt de la prévention. Les six questions de physique-chimie alternent calculs, choix d’une trajectoire, lecture d’une formule chimique et rédaction d’un protocole.
+L’épreuve dure une heure et vaut 50 points. Les deux disciplines sont à traiter sur la même copie, à raison de 30 minutes et 25 points chacune. La calculatrice est autorisée. Les quatre questions de SVT s’appuient sur les documents : elles portent sur la transmission, la réponse à la vaccination, la composition annuelle du vaccin et l’intérêt collectif de la prévention. Les six questions de physique-chimie alternent calculs, choix d’une trajectoire, lecture d’une formule chimique et rédaction d’un protocole.
 
 La Q1 en SVT et la Q4 en physique-chimie se résolvent par une lecture attentive des documents. Garde quelques minutes pour la Q6 de physique-chimie, où l’ordre des étapes compte. Pour t’entraîner, cherche la réponse, consulte une indication si tu bloques, puis reprends le raisonnement avant d’ouvrir la solution.
 
@@ -114,11 +115,11 @@ $$
 Ici, le parcours fait 225,8 km et dure 8 h. Le choix du kilomètre et de l’heure donne directement une vitesse en kilomètres par heure.
 
 $$
-v = \frac{225{,}8\ \mathrm{km}}{8\ \mathrm{h}}
+v = \frac{225{,}8\ \mathrm{km}}{8\ \mathrm{h}} = 28{,}225\ \mathrm{km/h}
 $$
 
 $$
-\boxed{v = 28{,}225\ \mathrm{km/h}}
+\boxed{v \approx 28{,}2\ \mathrm{km/h}}
 $$
 
 La vitesse moyenne sur l’ensemble de l’Ironman vaut donc **environ 28,2 km/h**.
@@ -169,7 +170,7 @@ N = \frac{1\,000\ \mathrm{mL}}{250\ \mathrm{mL}}
 $$
 
 $$
-\boxed{N = 4}
+\boxed{N = 4\ \text{comprimés}}
 $$
 
 Il faut donc **quatre comprimés**.

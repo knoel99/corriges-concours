@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_sciences_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -72,11 +73,11 @@ v = \frac{d}{t}
 $$
 
 $$
-v = \frac{225{,}8\ \mathrm{km}}{8\ \mathrm{h}}
+v = \frac{225{,}8\ \mathrm{km}}{8\ \mathrm{h}} = 28{,}225\ \mathrm{km/h}
 $$
 
 $$
-\boxed{v = 28{,}225\ \mathrm{km/h}}
+\boxed{v \approx 28{,}2\ \mathrm{km/h}}
 $$
 
 La vitesse moyenne arrondie au dixième est **28,2 km/h**.
@@ -110,7 +111,7 @@ N = \frac{1\,000\ \mathrm{mL}}{250\ \mathrm{mL}}
 $$
 
 $$
-\boxed{N = 4}
+\boxed{N = 4\ \text{comprimés}}
 $$
 
 Il faut donc dissoudre **quatre comprimés**.
