@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/db1224336da3dac40735be35a94beee2806c9f5c#diff-0313e9d89b8a43fd8fa0d226aefab24236adbab8ad558b69a57303444bd932dd) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/insp/insp_interne_economie_2026/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b4eda112f81d33377b7530d0a6f9100d8837c5fb#diff-0313e9d89b8a43fd8fa0d226aefab24236adbab8ad558b69a57303444bd932dd) |
 
 **Problématique** : Comment orienter la diffusion de l’intelligence artificielle et sécuriser les transitions professionnelles en France, alors qu’un même gain de productivité peut accroître l’activité ou réduire le besoin de main-d’œuvre ?
 
