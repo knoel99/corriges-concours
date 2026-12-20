@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_tsi_maths-2_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -178,7 +179,12 @@ Le polynôme caractéristique étant scindé sur $\mathbb R$, **$G$ est trigonal
 #### Solution
 
 Sur chacune des deux droites propres de Q16, la première composante fixe le coefficient multiplicateur. Les vecteurs demandés sont
-$$\boxed{u=(1,-2,4),\qquad v=(1,1,1).}$$
+$$
+\boxed{\begin{aligned}
+u&=(1,-2,4),\\
+v&=(1,1,1).
+\end{aligned}}
+$$
 
 ### Q19
 #### Solution
@@ -197,11 +203,11 @@ $$\boxed{G=P_3TP_3^{-1}.}$$
 ### Q21
 #### Solution
 
-**L’équivalence du texte fourni est fausse : le coefficient $d$ doit être nul.** Écrivons
+**L’équivalence énoncée dans le sujet est fausse : le coefficient $d$ doit être nul.** Écrivons
 $$
 \begin{aligned}
-T&=\begin{pmatrix}-2&0\\0&J\end{pmatrix},
-&J&=\begin{pmatrix}1&1\\0&1\end{pmatrix},\\
+J&=\begin{pmatrix}1&1\\0&1\end{pmatrix},\\
+T&=\begin{pmatrix}-2&0\\0&J\end{pmatrix},\\
 M'&=\begin{pmatrix}a&L\\K&H\end{pmatrix}.
 \end{aligned}
 $$
@@ -360,7 +366,9 @@ $$T^n=\begin{pmatrix}(-2)^n&0&0\\0&1&n\\0&0&1\end{pmatrix}.$$
 
 La décomposition demandée est
 $$T^n=(-2)^nE_{11}+nE_{23}+(E_{22}+E_{33}).$$
-Posons $(s,t,h)^{\mathsf T}=P_3^{-1}U_0$. D’après Q20 et Q36, $U_n=P_3T^n(s,t,h)^{\mathsf T}$. Puisque la première ligne de $P_3$ est $(1,1,0)$, sa première composante est
+D’après Q20, une récurrence immédiate donne $G^n=P_3T^nP_3^{-1}$, les facteurs $P_3^{-1}P_3$ se simplifiant. Posons $(s,t,h)^{\mathsf T}=P_3^{-1}U_0$. Avec Q36, $U_n=P_3T^n(s,t,h)^{\mathsf T}$.
+
+Puisque la première ligne de $P_3$ est $(1,1,0)$, la première composante de $U_n$ est
 $$\boxed{u_n=s(-2)^n+nh+t.}$$
 Les trois coefficients sont indépendants de $n$.
 
@@ -431,7 +439,12 @@ Par Q41, **les suites de termes généraux $1,r_1^n,r_2^n$ forment une base de $
 #### Solution
 
 Pour $a=-3$, la factorisation devient $C(X)=(X-1)(X+2)^2$. Ainsi
-$$\boxed{r_0=-2\ \text{(racine double)},\qquad r_1=1\ \text{(racine simple)}.}$$
+$$
+\boxed{\begin{aligned}
+r_0&=-2\ \text{(racine double)},\\
+r_1&=1\ \text{(racine simple)}.
+\end{aligned}}
+$$
 
 ### Q46
 #### Solution
