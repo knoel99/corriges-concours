@@ -1,14 +1,15 @@
-# BTS CIM — e4 bts cim septembre — 2020 corrige 1 2020 · Corrigé guidé
+# BTS CIM — Épreuve E4 de septembre 2020 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bts/bts_cim_e4-bts-cim-septembre-2020-corrige-1_2020/guide.md) |
 
 ## Présentation du sujet
 
-Une imprimante doit reconnaître une cassette, faire avancer plusieurs rubans, imprimer par transfert thermique puis détacher l’étiquette. Le film translucide et le ruban encreur passent ensemble sous la tête. Le film imprimé est ensuite assemblé au ruban adhésif. Cette succession explique la présence de deux galets et d’un dévidoir entraînés par le même moteur. Un second moteur assure la découpe.
+Une imprimante doit reconnaître une cassette, faire avancer plusieurs rubans, imprimer par transfert thermique puis découper l’étiquette. Le film translucide et le ruban encreur passent ensemble sous la tête. Le film imprimé est ensuite assemblé au ruban adhésif. Cette succession explique la présence de deux galets et d’un dévidoir entraînés par le même moteur. Un second moteur assure la découpe.
 
 L’épreuve E4 de conception préliminaire d’un système microtechnique dure **4 h**, coefficient 2. Les 34 questions font alterner mécanique et électronique. Après les 30 min de lecture conseillées au TD1, on peut répartir le temps ainsi.
 
@@ -541,7 +542,7 @@ Total sur 12                   7            6           11
 Classement                    2e           3e          1er
 ```
 
-**L’excentrique et le levier à rainure oblongue arrivent en tête avec 11 points sur 12.** Le gain sur le couple et sur la simplicité de commande compense la réalisation de la rainure.
+**L’excentrique et le levier à rainure oblongue arrivent en tête avec 11 points sur 12.** Le gain sur le couple et sur la simplicité du mécanisme compense la réalisation de la rainure.
 
 > [!METHODE]
 > Avant de noter les solutions, orienter tous les critères dans le même sens. Une bonne note récompense ici un couple faible, un retour facile et une construction simple.
@@ -823,7 +824,7 @@ Phase                Durée (s)  I (mA)  Charge (mA·s)
 ───────────────────  ─────────  ──────  ─────────────
 Éjection de 30 mm          1       600            600
 Première coupe             2       120            240
-Impression de 50 mm        1,7     800          1 360
+Éjection 50 mm + impression 1,7     800          1 360
 Seconde coupe              2       120            240
 Repos                     10        60            600
 ───────────────────  ─────────  ──────  ─────────────
