@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_psi_anglais_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -140,7 +141,7 @@ Une question limitée aux débouchés laisserait de côté la fin des articles d
 #### Solution
 
 - **III.1 — Comparer deux époques.** L’essor de l’anglais aux côtés des langues anciennes a accompagné l’ouverture des études à de nouveaux publics. Devenu à son tour central dans le cursus américain, l’anglais a pu servir de critère d’exclusion.
-- **III.2 — Revenir au présent.** Relier les disciplines et établissements qui résistent au déclin chez Schmidt au souhait des étudiants de McGill de découvrir d’autres façons de penser. La conclusion peut alors distinguer la durée de la carrière et la liberté de questionner les valeurs collectives.
+- **III.2 — Revenir au présent.** Relier les disciplines et établissements qui résistent au déclin chez Schmidt au souhait des étudiants de McGill de découvrir d’autres façons de penser. La conclusion peut alors distinguer la durée de la carrière et la place laissée à une pensée libre et aux humanités.
 
 ## Première partie (A) — Synthèse de documents
 
@@ -161,23 +162,23 @@ In 1857 the Molson brothers chose English language and literature for the first 
 
 In Canada, Kilgour talks to McGill students who have resisted such warnings. In *The Atlantic*, Benjamin Schmidt considers the many Americans who may have heeded them. Long skeptical of warnings about a crisis in the humanities, he now sees evidence of one in federal education statistics. The number of history majors has fallen by about 45 percent from its 2007 peak, while English has lost nearly half its majors since the late 1990s. The decline has persisted through the economic recovery following the 2008 financial crisis.
 
-Yet at West Point and two other American military academies, where tuition is free and employment assured, humanities majors are about as numerous as they were in 2008. Schmidt suggests that the crisis may have changed what prospective students feel they ought to study more than what interests them. The family and peer pressure Kilgour describes helps explain how such priorities can take shape even before college.
+Yet at West Point and two other American military academies, where tuition is free and employment assured, humanities majors are about as numerous as they were in 2008. Schmidt suggests the financial crisis may have changed what prospective students feel they ought to study more than what interests them. The family and peer pressure Kilgour describes helps explain how such priorities can take shape even before college.
 
 * * *
 
 Schmidt finds little evidence of any sharp deterioration in job prospects. Starting salaries nevertheless lend some support to parental concerns. In *The New York Times*, David Deming compares American graduates aged 23 to 25 working full time in 2017. Those who studied computer science or engineering earned 37 percent more on average than their peers in history and the social sciences. By age 40, however, history and social science majors have caught up. Rapid innovation raises the value of new technical skills but also shortens their useful life. Experienced workers must retrain to compete with new graduates. Meanwhile, liberal arts graduates are more likely than their peers in science and engineering to enter lucrative fields such as management, business and law.
 
-An English degree offers no direct route to a particular occupation, as Kilgour acknowledges. Deming argues that the ability to adapt, difficult to price at graduation, gains value as jobs change. In a 2018 survey by the National Association of Colleges and Employers, every respondent deemed critical thinking and problem solving essential, yet only 56.8 percent rated recent graduates highly in this area. For digital technology, the corresponding figures were much closer, at 68.8 and 66.3 percent respectively. Large gaps also emerge for teamwork and communication. While the chart makes no distinction by major, Deming links these transferable skills to close reading and classroom debate in the liberal arts.
+An English degree offers no direct route to a particular occupation, as Kilgour acknowledges. Deming argues that the ability to adapt, difficult to price at graduation, gains value as jobs change. In a 2018 survey by the National Association of Colleges and Employers, every employer deemed critical thinking and problem solving essential, yet only 56.8 percent rated recent graduates highly in this area. For digital technology, the corresponding figures were much closer, at 68.8 and 66.3 percent respectively. Large gaps also emerge for teamwork and communication. While the chart makes no distinction by major, Deming links these transferable skills to close reading and classroom debate in the liberal arts.
 
 * * *
 
 Kilgour and Schmidt also show how the same subjects can widen or restrict access to a shared culture. Kilgour links the rise of English to the extension of education to women and working people at a time when universities privileged Latin and Greek. By the 1960s, as Schmidt observes, English and history themselves formed the core of a curriculum that enriched American life while leaving many feeling excluded from it.
 
-Schmidt finds that ethnic, gender and cultural studies have held their ground. Humanities enrollments have also remained steady at historically Black colleges and universities. He suggests that the humanities retain particular appeal for students seeking to understand culture from outside the dominant tradition. At McGill, Kilgour finds that students anxious about employment also seek out unfamiliar perspectives to make sense of issues ranging from poverty to environmental degradation.
+Schmidt finds that ethnic, gender and cultural studies have held their ground. Humanities enrollments have also remained steady at historically Black colleges and universities. He suggests that some humanities grow more useful to students seeking to understand culture from outside the dominant tradition. At McGill, Kilgour finds that students anxious about employment also seek out unfamiliar perspectives to make sense of issues ranging from poverty to environmental degradation.
 
 * * *
 
-For Deming, the case for a broad education grows stronger when the measure of success extends from a first job to an entire career. For Kilgour and Schmidt, the question is also how much room universities will leave for students to challenge the economic and cultural assumptions shaping their choices in the first place.
+For Deming, the case for a broad education grows stronger when the measure of success extends from a first job to an entire career. For Kilgour, universities offer space for free thinking not driven by utilitarian outcomes alone, while Schmidt asks how much space the humanities can occupy when dominant views warn students away.
 
 *(650 mots)*
 
