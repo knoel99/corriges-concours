@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6b6e98ec53a364d8a568168ba248646c8a93e666#diff-e22cd05f38abda96b10454b5350890d419d04753f8fa71340c427bc83ec34f32) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/bel/bel_al_explication-de-documents-historiques-lyon_2025/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7feed27b58e6a66041449ff01991261614c86fbc#diff-e22cd05f38abda96b10454b5350890d419d04753f8fa71340c427bc83ec34f32) |
 
 ## Présentation du sujet
 
