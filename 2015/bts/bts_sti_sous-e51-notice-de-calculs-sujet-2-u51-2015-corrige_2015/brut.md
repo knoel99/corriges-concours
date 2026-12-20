@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-corrige_2015/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f3ee0a2bb1ab7e230a2ef8374bb525614e29d7b#diff-57ef5c0dab02855ca15e92bb8da6b9b3bba40da4629800f7a1c90eb4af32ff3a) |
 
 ## Présentation du sujet
 
