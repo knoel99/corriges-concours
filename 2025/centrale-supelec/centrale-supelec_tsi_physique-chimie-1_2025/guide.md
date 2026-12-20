@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e4a6562f3660f9a9b7e92043c3b5120d534c7af8#diff-53d52909bf5cd680cc67700f117bbb2b23c9f1d9780ac697275033f23af13a57) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_physique-chimie-1_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -213,7 +214,7 @@ La constante décroît avec la température. Partons d'un mélange à l'équilib
 
 #### Solution
 
-L'activité du constituant $j$ est $a_j=p_j/p^\circ$, où $p_j=y_j p$ et $y_j=n_j/n_{\mathrm{tot}}$. On a donc :
+L'activité du constituant $j$ est $a_j=p_j/p^\circ$, où $p_j=y_j p$ et $y_j=n_j/n_{\mathrm{tot}}$. Ici $n_{\mathrm{tot}}$ désigne la quantité de matière totale de gaz. On a donc :
 
 $$Q_r=\frac{a_{\mathrm{CH_4}}a_{\mathrm{H_2O}}^2}{a_{\mathrm{CO_2}}a_{\mathrm{H_2}}^4}.$$
 
@@ -430,13 +431,13 @@ La propulsion est abordée par le champ des spires puis par un profil d'énergie
 
 La loi de **Maxwell-Thomson** traduit l'absence de sources ou de puits de champ magnétique. Ses formes locale et intégrale sont :
 
-$$\nabla\cdot\vec B=0.$$
+$$\operatorname{div}\vec B=0.$$
 
 $$\oiint_{\Sigma}\vec B\cdot d\vec S=0.$$
 
 Ici, $\Sigma$ est fermée et sa normale est sortante. La loi de **Maxwell-Ampère** relie le champ aux courants. En régime stationnaire, il n'y a pas de terme de courant de déplacement :
 
-$$\nabla\times\vec B=\mu_0\vec j.$$
+$$\overrightarrow{\mathrm{rot}}\,\vec B=\mu_0\vec j.$$
 
 Par intégration, pour un contour fermé $\mathcal C$ et une surface $S$ qui s'appuie sur lui :
 
@@ -457,6 +458,9 @@ Une composante perpendiculaire à l'axe serait renversée par une rotation d'un 
 $$\boxed{\vec B(M)=B_y(M)\vec e_y}$$
 
 La symétrie donne une **direction** mais ne fixe ni le signe de $B_y$ ni sa norme, et n'implique pas que le champ soit uniforme le long de l'axe.
+
+> [!METHODE]
+> Même conclusion avec les plans du cours : tout plan contenant l'axe est un plan d'antisymétrie des courants. En un point d'un tel plan, le champ magnétique lui appartient. Sur l'axe, il appartient à tous ces plans à la fois, donc à leur intersection.
 
 ### Q23
 > [!INDICATION]
@@ -852,7 +856,7 @@ Numériquement, la réduction optique est d'environ $1/59$. L'image se déplace 
 
 #### Solution
 
-Le champ est supposé uniforme dans son domaine, mais **ce domaine se déplace**. La surface de la spire traversée par le champ varie, donc le flux varie. La loi de Faraday donne une f.é.m. induite. La spire étant fermée et conductrice, un courant y circule.
+Le champ est supposé uniforme dans son domaine, mais **ce domaine se déplace**. La surface de la spire traversée par le champ varie, donc le flux varie. La loi de Faraday donne une f.é.m. induite. La spire étant fermée et conductrice, un courant y circule. Parcourue par ce courant dans le champ de l'aimant, elle subit des forces de Laplace ; l'aimant subit les forces opposées, par le principe des actions réciproques.
 
 À l'entrée, la spire réagit à l'augmentation du flux en créant un champ qui s'y oppose ; l'aimant qui approche est repoussé. À la sortie, le courant change de sens et tend à maintenir le flux qui diminue ; l'aimant qui s'éloigne est attiré. C'est la loi de Lenz : **dans les deux phases, la force sur le train s'oppose à son mouvement**.
 

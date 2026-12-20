@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e4a6562f3660f9a9b7e92043c3b5120d534c7af8#diff-d5e64d41e95ed9aa9737d0ccc709b1923c048afabb3b6e3defe876c95b1d5c41) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_physique-chimie-1_2025/brut.md) |
 
 ## Présentation du sujet
 
@@ -128,7 +129,7 @@ D'après la loi de van't Hoff, $d\ln K^\circ/dT=\Delta_rH^\circ/(RT^2)<0$. Si l'
 ### Q10
 #### Solution
 
-Pour des gaz parfaits, $a_j=(n_j/n_{\mathrm{tot}})(p/p^\circ)$. On a $Q_r=a_{\mathrm{CH_4}}a_{\mathrm{H_2O}}^2/(a_{\mathrm{CO_2}}a_{\mathrm{H_2}}^4)$. Avec $\Delta\nu_g=3-5=-2$ :
+Pour des gaz parfaits, $a_j=(n_j/n_{\mathrm{tot}})(p/p^\circ)$, où $n_{\mathrm{tot}}$ est la quantité de matière totale de gaz. On a $Q_r=a_{\mathrm{CH_4}}a_{\mathrm{H_2O}}^2/(a_{\mathrm{CO_2}}a_{\mathrm{H_2}}^4)$. Avec $\Delta\nu_g=3-5=-2$ :
 
 $$\boxed{Q_r=\frac{n_{\mathrm{CH_4}}n_{\mathrm{H_2O}}^2\,n_{\mathrm{tot}}^2}{n_{\mathrm{CO_2}}n_{\mathrm{H_2}}^4}\left(\frac{p^\circ}{p}\right)^2}$$
 
@@ -246,7 +247,7 @@ La sortie présente bien une alternance de tension, mais sa puissance disponible
 
 **Maxwell-Thomson (conservation du flux magnétique)** :
 
-$$\nabla\cdot\vec B=0.$$
+$$\operatorname{div}\vec B=0.$$
 
 Pour toute surface fermée $\Sigma$ orientée vers l'extérieur :
 
@@ -254,7 +255,7 @@ $$\oiint_{\Sigma}\vec B\cdot d\vec S=0.$$
 
 **Maxwell-Ampère en magnétostatique**, avec $\vec j$ la densité de courant total :
 
-$$\nabla\times\vec B=\mu_0\vec j.$$
+$$\overrightarrow{\mathrm{rot}}\,\vec B=\mu_0\vec j.$$
 
 Le théorème d'Ampère, sur un contour fermé $\mathcal C$ bordant une surface orientée $S$, s'écrit :
 
@@ -269,7 +270,7 @@ Toute rotation autour de l'axe commun conserve les deux distributions circulaire
 
 $$\boxed{\vec B(M)=B_y(M)\vec e_y}$$
 
-Le coefficient $B_y$ est algébrique.
+Le coefficient $B_y$ est algébrique. On retrouve ce résultat avec les plans contenant l'axe : ce sont des plans d'antisymétrie des courants, donc $\vec B(M)$ appartient à chacun d'eux et à leur intersection, l'axe.
 
 ### Q23
 #### Solution
@@ -471,7 +472,7 @@ La durée maximale est **de l'ordre de $24\ \mu\mathrm{s}$** pour ce critère de
 ### Q42
 #### Solution
 
-Le champ de l'aimant se déplace devant une spire fixe : le flux magnétique à travers elle varie. La f.é.m. de Faraday entraîne un courant dans la spire fermée. D'après la loi de Lenz, ses effets s'opposent à la variation de flux : la spire repousse l'aimant qui entre et attire l'aimant qui sort. **Dans les deux cas l'aimant, donc le train, subit une force opposée au mouvement.** De l'énergie est dissipée par effet Joule.
+Le champ de l'aimant se déplace devant une spire fixe : le flux magnétique à travers elle varie. La f.é.m. de Faraday entraîne un courant dans la spire fermée. Ce courant, placé dans le champ de l'aimant, subit des forces de Laplace ; par le principe des actions réciproques, l'aimant subit la force opposée. D'après la loi de Lenz, ses effets s'opposent à la variation de flux : la spire repousse l'aimant qui entre et attire l'aimant qui sort. **Dans les deux cas l'aimant, donc le train, subit une force opposée au mouvement.** De l'énergie est dissipée par effet Joule.
 
 ### Q43
 #### Solution
