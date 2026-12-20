@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1965/ena/ena_archives-des-concours_culture-generale_1965/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/060df2eaf47a900bbdbd97e9a7c55e2c83c97f9a#diff-697e3dd35c3011c9ee217541e9b9d112c4238c57584250a1e8c65f3f82635549) |
 
 **Premier concours — La liberté et l’égalité vous paraissent-elles compatibles dans le monde actuel ?**
 
