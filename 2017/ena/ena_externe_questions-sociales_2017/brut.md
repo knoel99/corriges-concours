@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/ena/ena_externe_questions-sociales_2017/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b979a8e9426864fafba5c4faab19b1247351ec10#diff-4f73b05a688d5b49d9ee2de4834462ad224796eff498eefe279255790f7ce1c6) |
 
 **Problématique** : Comment donner aux entreprises la liberté d’ajuster leur investissement de formation tout en garantissant que les fonds mutualisés et les droits individuels bénéficient aux actifs qui accèdent le moins à la qualification ?
 
