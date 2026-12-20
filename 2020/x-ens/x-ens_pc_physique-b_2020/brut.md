@@ -771,7 +771,7 @@ Deux rayons incidents parallèles frappent la paroi en $I_1$ et $I_2$ ; après r
 | Q20 à Q22 | $E_p = \rho gLA^2\lambda/4$, $\Phi_p = \rho gLA^2c/4$, $A = \pi BD/\lambda$ |
 | Q23 à Q25 | $\tau = 2\lambda^2/(\pi^2cD)$, $Q = 2cT/(\pi D)$, environ 3 : amortissement par rayonnement |
 | Q26 à Q28 | $\Omega_0^2 = g\bar\rho/(\ell\rho_c)$, puis $g/\ell$ ; $T_0 \approx 6\times10^3$ s |
-| Q29 à Q34 | $\omega^2(k_x^2+k_y^2) = (g/\ell)k_x^2$, $\omega = \alpha|\cos\theta|$ |
+| Q29 à Q34 | $\omega^2(k_x^2+k_y^2) = (g/\ell)k_x^2$, $\omega = \alpha\vert \cos\theta\vert $ |
 | Q35 à Q38 | $\vec V_\varphi \perp \vec V_g$, composantes horizontales de même signe, $\delta\vec v \perp \vec k$ |
 | Q39 et Q40 | croix de Saint-André, superposition d'ondes planes, $\omega \approx 0{,}4\ \text{rad}\cdot\text{s}^{-1}$ |
 | Q41 et Q42 | réflexion à inclinaison conservée ; pente critique : rayons réfléchis le long de la paroi, énergie concentrée |
