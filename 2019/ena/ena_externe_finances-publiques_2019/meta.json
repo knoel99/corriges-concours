@@ -16,6 +16,16 @@
       "effort": "max",
       "vitesse": null,
       "perimetre": "Corrigé brut et guidé rédigés par l'API OpenAI (Responses) à partir du sujet fourni en texte extrait ou en PDF."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "claude-sonnet-5-5",
+      "provider": "claude",
+      "effort": "max",
+      "vitesse": "standard",
+      "date": "2026-12-20T19:33:42+00:00",
+      "modifications": true,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],
