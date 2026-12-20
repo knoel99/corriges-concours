@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp_physique_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -88,7 +89,7 @@ $$
 
 #### Solution
 
-L’optique géométrique suppose que la longueur d’onde soit très petite devant les dimensions pertinentes, ici $\lambda\ll W_0$. Avec $\lambda=0{,}6\,\mu\mathrm m$ et une ouverture de quelques micromètres, $\lambda/W_0$ est de l’ordre de $10^{-1}$. L’étalement angulaire est appréciable. **On observe la diffraction** perpendiculairement à la fente, que la propagation rectiligne seule ne décrit pas.
+L’optique géométrique suppose que la longueur d’onde soit très petite devant les dimensions pertinentes, ici $\lambda\ll W_0$. Avec $\lambda=0{,}6\,\mu\mathrm m$ et une ouverture de quelques micromètres, $\lambda/W_0$ est de l’ordre de $10^{-1}$. Le critère n’est pas satisfait : **l’optique géométrique n’est pas applicable**. L’étalement angulaire est appréciable. **On observe la diffraction** perpendiculairement à la fente, que la propagation rectiligne seule ne décrit pas.
 
 ### Q7
 
@@ -106,7 +107,9 @@ $$
 \boxed{A(\alpha)=E_0W_0\,\frac{\sin u}{u}.}
 $$
 
-Par continuité, $A(0)=E_0W_0$. On choisit la phase de référence pour avoir $E_0$ réel positif. En fonction de $v=u/\pi$, l’amplitude normalisée est paire. Le lobe central positif est entouré de lobes de signes alternés, entre les enveloppes $\pm 1/(\pi |v|)$.
+Par continuité, $A(0)=E_0W_0$. On choisit la phase de référence pour avoir $E_0$ réel positif.
+
+L’amplitude s’annule pour $\alpha=2p\pi/W_0$ avec $p$ entier non nul. On la trace en fonction de $v=u/\pi$, soit $v=\alpha W_0/(2\pi)$, de sorte que les zéros tombent aux entiers. L’amplitude normalisée est paire. Le lobe central positif est entouré de lobes de signes alternés, entre les enveloppes $\pm 1/(\pi |v|)$.
 
 ```text
       A / (E0 W0)
@@ -143,7 +146,7 @@ $$
 \boxed{\sin\theta_p=p\,\frac{\lambda}{W_0}.}
 $$
 
-On conserve les directions physiquement accessibles, avec $|p|\lambda\leq W_0$. Les **deux premiers zéros** sont ainsi donnés par $|\sin\theta_1|=\lambda/W_0$.
+On conserve les directions physiquement accessibles, avec $|p|\lambda\leq W_0$. Les **deux premiers zéros** sont ainsi donnés par $|\sin\theta_1|=\lambda/W_0$. Dans l’approximation des petits angles demandée par l’énoncé ($\tan\theta\simeq\sin\theta\simeq\theta$), cela donne $|\theta_1|\simeq\lambda/W_0$.
 
 Pour $u\ne 0$, le numérateur de la dérivée du sinus cardinal est $u\cos u-\sin u$. Les extrema secondaires correspondent aux racines non nulles de
 
@@ -302,7 +305,9 @@ Les étoiles représentent le profil au col, les ronds celui à la distance de R
       -2           -1             0             1             2
 ```
 
-De $0$ à $z_R$, le rayon à $1/e^2$ du maximum est multiplié par $\sqrt 2$ et la hauteur divisée par $\sqrt 2$. Le changement de variable $x/W(z)$ montre que l’aire sous la courbe, proportionnelle à la puissance par unité de longueur selon $y$, est conservée.
+De $0$ à $z_R$, le rayon à $1/e^2$ du maximum est multiplié par $\sqrt 2$ et la hauteur divisée par $\sqrt 2$.
+
+Le changement de variable $x/W(z)$ montre que l’aire sous la courbe, proportionnelle à la puissance par unité de longueur selon $y$, est conservée.
 
 ### Q14
 
@@ -605,7 +610,9 @@ $$
 
 #### Solution
 
-On prend $\vec u=\vec e_z$ et on note $B$ et $C$ les coefficients de Q30 définis par $\vec F_g=B\nabla I$ et $\vec F_d=CI\vec e_z$. Pour être rappelée vers l’axe où l’intensité est maximale, la bille doit vérifier $B>0$, donc **$n>n_s$**. À indices égaux les deux forces disparaissent.
+On prend $\vec u=\vec e_z$ et on note $B$ et $C$ les coefficients de Q30 définis par $\vec F_g=B\nabla I$ et $\vec F_d=CI\vec e_z$.
+
+Pour être rappelée vers l’axe où l’intensité est maximale, la bille doit vérifier $B>0$, donc **$n>n_s$**. À indices égaux les deux forces disparaissent.
 
 En $O$, le gradient est nul alors que la diffusion pousse la bille en aval. **Un équilibre exactement en $O$ exige une poussée de diffusion nulle ou compensée.** Avec un seul faisceau et une diffusion non nulle, il faut chercher un équilibre sur l’axe en aval du col. D’après (27),
 
@@ -618,6 +625,8 @@ La fonction $4z/(z_R^2+z^2)$ croît de zéro à $2/z_R$ entre $0$ et $z_R$, puis
 $$
 \boxed{\frac CB<\frac{2}{z_R}.}
 $$
+
+En termes physiques, rapportée à l’intensité locale, la force de gradient axiale doit pouvoir dépasser la poussée de diffusion : son maximum vaut $2B/z_R$, atteint en $z=z_R$.
 
 Le premier zéro, avant $z_R$, est stable. Le second est instable. Au seuil, la force ne change pas de signe. Pour un équilibre proche du centre, il suffit que $Cz_R/B\ll1$.
 
@@ -705,7 +714,9 @@ En assimilant la diffusion à une force constante près du col, le décalage axi
 
 #### Solution
 
-À position, faisceau et solvant fixés, Q30 donne $F_g\propto a^3|b|$ et $F_d\propto a^6b^2$. Pour la silice, doubler le rayon multiplie les forces respectivement par $2^3$ et $2^6$. Pour le polystyrène de même rayon que la bille initiale, le contraste est multiplié par $0{,}14/0{,}02$, soit $7$. Les facteurs sont alors $7$ et $49$.
+À position, faisceau et solvant fixés, Q30 donne $F_g\propto a^3|b|$ et $F_d\propto a^6b^2$. Pour la silice, doubler le rayon multiplie les forces respectivement par $2^3$ et $2^6$.
+
+Pour le polystyrène de même rayon que la bille initiale, le contraste est multiplié par $0{,}14/0{,}02$, soit $7$. Les facteurs sont alors $7$ et $49$.
 
 | Bille | Force de gradient à l’écart considéré | Force de diffusion |
 |---|---|---|
