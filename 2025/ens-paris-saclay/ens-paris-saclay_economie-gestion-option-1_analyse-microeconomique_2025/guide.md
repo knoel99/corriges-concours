@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5c2da2f34852fc77867b60bd60024451f936211e#diff-0607a16c082227e57e941eb99a1962aacac72401558867cb126459e735a87fbb) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-microeconomique_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -325,6 +326,8 @@ Dans les deux cas, l'effet de substitution favorise $c_2$ au détriment de $c_1$
 - **Prêteur** ($s>0$). Son bien-être augmente. L'effet de revenu accroît les deux consommations. Il renforce la substitution sur $c_2$, qui augmente. L'effet sur $c_1$, donc sur $s$, est ambigu.
 
 Une hausse assez forte peut transformer un emprunteur en prêteur si $R$ dépasse le TMS en $E$. Dans ce cas, la perte initiale de bien-être ne permet pas de conclure sur la variation totale.
+
+À l'inverse, un prêteur reste prêteur. Son panier initial passe strictement à l'intérieur du nouveau budget : par non-satiété, le nouveau choix lui est strictement préféré. Or les paniers du nouveau budget situés en $E$ ou à sa droite étaient déjà accessibles avant la hausse, sans être préférés au panier initial. Le nouvel optimum reste donc à gauche de $E$.
 
 > [!PIEGE]
 > Les conclusions sur l'épargne supposent ici des biens normaux. Même sous cette hypothèse, les effets de substitution et de revenu s'opposent sur la consommation présente du prêteur.
@@ -759,6 +762,9 @@ Le taux réel $r^* = \frac{1+i^*}{1+\pi} - 1$ diminue. Avec l'utilité log, la p
 
 La hausse de $\pi$ fait pivoter la droite budgétaire autour de $(\Omega, 0)$. La consommation future $c_{2j}$ diminue, tandis que $c_{1j}$ et $s_j$ restent inchangés.
 
+> [!PIEGE]
+> Ne pas confondre taux nominal $i^*$ (inchangé par $\pi$) et taux réel $r^* = (1+i^*)/(1+\pi) - 1$ (qui baisse quand $\pi$ augmente).
+
 ### Q3.1.4
 > [!INDICATION]
 > Avec deux fois plus d'agents de type 1, la condition d'équilibre devient $2s_1 + s_2 = 0$. Reprendre le calcul de 3.1.2.
@@ -780,9 +786,6 @@ $$\boxed{1+i^* = \frac{y_2(3+\delta_1+2\delta_2)}{y_1(2\delta_1+\delta_2+3\delta
 Les agents de type 1 étant plus patients (ils prêtent), en augmenter la proportion accroît l'offre de crédit : le taux d'intérêt d'équilibre **baisse** par rapport à 3.1.2 (la différence des deux expressions de $1+i^*$ est proportionnelle à $(\delta_2-\delta_1)(1+\delta_1)(1+\delta_2) < 0$).
 
 Ici encore, $s_1>s_2$ et $2s_1+s_2=0$ imposent $s_1>0>s_2$. Si le nouveau taux ne vérifie plus $i^*>\max\{0,\pi\}$, il n'y a plus d'équilibre dans le domaine imposé.
-
-> [!PIEGE]
-> Ne pas confondre taux nominal $i^*$ (inchangé par $\pi$) et taux réel $r^* = (1+i^*)/(1+\pi) - 1$ (qui baisse quand $\pi$ augmente).
 
 ## Bilan
 
