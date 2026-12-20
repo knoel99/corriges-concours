@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x/x_pc_physique-a_2020/brut.md) |
 
 ## Présentation du sujet
 
@@ -58,9 +59,9 @@ $$\frac12 m_{\mathrm{Na}}v^2\geq U_s-U(\vec r)$$
 
 #### Solution
 
-Considérons un gaz de $N_a$ atomes d’énergie totale $E$. Les atomes sélectionnés emportent en moyenne une énergie $\varepsilon$ supérieure à $E/N_a$. Pour un tel départ, à profondeur de piège donnée,
+Considérons un gaz de $N_{\mathrm{at}}$ atomes d’énergie totale $E$. Les atomes sélectionnés emportent en moyenne une énergie $\varepsilon$ supérieure à $E/N_{\mathrm{at}}$. Pour un tel départ, à profondeur de piège donnée,
 
-$$\frac{E-\varepsilon}{N_a-1}<\frac{E}{N_a}$$
+$$\frac{E-\varepsilon}{N_{\mathrm{at}}-1}<\frac{E}{N_{\mathrm{at}}}$$
 
 L’énergie par particule restante diminue. Les collisions élastiques entre atomes de sodium rétablissent l’équilibre thermique à **température plus basse**. C’est le refroidissement par évaporation.
 
