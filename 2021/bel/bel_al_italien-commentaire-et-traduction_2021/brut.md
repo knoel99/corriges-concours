@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bel/bel_al_italien-commentaire-et-traduction_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7dc4794aa04a80dcf3408b632cd45abdfbc76750#diff-7756d270ddbc8df0bc0e2ef38c9395d4f89f2399acef9b95a692a37e2af25790) |
 
 **Problématique** · Come mai Artemisia avverte «per la prima volta» l’esistenza di un dirupo a lei così familiare proprio mentre racconta a Cecilia che le insegnano la prospettiva?
 
