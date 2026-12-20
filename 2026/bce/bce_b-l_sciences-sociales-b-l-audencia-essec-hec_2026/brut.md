@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b58d40ed5c4ec48105addc5522a7247f3b2545f7#diff-3a360de931a00c96409f3935c8929adbc0143ff12a1489fb5af7d3914d8773e4) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/bce/bce_b-l_sciences-sociales-b-l-audencia-essec-hec_2026/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3f3ca8eb4665f3c1fc2021e126d8be96661f879c#diff-3a360de931a00c96409f3935c8929adbc0143ff12a1489fb5af7d3914d8773e4) |
 
 **Problématique** : Dans quelle mesure le marché est-il « vraiment » une construction sociale — c'est-à-dire une institution produite par des règles, des acteurs et des rapports de pouvoir, que l'on pourrait donc instituer autrement — et que devient, une fois cette thèse admise, la question de ce que le marché fait à la société ?
 
