@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eddce5d1c601b43ab7ba7b569cdddeb603b18212#diff-be56be54cd54a89986b24d6f816aaa6089ea4203a8d63c87c5ff3ca161a147d2) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2026/insp/insp_docteurs_note-danalyse-et-de-propositions_2026/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0f6cf45b364592457acffbaee22031af4091f9d4#diff-be56be54cd54a89986b24d6f816aaa6089ea4203a8d63c87c5ff3ca161a147d2) |
 
 **Problématique** : Comment réduire les entrées et le maintien dans le non-recours au RSA et à l’APL tout en rendant compte du coût des droits servis et de celui de leur gestion ?
 
