@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_externe_droit-public_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a50ee3a01e3b48ceeb46d0795a0c9dccb2849503#diff-46054234980c2f3af743a1c3f15ccda2d0a1159eaa8ec8a5769f37d6d34a6c28) |
 
 **Problématique** : Comment le droit peut-il contraindre l’État à agir, ou lui faire supporter le coût de son abstention, sans abolir la liberté de décision qu’il lui reconnaît ?
 
