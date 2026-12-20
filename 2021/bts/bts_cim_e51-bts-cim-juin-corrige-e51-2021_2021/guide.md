@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -675,7 +676,7 @@ Vue de face, côté PM         Plan de la grappe
 
 Répartir trois éjecteurs E sur les secteurs pleins de la bride et trois éjecteurs e autour de la broche, sur le fond du palier. Les premiers appuient sur la périphérie, les seconds aident à dégager la pièce du noyau. Les extrémités affleurent l’empreinte fermée. Sur DR5, employer les disques à quadrants alternés pour les éjecteurs et les symboles à demi grisés pour les broches et inserts.
 
-**Alimentation et ouverture.** Le point noir figure l’axe de l’arrivée de matière, sous le palier sur le DR5. La buse débouche dans la carotte conique de la PF. Au plan de joint, le canal rejoint la bride par une courte restriction, le seuil capillaire. Les quatre branches de même longueur de DT9 répartissent la matière vers les quatre empreintes.
+**Alimentation et ouverture.** Le point noir du schéma figure l’axe de l’arrivée de matière, sous le palier ; sur le DR5, cet axe est tracé en trait mixte (« Axe de l’injection et de l’arrache carotte »). La buse débouche dans la carotte conique de la PF. Au plan de joint, le canal rejoint la bride par une courte restriction, le seuil capillaire. Les quatre branches de même longueur de DT9 répartissent la matière vers les quatre empreintes.
 
 Placer l’arrache-carotte dans la PM, face à la buse et sur son axe. À l’ouverture, il extrait la carotte de la PF pendant que les paliers restent sur les noyaux mobiles. La lame qui formait le crochet est alors dégagée. Les éjecteurs poussent les paliers parallèlement aux broches et l’éjection centrale libère le réseau d’alimentation.
 
@@ -891,7 +892,7 @@ C_{\mathrm{palier}}&=\frac{I_0+E}{4N}+\frac{F_{\mathrm{la}}}{4N_l}+\frac{t}{3\,6
 \end{aligned}
 $$
 
-**Le plafond de 0,20 € par palier est respecté dans les deux calculs.
+**Le plafond de 0,20 € par palier est respecté dans les deux calculs.**
 
 ## Bilan
 
