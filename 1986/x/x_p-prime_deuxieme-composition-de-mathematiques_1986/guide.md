@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_p-prime_deuxieme-composition-de-mathematiques_1986/guide.md) |
 
 ## Présentation du sujet
 
@@ -95,7 +96,7 @@ $$
 h'(u)=\|g'\|-g'(u).
 $$
 
-Ainsi $h'(u)=0$ et, par périodicité, $h'(u+2\pi)=0$. Numérotons les $2n$ zéros de $h$ dans $[u,u+2\pi[$ sous la forme $r_1<\cdots<r_{2n}$ et posons $r_{2n+1}=r_1+2\pi$. Rolle fournit un zéro de $h'$ dans chaque $]r_j,r_{j+1}[$. Ces $2n$ zéros sont distincts modulo $2\pi$, car ils appartiennent à $]r_1,r_1+2\pi[$. Par périodicité, ils donnent $2n$ zéros distincts dans $[u,u+2\pi[$. Le passage de $]r_1,r_1+2\pi[$ à cet intervalle change éventuellement les représentants, tout en conservant leur distinction modulo la période. En ajoutant $u+2\pi$, on obtient **au moins $2n+1$ zéros dans $[u,u+2\pi]$**.
+Ainsi $h'(u)=0$ et, par périodicité, $h'(u+2\pi)=0$. Comme $h$ est $2\pi$-périodique et, d'après a), n'a que $2n$ zéros dans $[t_0,t_0+2\pi[$, chaque classe modulo $2\pi$ de ses zéros a un représentant unique dans $[u,u+2\pi[$ : cet intervalle en contient donc exactement $2n$. Numérotons-les $r_1<\cdots<r_{2n}$ et posons $r_{2n+1}=r_1+2\pi$. Rolle fournit un zéro de $h'$ dans chaque $]r_j,r_{j+1}[$. Ces $2n$ zéros sont distincts modulo $2\pi$, car ils appartiennent à $]r_1,r_1+2\pi[$. Par périodicité, ils donnent $2n$ zéros distincts dans $[u,u+2\pi[$. Le passage de $]r_1,r_1+2\pi[$ à cet intervalle change éventuellement les représentants, tout en conservant leur distinction modulo la période. En ajoutant $u+2\pi$, on obtient **au moins $2n+1$ zéros dans $[u,u+2\pi]$**.
 
 **c)** Comme $g'$ atteint son maximum en $u$, on a $g''(u)=0$. Le sinus intervenant dans $h$ s’annule en $u$, donc
 
@@ -423,7 +424,7 @@ $$
 R_{n,k}=2\left(\frac{n!}{(n-k)!}\right)^2(n!)^{-k/n}.
 $$
 
-Ce quotient compare aussi les constantes quand $f=0$. La moyenne des $k$ derniers termes de la suite croissante $(\ln j)_{j=1}^n$ est au moins sa moyenne globale. Ainsi $\ln(n!/(n-k)!)\geq (k/n)\ln(n!)$, ce qui donne $R_{n,k}\geq 2$.
+La moyenne des $k$ derniers termes de la suite croissante $(\ln j)_{j=1}^n$ est au moins sa moyenne globale. Ainsi $\ln(n!/(n-k)!)\geq (k/n)\ln(n!)$, ce qui donne $R_{n,k}\geq 2$.
 
 On a
 
