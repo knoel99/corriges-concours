@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens-rennes/ens-rennes_d-e_chinois-oral_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9afe58c23a1ef1e4bbeb5101d3ade19689700fd3#diff-e9648dab5490d23e0eea2fce9a520b44b1c44be7b2193ed085b42a8360815b3e) |
 
 ## Présentation du sujet
 
