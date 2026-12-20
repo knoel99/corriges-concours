@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_externe_questions-sociales_2019/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/468495578443621e564c896934146f7041f72225#diff-933b05ad59ce876486e2b899f4281b40e0fa42d9d18d55c4a7cdfd53bfd40c48) |
 
 ## Présentation du sujet
 

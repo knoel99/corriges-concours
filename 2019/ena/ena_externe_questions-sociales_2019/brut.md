@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_externe_questions-sociales_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/468495578443621e564c896934146f7041f72225#diff-d56e12c982693cc898ad8c477161c0c3a410c1a784fb73afbe1d8cb866e9b8a7) |
 
 **Problématique** : Comment faire contribuer une plateforme à la protection des personnes dont elle organise le travail, sans priver de leur autonomie les véritables indépendants ni de leurs droits les salariés de fait ?
 
