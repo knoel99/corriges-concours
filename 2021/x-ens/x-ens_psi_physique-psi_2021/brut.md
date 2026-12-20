@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_psi_physique-psi_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -459,7 +460,7 @@ $$\boxed{\vec f_r = -\left(k\xi + \gamma Q\right)\vec e_x}$$
 
 L'attraction électrostatique directe entre les armatures, d'ordre 2 en $Q$, est négligée dans ce modèle linéaire.
 
-En régime libre, l'armature de masse effective $m$ n'est soumise qu'à $\vec f_r$ et à la force dissipative $\vec f_\xi$ ; le poids est négligé. Le principe fondamental de la dynamique, projeté sur $\vec e_x$, donne :
+En l'absence d'opérateur, l'armature de masse effective $m$ n'est soumise qu'à $\vec f_r$ et à la force dissipative $\vec f_\xi$ ; le poids est négligé. Le principe fondamental de la dynamique, projeté sur $\vec e_x$, donne :
 
 $$m\,\frac{\mathrm d^2\xi}{\mathrm dt^2} = -k\xi - \gamma Q - \alpha\,\frac{\mathrm d\xi}{\mathrm dt}$$
 
@@ -615,7 +616,7 @@ Le numérateur $N(\omega) = \sqrt{1 + Q_r^2(\omega/\omega_r - \omega_r/\omega)^2
 - En $\omega = \omega_r$, le numérateur vaut 1 et le dénominateur est grand devant 1 pour une résonance aiguë, c'est-à-dire si $Q_a|\omega_r/\omega_a - \omega_a/\omega_r| \gg 1$. Donc $|\underline Z_{AB}(\omega_r)|$ est très petit : c'est un **minimum** de l'impédance. Il correspond à la résonance série de la branche motionnelle, où $|\underline Z_{AB}(\omega_r)| \approx R_m$ si $R_mC_0\omega_r \ll 1$.
 - En $\omega = \omega_a$, le dénominateur vaut 1 et le numérateur est grand : $|\underline Z_{AB}(\omega_a)|$ est un **maximum**. C'est l'antirésonance (résonance parallèle), où $|\underline Z_{AB}(\omega_a)| \approx 1/(R_mC_0^2\omega_a^2)$.
 
-Les extrema exacts de $|\underline Z_{AB}|$ sont légèrement décalés par la variation du préfacteur et de l'autre facteur, d'une quantité relative de l'ordre de $1/Q^2$, négligeable pour une résonance aiguë. Comme $\omega_r < \omega_a$, l'impédance passe par un minimum puis par un maximum quand $\omega$ croît.
+Les extrema exacts de $|\underline Z_{AB}|$ sont légèrement décalés par la variation du préfacteur et de l'autre facteur. Ce décalage relatif, de l'ordre de $C_0/(C_mQ_r^2)$, est petit devant la largeur relative $1/Q_r$ des résonances dans l'hypothèse précédente : il est négligeable. Comme $\omega_r < \omega_a$, l'impédance passe par un minimum puis par un maximum quand $\omega$ croît.
 
 ### Q26
 
@@ -989,7 +990,7 @@ Autres utilisations de la modulation acousto-optique (une seule est demandée) :
 
 - **modulation ou commutation rapide d'un faisceau laser** : en modulant ou en coupant l'onde acoustique, on module ou on éteint le faisceau diffracté (découpage d'impulsions, déclenchement d'un laser) ;
 - **déflexion et balayage d'un faisceau** : l'angle $\theta \approx \lambda F/c_s$ se règle par la fréquence acoustique (imprimantes laser, pinces optiques, microscopie à balayage) ;
-- **décalage de fréquence** d'un faisceau laser de exactement $F$ (interférométrie hétérodyne, vélocimétrie laser par effet Doppler, refroidissement d'atomes).
+- **décalage de fréquence** d'un faisceau laser d'exactement $F$ (interférométrie hétérodyne, vélocimétrie laser par effet Doppler, refroidissement d'atomes).
 
 ## Bilan
 

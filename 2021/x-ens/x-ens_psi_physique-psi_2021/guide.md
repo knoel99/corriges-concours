@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_psi_physique-psi_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -163,7 +164,7 @@ $$\boxed{c_a = \frac{1}{\sqrt{\rho_0\,\chi_S}}}$$
 Application numérique : $\rho_0\chi_S = 8{,}4\times10^{-6}$ en unités SI et $8{,}4^{-0{,}5} \approx 0{,}345$, donc $c_a \approx 345\ \mathrm{m\cdot s^{-1}}$.
 
 > [!PIEGE]
-> Vérifier l'homogénéité : $\rho_0\chi_S$ est l'inverse du carré d'une vitesse. Le formulaire donne aussi les puissances de 5,8, valeur de $\chi_S/\rho_0$ à un facteur $10^{-6}$ près : elles ne correspondent à aucune formule homogène, et $\sqrt{\rho_0/\chi_S}$ donnerait un « 415 m/s » dépourvu de sens.
+> Vérifier l'homogénéité : $\rho_0\chi_S$ est l'inverse du carré d'une vitesse. Le formulaire donne aussi les puissances de 5,8, valeur de $\chi_S/\rho_0$ à un facteur $10^{-6}$ près : elles ne donnent pas une vitesse. La grandeur $\sqrt{\rho_0/\chi_S}$, qui vaut environ 415 en unités SI, est l'impédance acoustique $\rho_0c_a$ de l'air : écrire « 415 m/s » serait une erreur d'homogénéité.
 
 ### Q5
 
@@ -678,7 +679,7 @@ $$\boxed{\vec f_r = -\left(k\xi + \gamma Q\right)\vec e_x}$$
 
 L'attraction électrostatique directe entre les armatures, d'ordre 2 en $Q$, est négligée dans ce modèle linéaire.
 
-En régime libre, l'armature de masse effective $m$ n'est soumise qu'à $\vec f_r$ et à la force dissipative $\vec f_\xi$ ; le poids est négligé. Le principe fondamental de la dynamique, projeté sur $\vec e_x$, donne :
+En l'absence d'opérateur, l'armature de masse effective $m$ n'est soumise qu'à $\vec f_r$ et à la force dissipative $\vec f_\xi$ ; le poids est négligé. Le principe fondamental de la dynamique, projeté sur $\vec e_x$, donne :
 
 $$m\,\frac{\mathrm d^2\xi}{\mathrm dt^2} = -k\xi - \gamma Q - \alpha\,\frac{\mathrm d\xi}{\mathrm dt}$$
 
@@ -895,7 +896,7 @@ Le numérateur $N(\omega) = \sqrt{1 + Q_r^2(\omega/\omega_r - \omega_r/\omega)^2
 - En $\omega = \omega_r$, le numérateur vaut 1 et le dénominateur est grand devant 1 pour une résonance aiguë, c'est-à-dire si $Q_a|\omega_r/\omega_a - \omega_a/\omega_r| \gg 1$. Donc $|\underline Z_{AB}(\omega_r)|$ est très petit : c'est un **minimum** de l'impédance. Il correspond à la résonance série de la branche motionnelle, où $|\underline Z_{AB}(\omega_r)| \approx R_m$ si $R_mC_0\omega_r \ll 1$.
 - En $\omega = \omega_a$, le dénominateur vaut 1 et le numérateur est grand : $|\underline Z_{AB}(\omega_a)|$ est un **maximum**. C'est l'antirésonance (résonance parallèle), où $|\underline Z_{AB}(\omega_a)| \approx 1/(R_mC_0^2\omega_a^2)$.
 
-Les extrema exacts de $|\underline Z_{AB}|$ sont légèrement décalés par la variation du préfacteur et de l'autre facteur, d'une quantité relative de l'ordre de $1/Q^2$, négligeable pour une résonance aiguë. Comme $\omega_r < \omega_a$, l'impédance passe par un minimum puis par un maximum quand $\omega$ croît.
+Les extrema exacts de $|\underline Z_{AB}|$ sont légèrement décalés par la variation du préfacteur et de l'autre facteur. Ce décalage relatif, de l'ordre de $C_0/(C_mQ_r^2)$, est petit devant la largeur relative $1/Q_r$ des résonances dans l'hypothèse précédente : il est négligeable. Comme $\omega_r < \omega_a$, l'impédance passe par un minimum puis par un maximum quand $\omega$ croît.
 
 > [!PIEGE]
 > Oublier de dire à quelle condition le raisonnement « facteur par facteur » est valable : il faut que les résonances soient aiguës devant l'écart entre $\omega_r$ et $\omega_a$.
@@ -1190,7 +1191,7 @@ Le cristal est dans le plan focal objet de (L1) ; (L1) et (L2) forment un systè
 Justification : un rayon issu du foyer objet $F_1$ ressort de (L1) parallèle à l'axe ; un rayon parallèle à l'axe qui traverse (L2) passe par son foyer image $F'_2$, centre de l'objectif, qu'il traverse sans être dévié. Les deux rayons se croisent en $F'_2$ et frappent la caméra de l'autre côté de l'axe, à une distance de $F'_{\mathrm{obj}}$ d'autant plus grande que $\theta$ est grand.
 
 > [!PIEGE]
-> Faire converger les rayons au foyer de (L1) : ils viennent d'un point de son plan focal objet et ressortent donc parallèles à l'axe. C'est entre (L1) et (L2) qu'ils sont parallèles, pas entre le cristal et (L1).
+> Faire converger les rayons au foyer de (L1) : ils viennent de son foyer objet $F_1$ et ressortent donc parallèles à l'axe. C'est entre (L1) et (L2) qu'ils sont parallèles, pas entre le cristal et (L1).
 
 ### Q37
 
@@ -1413,7 +1414,7 @@ Autres utilisations de la modulation acousto-optique (une seule est demandée) :
 
 - **modulation ou commutation rapide d'un faisceau laser** : en modulant ou en coupant l'onde acoustique, on module ou on éteint le faisceau diffracté (découpage d'impulsions, déclenchement d'un laser) ;
 - **déflexion et balayage d'un faisceau** : l'angle $\theta \approx \lambda F/c_s$ se règle par la fréquence acoustique (imprimantes laser, pinces optiques, microscopie à balayage) ;
-- **décalage de fréquence** d'un faisceau laser de exactement $F$ (interférométrie hétérodyne, vélocimétrie laser par effet Doppler, refroidissement d'atomes).
+- **décalage de fréquence** d'un faisceau laser d'exactement $F$ (interférométrie hétérodyne, vélocimétrie laser par effet Doppler, refroidissement d'atomes).
 
 ## Bilan
 
