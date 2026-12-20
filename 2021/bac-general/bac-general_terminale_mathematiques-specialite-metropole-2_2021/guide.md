@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bac-general/bac-general_terminale_mathematiques-specialite-metropole-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -316,7 +317,7 @@ $$
 $$
 
 > [!PIEGE]
-> Les termes $u_n$ sont affichés à deux décimales dans le tableur. La colonne des quotients est calculée à partir des valeurs avant cet arrondi.
+> Les termes $u_n$ sont affichés arrondis à deux décimales. Recalculer $\frac{4}{0{,}57}$ à partir de la valeur affichée donne $7{,}02$, et non $7$ : lire la conjecture sur la colonne des quotients, puis la démontrer avec les termes exacts.
 
 ### Q2
 
@@ -327,7 +328,7 @@ $$
 
 Au rang $0$, on a $u_0=1$, donc la propriété est vraie.
 
-Pour l’hérédité, on suppose $u_n>0$ à un rang $n$ fixé. Le numérateur $4u_n$ est alors positif. Le dénominateur $u_n+4$ l’est aussi, donc le quotient est bien défini et strictement positif.
+Pour l’hérédité, on suppose $u_n>0$ à un rang $n$ fixé. Le numérateur $4u_n$ est alors strictement positif. Le dénominateur $u_n+4$ l’est aussi, donc le quotient est bien défini et strictement positif.
 
 $$
 u_{n+1}=\frac{4u_n}{u_n+4}
@@ -378,6 +379,7 @@ $$
 \begin{aligned}
 v_{n+1}&=\frac{4}{u_{n+1}}\\
 &=\frac{u_n+4}{u_n}\\
+&=1+\frac{4}{u_n}\\
 &=1+v_n
 \end{aligned}
 $$
