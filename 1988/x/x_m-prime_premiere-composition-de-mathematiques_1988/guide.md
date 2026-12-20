@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_m-prime_premiere-composition-de-mathematiques_1988/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4097c9b31984e6ba6e8a30d77a03bf9220f29626#diff-96c02e425fc30f0bd4b877b0b771f06255fe550ce004080ff2fe57620fb87930) |
 
 ## Présentation du sujet
 
