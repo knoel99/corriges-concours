@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x/x_pc_physique-a_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -22,11 +23,13 @@ $$E_\gamma=E_{\rm haut}-E_{\rm bas}$$
 
 $$\boxed{E_\gamma=1{,}25\,\mathrm{eV}}$$
 
+Avec $1\,\mathrm{eV}=1{,}6\times10^{-19}\,\mathrm J$,
+
 $$E_\gamma\simeq 2{,}0\times 10^{-19}\,\mathrm{J}$$
 
-Avec $h\simeq (20/3)\times10^{-34}\,\mathrm{J\,s}$, valeur approchée fournie dans l’énoncé, la longueur d’onde dans le vide vaut
+Avec $h\simeq (20/3)\times10^{-34}\,\mathrm{J\,s}$, valeur approchée fournie dans l’énoncé, et $c=3\times10^{8}\,\mathrm{m\,s^{-1}}$, la longueur d’onde dans le vide vaut
 
-$$\lambda_0=\frac{hc}{E_\gamma}$$
+$$\lambda_0=\frac{hc}{E_\gamma}=\frac{(20/3)\times10^{-34}\times3\times10^{8}}{2{,}0\times10^{-19}}$$
 
 $$\boxed{\lambda_0\simeq 1{,}0\,\mu\mathrm{m}}$$
 
@@ -52,13 +55,15 @@ Les premiers rangs convertis donnent environ $500\,\mathrm{nm}$, $330\,\mathrm{n
 
 #### Solution
 
-Sur la figure 2, l’absorption par l’hémoglobine décroît vers l’infrarouge et celle de l’eau croît au-delà du proche infrarouge, avec des bandes d’absorption. La fenêtre de faible absorption se situe **autour de $1\,\mu\mathrm{m}$**, approximativement de $0{,}7$ à $1{,}3\,\mu\mathrm{m}$ selon le seuil retenu. Le **fondamental du laser sans conversion** se trouve dans cette fenêtre. Les harmoniques visibles ou ultraviolets sont davantage absorbés.
+Sur la figure 2, l’absorption par l’hémoglobine décroît vers l’infrarouge et celle de l’eau augmente fortement dès $1{,}3\,\mu\mathrm{m}$ environ. La fenêtre de faible absorption se situe **autour de $1\,\mu\mathrm{m}$**, approximativement de $0{,}7$ à $1{,}3\,\mu\mathrm{m}$ selon le seuil retenu. Le **fondamental du laser sans conversion** se trouve dans cette fenêtre. Les harmoniques d’ordres 2 à 4 sont davantage absorbés par l’hémoglobine.
 
 ### Q4
 
 #### Solution
 
-On note $d$ le diamètre du faisceau éclairant l’objectif et $f_{\rm obj}$ sa focale. Pour une pupille circulaire limitée par la diffraction, le rayon $r_{\rm A}$ du disque central, au premier zéro de la figure d’Airy, vaut
+On note $d$ le diamètre du faisceau éclairant l’objectif et $f_{\rm obj}$ sa focale. La diffraction devient sensible lorsque la différence de marche $d\sin\theta$ entre les bords de l’ouverture est de l’ordre de $\lambda_0$. Aux petits angles, le rayon de la tache est donc de l’ordre de $f_{\rm obj}\lambda_0/d$, soit $10\,\mu\mathrm m$.
+
+Pour préciser cette estimation, on suppose la pupille circulaire uniformément éclairée et on délimite la tache au premier zéro de la figure d’Airy. Avec cette convention, le rayon du disque central vaut
 
 $$r_{\rm A}=1{,}22\,\frac{\lambda_0 f_{\rm obj}}{d}$$
 
@@ -68,13 +73,15 @@ $$S=\pi r_{\rm A}^2$$
 
 $$\boxed{S\simeq 4{,}7\times10^{-10}\,\mathrm{m^2}}$$
 
-En estimant l’irradiance par la puissance moyenne divisée par cette surface et en assimilant les impulsions à des créneaux de durée $\tau_p$, la puissance moyenne vaut $P_{\rm crête} f_{\rm rep}\tau_p$. La limite du modèle s’écrit
+Pour des impulsions assimilées à des créneaux de durée $\tau_p$, la puissance moyenne vaut $P_{\text{crête}} f_{\rm rep}\tau_p$. En estimant l’irradiance moyenne au foyer par cette puissance divisée par $S$, on obtient la limite du modèle.
 
-$$P_{\rm crête,max}=\frac{\Phi S}{f_{\rm rep}\tau_p}$$
+$$P_{\text{crête},\max}=\frac{\Phi S}{f_{\rm rep}\tau_p}$$
 
 La surface vaut $4{,}7\times10^{-6}\,\mathrm{cm^2}$ et le rapport cyclique $5\times10^{-6}$.
 
-$$\boxed{P_{\rm crête,max}\simeq 9{,}4\times10^1\,\mathrm{W}}$$
+$$\boxed{P_{\text{crête},\max}\simeq 9{,}4\times10^1\,\mathrm{W}}$$
+
+Ce résultat est un ordre de grandeur, car il dépend de la convention retenue pour la taille de la tache. Avec le rayon $f_{\rm obj}\lambda_0/d=10\,\mu\mathrm m$, on trouverait $6\times10^1\,\mathrm W$. Dans les deux cas, la puissance crête admissible est de l’ordre de $10^2\,\mathrm W$.
 
 ## II. Génération photo-acoustique
 
@@ -130,7 +137,11 @@ $$\boxed{\tau_g\ll\tau_p}$$
 
 $$\boxed{\tau_p\ll\tau_e}$$
 
-La température de l’or s’homogénéise pendant l’impulsion de $5\,\mathrm{ns}$. L’eau chauffe d’abord près de l’interface. Après l’impulsion, l’or se refroidit en cédant sa chaleur à l’eau. À une distance $a$ de la surface, l’échauffement devient appréciable à l’échelle $\tau_e$. Les deux milieux échangent déjà de la chaleur à des temps plus courts par la couche d’eau au contact de la particule. La diffusion étale ensuite la chaleur et ramène localement les températures vers l’équilibre.
+Comme $\tau_g\ll\tau_p$, la température de l’or reste uniforme pendant l’impulsion et suit le dépôt d’énergie. Comme $\tau_p\ll\tau_e$, la chaleur n’a presque pas le temps de pénétrer dans l’eau pendant le tir : l’échauffement de la nanoparticule est quasi adiabatique et l’eau reste à $T_0$, sauf dans une couche mince contre l’interface, d’épaisseur $\sqrt{D\tau_p}\simeq25\,\mathrm{nm}$ avec $D=\kappa/(\rho c_p)$ (voir Q12).
+
+Après l’impulsion, l’or uniformément chaud cède sa chaleur à l’eau : sa température décroît, tandis que l’eau voisine s’échauffe sur une épaisseur qui croît comme $\sqrt{Dt}$ et atteint $a$ à l’échelle $\tau_e$.
+
+La chaleur s’étale ensuite dans l’eau sur des distances grandes devant $a$, et l’ensemble revient vers $T_0$ en un temps long devant $\tau_e$.
 
 ### Q9
 
@@ -172,12 +183,18 @@ $$\boxed{T_g(t)-T_0=\beta_g P_\star\tau_p\int_{-\infty}^{(t-t_\star)/\tau_p}e^{-
 
 La courbe est une **sigmoïde**, avec une pente maximale au centre de l’impulsion. La montée se fait sur une durée de l’ordre de $\tau_p=5\,\mathrm{ns}$. Le plateau correspond à l’énergie totale déposée.
 
+Pour calculer sa hauteur, posons $I=\int_{-\infty}^{+\infty}e^{-s^2}\,\mathrm ds$. Le produit $I^2$ est l’intégrale de $e^{-(x^2+y^2)}$ sur le plan. En sommant sur des couronnes d’aire $2\pi r\,\mathrm dr$, on obtient
+
+$$I^2=2\pi\int_0^\infty r e^{-r^2}\,\mathrm dr$$
+
+L’intégrale radiale vaut $1/2$. Comme $I>0$, il vient
+
 $$T_g(+\infty)-T_0=\beta_g P_\star\tau_p\sqrt{\pi}$$
 
 ```text
 Tg − T0
-  │                    ───────── plateau
-  │                 ╭──
+  │                    ╭──────── plateau
+  │                 ╭──╯
   │               ╭─╯
   │             ╭─╯
   │─────────────╯
@@ -201,13 +218,13 @@ Pour une marche de température de surface $\theta_\star$ à l’instant $t=0$, 
 
 $$g''+2yg'=0$$
 
-Les conditions $g(0)=1$ et $g(+\infty)=0$ donnent le profil
+Une première intégration donne $g'(y)=C e^{-y^2}$. La température imposée à la surface fixe $g(0)=1$ et l’eau initialement à $T_0$ impose $g(+\infty)=0$. En intégrant $g'$ de zéro à l’infini et en utilisant la moitié de l’intégrale de Q11, on trouve $C=-2/\sqrt{\pi}$. Le profil est donc
 
 $$\boxed{\theta(r,t)=\frac{a}{r}\theta_\star\,\operatorname{erfc}\!\left(\frac{r-a}{2\sqrt{Dt}}\right)}$$
 
 $$\operatorname{erfc}(y)=\frac{2}{\sqrt{\pi}}\int_y^\infty e^{-s^2}\,\mathrm ds$$
 
-Pour la montée réelle, la superposition des réponses à des marches élémentaires $\theta_s'(s)\,\mathrm ds$ donne la dépendance radiale pour la température de surface effectivement suivie.
+Pour la montée réelle, on décompose $\theta_s(t)$ en marches de hauteur $\theta_s'(s)\,\mathrm ds$ appliquées aux instants $s<t$. Leur somme vaut $\int_{-\infty}^t\theta_s'(s)\,\mathrm ds=\theta_s(t)$ puisque l’élévation initiale est nulle. Par linéarité, chaque marche contribue au profil avec une durée de diffusion $t-s$.
 
 $$\theta(r,t)=\frac{a}{r}\int_{-\infty}^{t}\theta_s'(s)\operatorname{erfc}\!\left(\frac{r-a}{2\sqrt{D(t-s)}}\right)\mathrm ds$$
 
@@ -312,6 +329,18 @@ La pression à la surface a des extrema de l’ordre de $\pm3\,\mathrm{kPa}$. Le
 
 Le tracé est **une bosse positive suivie d’un creux négatif et d’un retour à zéro**, comme l’indiquent ses points caractéristiques au voisinage de $t_d$.
 
+```text
+p_C (mPa)
+ +10 │             ╭──╮
+     │           ╭─╯  ╰╮
+     │         ╭─╯     ╲
+   0 ├─────────╯────────╳────────╭─────────→ t − t_d (ns)
+     │                   ╲     ╭─╯
+     │                   ╰╮  ╭─╯
+ −10 │                    ╰──╯
+                   −2,5 0 +2,5
+```
+
 | Temps relatif à $t_d$ | Pression au capteur |
 | --- | --- |
 | Avant les lobes | Voisine de zéro |
@@ -354,7 +383,9 @@ Un retard $t_d$ indique la distance $c_0t_d$ au capteur pour un déclenchement c
 
 #### Solution
 
-Par analogie avec le premier minimum de la tache d’Airy d’une pupille circulaire, la séparation minimale de deux points dans le plan focal selon le critère de Rayleigh est
+Comme en Q4, l’ouverture diffracte sur un angle de l’ordre de $\lambda_{\rm ac}/D$. Dans le plan focal, deux points séparés de $\delta_\perp$ sont vus sous un angle voisin de $\delta_\perp/F$. La résolution latérale est donc de l’ordre de $\lambda_{\rm ac}F/D$, soit $45\,\mu\mathrm m$.
+
+Pour préciser ce résultat, on suppose le disque uniformément sensible. Selon le critère de Rayleigh, le maximum de la réponse à un point coïncide avec le premier minimum de la réponse à l’autre. On retrouve ainsi le facteur de la tache d’Airy de Q4.
 
 $$\delta_\perp\simeq1{,}22\,\frac{\lambda_{\rm ac}F}{D}$$
 
@@ -492,7 +523,7 @@ $$\boxed{\bar v=\frac{\Delta P\,R^2}{8\eta L}}$$
 
 #### Solution
 
-Le facteur de Darcy–Weisbach inclut la perte de charge $\Delta P$, omise dans le texte de la question et présente dans l’encadré de la figure 4.
+Le facteur de Darcy–Weisbach inclut la perte de charge $\Delta P$, omise dans le texte de la question et présente dans la formule au bas de la figure 4.
 
 $$\xi=\frac{2D\,\Delta P}{\rho\bar v^2 L}$$
 
