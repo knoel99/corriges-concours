@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1973/ena/ena_archives-des-concours_culture-generale_1973/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6ea3560d4034339b4b35912e85293c814b382d67#diff-d714f1c9008895355b33838293a4a1fb7062b1836b8335b4796cf6855850c14b) |
 
 **Problématique** : Dans la France de 1973, l’avantage des représentants pour délibérer des affaires publiques tient-il à une incapacité des citoyens, ou à une division du travail qui n’est féconde que si les citoyens prennent eux-mêmes part à la discussion ?
 
