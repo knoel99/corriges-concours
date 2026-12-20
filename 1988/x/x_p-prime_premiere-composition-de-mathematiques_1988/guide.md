@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1988/x/x_p-prime_premiere-composition-de-mathematiques_1988/guide.md) |
 
 ## Présentation du sujet
 
@@ -48,7 +49,7 @@ $$\boxed{E_{n-1}(\Gamma)=\mathbb C I}.$$
 $$\boxed{m_{n-1}=1}.$$
 
 > [!METHODE]
-> Si une application fait intervenir à la fois $X$ et $\operatorname{tr}(X)I$, la trace permet de construire les composantes de $X$ explicitement. La restriction à chaque composante se calcule alors sans écrire une matrice d’ordre $n^2$.
+> Si une application fait intervenir à la fois $X$ et $\operatorname{tr}(X)I$, la trace permet de construire les composantes de $X$ explicitement. La restriction à chaque composante se calcule alors sans écrire la matrice de $\Gamma$ dans une base de $\mathcal M_n(\mathbb C)$, de taille $n^2\times n^2$.
 
 ### Q2
 > [!INDICATION]
@@ -151,7 +152,7 @@ Supposons les couples $(x,z)$ et $(y,w)$ libres. L’application $v\mapsto (y^{\
 Réciproquement, soit $X$ de rang deux. Dans une base $(x,z)$ de son image, les coordonnées de $Xv$ sont deux formes linéaires $y^{\mathsf T}v$ et $w^{\mathsf T}v$. Leur application à valeurs dans $\mathbb C^2$ est surjective, car $X$ atteint toute son image. Les formes sont indépendantes, donc $(y,w)$ est libre et l’on a **la décomposition $X=xy^{\mathsf T}+zw^{\mathsf T}$ avec les deux couples libres**.
 
 > [!METHODE]
-> Le terme déterminant dans une somme de deux produits est l’indépendance des facteurs de chaque côté. Si l’un des deux couples est lié, on peut factoriser un vecteur commun, et le rang est au plus un. On utilisera souvent ce test dans les questions suivantes.
+> Dans une somme de deux produits, le rang deux exige que les deux couples de facteurs soient libres. Si l’un des deux couples est lié, on peut factoriser un vecteur commun, et le rang est au plus un. On utilisera souvent ce test dans les questions suivantes.
 
 ### Q2.a
 > [!INDICATION]
@@ -168,7 +169,7 @@ Si $p'q'^{\mathsf T}=pq^{\mathsf T}$, l’égalité des images donne $p'=\lambda
 
 ### Q2.b
 > [!INDICATION]
-> Avant d’utiliser la linéarité de $\Phi$, majorez le rang de $(x_1+x_2)y_0^{\mathsf T}$, y compris si la somme des colonnes est nulle.
+> Avant d’utiliser la linéarité de $\Phi$, majorez le rang de $(x_1+x_2)y_0^{\mathsf T}$, y compris si $x_1+x_2=0$.
 
 > [!INDICATION]
 > Pour étendre l’argument à un troisième facteur colonne $p\ne 0$, choisissez parmi $p_1$ et $p_2$ celui qui est indépendant de $p$.
@@ -215,7 +216,7 @@ $$\boxed{\Phi(xy_0^{\mathsf T})=Axq_0^{\mathsf T}}.$$
 
 #### Solution
 
-Fixons un $x_0\ne 0$ et un facteur colonne $p_0$ de $\Phi(x_0y_0^{\mathsf T})$. Par hypothèse, tout facteur colonne d’une image $\Phi(xy_0^{\mathsf T})$ non nulle est colinéaire à $p_0$. En reportant le coefficient dans le facteur ligne, on écrit chaque image sous la forme $p_0q^{\mathsf T}$, avec $q=0$ pour $x=0$.
+Fixons un $x_0\ne 0$ et un facteur colonne $p_0$ de $\Phi(x_0y_0^{\mathsf T})$. Par l’hypothèse appliquée au couple $(x_0,x)$, tout facteur colonne d’une image $\Phi(xy_0^{\mathsf T})$ non nulle est colinéaire à $p_0$. En reportant le coefficient dans le facteur ligne, on écrit chaque image sous la forme $p_0q^{\mathsf T}$, avec $q=0$ pour $x=0$.
 
 Choisissons une ligne $\ell$ telle que $\ell p_0=1$. La ligne $q^{\mathsf T}=\ell\Phi(xy_0^{\mathsf T})$ dépend linéairement de $x^{\mathsf T}$. Toute application linéaire sur les lignes est une multiplication à droite par une matrice $B$, donc $q^{\mathsf T}=x^{\mathsf T}B$. Si cette ligne s’annule, la conservation du rang donne $x=0$. Il s’ensuit que $B^{\mathsf T}$, puis $B$, est inversible. Ainsi
 
@@ -235,7 +236,7 @@ En évaluant les deux membres sur un $v$ tel que $q_0^{\mathsf T}v=1$, on verrai
 
 ### Q4.b
 > [!INDICATION]
-> Calculez d’abord le rang avant d’appliquer $\Phi$, en utilisant II.4.a et le choix du sujet.
+> Calculez d’abord le rang avant d’appliquer $\Phi$, en utilisant II.4.a et le choix de $x$ et de $x'$ fait dans l’énoncé.
 
 > [!INDICATION]
 > Dans le calcul de l’image, relevez le facteur colonne commun aux deux termes.
@@ -270,7 +271,7 @@ $$\boxed{\Phi(xy^{\mathsf T})=\lambda Axq_0^{\mathsf T}}.$$
 
 #### Solution
 
-Pour $y$ indépendant de $y_0$, II.2 et II.3 donnent les deux types de restriction possibles avec $y$ fixé. Le type de II.3 est exclu par II.4, car $y_0$ réalise déjà le type de II.2. Il existe donc une matrice inversible $A_y$ et un vecteur $q\ne 0$ tels que
+Pour $y$ indépendant de $y_0$, deux cas seulement. Ou bien il existe $x_1,x_2$ non nuls dont les facteurs colonnes $p_1,p_2$ sont libres (II.2.b : un facteur ligne $q$ fixe) ; ou bien $p_1,p_2$ sont liés quels que soient $x_1,x_2$ (II.3 : un facteur colonne $p$ fixe). Le second cas est exclu par II.4, car $y_0$ réalise déjà le premier (II.2.c). Le premier cas donne donc, comme en II.2.c, une matrice inversible $A_y$ et un vecteur $q\ne 0$ tels que
 
 $$\boxed{\Phi(xy^{\mathsf T})=A_yxq^{\mathsf T}}.$$
 
@@ -398,7 +399,7 @@ $$\det(p\Psi(X)+\Psi(Y))=\det(pX+Y).$$
 Le polynôme est donc de degré $r$ d’après III.1.a. Ainsi **$r\leq s$**. En particulier, si $\Psi(X)=0$, alors $\operatorname{rg}X=0$, donc $X=0$. La dimension étant finie, **$\Psi$ est inversible**.
 
 > [!METHODE]
-> Pour un coefficient de rang $s$, la multilinéarité donne une borne sur le degré. L’égalité avec un degré calculé exactement en III.1.a vient du choix de $Y$, dont le rôle est de compléter les directions manquantes de $X$.
+> Pour $\Psi(X)$ de rang $s$, la multilinéarité borne le degré par $s$. L’égalité des deux polynômes ne vient pas de $Y$ mais de la linéarité de $\Psi$ et de la conservation du déterminant. Le choix de $Y$, construit à partir de $K=I-J_r$, fixe ensuite le degré exactement à $r$ (III.1.a).
 
 ### Q1.c
 > [!INDICATION]
@@ -480,7 +481,7 @@ avec $A$ inversible. Réciproquement, la similitude et la transposition conserve
 ## Bilan
 
 - **Décomposer avant de calculer.** En I.1 et I.2, la trace fournit les projections sur les deux sous-espaces propres. Cette démarche se transpose à d’autres endomorphismes définis par une forme linéaire et un vecteur fixé.
-- **Choisir des facteurs qui contrôlent le rang.** En II.1.b, écrire une somme de deux produits comme une composée permet de justifier le rang deux. En II.4.b, forcer un facteur commun rend visible la contradiction. En II.5.c, faire varier le même vecteur à gauche isole la question des droites stables.
+- **Choisir des facteurs qui contrôlent le rang.** En II.1.b, écrire une somme de deux produits comme une composée permet de justifier le rang deux. En II.4.b, forcer un facteur commun rend visible la contradiction. En II.5.c, fixer le même vecteur $x$ des deux côtés isole la question des droites stables.
 - **Extraire des informations par des tests.** En III.1, la perturbation $pX+Y$ rend le rang accessible par le degré du déterminant. En III.2, les tests contre les matrices élémentaires rendent chaque coefficient accessible par la trace.
 - **Prérequis à revoir.** Les sommes directes, la représentation d’une application linéaire sur l’espace des lignes, l’équivalence par changements de bases, la multilinéarité du déterminant et le lien entre trace et spectre fournissent les outils du problème.
 
