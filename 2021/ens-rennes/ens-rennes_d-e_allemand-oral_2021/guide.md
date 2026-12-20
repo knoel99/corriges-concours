@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens-rennes/ens-rennes_d-e_allemand-oral_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/01693684fc273f1eb2488cae8e9b36fb21b31ea4#diff-6853724893f227d612d1aa725f22c033a07b0440296c940fcf27bb787cfb6bc2) |
 
 ## Présentation du sujet
 
