@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_troisieme-concours_question-contemporaine_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/004564470813fb482b967a9fac1d0f1a08bb49ff#diff-d6668a0f33f357458069bcb725231b42bb53db93525f64f50298c72af91c9162) |
 
 **Problématique** : Comment l’État peut-il engager la collectivité dans la durée sans la déposséder de ses choix, alors que d’autres puissances contribuent déjà à façonner son avenir ?
 
