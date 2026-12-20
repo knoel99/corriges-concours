@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens/ens_pc_physique-c_2021/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/144b0b4ae3d6426eb6cd1f366022e8457a187426#diff-eb4a6e39f6862f98aac0d4f6cb8ae7014d11cfd2293f9208a89447956b136ee0) |
 
 ## Présentation du sujet
 
