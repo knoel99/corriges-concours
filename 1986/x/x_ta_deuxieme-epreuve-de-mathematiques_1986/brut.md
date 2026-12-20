@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_ta_deuxieme-epreuve-de-mathematiques_1986/brut.md) |
 
 ## Présentation du sujet
 
@@ -76,11 +77,15 @@ En dérivant $k$ fois l'identité $P(1-t)=P(t)$ et en évaluant en zéro, on obt
 
 $$\boxed{P^{(k)}(1)=(-1)^kP^{(k)}(0)}$$
 
-**b)** Posons $w(t)=t(1-t)$, de sorte que $I_p=\int_0^1w(t)^p\,\mathrm dt$. Pour $p\ge1$, la fonction $(2t-1)w(t)^p$ s'annule aux deux bornes. L'intégrale de sa dérivée donne
+**b)** Posons $w(t)=t(1-t)$, de sorte que $I_p=\int_0^1w(t)^p\,\mathrm dt$. Pour $p\ge1$, la fonction $(2t-1)w(t)^p$ s'annule aux deux bornes. Sa dérivée vaut $2w(t)^p-p(2t-1)^2w(t)^{p-1}$, dont l'intégrale est nulle, d'où
 
 $$2I_p=p\int_0^1(2t-1)^2w(t)^{p-1}\,\mathrm dt$$
 
 En remplaçant $(2t-1)^2$ par $1-4w(t)$, il vient
+
+$$2I_p=p\,(I_{p-1}-4I_p)$$
+
+d'où, en isolant $I_p$,
 
 $$I_p=\frac{p}{2(2p+1)}I_{p-1}$$
 
@@ -138,9 +143,9 @@ $$u(X^j)=\sum_{i=0}^{j-1}\binom ji X^i$$
 
 La matrice est donc
 
-$$\boxed{\operatorname{Mat}_{\mathcal B}(u)=\begin{pmatrix} A_{ij}\end{pmatrix}_{0\le i,j\le n}}$$
+$$\boxed{\operatorname{Mat}_{\mathcal B}(u)=\bigl(A_{ij}\bigr)_{0\le i,j\le n},\qquad A_{ij}=\binom ji\ \text{si}\ i<j,\qquad A_{ij}=0\ \text{sinon}}$$
 
-Pour $i<j$, on a $A_{ij}=\binom ji$. Pour $i\ge j$, le coefficient est nul. Les images $u(X^j)$ pour $1\le j\le n$ sont linéairement indépendantes, car leurs degrés sont distincts. Elles engendrent l'image, qui est incluse dans $\mathbb R_{n-1}[X]$. On en déduit
+Pour $i<j$, on a $A_{ij}=\binom ji$. Pour $i\ge j$, le coefficient est nul. Les images $u(X^j)$ pour $1\le j\le n$ sont linéairement indépendantes, car leurs degrés sont distincts. Elles engendrent l'image, qui est incluse dans $\mathbb R_{n-1}[X]$, de même dimension $n$. On en déduit
 
 $$\boxed{\operatorname{rg}u=n}$$
 

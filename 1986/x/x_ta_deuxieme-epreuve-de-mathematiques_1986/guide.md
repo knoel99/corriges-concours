@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1986/x/x_ta_deuxieme-epreuve-de-mathematiques_1986/guide.md) |
 
 ## Présentation du sujet
 
 Cette deuxième épreuve de mathématiques de l'option TA dure quatre heures. Ses deux parties comptent sept questions principales. La Partie I construit une formule pour l'accroissement de $f$ à partir de ses dérivées aux bornes, avec un reste intégral. Des choix de polynômes différents redonnent la formule de Taylor ou des formules symétriques. La Partie II étudie les différences de polynômes, puis retrouve la même équation aux différences pour les coefficients d'un développement limité.
 
-Le calcul des signes et le suivi des indices concentrent la difficulté. En cas de blocage sur le reste intégral, la formule de Taylor pour les polynômes de la Partie I, Q1 d), reste accessible et fournit le point de départ de la Partie II. Dans cette seconde partie, les trois premières questions reposent sur le même calcul de différence. Garder du temps pour développer séparément les trois identités de la dernière question.
+Le calcul des signes et le suivi des indices concentrent la difficulté. En cas de blocage sur le reste intégral, la formule de Taylor pour les polynômes de la Partie I, Q1 d), reste accessible et fournit le point de départ de la Partie II. Dans cette seconde partie, les trois premières questions reposent sur le même calcul de différence. Garder du temps pour développer séparément les trois points de la dernière question.
 
 ## Partie I
 
@@ -153,7 +154,7 @@ Comme $I_2=1/30$, le terme de reste est majoré en valeur absolue par $h^5M_5(f)
 La première somme de bord est la règle des trapèzes pour l'intégrale de $f'$ sur $[x,x+h]$. La seconde la corrige par une différence de valeurs de $f''$. Pour un pas qui tend vers zéro, le reste est respectivement d'ordre $O(h^3)$ ou $O(h^5)$ sous les hypothèses de dérivabilité correspondantes. Il s'annule lorsque $f$ est un polynôme de degré au plus $2$ ou $4$, respectivement.
 
 > [!METHODE]
-> Un zéro d'ordre $p$ annule les dérivées de $P$ d'ordre strictement inférieur à $p$. Dans (2), cet ordre est $2p-k$, de sorte que les termes où $k>p$ disparaissent. Pour les termes restants, la symétrie de $P$ fait apparaître une somme des valeurs aux bornes pour les dérivées d'ordre impair et une différence pour celles d'ordre pair.
+> Un zéro d'ordre $p$ annule les dérivées de $P$ d'ordre strictement inférieur à $p$. Dans (2), la dérivée $P^{(n-k)}$ est d'ordre $2p-k$ ; elle s'annule aux bornes dès que $2p-k<p$, c'est-à-dire pour $k>p$, et ces termes disparaissent. Pour les termes restants, la symétrie de $P$ fait apparaître une somme des valeurs aux bornes pour les dérivées d'ordre impair et une différence pour celles d'ordre pair.
 
 ## Partie II
 
@@ -216,7 +217,7 @@ $$u(X^j)=\sum_{i=0}^{j-1}\binom ji X^i$$
 
 Dans la matrice
 
-$$\boxed{\operatorname{Mat}_{\mathcal B}(u)=\begin{pmatrix} A_{ij}\end{pmatrix}_{0\le i,j\le n}}$$
+$$\boxed{\operatorname{Mat}_{\mathcal B}(u)=\bigl(A_{ij}\bigr)_{0\le i,j\le n},\qquad A_{ij}=\binom ji\ \text{si}\ i<j,\qquad A_{ij}=0\ \text{sinon}}$$
 
 on a $A_{ij}=\binom ji$ lorsque $i<j$. Les entrées restantes sont nulles. Par exemple, pour $n=3$, la base $(1,X,X^2,X^3)$ donne
 
