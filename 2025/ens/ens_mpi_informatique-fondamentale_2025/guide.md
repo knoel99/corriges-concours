@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6297ec492b32d327b1af269adc5a3d6aa19b1032#diff-2da572388348173713fbbf3a6136206a8ec95d1799ceef6d03ad27e89b8611d2) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens/ens_mpi_informatique-fondamentale_2025/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1a4eb3aef776919434afc02cb5e8f5650a2031f0#diff-2da572388348173713fbbf3a6136206a8ec95d1799ceef6d03ad27e89b8611d2) |
 
 ## Présentation du sujet
 
