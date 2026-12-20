@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_mp_allemand_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0006d0e45f70c1fb7720e5b4ef44672313bf9024#diff-ad295e0c7a38d8b29f3b2f9238bb854a6d8f06b5ba85c4ad4c3a04a273b77f9e) |
 
 ## Première partie (A) — Synthèse de documents
 
