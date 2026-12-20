@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_docteurs_note-danalyse-et-de-propositions_2019/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ea38e29194ae4271436a84c933b8f6aed712c8de#diff-dd7ceac9944f17516b7b088060a010e760f3e1ed7c27f65aec0fc10a872f8ae0) |
 
 **Problématique** : Comment répondre à la contestation du zonage et soutenir les exploitants sans suspendre la protection des eaux ni compromettre les voies de recours ?
 
