@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e2a5ad90da6d5b2b54ef9ba263174ada4691e0a0#diff-46212342fda267eca52849b9671b6eb1774695de55e8177fde1639d3c3c71e2a) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@ On classe les matériaux par famille, de 4 à 1 pour les alliages et de 2 à 1 p
 
 #### Solution
 
-- **Version métal — alliage de magnésium.** À égalité de score avec le zinc, sa masse volumique est nettement plus faible. À géométrie et volume identiques, il donne donc le bras le plus léger des deux, conformément à la priorité du DT3. Le zinc présente un avantage en gamme au DT12 puisqu’il permet de modifier et d’intégrer le pivot de la géométrie 2, alors que les quatre géométries du bras en magnésium exigent une reprise. Le choix du magnésium privilégie la masse. Une vérification de la limite de 40 g exige le volume réel du bras et la masse volumique de la nuance choisie.
+- **Version métal — alliage de magnésium.** À égalité de score avec le zinc, sa masse volumique est nettement plus faible. À géométrie et volume identiques, il donne donc le bras le plus léger des deux, conformément à la priorité du DT3. Le zinc présente un avantage en gamme au DT12 puisqu’il permet de modifier et d’intégrer le pivot de la géométrie 2, alors que les quatre géométries du bras en magnésium exigent une reprise. Le DR2 renvoie au DT12 pour départager l’égalité, et ce critère désignerait le zinc ; le magnésium est retenu parce que le DT3 place la légèreté en tête des contraintes. Une vérification de la limite de 40 g exige le volume réel du bras et la masse volumique de la nuance choisie.
 - **Version plastique — polyamide (PA).** À égalité avec l’ABS, le PA combine une meilleure note de limite élastique et, selon le DT12, un pivot intégré qui permet de supprimer les roulements. Les avant-trous pour les vis sont moulés et l’axe central est surmoulé.
 
 ## Étude 2 — Modifications du sous-ensemble de tangage en version « plastique »
@@ -220,6 +221,8 @@ $$F=1\,272\ \mathrm{mm/min}$$
 | Finition de la portée d’axe Ø8 H7 débouchante | Alésoir Ø8 mm, 3 dents | 20 | $f_z=0{,}4$ mm/dent | 790 | 950 |
 | Finition de la portée de roulements Ø12 H7 | Fraise Ø10 mm à profil constant, 2 dents | 200 | $f_z=0{,}068$ mm/dent | **6 366** | **866** |
 | Neuf taraudages M2 | Taraud machine M2 | 20 | **$f=0{,}4$ mm/tr** | 3 180 | **1 272** |
+
+Le tableau garde les valeurs préremplies du DR10 pour le foret (11 930 tr/min, 357 mm/min), l’alésoir (790 tr/min, 950 mm/min) et le taraud (3 180 tr/min). Le calcul direct avec Vc et le diamètre donne 11 937, 796 et 3 183 tr/min, soit environ 358, 955 et 1 273 mm/min : l’écart reste faible.
 
 ## Étude 6 — Comparaison de rentabilité des procédés
 

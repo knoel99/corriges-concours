@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6d9afb62b205b97ee67277870935bb5dac8c19d9#diff-98459f6d48e2a2bd5b16bc3a6ddf2f1e87208b253633a9606ab5f7c38142a591) |
 
 ## Présentation du sujet
 
@@ -220,7 +221,7 @@ $$
 
 #### Solution
 
-On démontre la positivité par récurrence. Au rang $0$, la valeur $u_0=1$ est strictement positive. Supposons $u_n>0$ à un rang donné. Alors $4u_n$ et $u_n+4$ sont positifs. D’après la relation de récurrence,
+On démontre la positivité par récurrence. Au rang $0$, la valeur $u_0=1$ est strictement positive. Supposons $u_n>0$ à un rang donné. Alors $4u_n$ et $u_n+4$ sont strictement positifs. D’après la relation de récurrence,
 
 $$
 u_{n+1}=\frac{4u_n}{u_n+4}
@@ -256,6 +257,7 @@ $$
 \begin{aligned}
 v_{n+1}&=\frac{4}{u_{n+1}}\\
 &=\frac{u_n+4}{u_n}\\
+&=1+\frac{4}{u_n}\\
 &=v_n+1
 \end{aligned}
 $$

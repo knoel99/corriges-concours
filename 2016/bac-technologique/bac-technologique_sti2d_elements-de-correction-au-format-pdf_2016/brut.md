@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Éléments de correction au format PDF 2016 · Corrigé
+# Bac technologique STI2D — Enseignements technologiques transversaux 2016 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9f64677908258c2b20128d6ca2207ad25875617#diff-36b0d08102008ec0c72e7723ee595d1ff02a48ace5dacdbe11401b81957a048b) |
 
 ## Présentation du sujet
 
@@ -197,7 +198,7 @@ $$
 D_b=\frac{1}{4\times10^{-6}}\ \mathrm{bit/s}
 $$
 
-On obtient **250 000 bit/s**, le débit prescrit par le DT4 pour le DMX 512.
+On obtient **250 000 bit/s**, le débit prescrit par le DT4 pour le DMX 512 : la vitesse de transmission est **conforme au protocole**.
 
 ### Q2.1.8
 

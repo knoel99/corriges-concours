@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4110bc424579a066bec2ec47ab747441bc6b529d#diff-4402ec133316683867cdc5e1bfcd671d7cc6ca713f0cf076185326081489a465) |
 
 ## Présentation du sujet
 
@@ -12,7 +13,7 @@ Sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS
 
 **Thème.** Un minidrone reçoit des accessoires (canon à billes, pince, caméra) par simple emboîtement. Le support A du canon porte quatre plots métalliques de connectique, aujourd'hui surmoulés. Pour accompagner la hausse des quantités (série de 100 000 pièces, lots mensuels de 8 000), l'entreprise veut injecter le support sans les plots, par huit, et poser les plots ensuite.
 
-**Découpage.** Sept parties indépendantes, 19 questions :
+**Découpage.** Sept parties, 19 questions. La partie 2 reprend le coût trouvé à la question 1.3 ; les parties 6 et 7 sont indépendantes du reste :
 
 - parties 1 et 2 : mise en grappe, coût de revient, seuil de rentabilité et retour sur investissement ;
 - partie 3 : effort de verrouillage, volume injecté et choix d'une presse ;
@@ -22,11 +23,11 @@ Sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS
 
 **Notions mobilisées.** Injection des thermoplastiques (grappe, carotte, canal, seuil, plan de joint, éjection), calcul de coûts, lecture de catalogue et de dessins de définition, ajustements, procédés d'usinage (tournage, fraisage, électro-érosion), propriétés mécaniques des matériaux, mise en forme des tôles.
 
-**Barème et gestion du temps.** La proposition officielle de corrigé répartit 60 points : 13 pour la partie 1, 7 pour la partie 2, 6 pour la partie 3, 3 pour la partie 4, 25 pour la partie 5 (dont 12 pour la seule question 5.3 et 7 pour la question 5.4), 2 pour la partie 6 et 4 pour la partie 7. À quatre minutes par point, il faut réserver environ 1 h 40 à la partie 5 et ne pas dépasser 50 minutes sur la partie 1. Les parties 6 et 7 se traitent en un quart d'heure et ne dépendent de rien : ne pas les sacrifier en fin d'épreuve.
+**Barème et gestion du temps.** La proposition officielle de corrigé répartit 60 points : 13 pour la partie 1, 7 pour la partie 2, 6 pour la partie 3, 3 pour la partie 4, 25 pour la partie 5 (dont 12 pour la seule question 5.3 et 7 pour la question 5.4), 2 pour la partie 6 et 4 pour la partie 7. À quatre minutes par point, il faut réserver environ 1 h 40 à la partie 5 et ne pas dépasser 50 minutes sur la partie 1. Les parties 6 et 7 (6 points, une vingtaine de minutes) ne dépendent de rien : ne pas les sacrifier en fin d'épreuve.
 
 **Questions abordables à ne pas laisser passer.** Q1.3 (tableau guidé ligne par ligne), Q2.1 à Q2.4 (deux droites et leur intersection), Q3.1 à Q3.3 (deux sommes et une comparaison), Q4.1 et Q4.2 (lecture d'échelles), Q6.1, Q7.1 et Q7.2 (lecture d'un diagramme et d'un tableau).
 
-**Sources et limites.** Les deux pages du travail demandé ne portent aucune donnée chiffrée : les valeurs utilisées viennent du dossier technique de la session (DT1 à DT12). Les documents réponses DR1 à DR8 sont des feuilles de tracé : les dessins demandés sont décrits (construction, cotes, croquis de principe hors échelle). Deux valeurs se relèvent sur des tracés à l'échelle et sont reprises de la proposition officielle de corrigé : la distance de 11,5 mm entre empreintes (Q1.2) et les longueurs des éjecteurs (Q5.2).
+**Sources et limites.** Le travail demandé ne porte que quelques valeurs (8 mm entre pièces, grappe de 8 pièces, cambrage à 97°) : les autres valeurs viennent du dossier technique de la session (DT1 à DT12). Les documents réponses DR1 à DR8 sont des feuilles de tracé : les dessins demandés sont décrits (construction, cotes, croquis de principe hors échelle). Deux valeurs se relèvent sur des tracés à l'échelle et sont reprises de la proposition officielle de corrigé : la distance de 11,5 mm entre empreintes (Q1.2) et les longueurs des éjecteurs (Q5.2).
 
 ## Problématique du support
 
@@ -318,7 +319,7 @@ Le sujet ne donne pas de coefficient de sécurité : on s'en tient à cette vale
 > [!PIEGE]
 > Multiplier 1 000 bar par 4 514 mm² sans conversion donne un nombre sans signification. Deux écritures sûres : 100 N/mm² × 4 514 mm², ou 1 000 bar × 45,14 cm² qui donne des décanewtons. Autre oubli fréquent : ne compter que les huit pièces, sans la carotte ni les canaux, qui représentent pourtant plus du tiers de la surface.
 
-> [!JURY]
+> [!METHODE]
 > La question demande un calcul à détailler : écrire la relation littérale, poser les valeurs avec leurs unités, puis donner le résultat. Un résultat seul, même exact, ne répond pas à la consigne.
 
 ### Q3.2
@@ -426,7 +427,7 @@ Remarque : si l'on comparait les minima de gaine libre (0 mm contre 0,276 mm), l
 - Le temps avant éjection passe de 9,3 à 5,4 s, soit 4 s de moins (environ 43 %), ce qui raccourcit directement le cycle.
 - Le critère perdu reste acceptable : la gaine libre ne descend pas en dessous de 0,276 mm, aucune zone n'est entièrement figée en fin de remplissage.
 
-Remarques. Un seuil placé au milieu de la pièce raccourcit le plus long chemin d'écoulement, ce qui explique la baisse des pertes de charge. À titre d'ordre de grandeur, le cycle de 12 s annoncé au DT4 est compatible avec 5,4 s de refroidissement, beaucoup moins avec 9,3 s. Enfin, l'intitulé de la simulation 2 mentionne une épaisseur modifiée : une partie du gain peut venir de cette modification, mais le sujet demande de comparer les deux résultats tels qu'ils sont fournis.
+Remarques. Un seuil placé au milieu de la pièce raccourcit le plus long chemin d'écoulement, ce qui explique la baisse des pertes de charge. À titre d'ordre de grandeur, le cycle de 12 s annoncé au DT4 laisse 6,6 s hors refroidissement avec 5,4 s, mais 2,7 s seulement avec 9,3 s pour injecter, ouvrir, éjecter et refermer le moule. Enfin, l'intitulé de la simulation 2 mentionne une épaisseur modifiée : une partie du gain peut venir de cette modification, mais le sujet demande de comparer les deux résultats tels qu'ils sont fournis.
 
 ## 5 — Choisir une solution d'injection plastique
 
@@ -489,7 +490,7 @@ $$\boxed{D_{\text{puits}} = 3{,}50\ \text{mm}}$$
 - **jeu de centrage d'au plus 0,1 mm** entre l'embase Ø2,40 et son trou (trou Ø2,50, soit 0,05 mm au rayon). C'est lui qui positionne le plot et présente la queue en face du trou de la carte ;
 - **jeu axial J positif** entre l'extrémité de l'embase et le plan d'appui de la carte : la carte électronique doit porter sur le support, pas sur les plots. L'épaisseur du fond sous la collerette vaut donc 0,75 + J.
 
-Tracé à l'échelle : chaque cote est multipliée par l'échelle du DR6 (à l'échelle 10:1, la collerette Ø2,90 se dessine sur 29 mm).
+Tracé à l'échelle : chaque cote est multipliée par l'échelle imprimée sur le DR6 (par exemple 10:1 : la collerette Ø2,90 se dessine alors sur 29 mm).
 
 Pourquoi ces trois jeux. La collerette en appui sur le fond du puits arrête le plot suivant son axe ; l'embase dans son trou le centre. Le puits, lui, ne doit pas centrer une seconde fois : d'où son jeu large. Une fois la carte posée et la queue soudée, le plot est prisonnier entre le fond du puits et la soudure.
 
@@ -638,6 +639,37 @@ Op. 5 - assemblage : insert 2 goupillé dans le corps 1, coupe
    └────┤                             │
         └─────────────────────────────┘
         │ 3,50 │        24,00         │      o : goupille
+```
+
+Croquis des opérations 3, 4 et 6 (début et fin, à refaire sur la copie) :
+
+```text
+Op. 3 - fraisage de l'insert 2, vue de côté
+  début : bloc brut
+  ┌──────────────────────────────┐
+  │                              │
+  └──────────────────────────────┘
+  fin : bloc à deux faces parallèles, H = 24,00
+  ┌──────────────┐
+  │              │
+  └──────────────┘
+
+Op. 4 - contournage au fil de l'insert 2, vue en bout
+  début : bloc de section rectangulaire
+  ┌──────────────┐
+  │              │
+  └──────────────┘
+  fin : prisme au profil complémentaire de la découpe, sans jeu
+  ┌──────────────┐
+  │ ░░░░░░░░░░░░ │
+  └──────────────┘
+
+Op. 6 - contrôle au projecteur de profil, broche assemblée, vue de côté
+  début : broche assemblée
+  ═════════════════════════════════════
+  fin : rainure contrôlée, profondeur 6,00 depuis l'extrémité
+  ═════════════════════════════════════
+  ├──────┤ 6,00
 ```
 
 Variantes. Si la rainure traverse le corps de part en part, celui-ci est remplacé par deux demi-coquilles découpées au fil, et la broche comporte trois éléments goupillés. La zone de matière laissée par le rayon du fil dans les angles est admise par le dessin de définition ; à défaut, on la supprime par une reprise locale.

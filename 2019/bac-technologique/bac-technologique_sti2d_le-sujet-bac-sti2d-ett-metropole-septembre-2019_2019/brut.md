@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/108fb449e2849a3419d620b7c7ca1ae55d876c90#diff-3a9a5733c614c4c60573a0b3cdfde1b9406096a1f0c8fd8b816fd3fde43c53b2) |
 
 ## Présentation du sujet
 
@@ -71,7 +72,7 @@ $$
 \boxed{\Delta p = 0{,}15\ \mathrm{bar}}
 $$
 
-**Un compresseur centrifuge est adapté** d’après le DT3, car il s’agit d’un débit élevé sous une faible élévation de pression. Sur le DR3, la verticale d’abscisse 800 m³/h, lue sur l’échelle logarithmique entre 100 et 1 000 m³/h, coupe l’horizontale d’ordonnée 0,15 bar dans la zone **008**. Cette référence peut être retenue.
+**Un compresseur centrifuge est adapté** d’après le DT3, car il s’agit d’un débit élevé sous une faible élévation de pression. Sur le DR3, la verticale d’abscisse 800 m³/h, lue sur l’échelle logarithmique entre 100 et 1 000 m³/h, coupe l’horizontale d’ordonnée 0,15 bar dans la zone **031**, à proximité de sa limite avec la zone 020. Cette référence peut être retenue.
 
 ### Q1.5
 #### Solution
@@ -100,7 +101,7 @@ $$
 \boxed{\Delta\theta \simeq 35\ ^\circ\mathrm{C}}
 $$
 
-Le DT4 utilise une température de 25 °C et suppose un débit volumique constant ainsi qu’un gaz incompressible sans variation de température. L’échauffement mesuré est donc absent du modèle. La compression réelle modifie l’état du gaz et l’écoulement présente des frottements. Le rendement du modèle est fixé à 30 %. Ces simplifications rendent compte de l’écart entre la puissance estimée et celle mesurée.
+Le DT4 utilise une température de 25 °C et suppose un débit volumique constant ainsi qu’un gaz incompressible sans variation de température. Cette différence n’a donc pas été paramétrée : l’échauffement mesuré est absent du modèle. La compression réelle modifie l’état du gaz et l’écoulement présente des frottements. Le rendement du modèle est fixé à 30 %. Ces simplifications rendent compte de l’écart entre la puissance estimée et celle mesurée.
 
 ### Tour de désulfuration
 
@@ -304,7 +305,7 @@ $$
 | Gaz naturel | 0,206 | **267,8 kg** |
 | Biogaz | 0,270 | **351 kg** |
 
-Les rejets directs de CO₂ sont plus élevés en mode biogaz dans cette comparaison. Le biogaz contient déjà du CO₂, rejeté avec celui issu de la combustion du méthane. **Valoriser le biogaz permet de produire de l’électricité et de la chaleur avec une ressource issue des déchets et d’éviter le rejet direct du méthane capté.** D’après l’énoncé, à masse égale, le potentiel de réchauffement du méthane vaut 25 fois celui du CO₂.
+Les rejets directs de CO₂ sont plus élevés en mode biogaz dans cette comparaison. Le biogaz contient déjà du CO₂, rejeté avec celui issu de la combustion du méthane. **Valoriser le biogaz permet de produire de l’électricité et de la chaleur avec une ressource issue des déchets et d’éviter le rejet direct du méthane capté.** Selon l’énoncé, le potentiel de réchauffement global du méthane est 25 fois celui du CO₂ ; ce rapport s’entend à masse égale.
 
 ### Analyse des flux d’énergie sur le réseau de chaleur pour différentes configurations
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0b689df18bc2e0718847f725027a1a8df0f19d91#diff-1635fe3cb53cfeb71d3712d9c423185ca2ee7c7974ca7ed9256523741fc2b60c) |
 
 ## Présentation du sujet
 
@@ -95,7 +96,7 @@ Les deux bandes cyan de chaque face figurent les deux BA 13. Les rails R 70 en v
 | Retours intérieurs | 530 et 320 mm | 106 et 64 mm |  
 | Âme du M 48 courant, DT 8 bis | 46,5 mm | 9,3 mm |
 
-À l'angle, croiser les couches et assurer un appui de vissage dans chaque direction. Poursuivre la laine dans le retour. Noyer une **bande armée** sur l'arête saillante côté cellier et une **bande papier pliée** dans l'angle rentrant côté chambre.
+Le DT 8 nomme les plaques « 13 » et cote l'ensemble à 120 mm minimum : le tracé répartit les 50 mm disponibles en quatre plaques de 12,5 mm, écart au nominal à signaler. À l'angle, croiser les couches et assurer un appui de vissage dans chaque direction. Poursuivre la laine dans le retour. Noyer une **bande armée** sur l'arête saillante côté cellier et une **bande papier pliée** dans l'angle rentrant côté chambre.
 
 ### Q2
 
@@ -267,7 +268,7 @@ L'avant-métré de cloison SAA 120 donne **13,49 m²** au centième. Les quatre 
 | Laine de 70 mm | 1,05 m² | 3,52 | 2,1437 |  
 | **Total matériaux** | | | **23,4336** |
 
-Le déboursé de main-d'œuvre est le produit du temps unitaire par le déboursé horaire.
+Le déboursé de main-d'œuvre est le produit du temps unitaire par le déboursé horaire. Ce dernier est celui que donne le DT 9 (23,35 €/h) ; la moyenne calculée en Q10 (23,15 €/h) porterait le prix à 69,70 € HT/m², soit 0,37 € de moins.
 
 $$
 DS_{\mathrm{MO}}=1{,}10\times23{,}35
@@ -278,7 +279,7 @@ $$
 | Main-d'œuvre | 1,10 h au tarif du DT 9 | 25,6850 |  
 | Déboursé sec (DS) | Matériaux et main-d'œuvre | 49,1186 |  
 | Frais de chantier (FC) | 2 % du DS | 0,9824 |  
-| Coût de production (CP) | DS + FC | 50,1009 |  
+| Coût de production (CP) | DS + FC | 50,1010 |  
 | Frais généraux (FG) | 45 % de la main-d'œuvre | 11,5583 |  
 | Coût de revient (CR) | CP + FG | 61,6592 |  
 | Marge et aléas | 12 % du prix de vente HT | 8,4081 |
@@ -420,7 +421,7 @@ $$
 \boxed{DH_{\mathrm{moyen}}\simeq23{,}15\ \mathrm{EUR/h}}
 $$
 
-Une heure de travail simultané des trois salariés coûte **69,46 €**. Pour la suite du chiffrage, le DT 12 bis fixe expressément **24,25 €/h**.
+Une heure de travail simultané des trois salariés coûte **69,46 €**. Ce taux diffère du 23,35 €/h du DT 9 retenu en Q5, qu'il ne remplace pas. Pour la suite du chiffrage, le DT 12 bis fixe expressément **24,25 €/h**.
 
 ## 2.1.2 — Calcul du prix de vente hors taxe
 
@@ -453,7 +454,7 @@ Le déboursé des matériaux s'élève à 5,45037 €/m², soit **5,45 €/m²**
 
 #### Solution
 
-**DR 10. Temps et déboursé de main-d'œuvre pour 1 m².** Le temps du collage est inclus dans la pose de la toile. Le rebouchage et l'enduisage repassé comprennent leurs ponçages et époussetages. Le papier de verre est chiffré en Q11. Aucun troisième ponçage indépendant n'est prescrit.
+**DR 10. Temps et déboursé de main-d'œuvre pour 1 m².** Le temps du collage est inclus dans la pose de la toile. Le rebouchage et l'enduisage repassé comprennent leurs ponçages et époussetages. Le papier de verre est chiffré en Q11. Aucun troisième ponçage indépendant n'est prescrit. Si la ligne « Ponçage » du DT 12 (0,01 h/m²) est tenue pour une tâche distincte, il faut ajouter 0,24 € de main-d'œuvre : le prix passe à 73,04 € HT/m² et le devis de Q16 à 61 544,08 € HT. Le corrigé retient 72,70 €, cette ligne n'étant lue que comme le papier déjà chiffré en Q11.
 
 | Tâche | Temps (h/m²) | Main-d'œuvre à 24,25 €/h (€/m²) |  
 |---|---:|---:|  
@@ -634,7 +635,7 @@ $$
 | 10 | Laisser gommer | Minuterie, contrôle au toucher | À 20 °C et 65 % d'humidité relative, compter 20 à 40 min. Attendre des films presque secs au toucher. La durée de collage par contact est d'au moins 2 h en général, ramenée à 90 min si une face a été encollée la veille. |  
 | 11 | Afficher du bas vers le haut | Pièce enroulée sur l'endroit | Présenter d'abord le nez. Faire coïncider les deux repères, puis dérouler. Le contact engage immédiatement le collage sans possibilité de repositionnement. |  
 | 12 | Maroufler et reprendre | Rouleau et cale à maroufler | Presser les stries longitudinalement, puis le plat du centre aux bords, l'arrondi vers le bas et la contremarche du centre aux bords. Repasser après 10 à 20 min, surtout aux rives et arêtes. |  
-| 13 | Araser et clipser | Couteau de solier, profil de finition | Araser sur l'embase à 2 mm de part et d'autre de l'ergot, puis encliqueter le profil par pression. Ajuster les rives latérales. |  
+| 13 | Araser et clipser | Couteau de solier, profil de finition | Araser sur l'embase selon la cote de 2 cm lue sur le schéma du clip (DT 14 et DT 14 bis), puis encliqueter le profil par pression. Ajuster les rives latérales. |  
 | 14 | Raccorder au palier | Appareil à souder, cordon rond CR40 | Couper au droit de la première strie du nez de la marche palière. Après au moins 12 h de collage, souder à chaud le raccord au revêtement du palier. |  
 | 15 | Vérifier et livrer | Chiffon, eau tiède, matériel de nettoyage | Enlever immédiatement les traces fraîches. Contrôler nez, adhérence, clips, contrastes et soudures. Nettoyer et évacuer les chutes. La colle autorise une circulation immédiate et atteint sa résistance finale après deux jours dans les conditions de référence. |
 
@@ -676,7 +677,7 @@ La charge à planifier est l'entier supérieur ou égal à cette durée. Les pro
 | Façades de douche et trappes | 14 U | 1,10 | 15,4000 | 15,40 | 16 |  
 | **Total** | | | **1 232,6890** | **1 232,69** | **1 242** |
 
-Le DR 16 doit donc répartir **1 242 h de main-d'œuvre**. La surface de faïence du DR 15 est cohérente avec les 15 m² par logement de l'article 6.10. La décomposition du prix global et forfaitaire (DPGF) du DT 17 inverse les surfaces de protection et de faïence. Elle servira pour le prix du marché en Q21.
+Le DR 16 doit donc répartir **1 242 h de main-d'œuvre**. La surface de faïence du DR 15 est cohérente avec les 15 m² par logement de l'article 6.10. La décomposition du prix global et forfaitaire (DPGF) du DT 17 inverse les surfaces de protection et de faïence. Elle servira pour le prix du marché en Q21. Le temps retenu est celui d'une barre de seuil de 30 mm (DT 16 et DT 18), alors que l'article 6.9 du DT 13 prévoit des barres de 40 mm : à vérifier avant commande.
 
 ### Q19
 
@@ -754,7 +755,7 @@ Chaque solution doit respecter les congés de DG et LD, le séchage de la chape 
 
 #### Solution
 
-**DR 17. SOLDÉCO, lot 06 complet.** La vente HT du DT 17 vaut 61 237,04 €. La facture H&M Matériaux du DT 18 porte un total HT de 20 062,63 €. Les heures et les coûts horaires sont ceux du DT 19.
+**DR 17. SOLDÉCO, lot 06 complet.** La vente HT du DT 17 vaut 61 237,04 €. La facture H&M Matériaux du DT 18 porte un total HT de 20 062,63 €. Les heures et les coûts horaires sont ceux du DT 19. Les pièces comportent des écarts : les lignes de la facture DT 18 totalisent 20 062,65 €, sa TVA imprimée (3 932,28 €) ne vaut pas 20 % du HT (4 012,53 €), et le TTC du DT 17 diffère d'un centime de HT + TVA. Le bilan retient les HT imprimés ; l'effet sur le résultat tient en quelques centimes.
 
 | Désignation | Quantité | PU ou base | Matériaux (€) | Main-d'œuvre (€) | Montant (€) |  
 |---|---:|---:|---:|---:|---:|  

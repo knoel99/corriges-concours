@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/12c3559914c76c1006b6758e986d7008753a0964#diff-ab5c91531026849d836a4f0776c9b0d0bcfc43c0b6e26a57e050c3082db982b3) |
 
 ## Présentation du sujet
 
@@ -340,7 +341,7 @@ L’éther diéthylique a une densité de 0,71 par rapport à l’eau. La phase 
 
 #### Solution
 
-L’éther diéthylique et l’eau forment deux phases distinctes. Parmi les deux produits formés, l’alcool benzylique est soluble dans l’éther et insoluble dans l’eau selon le tableau. L’ion benzoate est très soluble dans l’eau et insoluble dans l’éther. **La décantation sépare une phase organique riche en alcool benzylique d’une phase aqueuse contenant les ions benzoate.** Le benzaldéhyde résiduel est entraîné avec la phase organique, ce qui explique l’intérêt du contrôle par CCM.
+L’éther diéthylique et l’eau forment deux phases distinctes, parce que l’éther est non miscible à l’eau. Parmi les deux produits formés, l’alcool benzylique est soluble dans l’éther et insoluble dans l’eau selon le tableau. L’ion benzoate est très soluble dans l’eau et insoluble dans l’éther. **La décantation sépare une phase organique riche en alcool benzylique d’une phase aqueuse contenant les ions benzoate.** Le benzaldéhyde résiduel est entraîné avec la phase organique, ce qui explique l’intérêt du contrôle par CCM.
 
 ### Q3.3
 
@@ -467,7 +468,7 @@ La relation entre la conductivité et les concentrations des ions s’écrit
 
 $$\sigma=\sum_i\lambda_i[i]$$
 
-On exprime les conductivités molaires $\lambda_i$ en $\mathrm{mS\,m^2\,mol^{-1}}$ et les concentrations ioniques en $\mathrm{mol\,m^{-3}}$. On obtient alors $\sigma$ en $\mathrm{mS\,m^{-1}}$. L’ajout initial d’environ 200 mL d’eau limite l’effet de la variation de volume liée à l’ajout du titrant.
+On exprime les conductivités molaires $\lambda_i$ en $\mathrm{mS\,m^2\,mol^{-1}}$ et les concentrations ioniques en $\mathrm{mol\,m^{-3}}$. On obtient alors $\sigma$ en $\mathrm{mS\,m^{-1}}$. La figure 2 est graduée en $\mathrm{mS\,cm^{-1}}$, avec $1\,\mathrm{mS\,cm^{-1}}=100\,\mathrm{mS\,m^{-1}}$ : pour comparer une valeur calculée à la courbe, il faut donc la diviser par 100. L’ajout initial d’environ 200 mL d’eau limite l’effet de la variation de volume liée à l’ajout du titrant.
 
 **Avant l’équivalence**, chaque ion argent ajouté précipite avec un ion chlorure. La solution perd donc un ion chlorure et gagne un ion nitrate pour chaque ion argent introduit. L’ion nitrate a une conductivité molaire ionique plus faible que celle de l’ion chlorure. Le remplacement de l’un par l’autre explique la légère baisse de conductivité. Les ions magnésium restent dissous.
 

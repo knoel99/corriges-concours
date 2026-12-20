@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/60b66f9fb0cdb38069c7156b79ac9edf1991ac13#diff-8338a7b61c6a478f96a3b514d22695c19f0792482c4e8812576adc0cc9ec04d8) |
 
 ## Présentation du sujet
 
-La sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS Conception et industrialisation en microtechniques, session 2018, dure 4 heures, coefficient 2. La calculatrice est autorisée et aucun document personnel n'est autorisé. Le dossier Travail demandé (TD1 à TD4), le Dossier technique (DT1 à DT20) et les Documents réponses (DR1 à DR12) portent le code 18-CDE5PI-ME1 indiqué sur la garde. Les documents réponses sont à rendre, y compris ceux laissés vierges.
+La sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS Conception et industrialisation en microtechniques, session 2018, dure 4 heures, coefficient 2. La calculatrice est autorisée et aucun document n'est autorisé. Le dossier Travail demandé (TD1 à TD4), le Dossier technique (DT1 à DT20) et les Documents réponses (DR1 à DR12) portent le code 18-CDE5PI-ME1 indiqué sur la garde. Les documents réponses sont à rendre, y compris ceux laissés vierges.
 
 Le bras de tangage relie le support du téléphone au moteur de tangage. Pour la version métallique, l'étude organise les reprises du brut injecté sur une machine 5 axes. Pour la version plastique, elle adapte les assemblages et les formes à l'injection. Les six études combinent lecture de plans, choix technologiques, dessin et calcul. Les réponses graphiques ci-dessous précisent les tracés, cotes et couleurs à reporter sur les DR.
 
@@ -24,7 +25,7 @@ Les diagrammes DT7 à DT9 permettent de classer les matériaux par propriété. 
 > Pour chaque ligne du DR2, repérez l'ordonnée du diagramme correspondant dans le DT7, DT8 ou DT9. Faites deux classements, un pour les alliages et un pour les plastiques.
 
 > [!INDICATION]
-> Sur quelle ligne le classement doit-il partir des ordonnées basses ? Conservez les ex æquo lorsque les performances sont comparables.
+> Pour quelle propriété la meilleure note revient-elle aux ordonnées les plus basses ? Conservez les ex æquo lorsque les performances sont comparables.
 
 #### Solution
 
@@ -197,7 +198,7 @@ Dans une mise en position 3–2–1, le plan primaire bloque une translation et 
 
 #### Solution
 
-**Deux butées fixes simples hautes 25-115** assurent les contacts latéraux 4 et 5 du DT15. Leur hauteur de bridage de 7,5 mm permet d'atteindre le flanc de la pièce surélevée de 3 mm par les plots. Le flanc rectiligne permet d'utiliser des butées fixes. Une butée double haute 25-120 convient si ses deux touches coïncident avec les appuis prévus.
+**Deux butées fixes simples hautes 25-115** assurent les contacts latéraux 4 et 5 du DT15. Leur hauteur de bridage de 7,5 mm permet d'atteindre le flanc de la pièce surélevée de 3 mm par les plots. Le flanc rectiligne permet d'utiliser des butées fixes. Une butée double haute 25-120 convient si ses deux touches coïncident avec les appuis prévus. Les butées orientables 25-125 et 25-130 ne sont pas retenues : le flanc est rectiligne et les deux appuis fixes suffisent, sans réglage d'orientation.
 
 > [!METHODE]
 > Les appuis 4 et 5 doivent être écartés le long du flanc pour définir de façon stable l'orientation dans le plan. La version haute se sélectionne par sa hauteur de bridage dans le catalogue. La variante double suppose que l'écartement de ses touches convient à la surface disponible.

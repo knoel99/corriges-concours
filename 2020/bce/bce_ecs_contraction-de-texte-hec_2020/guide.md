@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/60b700071ba115e3725d21cb46b711a43792acdf#diff-75343ca727c8db15d494df921372e8445c1697c3824a8b43bbaa60e2ae4ff4aa) |
 
 ## Présentation du sujet
 
@@ -85,9 +86,9 @@ Les trois pouvoirs recensés par Compagnon occupent le mouvement central. Il fau
 
 #### Solution
 
-- **II.1 — L’enseignement de la fiction, p. 2 et 3, 59 mots.** Chez Aristote, la *mimèsis*, ou représentation, associe connaissance et plaisir. La *catharsis* désigne la purification des passions par leur représentation. Prévost montre combien il est difficile d’appliquer une règle générale à un cas particulier. Le roman fournit des exemples que chacun adapte à son cas, alors que l’expérience dépend du hasard. Avec Ricœur, le récit donne forme au temps vécu et rend possible la connaissance de soi.
-- **II.2 — Les ambivalences du remède, p. 3 et 4, 92 mots.** Pour les Lumières, lire affranchit le jugement. La persécution révèle la force d’opposition des lettres. Le succès de la démocratie pourrait donc expliquer leur recul public. Pour les romantiques, la gratuité du poème rapproche les hommes isolés par la division du travail. Son unité réconcilie le lecteur avec le monde. Mais les livres peuvent aussi rendre malade ou remplacer une religion. L’école en tire une morale nationale. Refuser cette mission au nom de l’art pour l’art renforce paradoxalement la confiance dans les bienfaits du désintéressement.
-- **II.3 — L’invention d’une langue, p. 4 à 6, 72 mots.** La langue ordinaire découpe en catégories une vie qui s’écoule. Chez Bergson, la poésie rend perceptibles des nuances déjà présentes en chacun. Le roman de Proust fait saisir le rôle de la mémoire involontaire là où l’explication conceptuelle échoue. La littérature relance ainsi la réflexion philosophique. Chez Foucault, elle échappe au régime commun des discours. Chez Barthes, elle déjoue les façons de dire que la langue impose.
+- **II.1 — L’enseignement de la fiction, p. 2 et 3, 59 mots visés.** Chez Aristote, la *mimèsis*, ou représentation, associe connaissance et plaisir. La *catharsis* désigne la purification des passions par leur représentation. Prévost montre combien il est difficile d’appliquer une règle générale à un cas particulier. Le roman fournit des exemples que chacun adapte à son cas, alors que l’expérience dépend du hasard. Avec Ricœur, le récit donne forme au temps vécu et rend possible la connaissance de soi.
+- **II.2 — Les ambivalences du remède, p. 3 et 4, 92 mots visés.** Pour les Lumières, lire affranchit le jugement. La persécution révèle la force d’opposition des lettres. Le succès de la démocratie pourrait donc expliquer leur recul public. Pour les romantiques, la gratuité du poème rapproche les hommes isolés par la division du travail. Son unité réconcilie le lecteur avec le monde. Mais les livres peuvent aussi rendre malade ou remplacer une religion. L’école en tire une morale nationale. Refuser cette mission au nom de l’art pour l’art renforce paradoxalement la confiance dans les bienfaits du désintéressement.
+- **II.3 — L’invention d’une langue, p. 4 à 6, 72 mots visés.** La langue ordinaire découpe en catégories une vie qui s’écoule. Chez Bergson, la poésie rend perceptibles des nuances déjà présentes en chacun. Le roman de Proust fait saisir le rôle de la mémoire involontaire là où l’explication conceptuelle échoue. La littérature relance ainsi la réflexion philosophique. Chez Foucault, elle échappe au régime commun des discours. Chez Barthes, elle déjoue les façons de dire que la langue impose.
 
 > [!METHODE]
 > Pour condenser une image, formuler ce qu’elle démontre. Page 5, le bain photographique fait apparaître une image déjà inscrite. Dans la contraction, le mot *inaperçues* suffit à indiquer que les émotions précèdent leur découverte par le lecteur.

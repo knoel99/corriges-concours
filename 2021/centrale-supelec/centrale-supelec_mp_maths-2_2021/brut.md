@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/319f00525756791dc8fd5f18b2f827d1f0cd42bd#diff-e9a40fbaff4ee9f9e2be4ed464f600e5f23a2678baed2f5439d53743bf241ff1) |
 
 ## Présentation du sujet
 
@@ -112,13 +113,13 @@ $$\boxed{f(\theta)=e^{-in\theta}U(e^{i\theta}).}$$
 L'identité $1-e^{i\varphi}=-2i e^{i\varphi/2}\sin(\varphi/2)$ donne
 $$\boxed{c_k=-\frac{1}{2\sin^2(\varphi_k/2)}.}$$
 
-Posons $\lambda=e^{i\theta}$. En dérivant Q12 puis en appliquant Q11 à $U$, on obtient
+Posons $\lambda=e^{i\theta}$. Comme $\lambda\omega_k=e^{i(\theta+\varphi_k)}$, Q12 en $\theta+\varphi_k$ donne $e^{-in\theta}U(\lambda\omega_k)=e^{in\varphi_k}f(\theta+\varphi_k)$. En dérivant Q12 puis en appliquant Q11 à $U$, on obtient
 $$\begin{aligned}
 f'(\theta)
 &=i e^{-in\theta}\bigl(\lambda U'(\lambda)-nU(\lambda)\bigr)\\
 &=\frac{i}{2n}\sum_{k=1}^{2n}c_k e^{in\varphi_k}f(\theta+\varphi_k).
 \end{aligned}$$
-Comme $e^{in\varphi_k}=i(-1)^k$, il vient la formule (I.3) :
+Comme $e^{in\varphi_k}=i(-1)^k$, on a $i\,e^{in\varphi_k}c_k=-(-1)^kc_k$, d'où la formule (I.3) :
 $$\boxed{f'(\theta)=\frac{1}{2n}\sum_{k=1}^{2n} f(\theta+\varphi_k)\frac{(-1)^k}{2\sin^2(\varphi_k/2)}.}$$
 
 ### Q14

@@ -1,10 +1,11 @@
-# BTS CIM — e4 bts cim septembre — e4 2020 sujet 2020 · Corrigé
+# BTS CIM — E4 : conception préliminaire d’un système microtechnique — 20-CDE4CP-ME1 2020 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b75ab201598fbe88d379c78e82544db6148dbda4#diff-b83e2122715a96dcf3053be03f8478b92717d46205f2c9ce5e15705f3279312d) |
 
 ## Présentation du sujet
 
@@ -166,7 +167,7 @@ $$\boxed{U_{\mathrm{MCU\_VREF}}\simeq 0{,}143\ \mathrm V}$$
 
 #### Solution
 
-Utiliser **une sortie analogique en tension**, fournie par un convertisseur numérique-analogique, pour établir la consigne de $0{,}143\ \mathrm V$.
+Utiliser **une sortie analogique en tension**, fournie par un convertisseur numérique-analogique, pour établir la consigne de $0{,}143\ \mathrm V$. Le sujet ne décrit pas ce convertisseur : le microcontrôleur n’annonce que des sorties logiques à 3,3 V. S’il n’en possède pas, une **sortie MLI (PWM)** de rapport cyclique $0{,}143/3{,}3\approx 4{,}3\ \%$, lissée par un filtre passe-bas RC, donne la même tension moyenne.
 
 ## Activité 4 — Conception de la communication et du traitement de l’information
 

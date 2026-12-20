@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4b29b72867851813583659a895e9bea218ec81dc#diff-9b4e12115913f1cce67b22089f2de28bfcd9b88f285dcb442395b7f164a79e23) |
 
 ## Présentation du sujet
 
@@ -131,7 +132,7 @@ Initialiser `Fm` à 0. Compléter les cases de la boucle de DR2 dans l’ordre s
 | Branche Non | Revenir à la lecture de `Fc` |
 | Branche Oui | Mettre `Fm` à 0 et revenir à la lecture de `CDE` |
 
-**L’impulsion `CDE` lance le cycle et le front montant de `Fc` l’arrête.** `Fc` étant déjà à 1 au repos sur DT8, le second test porte sur le retour à 1 après le passage à 0 à l’armement. Une lecture logicielle du front attend donc successivement ces deux états.
+**L’impulsion `CDE` lance le cycle et le front montant de `Fc` l’arrête.** `Fc` étant déjà à 1 au repos sur DT8, le test « `Fc = 1 ?` » de DR2 ne vaut que pour le retour à 1 après le passage à 0 à l’armement. Lu juste après `Fm` à 1, `Fc` vaut encore 1 (repos) et le test arrêterait le moteur aussitôt. Il faut donc attendre d’abord `Fc = 0` (armement engagé, DT8), puis `Fc = 1` (bille envoyée) : le front montant se lit en deux temps. Cette attente n’a pas de case sur DR2 ; elle s’ajoute à la boucle, avant le second losange.
 
 > [!PIEGE]
 > Dans une boucle de lecture d’un front, la valeur basse doit avoir été observée pendant la phase qui précède la transition. Sur DT8, une lecture juste au démarrage peut encore rendre l’état de repos.
@@ -538,7 +539,7 @@ En vue de côté sur DR4, le tir est dirigé vers la droite. On peut construire 
 **L’implantation conserve l’alignement de la percussion, les deux engrènements et le dégagement du support Légo.** La roue de 49 dents et le secteur sont dans deux plans distincts sur le même axe.
 
 > [!METHODE]
-> Sur la vue de côté, les contours de la roue et de la crémaillère peuvent se projeter l’un sur l’autre. Repérer les deux plans de denture. Contrôler séparément le contact crémaillère-secteur et l’engrènement vis-roue, puis vérifier la place de la carte à crémaillère reculée.
+> Sur la vue de côté, les contours de la roue et de la crémaillère peuvent se projeter l’un sur l’autre. Repérer les deux plans de denture. Contrôler séparément le contact crémaillère-secteur et l’engrènement vis-roue, puis vérifier que la carte tient à côté de la crémaillère reculée.
 
 ## Bilan
 

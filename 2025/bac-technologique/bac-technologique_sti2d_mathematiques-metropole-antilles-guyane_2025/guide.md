@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b14a9840ff157dc77e60f289b1736b548264fcb0#diff-5337906808dab31a7d8e5faa85ebb7c5eb4dc180b7ca7ec09aa0754bc844304b) |
 
 ## Présentation du sujet
 
@@ -339,7 +340,7 @@ $$PC_{\text{propane}}\approx 4{,}6\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$$
 
 Le pouvoir calorifique de la paraffine vaut $4{,}0\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$ d’après la littérature et $3{,}13\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$ d’après la mesure. Dans les deux cas, celui du propane est plus élevé : à masse égale, le propane libère environ 15 % d’énergie de plus que la paraffine si l’on se réfère à la valeur publiée.
 
-**Le choix du propane est donc pertinent pour la torche.** Une petite cartouche, légère pour le relayeur, contient davantage d’énergie que la même masse de paraffine. Le gaz sous pression entretient en outre une flamme vive, moins susceptible de s’éteindre sous le vent ou la pluie qu’une flamme de mèche, que l’on protège d’ailleurs par une vitre dans la lanterne.
+**Le choix du propane est donc pertinent pour la torche.** Une petite cartouche, légère pour le relayeur, contient davantage d’énergie que la même masse de paraffine. L’énoncé ne donne aucune donnée sur la tenue des deux flammes au vent ou à la pluie : la conclusion ne repose donc que sur le pouvoir calorifique.
 
 > [!PIEGE]
 > Comparer directement 12,8 et $4{,}0\times10^{4}$ n’a aucun sens : la première valeur est en kilowattheures par kilogramme, la seconde en kilojoules par kilogramme. Une comparaison exige une unité commune.
@@ -490,7 +491,7 @@ Les quatre questions sont indépendantes. Elles mobilisent quatre points du cour
 
 **La réponse exacte est la réponse C.**
 
-*Module.* Les cercles tracés ont pour centre l’origine O et pour rayons 1, 2, 3, 4 et 5, comme l’indiquent les repères 1 portés sur les axes. Le point M est sur le plus grand, donc $\mathrm{OM}=5$ : le module de l’affixe $z_M$ vaut 5.
+*Module.* Les cercles tracés ont pour centre l’origine O. Le repère 1 porté sur les axes fixe l’unité : les rayons valent 1, 2, 3, 4 et 5. Le point M est sur le plus grand, donc $\mathrm{OM}=5$ : le module de l’affixe $z_M$ vaut 5.
 
 *Argument.* Le segment [OM] suit la diagonale des carreaux, vers la droite et vers le bas : M a une abscisse positive et une ordonnée négative, opposées l’une de l’autre. Le point M est donc sur la bissectrice du quatrième quadrant et un argument de $z_M$ est $-\frac{\pi}{4}$.
 

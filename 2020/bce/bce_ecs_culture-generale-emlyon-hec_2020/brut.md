@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/050881b7a6bf2447995a573410b5b5e1afa2b107#diff-6718b63098902acc9d88cc1e3437fcdaac4ff0892cb50a0c787b8693a2b9517f) |
 
 **Problématique** : Comment faire du désir le principe d’une vie commune durable si, pour accorder les désirs, il faut des institutions qui risquent de nous dicter ce que nous devons désirer ?
 

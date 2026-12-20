@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b90abcdad972cf3c1338b1a4f9d0f6022cc9ee3d#diff-5be4cec1179fada6d37f878237fab44fef780f20e5868e536d96d89e553981be) |
 
 ## Présentation du sujet
 
@@ -153,7 +154,7 @@ $$\boxed{\alpha\simeq 66{,}5^\circ}$$
 
 #### Solution
 
-En comparant le champ horizontal donné aux focales minimales par les annexes 5 et 6 au seuil de 66,5°, **seuls le Canon HJ17ex6,2B IRSE/IASE et le Fujinon HA18×5,5 BERM/BERD** conviennent. Ils atteignent respectivement environ 75,5° et 82°10′. Les deux autres zooms documentés, le Canon HJ40×10B et le Fujinon HA18×7,6, atteignent respectivement 51,3° et 64°30′.
+En comparant le champ horizontal donné aux focales minimales par les annexes 5 et 6 au seuil de 66,5°, **seuls le Canon HJ17ex6,2B IRSE S/IASE S et le Fujinon HA18×5,5 BERM/BERD** conviennent. Ils atteignent respectivement environ 75,5° et 82°10′. Les deux autres zooms documentés, le Canon HJ40×10B et le Fujinon HA18×7,6, atteignent respectivement 51,3° et 64°30′.
 
 ### Q3.1.4
 
@@ -205,7 +206,7 @@ Sur l’abaque de l’annexe 8, l’ordonnée 1,4 de la courbe $D_2/D$ mène à 
 
 #### Solution
 
-Pour une focale de 34 mm et une hyperfocale d’environ 18 m, l’abaque de l’annexe 7 donne **$f/8$ au demi-diaphragme le plus proche**. La lecture est approchée. Pour imposer une borne stricte avec le seuil théorique voisin de 8,3, on peut fermer au demi-cran suivant, voisin de $f/9{,}5$.
+Pour une focale de 34 mm et une hyperfocale d’environ 18 m, l’abaque de l’annexe 7 donne **$f/8$ au demi-diaphragme le plus proche**. La lecture est approchée. Le seuil théorique est voisin de 8,3 : avec $c = 0{,}008$ mm (critère imprimé sur l’annexe 7) et $h \simeq 17{,}5$ m, $N \simeq f'^2/(c\,h) = 34^2/(0{,}008 \times 17\,500) \simeq 8{,}3$. Pour imposer une borne stricte, on peut donc fermer au demi-cran suivant, voisin de $f/9{,}5$.
 
 ## 3.3. Choix du niveau de lumière à produire sur le plateau
 
@@ -281,7 +282,7 @@ $$d_{\max}=5\ \mathrm{m}\sqrt{\frac{488}{500}}$$
 
 $$\boxed{d_{\max}\simeq 4{,}94\ \mathrm{m}}$$
 
-On retient **environ 5 m** dans le modèle photométrique usuel.
+On retient **environ 5 m** : à 5 m, le diffuseur standard donne 488 lx, soit 2,4 % de moins que 500 lx, écart acceptable pour « environ 500 lx ».
 
 ## 4.3. Câblage et contrôle à distance des projecteurs
 
@@ -464,7 +465,7 @@ Pour une feuille lambertienne, l’exitance vaut $\pi L_3$. Elle est aussi égal
 
 $$E_3=\frac{\pi L_3}{\rho_W}$$
 
-$$\boxed{E_3\simeq 1{,}44\times 10^3\ \mathrm{lx}}$$
+$$\boxed{E_3\simeq 1{,}45\times 10^3\ \mathrm{lx}}$$
 
 ## 1.3. Emplacement des projecteurs d’éclairage
 
@@ -652,7 +653,7 @@ $$q_1=\frac{1\,000}{2^8-1}\ \mathrm{lx}$$
 
 $$q_2=\frac{1\,000}{2^{16}-1}\ \mathrm{lx}$$
 
-Les pas valent **environ 3,9 lx en mode 1** et **0,015 lx en mode 2**. La convention $1\,000/2^n$ du corrigé source donne les mêmes valeurs arrondies.
+Les pas valent **environ 3,9 lx en mode 1** et **0,015 lx en mode 2**. La convention $1\,000/2^n$ donne les mêmes valeurs arrondies.
 
 ### Q4.7
 

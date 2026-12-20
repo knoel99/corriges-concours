@@ -1,10 +1,11 @@
-# Bac technologique STI2D — corrige sujet bac sti2d polynesie 2019 2019 · Corrigé guidé
+# Bac technologique STI2D — Enseignements technologiques transversaux, Polynésie 2019 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f321721fe3789c250571a3bde9efc9a155c71ed4#diff-da92706c226d9ce0236ba32aad26e69801dcd81895c9c15f8bba0e2e463b80af) |
 
 ## Présentation du sujet
 
@@ -234,7 +235,7 @@ E_{\text{jour}} &= m(e_{\text{neige}}+e_{\text{fusion}}+e_{\text{eau}}) \\
 \end{aligned}
 $$
 
-La fusion seule représente près de 84 % du besoin. On comprend ainsi pourquoi la production d’eau froide est un poste thermique important.
+La fusion seule représente près de 84 % du besoin. On comprend ainsi pourquoi la production d’eau froide est un poste thermique important. Le DT5 affiche 154 kWh pour ce même poste : l’écart d’environ 1 kWh ne se retrouve pas avec les valeurs du DT2, et le calcul demandé donne 153 kWh.
 
 > [!PIEGE]
 > La ligne du DT2 qui commence à −15 °C correspond à une autre température initiale. Multiplier à nouveau les énergies massiques par un écart de température compterait deux fois le réchauffement.
@@ -346,7 +347,7 @@ Une mesure suit plusieurs étapes avant d’être visible dans la vallée. La so
 3. La pompe présente ou non un défaut. Le signal est **tout ou rien (TOR)**.
 4. Les compteurs transmettent des trames **numériques** sur la liaison Modbus RS485.
 
-Il faut une liaison sans fil sur 10 km. Le Wi-Fi et ZigBee sont limités respectivement à 140 m et 100 m dans le DT7. Les deux autres liaisons courtes, RS485 et Ethernet, sont filaires. **Le GPRS/2G+**, avec une portée annoncée de 12 000 m, est la seule proposition du tableau compatible avec la distance demandée.
+Il faut une liaison sans fil sur 10 km. Le Wi-Fi et ZigBee sont limités respectivement à 140 m et 100 m dans le DT7. Les deux autres, RS485 (1 200 m) et Ethernet (100 m), sont filaires. **Le GPRS/2G+**, avec une portée annoncée de 12 000 m, est la seule proposition du tableau compatible avec la distance demandée.
 
 ### Q1.3.2
 

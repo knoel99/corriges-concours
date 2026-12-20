@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/73dae5cc98a630d1f8d92ce89d476fcd15687392#diff-802c321f4ab8ee2ec522a8e78b268317c36e563ab66d0e5e5bd52983a48ebe04) |
 
 ## Présentation du sujet
 
 L’épreuve d’enseignements technologiques transversaux du 12 septembre 2019 (4 h, coefficient 8, calculatrice autorisée) porte sur la **valorisation énergétique par méthanisation** à Éteignières, dans les Ardennes. Le biogaz capté dans les casiers de stockage fournit de l’électricité au réseau public et de la chaleur au site et aux serres.
 
-Les deux parties sont indépendantes. La première (Q1.1 à Q1.25, 3 h) étudie le compresseur, la tour de désulfuration, la cogénération et le réseau d’eau chaude. La seconde (Q2.1 à Q2.7, 1 h) vérifie la mesure de température, la commande des aérothermes et le stockage des alarmes. Les tracés des documents réponse DR1 à DR5 sont donnés par leurs points de lecture, leurs flèches ou leurs intervalles de fonctionnement.
+Les deux parties sont indépendantes. La première (Q1.1 à Q1.25, 3 h) étudie le compresseur, la tour de désulfuration, la cogénération et le réseau d’eau chaude. La seconde (Q2.1 à Q2.7, 1 h) vérifie la mesure de température, la commande des aérothermes et le stockage des alarmes. Les réponses attendues sur les documents réponse DR1 à DR5 tiennent à des points de lecture, à des flèches ou à des intervalles de fonctionnement.
 
 ## Partie 1 — Unité de méthanisation
 
@@ -145,7 +146,7 @@ v_{\mathrm{km/h}} &= v_{\mathrm{m/s}}\frac{3\,600}{1\,000} \\
 \end{aligned}
 $$
 
-La vitesse du vent est donc d’environ **150,8 km/h**. La probabilité d’atteindre ou de dépasser cette valeur sur ce site des Ardennes est **très faible**. Une telle vitesse correspond à des rafales de forte tempête.
+La vitesse du vent est donc d’environ **150,8 km/h**. La probabilité d’atteindre ou de dépasser cette valeur sur ce site des Ardennes est **très faible**. Une telle vitesse n’est atteinte que dans les rafales des grandes tempêtes, surtout près des côtes ; Éteignières, dans les Ardennes, est un site intérieur.
 
 ### Q1.10
 
@@ -412,7 +413,7 @@ P_{\mathrm{bilan}} &= P_{\text{générateurs}}-P_{\text{récepteurs}} \\
 \end{aligned}
 $$
 
-**La bouteille fournit les 53 kW manquants en se refroidissant.** L’inertie thermique des récepteurs permet de supporter provisoirement la baisse de puissance, mais la température du départ secondaire finira par passer sous 50 °C sans appoint.
+**La bouteille fournit les 53 kW manquants en se refroidissant.** L’inertie thermique des récepteurs permet de supporter provisoirement la baisse de puissance. Le DT11 montre pourtant une baisse continue du départ, parti de 79,1 °C, qui finira par passer sous 50 °C sans appoint.
 
 ### Q1.23
 
@@ -498,7 +499,7 @@ $$
 \end{aligned}
 $$
 
-L’horizontale à 5,5 °C rencontre la courbe vers **24 s**, temps de réponse à 5 %. La température de la serre évoluant sur plusieurs minutes, **ce délai est peu pénalisant** à l’échelle du cycle de chauffage.
+L’horizontale à 5,5 °C rencontre la courbe vers **24 s**, temps de réponse à 5 %. Sur le chronogramme du DR5, le cycle de chauffage dure environ 300 s, de 100 s à 400 s : **ce délai de 24 s est peu pénalisant** à cette échelle.
 
 ### Q2.3
 
@@ -572,7 +573,7 @@ S_4 &= 4S_1 \\
 \end{aligned}
 $$
 
-Les quatre messages occupent **320 000 octets**, soit 312,5 ko en comptant 1 024 octets par ko, ou 320 ko en convention décimale. **Les 512 ko disponibles suffisent.**
+Les quatre messages occupent **320 000 octets**, soit 312,5 Kio (1 Kio = 1 024 octets), ou 320 ko en convention décimale. **Les 512 ko disponibles suffisent.**
 
 ## Synthèse de la partie 2
 
@@ -580,7 +581,7 @@ Les quatre messages occupent **320 000 octets**, soit 312,5 ko en comptant 1 024
 
 #### Solution
 
-Les mesures des deux zones sont transmises sous forme numérique à l’automate. En zone 1, la mesure ponctuelle de 14,2 °C est conforme. L’exigence de 15 °C à 1 °C près impose toutefois une ambiance **comprise entre 14 et 16 °C**. Sur le DR5, l’air continue à se refroidir après la mise en circulation de l’eau et passe sous 14 °C. Au moment de la coupure, il dépasse 16 °C et continue à se réchauffer. **Les seuils choisis ne garantissent donc pas le respect de l’exigence.**
+Les mesures des deux zones sont transmises sous forme numérique à l’automate. En zone 1, la mesure ponctuelle de 14,2 °C est conforme. L’exigence de 15 °C à 1 °C près impose toutefois une ambiance **comprise entre 14 et 16 °C**. Sur le DR5, l’air atteint 14 °C au moment où le circulateur démarre, puis continue à se refroidir pendant que l’eau réchauffe les aérothermes : son minimum passe sous 14 °C. Au moment de la coupure, il dépasse 16 °C et continue à se réchauffer. **Les seuils choisis ne garantissent donc pas le respect de l’exigence.**
 
 Il faut relever le seuil d’enclenchement pour anticiper le délai de chauffage et abaisser le seuil d’arrêt pour tenir compte de la chaleur résiduelle. On conservera une hystérésis et on vérifiera les températures extrêmes sur un nouveau cycle. L’alarme en cas de défaut complète cette surveillance.
 

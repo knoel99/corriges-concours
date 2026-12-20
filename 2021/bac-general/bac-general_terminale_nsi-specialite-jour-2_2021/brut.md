@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/aa16536867e7d4293d81a05583c2ca8a54a71001#diff-ca2c223f181767bda281cc982291ff1d63d914e990ddf2e9487d36f81a0f914f) |
 
 ## Présentation du sujet
 
@@ -257,7 +258,7 @@ Les valeurs possibles parmi celles proposées sont **0, 1, 9 et 10**. `randint(0
 [3, 0, 4, 1, 2]
 ```
 
-**d.** Dans la version itérative du mélange de Fisher–Yates, on parcourt les indices dans l’ordre décroissant et on conserve les affichages de la fonction donnée.
+**d.** Dans la version itérative du mélange de Fisher–Yates, on parcourt les indices dans l’ordre décroissant et on conserve les affichages de la fonction donnée : le `print` de la boucle correspond à chaque appel d’indice non nul, et le dernier, placé hors de la boucle, à l’appel d’indice 0.
 
 ```python
 from random import randint

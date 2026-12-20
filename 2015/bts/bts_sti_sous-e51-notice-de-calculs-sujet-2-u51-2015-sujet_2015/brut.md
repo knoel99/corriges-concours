@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fd86f6e4e561f76fefa6884402cdf83c7898c95a#diff-bb064af8cd4a028f4fc5de200c14eac2f21821d25794d9d92d229402d82d6024) |
 
 ## Présentation du sujet
 
@@ -84,7 +85,7 @@ Avec les 1 956 N de Q3, on obtiendrait **27,9 daN d’arrachement par fixation**
 
 #### Solution
 
-Je retiens une **cheville métallique à expansion HM 5** pour le support creux envisagé (DT3.A). En traction axiale sur BA13, le DT3.B indique 35 daN de rupture moyenne pour la HM 4 et 65 daN pour les HM 5, 6 et 8. La HM 5 offre donc, dès ce diamètre, la plus grande valeur du tableau pour un effort d’arrachement d’environ 28 daN.
+Je retiens une **cheville métallique à expansion HM 5** pour le support creux envisagé (DT3.A). En traction axiale sur BA13, le DT3.B indique 35 daN de rupture moyenne pour la HM 4 et 65 daN pour les HM 5, 6 et 8. La HM 5 offre donc, dès ce diamètre, la plus grande valeur du tableau pour un effort d’arrachement d’environ 28 daN. La HM 4 ne donne qu’un rapport d’environ 1,25 entre sa rupture moyenne (35 daN) et 27,9 daN, contre environ 2,3 pour la HM 5 (65 daN).
 
 Une **HM 5 × 37 S** convient géométriquement si l’épaisseur serrée est comprise entre 6 et 15 mm, si la patte à fixer fait au plus 19 mm et si le dégagement permet l’expansion. Le DT3.B indique un perçage de 10 mm de diamètre et 47 mm de profondeur minimale.
 
@@ -328,7 +329,7 @@ $$6{,}37\,\mathrm{mm}<8{,}33\,\mathrm{mm}$$
 
 #### Solution
 
-**Doubler le montant M48 au droit de chaque fixation**, en solidarisant les deux profilés dos à dos sur leur hauteur et en répartissant l’effort de la fixation entre eux. L’augmentation de la rigidité de flexion $EI_{Gz}$ réduit la flèche sous le même chargement.
+**Doubler le montant M48 sur toute sa hauteur, de A à B**, en solidarisant les deux profilés dos à dos et en répartissant l’effort de la fixation entre eux. Un renfort limité au droit de la fixation haute n’agirait guère sur la zone de flèche maximale, à 1,65 m de A. L’augmentation de la rigidité de flexion $EI_{Gz}$ réduit la flèche sous le même chargement.
 
 ## Bilan
 

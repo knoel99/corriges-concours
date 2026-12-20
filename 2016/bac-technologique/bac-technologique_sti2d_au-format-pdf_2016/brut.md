@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/81389a1d81dca6652e1c3fb500fcbc4a8fbaea2b#diff-1dc404b2f66f15712f53f39d6f2b9a4adc908be554e23bcd072eeff2b4512ad9) |
 
 ## Présentation du sujet
 
@@ -26,7 +27,7 @@ D’après DT2, **la décarbonatation du calcaire est la principale source de CO
 
 | Origine des rejets | Part du CO₂ | Actions du fabricant |  
 |---|---:|---|  
-| Combustion pour chauffer le four | 40 % | Remplacer une partie du charbon et du coke par des combustibles alternatifs, notamment des pneus et des résidus. Ces combustibles alternatifs représentent 30 % du total. |  
+| Combustion pour chauffer le four | 40 % | Remplacer une partie du charbon et du coke par des combustibles alternatifs, notamment des pneus et des résidus. Ces combustibles alternatifs représentent 30 % des combustibles. |  
 | Décarbonatation lors de la formation du clinker | 60 % | Réduire la quantité de clinker par tonne de ciment en incorporant davantage d’ajouts, par exemple des laitiers ou des cendres. |
 
 Le fabricant annonce que sa gamme de ciments à taux de CO₂ réduit représentera près de 60 % de sa production.

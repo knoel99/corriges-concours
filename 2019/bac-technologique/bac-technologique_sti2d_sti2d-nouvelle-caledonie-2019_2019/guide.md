@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/208bdc4ed37b219b583b9c31506c4d8360e81667#diff-7b8b873ab4de389329e54080e6e7569e81f9389baa1e63930d1e28b2e1f38d91) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@ La continuité écologique permet à la faune de circuler entre ses habitats le 
 
 Le regroupement des six centrales et des cinq barrages en une centrale et un barrage réduit le nombre d’obstacles sur la Romanche et l’emprise des ouvrages en surface. La centrale et la galerie d’amenée sont souterraines, conformément à l’exigence d’intégration paysagère du DT3. Le DT2 prévoit de rendre à la rivière un aspect plus naturel et de permettre la remontée des poissons au barrage restant.
 
-Le DT1 complète cette restauration par des îlots végétalisés en pied de berge pour la faune terrestre, dont le castor, ainsi que par la végétalisation des digues et des replantations. Un débit minimal de 4 m³/s est maintenu dans la rivière pour des raisons écologiques. **Le projet réduit donc l’impact paysager et rétablit des connexions écologiques.**
+Le DT1 complète cette restauration par des îlots végétalisés en pied de berge pour la faune terrestre, dont le castor, ainsi que par la végétalisation des digues et des replantations. La mise en situation de la partie 2 précise qu’un débit minimal de 4 m³/s doit rester dans la rivière pour des raisons écologiques. **Le projet réduit donc l’impact paysager et rétablit des connexions écologiques.**
 
 La figure 2 situe l’usine et les transformateurs sous terre, et le DT8 indique l’ouvrage de restitution en aval. Le tunnel d’amenée de 9,3 km mentionné au DT3 permet de regrouper la production à Gavet. Les actions du DT1 concernent ensuite les milieux liés à la rivière, par exemple les déplacements à couvert le long des berges.
 
@@ -155,7 +156,7 @@ Cette hauteur s’applique à tous les mois du DR3.
 
 #### Solution
 
-Le DT6 fixe le débit maximal accepté par les deux turbines à **41 m³/s**. Les barres de **mai, juin, juillet et août** dépassent ce seuil sur la figure 3. On inscrit donc **41 m³/s dans chacune de ces quatre cases du DR3**. Les autres débits turbinés sont ceux qui figurent déjà dans le tableau.
+Le DT6 fixe le débit maximal accepté par les deux turbines à **41 m³/s**. Les barres de **mai, juin, juillet et août** dépassent ce seuil sur la figure 3. Les valeurs numériques du DR3 le confirment : le débit le plus élevé qu’il renseigne est celui de septembre, 39 m³/s, sous le seuil ; les quatre mois sans valeur sont donc ceux où la figure 3 dépasse 41 m³/s. On inscrit donc **41 m³/s dans chacune de ces quatre cases du DR3**. Les autres débits turbinés sont ceux qui figurent déjà dans le tableau.
 
 On peut écrire le plafonnement du débit avec $Q_{\text{disponible}}$ pour le débit disponible dans le modèle du DR3.
 
@@ -173,6 +174,8 @@ Au maximum, le débit est de 20,5 m³/s par turbine. Le surplus reste dans la ri
 $$P_\mathrm{p} = \rho_{\text{eau}} g h Q_{\max}$$
 
 $$P_\mathrm{p} = 1000\times 9{,}81\times 273\times 41\ \mathrm{W}$$
+
+$$P_\mathrm{p} \simeq 1{,}098\times 10^{8}\ \mathrm{W}$$
 
 $$\boxed{P_\mathrm{p} \simeq 109{,}80\ \mathrm{MW}}$$
 

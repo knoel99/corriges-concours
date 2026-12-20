@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d0760be54c3ca480cd55eea0bc0f5363240b9c4e#diff-1c061c0195c0767af700467be2d797e515b88bf9eb7247e6b7b01e0c1b6c7d68) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ L’épreuve d’enseignements technologiques transversaux (18ET2D, 4 h, coeffic
 
 #### Solution
 
-Le plus haut bâton du DT1 (figure 5) correspond à **513,1 TWh consommés en 2010**. Le total des productions de la figure 6 vaut
+Sur les dix dernières années (2005–2014), le plus haut bâton du DT1 (figure 5) correspond à **513,1 TWh consommés en 2010**. Le total des productions de la figure 6 vaut
 
 $$
 E_{\text{produite}} = (415{,}9 + 27{,}0 + 68{,}2 + 17{,}0 + 5{,}9 + 6{,}6)\,\mathrm{TWh}
@@ -48,7 +49,7 @@ $$
 \boxed{t \simeq 16{,}9\,\%}
 $$
 
-En classant toute la rubrique « autres sources d’énergie » parmi les renouvelables, on obtiendrait au plus $97{,}7/540{,}6$, soit **18,1 %**. La production électrique représentée est **en deçà de l’objectif de 23 %** pris comme référence dans l’exercice. La comparaison porte sur le mix électrique du DT1, tandis que l’objectif cité vise le bouquet énergétique.
+En classant toute la rubrique « autres sources d’énergie » parmi les renouvelables, on obtiendrait au plus $97{,}7/540{,}6$, soit **18,1 %**. **Réponse : non, la transition énergétique n’est pas respectée sur ces données.** La production électrique représentée est **en deçà de l’objectif de 23 %** pris comme référence dans l’exercice. La comparaison porte sur le mix électrique du DT1, tandis que l’objectif cité vise le bouquet énergétique.
 
 ### Q1.3
 
@@ -110,7 +111,7 @@ $$
 
 #### Solution
 
-Environ **un dixième de la puissance** de départ est dissipé par effet Joule dans l’hypothèse du sujet. Implanter des moyens de production renouvelable près des foyers de consommation, par exemple une production hydrolienne ou éolienne en Bretagne, réduirait l’appel aux lignes de transport et augmenterait la part des renouvelables dans la production. Des interconnexions permettraient de compléter cet apport quand la production locale baisse.
+Environ **un dixième de la puissance** de départ est dissipé par effet Joule dans l’hypothèse du sujet. Ces pertes sont donc importantes. Implanter des moyens de production renouvelable près des foyers de consommation, par exemple une production hydrolienne ou éolienne en Bretagne, réduirait l’appel aux lignes de transport et augmenterait la part des renouvelables dans la production. Des interconnexions permettraient de compléter cet apport quand la production locale baisse.
 
 ## Partie 2 — Étude du projet hydrolien « Eussabella »
 
@@ -271,7 +272,7 @@ Les lectures au droit des heures indiquées donnent les valeurs suivantes. La li
 | 9 h | ≈ 4 000 | ≈ 3 150 | ≈ +850 | 0 |
 | 11 h | ≈ 3 400 | ≈ 3 900 | ≈ −500 | ≈ 500 |
 
-**Les groupes électrogènes fournissent le déficit instantané.** Sans stockage, une surproduction hydrolienne à une heure donnée est indisponible pour couvrir un déficit ultérieur. Le taux journalier de la Q2.2.5 porte sur la production totale.
+**Les groupes électrogènes fournissent le déficit instantané.** Sans stockage, une surproduction hydrolienne à une heure donnée est indisponible pour couvrir un déficit ultérieur. Le taux journalier de la Q2.2.5 porte sur la production totale. **Conclusion :** les deux sources sont complémentaires : les hydroliennes ne couvrent pas la consommation à toutes les heures (déficit à 6 h et à 11 h), et l’excédent de 9 h et de 16 h ne peut pas être stocké. Les groupes électrogènes restent donc indispensables.
 
 ## Partie 2.3 — Assurer l’ancrage de l’hydrolienne
 
@@ -321,7 +322,7 @@ Il faut choisir **une sortie analogique en courant de 4 à 20 mA**. Le DT6 indiq
 
 #### Solution
 
-La fiche du DT6 indique que l’**IS1AxxP18** est un inclinomètre **à un axe** doté d’une **boucle de courant de 4 à 20 mA**. Il convient à la surveillance de l’angle d’assiette et à la détection d’une rupture de liaison.
+La fiche du DT6 indique que l’**IS1AxxP18** est un inclinomètre **à un axe** doté d’une **boucle de courant de 4 à 20 mA**. Il convient à la surveillance de l’angle d’assiette et à la détection d’une rupture de liaison. Le choix de l’étendue de mesure (±10°, ±45° ou ±60°, figure 10) dépend de l’amplitude maximale à surveiller.
 
 ## Partie 2.5 — Organisation matérielle du dispositif de communication
 
@@ -349,7 +350,7 @@ On effectue un **ET bit à bit** entre l’adresse d’une unité, par exemple `
 
 Les trois bits d’hôte offrent huit adresses. `192.168.1.0` désigne le réseau et `192.168.1.7` est l’adresse de diffusion. Les **six adresses d’hôtes**, de `192.168.1.1` à `192.168.1.6`, permettent d’adresser quatre hydroliennes, le routeur et le serveur.
 
-Le DT7 attribue par erreur l’adresse de diffusion au serveur. En donnant au serveur l’adresse libre `192.168.1.1`, les six adresses utilisables sont occupées. **La supervision de plus de quatre hydroliennes exige de modifier le plan d’adressage.**
+Le DT7 attribue par erreur l’adresse de diffusion au serveur. En donnant au serveur l’adresse libre `192.168.1.1`, les six adresses utilisables sont occupées. **Réponse : non.** Seule l’adresse `192.168.1.1` est libre, mais le serveur doit recevoir une adresse d’hôte valide : il ne reste alors aucune adresse pour une cinquième hydrolienne. La supervision de plus de quatre hydroliennes exige donc de modifier le plan d’adressage.
 
 ## Partie 2.6 — Montage de la nacelle sur l’embase en toute sécurité
 
@@ -413,7 +414,7 @@ $$
 
 #### Solution
 
-Le montage s’effectue à l’extérieur. Avec le coefficient 3, la charge limite de travail requise par élingue vaut au moins
+Le montage s’effectue à terre, donc à l’extérieur. Avec le coefficient 3, la charge limite de travail requise par élingue vaut au moins
 
 $$
 \mathrm{CLT}_{\min} = 3F_{\text{élingue}}

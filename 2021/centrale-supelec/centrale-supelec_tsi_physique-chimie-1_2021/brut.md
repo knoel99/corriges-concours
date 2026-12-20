@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/899b4d9b942f0f531c0411479c97c21c72c3a6b5#diff-86614d6c28cd133c867a03f1957af8e4c5ef06f9d0e2fb11cd91b056cebb6c64) |
 
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 4 h avec calculatrice autorisée, porte sur la gestion d'un digesteur anaérobie et la valorisation du méthane. Les trois parties sont indépendantes : mesure et régulation du pH (Q1–Q19), cinétique d'hydrolyse du substrat (Q20–Q24), combustion et cogénération (Q25–Q46).
 
-Les tracés des figures 4 et 8 ne sont pas visibles dans l'extrait. En revanche, trois abscisses enthalpiques subsistent sur la figure A et permettent de chiffrer les principaux bilans de la centrale.
+Trois lectures graphiques du sujet servent aux applications numériques : la figure 4 (signal sinusoïdal de moyenne $0{,}20\ \mathrm{mV}$, d'amplitude $0{,}05\ \mathrm{mV}$ et de période $0{,}20\ \mathrm s$), la figure 8 (droite issue de l'origine qui atteint $-1{,}2$ à $100\ \mathrm h$) et le diagramme $(h,\log P)$ de la figure A, où des pointillés repèrent $h_1\simeq h_2\simeq111$, $h_4\simeq1592$ et $h_3\simeq2648\ \mathrm{kJ\,kg^{-1}}$.
 
 ## Partie I — Étude de l’indicateur de suivi pH-métrique et de la régulation du pH
 
@@ -42,14 +43,18 @@ C'est un **suiveur de tension**. Le courant d'entrée de l'ALI idéal est nul : 
 ### Q4
 #### Solution
 
-Pour une sinusoïde décalée de période $T$, le spectre unilatéral d'amplitude comporte une raie continue et une raie à $f_p=1/T$. Avec le modèle explicité en Q11, on obtient :
+Sur la figure 4, le signal oscille entre $0{,}15$ et $0{,}25\ \mathrm{mV}$ : sa valeur moyenne est $0{,}20\ \mathrm{mV}$ et l'amplitude de l'oscillation vaut $(0{,}25-0{,}15)/2=0{,}050\ \mathrm{mV}$. Les maxima sont espacés de $0{,}20\ \mathrm s$ (huit périodes en $1{,}6\ \mathrm s$), donc $T\simeq0{,}20\ \mathrm s$ et $f_p=1/T\simeq5\ \mathrm{Hz}$. Ainsi
+
+$$E(t)\simeq0{,}20\ \mathrm{mV}+0{,}050\ \mathrm{mV}\times\cos(2\pi f_pt),$$
+
+et le spectre unilatéral d'amplitude comporte deux raies :
 
 | Fréquence | Amplitude de la raie |
 |---|---:|
-| $0$ | $E=0{,}20\ \mathrm{mV}$ |
-| $f_p=10\omega_0/(2\pi)$ | $E/4=0{,}050\ \mathrm{mV}$ |
+| $0$ (composante continue) | $0{,}20\ \mathrm{mV}$ |
+| $f_p\simeq5\ \mathrm{Hz}$ | $0{,}050\ \mathrm{mV}$ |
 
-La période se lirait entre deux maxima successifs de la figure 4. Les graduations seules ne permettent pas de donner **une fréquence en hertz**.
+Ce sont les valeurs du modèle de Q11 : $E=0{,}20\ \mathrm{mV}$ pour la composante continue et $E/4=0{,}050\ \mathrm{mV}$ pour la sinusoïde.
 
 ### I.B — Filtrage linéaire
 
@@ -215,11 +220,11 @@ $$\boxed{[S](t)=[S]_0\exp(-kt)}.$$
 ### Q22
 #### Solution
 
-En posant $y=\ln([S]/[S]_0)$, la droite représentative a pour pente $-k$. Pour deux points de la droite,
+En posant $y=\ln([S]/[S]_0)$, la loi de Q21 s'écrit $y=-kt$ : la droite de la figure 8 passe par l'origine et sa pente vaut $-k$. Elle atteint $y\simeq-1{,}2$ pour $t=100\ \mathrm h$. Ainsi
 
-$$\boxed{k=\frac{y(t_a)-y(t_b)}{t_b-t_a}}.$$
+$$\boxed{k=-\frac{y(100\ \mathrm h)-y(0)}{100\ \mathrm h-0}\simeq\frac{1{,}2}{100\ \mathrm h}=1{,}2\times10^{-2}\ \mathrm{h^{-1}}}.$$
 
-Le temps étant gradué en heures, $k$ s'exprime en $\mathrm{h^{-1}}$. **La pente numérique n'est pas lisible** : les graduations de la figure 8 ne constituent pas des points de la droite.
+Le temps étant gradué en heures, $k$ s'exprime en $\mathrm{h^{-1}}$.
 
 ### Q23
 #### Solution
@@ -228,12 +233,12 @@ Le temps de demi-réaction est la durée pour atteindre la moitié de l'avanceme
 
 $$\boxed{t_{1/2}=\frac{\ln 2}{k}}.$$
 
-On divise $0{,}6931$ par la valeur de $k$ en $\mathrm{h^{-1}}$ pour obtenir la durée en heures. Sa valeur numérique dépend de la lecture manquante en Q22.
+Avec $k\simeq1{,}2\times10^{-2}\ \mathrm{h^{-1}}$ (Q22), $t_{1/2}\simeq0{,}693/(1{,}2\times10^{-2}\ \mathrm{h^{-1}})\simeq$ **$58\ \mathrm h$**.
 
 ### Q24
 #### Solution
 
-Tracer l'horizontale d'ordonnée $\ln(1/2)\simeq-0{,}693$ jusqu'à la droite de la figure 8, puis projeter l'intersection sur l'axe des temps. **L'abscisse attendue est $\ln 2/k$**, en accord avec Q23 à l'incertitude graphique près. L'extrait ne permet pas de relever cette abscisse.
+Tracer l'horizontale d'ordonnée $\ln(1/2)\simeq-0{,}69$ jusqu'à la droite de la figure 8, puis projeter l'intersection sur l'axe des temps : on lit **$t_{1/2}\simeq58\ \mathrm h$**. Cette valeur coïncide avec le $\ln 2/k$ de Q23, à l'incertitude graphique près, ce qui est attendu puisque $k$ a été tiré de la même droite.
 
 ## Partie III — Valorisation énergétique des biogaz
 
@@ -346,7 +351,7 @@ Sur le diagramme d'abscisse $h$ et d'ordonnée $\log P$, placer et relier les po
 | 3 | À droite sur cette isobare, sur la branche de vapeur saturée sèche : $2\to3$ est horizontal. |
 | 4 | À l'intersection de l'isentropique passant par 3 et de l'isobare $P_f$, sous la cloche. Revenir horizontalement vers la gauche de 4 à 1. |
 
-Les trois abscisses repérées correspondent à **$h_1\simeq111$, $h_4\simeq1592$ et $h_3\simeq2648$**, en $\mathrm{kJ\,kg^{-1}}$. L'abscisse de 2 est très voisine de celle de 1 à l'échelle du cycle.
+Sur la figure A, les pointillés verticaux repèrent **$h_1\simeq h_2\simeq111$, $h_4\simeq1592$ et $h_3\simeq2648$**, en $\mathrm{kJ\,kg^{-1}}$ : les points 1 et 2 ont la même abscisse, car la compression de la pompe change à peine l'enthalpie.
 
 ### Q36
 #### Solution
@@ -385,7 +390,7 @@ Il s'ensuit
 
 $$\boxed{x_{v4}=\frac{h_4-h_1}{\Delta h_v(T_f)}}.$$
 
-Le numérateur vaut $1481\ \mathrm{kJ\,kg^{-1}}$. La largeur enthalpique de la cloche à $T_f$ n'est pas lisible dans l'extrait. Pour un contrôle numérique **extérieur à cette lecture**, les tables de saturation de l'eau (IAPWS-IF97, à $300\ \mathrm K$) donnent $L_f\simeq2{,}44\ \mathrm{MJ\,kg^{-1}}$, soit **$x_{v4}\simeq0{,}61$**.
+Le numérateur vaut $1592-111=1481\ \mathrm{kJ\,kg^{-1}}$. Sur la figure A, l'isobare basse $P_f\simeq0{,}035\ \mathrm{bar}$ rejoint le bord vapeur de la cloche vers $h\simeq2550\ \mathrm{kJ\,kg^{-1}}$, d'où $L_f=\Delta h_v(T_f)\simeq2550-111\simeq2{,}44\ \mathrm{MJ\,kg^{-1}}$, valeur des tables de l'eau à $300\ \mathrm K$. Ainsi **$x_{v4}\simeq1481/2440\simeq0{,}61$** ; le point 4 est d'ailleurs voisin de la courbe $x=0{,}6$ du diagramme.
 
 ### Q41
 #### Solution
@@ -450,4 +455,4 @@ Ainsi **$e_{\mathrm{cogen}}\simeq1$, soit 100 %**. Si l'on conserve le travail d
 
 ## Bilan
 
-Le suiveur évite l'erreur de charge de la sonde, le passe-bas atténue l'ondulation et l'hystérésis sépare les deux seuils de commande. L'hydrolyse d'ordre un conduit à une décroissance exponentielle. Enfin, pour le débit de vapeur donné, la centrale fournit environ $1{,}1\ \mathrm{MW}$ mécaniques et rejette environ $1{,}5\ \mathrm{MW}$ thermiques. La quantité de chaleur disponible ne suffit pas à caractériser son usage : il faut aussi vérifier sa température.
+Le suiveur évite l'erreur de charge de la sonde, le passe-bas atténue l'ondulation et l'hystérésis sépare les deux seuils de commande. L'hydrolyse d'ordre un conduit à une décroissance exponentielle de constante $k\simeq1{,}2\times10^{-2}\ \mathrm{h^{-1}}$, soit $t_{1/2}\simeq58\ \mathrm h$. Enfin, pour le débit de vapeur donné, la centrale fournit environ $1{,}1\ \mathrm{MW}$ mécaniques et rejette environ $1{,}5\ \mathrm{MW}$ thermiques. La quantité de chaleur disponible ne suffit pas à caractériser son usage : il faut aussi vérifier sa température.

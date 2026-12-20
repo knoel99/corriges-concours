@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cda05425b50fdc2352b203ecabf1bd9078ce4b3d#diff-10d184cf47737a6cef232cbf484ad4f7602fab201ca968052d77ab27f865a296) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Les douze pages de la session 2020 fournissent un corrigé chiffré. Les consign
 |---|---|---:|
 | A · Q1 à Q17 | Remplir deux tableaux de doses, étalonner une mesure par ultrasons, vérifier la commande du robinet | 1 h 45 |
 | B · Q18 à Q29 | Calculer les autonomies puis séparer les contributions à l’exposition | 1 h 15 |
-| C · Q30 à Q34 | Établir le bilan thermique et lire une caractéristique de réglage | 40 min |
+| C · Q30 à Q34 | Établir le bilan thermique et exploiter le point de réglage du robinet | 40 min |
 | Relecture | Vérifier les unités, les ordres de grandeur et les conclusions | 20 min |
 
 Les calculs de trajet (Q5 à Q8), d’autonomie (Q19 et Q20) et de puissance thermique (Q31 et Q32) sont accessibles séparément. Les principales difficultés se trouvent dans le choix des hypothèses mécaniques et dans la comparaison de grandeurs dosimétriques. En cas de blocage, lire une indication et reprendre le calcul avant de déplier la solution.
@@ -258,7 +259,7 @@ Le défaut est à **4,72 mm de la face sondée**.
 Depuis la face supérieure, l’écho de l’axe masque celui du défaut. **Le contrôle par la face inférieure** modifie le trajet acoustique et permet de distinguer l’écho du défaut.
 
 > [!METHODE]
-> Un écho de géométrie provient d’une interface prévue dans la pièce. L’absence d’un pic distinct sur le premier relevé ne suffit donc pas à exclure un défaut.
+> Un écho de géométrie provient d’une interface prévue dans la pièce. L’absence d’un pic distinct ne suffit donc pas à exclure un défaut.
 
 ## A.3 — Requalification intrinsèque
 
@@ -465,7 +466,7 @@ Deux études se succèdent. La première porte sur l’air consommé par les éq
 
 #### Solution
 
-Pour retrouver le volume annoncé, on interprète les deux pressions comme celles de deux réserves de 6,0 L, l’une à 300 bar et l’autre à 220 bar. Dans le modèle isotherme simplifié du dossier, on ramène les deux quantités d’air à la pression de référence $p_0$ de 1 bar.
+Pour retrouver le volume annoncé, on interprète les deux pressions comme celles de deux réserves de 6,0 L, l’une à 300 bar et l’autre à 220 bar. Dans un modèle isotherme simplifié, que le dossier n’énonce pas, on ramène les deux quantités d’air à la pression de référence $p_0$ de 1 bar.
 
 $$V'=\frac{V(p_1+p_2)}{p_0}$$
 
@@ -643,7 +644,7 @@ $$R=\frac{R_m}{\rho_{\mathrm{air}}}$$
 
 $$\boxed{R\simeq66\ \mathrm{cm}}$$
 
-Les électrons les plus énergétiques peuvent atteindre 10 cm. À 1 m, leur contribution est négligée.
+Les électrons les plus énergétiques parcourent donc jusqu’à 66 cm : ils atteignent 10 cm, mais pas 1 m, où leur contribution est nulle.
 
 > [!METHODE]
 > La division des g/cm² par des g/cm³ donne des centimètres. La portée estimée correspond aux électrons d’énergie maximale. Une distance inférieure à cette portée ne garantit pas que tous les électrons l’atteignent.
@@ -784,7 +785,7 @@ $$S=2S_L$$
 $$\boxed{S\simeq139{,}2\ \mathrm{m^2}}$$
 
 > [!PIEGE]
-> La section circulaire sert au calcul d’écoulement. Pour l’échange thermique, il faut la surface latérale et une longueur active équivalente de 4,744 m par tube compté.
+> La section circulaire sert au calcul d’écoulement, alors que l’échange thermique se compte sur la surface latérale. Le dossier retient 4,744 m de longueur active par tube compté, sans préciser la géométrie qui la justifie.
 
 ### Q31
 
@@ -870,7 +871,7 @@ La caractéristique du robinet relie le débit relatif à la course relative. Le
 **C.2** · Déterminer la course pour 300 m³/h, avec un débit de référence de 910 m³/h et une course maximale de 84,0 mm.
 
 > [!INDICATION]
-> Passer du débit en m³/h au débit relatif. Utiliser ensuite la caractéristique du robinet avant de convertir un pourcentage de course en millimètres.
+> Passer du débit en m³/h au débit relatif. Utiliser ensuite le repère fourni dans le dossier avant de convertir un pourcentage de course en millimètres.
 
 #### Solution
 
@@ -880,13 +881,13 @@ $$q=\frac{Q_V}{Q_{V,\mathrm{contour}}}.$$
 
 $$q=\frac{300}{910}$$
 
-Le quotient vaut environ 0,3297. Le document associe **33 % du débit de référence** à **10 % de la course**. Cette correspondance dépend de la caractéristique du robinet. Pour une course totale de 84,0 mm,
+Le quotient vaut environ 0,3297. Le document associe **33 % du débit de référence** à **10 % de la course**. Le dossier donne directement cette correspondance, sans courbe ni interpolation. Pour une course totale de 84,0 mm,
 
 $$h=0{,}10\,h_{\max}$$
 
 $$\boxed{h=8{,}4\ \mathrm{mm}}$$
 
-**Lecture de la caractéristique.** Repérer le débit relatif sur son axe, rejoindre la courbe puis projeter l’intersection sur l’axe des courses. Le point fourni suffit pour la demande étudiée.
+**Lecture du repère fourni.** Le dossier ne donne aucune courbe. Le point fourni suffit pour la demande étudiée : son pourcentage de course s’applique directement à la course totale.
 
 > [!PIEGE]
 > Multiplier directement 84,0 mm par la fraction de débit supposerait une proportionnalité entre débit et course. Le point fourni exclut cette hypothèse.

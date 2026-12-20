@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b14a9840ff157dc77e60f289b1736b548264fcb0#diff-2fd1dffa8d56e982bca73de8df3c6d60c60bce1f68101879b4df91a0130d9797) |
 
 ## Présentation du sujet
 
@@ -187,7 +188,7 @@ $$PC_{\text{propane}}\approx 4{,}6\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$$
 
 Cette valeur est supérieure au pouvoir calorifique de la paraffine, que l’on retienne la valeur publiée ($4{,}0\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$) ou la valeur mesurée ($3{,}13\times10^{4}\ \mathrm{kJ\cdot kg^{-1}}$). À masse égale, le propane libère donc davantage d’énergie : environ 15 % de plus que la paraffine d’après la valeur publiée.
 
-**Le choix du propane est pertinent : pour une faible masse embarquée, il alimente une flamme plus énergétique, moins susceptible de s’éteindre sous le vent ou la pluie que la flamme d’une mèche de paraffine, qui doit être protégée par une vitre.**
+**Le choix du propane est pertinent pour la torche, au regard de l’énergie : à masse égale, il fournit davantage d’énergie que la paraffine.** L’énoncé ne donne aucune donnée sur la tenue des deux flammes au vent ou à la pluie : la conclusion ne repose donc que sur le pouvoir calorifique.
 
 ### Partie 2 — La vasque olympique
 

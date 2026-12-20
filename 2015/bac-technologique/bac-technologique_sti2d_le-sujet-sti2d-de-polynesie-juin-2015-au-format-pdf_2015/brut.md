@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/21d9d2e3613f9dc03e95e5762dc3863685bb1c9c#diff-4f458b836eda7c92981ed9e81d9bef487025b99afb560a9ae11b1ed447fed40b) |
 
 ## Présentation du sujet
 
@@ -26,7 +27,7 @@ La navette « Ferry-boat » a remplacé le « César » en 2010 sur la même lia
 
 #### Solution
 
-**I.1.2 — Continuité esthétique.** Le « Ferry-boat » conserve **les dimensions, la silhouette symétrique, les couleurs, la forme du toit et les grandes surfaces vitrées** du « César ». On retrouve notamment la coque claire et le bandeau sombre des baies latérales (DT1).
+**I.1.2 — Continuité esthétique.** Le « Ferry-boat » conserve **les dimensions, la silhouette symétrique, les couleurs, la forme du toit et les grandes surfaces vitrées** du « César ». Les photographies du DT1 illustrent ces correspondances.
 
 ### Q3
 
@@ -113,7 +114,7 @@ $$E_{\mathrm{jour}}=N E_{\mathrm{trajet}}$$
 | 10 h · mars, avril, septembre, octobre | 120 | **28 440 Wh** | **40 560 Wh** |
 | 18 h · mai, juin, juillet, août | 216 | **51 192 Wh** | **73 008 Wh** |
 
-Pour la colonne sans éco-conduite, je retiens les **338 Wh par traversée** fournis par le DT6. La puissance moyenne et la durée affichées sur le graphe n° 2 sont incohérentes avec cette donnée. À 8 000 W pendant 132 s, on obtiendrait environ 293 Wh.
+Pour la colonne sans éco-conduite, on retient les **338 Wh par traversée** fournis par le DT6. La puissance moyenne et la durée affichées sur le graphe n° 2 sont incohérentes avec cette donnée. À 8 000 W pendant 132 s, on obtiendrait environ 293 Wh.
 
 ### Q10
 
@@ -191,7 +192,7 @@ $$M=(73\,113{,}6-73\,008)\ \mathrm{Wh}$$
 
 $$\boxed{M=105{,}6\ \mathrm{Wh}}$$
 
-Pour une énergie solaire utilisable $E_{\mathrm{PV}}$, la profondeur de décharge, exprimée en fraction, vaut dans le bilan du sujet
+Pour une énergie solaire utilisable $E_{\mathrm{PV}}$, la profondeur de décharge, exprimée en fraction, est l'énergie prélevée rapportée à l'énergie nominale, selon la définition de l'énoncé :
 
 $$D=\frac{E_{\mathrm{jour}}-E_{\mathrm{PV}}}{E_{\mathrm{nom}}}$$
 

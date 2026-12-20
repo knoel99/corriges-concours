@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e9732db701c3573367da45df62fc581ec96afcbf#diff-7943525b32c9f038ee9e88719e37e16626fbe553facd0f0dcc24b3f17b588676) |
 
 ## Présentation du sujet
 
@@ -241,6 +242,8 @@ $$
 
 **Déboursé horaire moyen : 23,15 € par heure productive de main-d’œuvre.** Une heure travaillée simultanément par les trois personnes coûte **69,46 €**.
 
+**Écart avec le dossier de correction (Q8 à Q10).** Le dossier imprime 151,55 h (35 h × 4,33), puis retranche 3 % de 36 h pour arriver à 146,87 h productives. Cette rédaction ne mélange pas les deux bases : la présence réelle est de 36 h par semaine, soit 155,88 h, et la base de 35 h ne sert qu’au salaire mensuel. Le dossier compte aussi cinq paniers exonérés (188,36 €) alors que le vendredi finit à midi, et additionne 1 569,39 € de salaire brut pour un OE1 dont les postes font 1 568,99 €. Il en résulte des déboursés de 3 110,70 € et 4 395,10 €, des taux de 21,18 €/h et 29,92 €/h, et un taux d’équipe de 24,09 €/h.
+
 ## 2.1.2 — Calcul du prix de vente hors taxe
 
 ### Q11
@@ -309,6 +312,8 @@ K=\frac{4\,421\,811{,}26}{3\,163\,463{,}38}
 $$
 
 Avec la durée imprimée au **DT 12**, soit **0,75 h/m² par couche**, on obtient 1,93 h/m² en conservant la ligne de ponçage du DR 10. Le DS passe à 52,25912 €/m² et le **prix de vente à 73,05 € HT/m²**. Si les deux ponçages sont intégralement comptés dans le rebouchage et l’enduisage repassé, supprimer la ligne séparée de 0,01 h, ce qui donne 1,92 h/m² et **72,71 € HT/m²** avec le temps de peinture du DT 12. Cette divergence de durée doit être levée pour un prix contractuel.
+
+**Écart avec le dossier de correction (Q12).** Le DR 10 imprimé aboutit à 27,14 € HT. Il applique 0,39 € de frais de chantier à un déboursé sec de 19,46 € (2,22 % de 19,46 € donnent 0,43 €), et chiffre le dégraissage à 0,00 € : le coût de 0,06 € par m² y est lu comme un prix au litre (3,352 € le litre, à raison de 1/60 L/m², donne 0,0559 € par m²). Le DT 12 imprime 0,75 h/m² par couche ; à 0,075 h/m² par couche, il donnerait exactement les 0,15 h du DR 10, mais cette lecture n’est pas retenue sans confirmation.
 
 ## 2.1.3 — Quantité d’ouvrage à réaliser
 
@@ -395,6 +400,8 @@ $$
 | | **Total HT** | | | | **54 598,63** |
 
 La TVA à 20 % s’élève à **10 919,73 €** et le **total TTC à 65 518,36 €**. Si le DT 12 est appliqué avec le ponçage isolé du DR 10, le PU de **73,05 € HT/m²** porte la ligne 7.6.1 à **7 859,45 € HT** et le devis à **59 521,95 € HT**, soit **71 426,34 € TTC**. Dans la variante à 72,71 € HT/m² sans ponçage isolé, le total vaut **59 485,37 € HT**, soit **71 382,44 € TTC**.
+
+**Écart avec le DR 13 imprimé.** Le DR 13 du dossier de correction porte 25,48 €/m² pour la ligne 7.6.1, soit 2 741,39 €, et un total HT de 54 403,89 €. Sa TVA imprimée, 10 663,16 €, n’est pas égale à 20 % de ce total (10 880,78 €) ; le TTC imprimé est de 65 067,06 €. Cette rédaction retient le prix recalculé de Q12, 27,29 €/m², soit 2 936,13 € pour la ligne et 54 598,63 € HT.
 
 ## Étude 3 — Revêtements de sols
 
@@ -528,11 +535,11 @@ Le montant du lot 06 est **61 237,04 € HT** (DT 17). Le total HT de la facture
 Le bilan se mesure sur le prix de vente effectivement signé. Aucune pénalité facturée n’est documentée.
 
 $$
-B_{\mathrm{réel}}=PV_{\mathrm{HT}}-PR
+B_{\text{réel}}=PV_{\mathrm{HT}}-PR
 $$
 
 $$
-t_{\mathrm{réel}}=\frac{B_{\mathrm{réel}}}{PV_{\mathrm{HT}}}
+t_{\text{réel}}=\frac{B_{\text{réel}}}{PV_{\mathrm{HT}}}
 $$
 
 **Bénéfice réalisé : 1 965,60 €, soit 3,21 % du prix de vente HT.** L’écart à l’objectif initial de 8 % est de **4,79 points**.
@@ -542,6 +549,8 @@ PR_{\mathrm{cible}}=0{,}92\,PV_{\mathrm{HT}}
 $$
 
 À vente inchangée, le prix de revient cible est **56 338,08 €**, soit un écart de **2 933,36 €** entre les deux coûts de revient arrondis. À coût constaté inchangé, viser 8 % du prix de vente implique un prix d’environ **64 425,48 € HT**. Cela représente une hausse d’environ 5,21 % sur le prix signé. Pour les chantiers futurs, rapprocher les consommations et prix des fournitures, les heures par qualification et les frais réels des valeurs prévues au sous-détail, puis réviser les postes qui expliquent l’écart.
+
+**Écart d’arrondi avec le dossier de correction.** Le dossier imprime 59 271,45 € de prix de revient constaté, contre 59 271,44 € ici ; l’écart d’un centime n’a pas d’effet sur le pourcentage de 3,21 %.
 
 ## Bilan
 

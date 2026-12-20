@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c657653d3640fc49458363479ffadb77ce655fbb#diff-35d45227159189c135a3537994d0b42ad53299b981f38ac4a7aa10477a2a30d8) |
 
 ## Présentation du sujet
 
@@ -84,7 +85,7 @@ Pour chaque modification, partir des surfaces qui assurent le guidage, le mainti
 
 #### Solution
 
-La **molette moulée avec son moyeu** remplace la molette assemblée à un axe indépendant. Dans la coupe du DR3, tracer le moyeu suivant l'axe de l'alésage du bras. Sa portée cylindrique se monte glissante dans le bras et assure directement le guidage que fournissaient les deux roulements. Colorier sur le DR les deux surfaces cylindriques ajustées en regard. Le jeu diamétral minimal se calcule par
+La **molette moulée avec son moyeu** remplace la molette montée sur l'axe de verrouillage, que la contrainte 3 supprime. Dans la coupe du DR3, tracer le moyeu suivant l'axe de l'alésage du bras. Sa portée cylindrique se monte glissante dans le bras et assure directement le guidage que fournissaient les deux roulements. Colorier sur le DR les deux surfaces cylindriques ajustées en regard. Le jeu diamétral minimal se calcule par
 
 $$
 J_{\mathrm{dia,min}}=D_{\mathrm{alésage,min}}-d_{\mathrm{portée,max}}
@@ -250,7 +251,7 @@ La phase 20 reprend les surfaces fonctionnelles laissées avec une surépaisseur
 
 En position A, la broche accède aux trous M2 et à la portée Ø12 H7. En position B, elle accède, côté moteur, à la portée d'axe Ø8 H7 et aux deux diamètres Ø32 H7 et Ø32,5. La pièce reste bridée pendant l'indexation.
 
-| Opération | Désignation et outil | Changement ou rotation |
+| Opération | Désignation et outil | Changement ou rotation (avant l'opération) |
 |---|---|---|
 | 20-01 | Pointer les neuf trous M2 au foret à pointer Ø4. | Mise en position A. |
 | 20-02 | Percer les neuf avant-trous au foret Ø1,6 sur 5 mm de profondeur (DT4/20). | Changer d'outil. |

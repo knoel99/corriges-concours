@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8e2a115a3cd714fae3684cf6867625ecdcaf03b2#diff-8fa060fa4f224940b28d8d4593f4df80e1851e84b30116e740e5e117d9ccda0a) |
 
 ## Présentation du sujet
 
@@ -92,7 +93,7 @@ Pour Aristote, la fiction instruit par le plaisir qu’elle procure et purifie l
 
 Les Lumières font de la lecture un apprentissage de la liberté face aux autorités, notamment religieuses. Paradoxalement, la démocratie pourrait affaiblir une littérature qui puise sa force dans la résistance à l’oppression. Les romantiques attendent de la poésie qu’elle réunisse ce que la division du travail a séparé. // (200) Par sa gratuité et son unité, le poème réconcilie chacun avec le monde. Mais ce remède peut devenir un poison. La littérature se fait religion de substitution et sert une morale nationale. Que les écrivains refusent ce rôle, et leur désintéressement conforte la foi dans les bienfaits de leur art. // (250)
 
-Pour les modernes, la langue elle-même appelle un remède. Les mots découpent le flux de la vie. En bousculant leur usage, les écrivains révèlent à chacun ce qu’il ressentait confusément. Le roman de Proust rend ainsi sensible le jeu de la mémoire involontaire, sur lequel la réflexion philosophique achoppe. // (300) Même ceux qui débusquent le pouvoir dans la langue reconnaissent à la littérature le privilège de le déjouer.
+Pour les modernes, la langue même appelle un remède. Les mots découpent le flux de la vie. En bousculant leur usage, les écrivains révèlent à chacun ce qu’il ressentait confusément. Le roman de Proust rend ainsi sensible le jeu de la mémoire involontaire, sur lequel la réflexion philosophique achoppe. // (300) Même ceux qui débusquent le pouvoir dans la langue reconnaissent à la littérature le privilège de le déjouer.
 
 ### Partie III — Que reste-t-il quand on refuse à la littérature tout pouvoir ?
 
@@ -109,7 +110,7 @@ Pour les modernes, la langue elle-même appelle un remède. Les mots découpent 
 
 **Rédaction possible en 82 mots**
 
-Or ces trois pouvoirs ont parfois servi des causes injustes. Certains écrivains revendiquent alors une neutralité absolue qui consacre peut-être l’exception littéraire. Lire offre encore un répit, voire une distraction périlleuse. // (350)
+Or ces trois pouvoirs ont parfois servi des causes injustes. Certains écrivains revendiquent alors une neutralité absolue qui pourrait consacrer l’exception littéraire. Lire offre encore un répit, voire une distraction périlleuse. // (350)
 
 Après Auschwitz, comment écrire encore quand la littérature n’avait rien empêché ? Elle a survécu, sans pouvoir consoler ni racheter l’horreur. Pourtant, à Auschwitz même, Primo Levi récitait à un compagnon les vers où Dante distingue les hommes des bêtes par leur désir de savoir et de bien agir. // (400)
 
@@ -127,4 +128,4 @@ Après Auschwitz, comment écrire encore quand la littérature n’avait rien em
 
 Pour vérifier la fidélité d’une contraction, relire ensemble ses deux extrémités. Ici, la promesse initiale de connaissance se retrouve dans les derniers mots, où le désir de savoir s’accompagne de celui de bien agir.
 
-Pour vérifier la longueur, repartir du premier mot du résumé. La problématique sert à préparer le travail et reste hors de la copie à rendre. L’apostrophe sépare deux mots (*l’école* en vaut deux) tandis que le trait d’union les réunit (*elle-même* en vaut un). Le compte continue d’un paragraphe à l’autre. Le premier mouvement s’arrête à 82 mots et le repère 100 tombe donc 18 mots plus loin, après *représentant*.
+Pour vérifier la longueur, repartir du premier mot du résumé. La problématique sert à préparer le travail et reste hors de la copie à rendre. Dans ce décompte, l’apostrophe sépare deux mots (*l’école* en vaut deux). Le résumé n’emploie aucun mot à trait d’union : son total de 400 mots ne dépend donc pas de la règle appliquée à ces formes. Le compte continue d’un paragraphe à l’autre. Le premier mouvement s’arrête à 82 mots et le repère 100 tombe donc 18 mots plus loin, après *représentant*.

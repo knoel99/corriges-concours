@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb63cb173fa4af64d7fc879847bc85627ab5381b#diff-0a45f6b76fb9e1a0e0c900500c47b2363c0ef5d1983d352329d382cccd3422cb) |
 
 ## Présentation du sujet
 
@@ -29,7 +30,7 @@ Pour choisir une seconde machine, il faut déterminer la part du débit autoris�
 > Sur le second feuillet du DT1, repérer les deux barres de la filière hydraulique. Quelle année sert de référence pour exprimer la hausse en pourcentage ?
 
 > [!INDICATION]
-> Chercher la seconde action dans les perspectives de développement du premier feuillet. Pour les contraintes, rapprocher le passage sur les débits réservés du plan de gestion de l'anguille.
+> Chercher la seconde action dans les perspectives de développement du premier feuillet. Pour les contraintes, rapprocher le passage sur les débits réservés, en fin des perspectives du premier feuillet, de l'extrait du plan anguilles du second.
 
 #### Solution
 
@@ -115,7 +116,7 @@ $$
 ### Q1.4
 
 > [!INDICATION]
-> Chercher dans le diagramme de contexte l'exigence qui concerne les êtres vivants. Utiliser la colonne correspondante du DT3 pour un premier tri.
+> Dans le diagramme de contexte, repérer l'acteur « Poissons » et la relation qui le lie au système (préserver l'ichtyofaune). Utiliser la colonne « Turbine ichtyocompatible » du DT3 pour un premier tri.
 
 > [!INDICATION]
 > Pour chaque machine encore en lice, vérifier séparément les intervalles de hauteur et de débit, puis le critère de rendement annoncé juste avant la question.
@@ -690,7 +691,7 @@ Cela représente environ **8 ans et 9 mois**.
 
 #### Solution
 
-**À quantité d'électricité égale**, les huit barres de la microcentrale sont plus basses que celles du mix français, notamment pour l'effet de serre et l'écotoxicité aquatique. Pour cette dernière, on lit environ 1 000 points contre 13 000 pour le mix.
+**À quantité d'électricité égale**, les huit barres de la microcentrale sont plus basses que celles du mix français, notamment pour la consommation d'énergie non renouvelable et l'écotoxicité aquatique. Pour cette dernière, on lit environ 1 000 points contre 13 000 pour le mix.
 
 **La vis hydrodynamique a le moins d'impact selon cette étude.** Le retour en 8,74 ans est inférieur au seuil de 13 ans. L'extension répond aux deux critères.
 

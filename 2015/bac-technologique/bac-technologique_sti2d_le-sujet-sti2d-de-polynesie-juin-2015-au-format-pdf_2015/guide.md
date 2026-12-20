@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/21d9d2e3613f9dc03e95e5762dc3863685bb1c9c#diff-4602455e1053973212aa6bda9e5b647184eb4c83f884be85cf55cb1c703988f3) |
 
 ## Présentation du sujet
 
@@ -50,7 +51,7 @@ Les deux navires sont **amphidromes**. Leur avant et leur arrière sont symétri
 
 #### Solution
 
-Le « Ferry-boat » reprend **les proportions et les dimensions du « César », sa silhouette symétrique, ses couleurs, la forme de son toit et ses grandes surfaces vitrées**. Le contraste entre la coque claire et le bandeau sombre des baies reste visible sur les deux photographies. Les matériaux peuvent donc changer tout en préservant l’apparence d’ensemble.
+Le « Ferry-boat » reprend **les proportions et les dimensions du « César », sa silhouette symétrique, ses couleurs, la forme de son toit et ses grandes surfaces vitrées**. Les photographies illustrent ces correspondances. Les matériaux peuvent donc changer tout en préservant l’apparence d’ensemble.
 
 ### Q3
 

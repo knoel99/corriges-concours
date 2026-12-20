@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8518380c8e405158ce20f6bffc4710453e5c73e9#diff-3041ec3fc7fcc2dda35085003704794097e49ba6572fbbd7a3c51b7789ed6ea1) |
 
 ## Présentation du sujet
 
@@ -65,7 +66,7 @@ La première portion est un segment de droite. La vitesse varie uniformément, d
 
 $$a_1=\frac{V_{\max}-V_0}{t_{\text{fin}}-t_{\text{début}}}$$
 
-Le robot part du repos. Pour cette étude, on prend comme vitesse atteinte la valeur de 50 mm/s retenue dans les éléments de correction pour la ligne « Limite de vitesse » du document ressource 1. La rampe s’achève à 0,4 s.
+Le robot part du repos. Le sujet prend pour Vmax la vitesse limite du robot : la ligne « Limite de vitesse » du document ressource 1 donne 50 mm/s. La rampe s’achève à 0,4 s.
 
 $$a_1=\frac{50-0}{0{,}4-0}\ \mathrm{mm/s^2}$$
 
@@ -74,7 +75,7 @@ $$\boxed{a_1=125\ \mathrm{mm/s^2}}$$
 L’accélération trouvée vaut 0,125 m/s². Pour les efforts de prise, le sujet demande de poursuivre avec **130 mm/s²**, soit **0,130 m/s²**.
 
 > [!PIEGE]
-> La fiche du robot place les 50 mm/s dans une colonne intitulée « Tolérance ». Cette valeur est une convention de l’exercice. La vitesse nominale de l’outil, indiquée ailleurs sur la fiche, est une autre donnée.
+> La fiche du robot place les 50 mm/s dans une colonne intitulée « Tolérance ». Cette valeur est pourtant la limite imposée par la fonction de sécurité du fournisseur : c’est la Vmax du sujet. La vitesse nominale de l’outil, indiquée ailleurs sur la fiche, est une autre donnée.
 
 ### Q3
 
@@ -360,7 +361,7 @@ Sur la vue de côté, le tiroir doit accompagner la boîte jusqu’à ce qu’el
 
 $$L_{\text{réelle}}=8L_{\text{dessin}}$$
 
-Les éléments de correction fixent les deux limites de choix du vérin.
+Le dessin ne porte aucune cote numérique : les deux limites se lisent à l’échelle, à quelques millimètres près. On retient :
 
 $$\boxed{C_{\min}=120\ \mathrm{mm}}$$
 
@@ -389,7 +390,7 @@ Le vérin est à double effet avec guidage à paliers lisses. On compare les cou
 | 12, 16, 20 ou 25 mm | Jusqu’à 100 mm | Course insuffisante |
 | 32 mm | Au-delà de 100 mm, on trouve 125, 160 et 200 mm | 125 mm suffit |
 
-À 32 mm, le diamètre dépasse le minimum mécanique de 6,515 mm. La course offre 5 mm de plus que le minimum. La hauteur de 47 mm donnée par les éléments de correction laisse 8 mm sur les 55 mm disponibles.
+À 32 mm, le diamètre dépasse le minimum mécanique de 6,515 mm. La course offre 5 mm de plus que le minimum. La hauteur de 47 mm, valeur de référence du modèle de 32 mm, ne figure pas dans les planches fournies (les ressources 7 et 8 ne couvrent que les diamètres de 6 à 16 mm) : elle laisse 8 mm sur les 55 mm disponibles.
 
 On complète la désignation du vérin DFM avec **P** pour les plaques d’amortissement élastiques aux deux extrémités, **A** pour les capteurs de proximité et **GF** pour le guidage à paliers lisses.
 

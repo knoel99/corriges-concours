@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f3ee0a2bb1ab7e230a2ef8374bb525614e29d7b#diff-57ef5c0dab02855ca15e92bb8da6b9b3bba40da4629800f7a1c90eb4af32ff3a) |
 
 ## Présentation du sujet
 
@@ -62,17 +63,17 @@ $$2F_x\times 0{,}70-P_t\times 0{,}20=0$$
 
 $$F_x=\frac{P_t\times 0{,}20}{2\times 0{,}70}$$
 
-Le croquis de cette partie fixe $P_t$ à $1\,920\,\mathrm N$. L'effort par fixation vaut alors
+Le croquis de l'énoncé porte $P_t = 1\,920\,\mathrm N$. L'effort par fixation vaut alors
 
 $$\boxed{F_x\approx 27{,}43\,\mathrm{daN}}$$
 
-En prolongeant le calcul de Q3 avec $1\,956\,\mathrm N$, on obtient $27{,}94\,\mathrm{daN}$ par fixation. La valeur de $27{,}9\,\mathrm{daN}$ est imposée pour l'étude du montant.
+En prolongeant le calcul de Q3 avec $1\,956\,\mathrm N$, on obtient $27{,}94\,\mathrm{daN}$ par fixation. La valeur de $27{,}9\,\mathrm{daN}$ est imposée pour l'étude du montant. Le dossier corrigé écrit $557{,}7\,\mathrm N$ pour l'effort total : ce nombre ne correspond ni à $1\,920\,\mathrm N$ ($548{,}6\,\mathrm N$), ni à $1\,956\,\mathrm N$ ($558{,}9\,\mathrm N$), mais il redonne $27{,}9\,\mathrm{daN}$ par fixation.
 
 ### Q5
 
 #### Solution
 
-Le DT3.B indique une rupture moyenne en traction axiale de $35\,\mathrm{daN}$ pour la HM 4 lors des essais sur plaque BA13. Cette valeur dépasse les deux efforts calculés en Q4. **La cheville métallique à expansion HM 4 répond donc à la comparaison demandée dans l'épreuve.** Les $35\,\mathrm{daN}$ sont une valeur moyenne de rupture. Une vérification de pose exige une charge admissible adaptée au support et une plage de serrage compatible.
+Le DT3.B indique une rupture moyenne en traction axiale de $35\,\mathrm{daN}$ pour la HM 4 lors des essais sur plaque BA13. Cette valeur dépasse les deux efforts calculés en Q4. **La cheville métallique à expansion HM 4 répond donc à la comparaison demandée dans l'épreuve.** Les $35\,\mathrm{daN}$ sont une valeur moyenne de rupture. La marge n'est que de $35/27{,}9\approx 1{,}25$, sans coefficient de sécurité : une vérification de pose exige une charge admissible adaptée au support et une plage de serrage compatible, et conduirait plutôt à une HM 5, HM 6 ou HM 8 (65 daN).
 
 ## 3 — Vérification de la résistance d’un montant
 
@@ -80,22 +81,22 @@ Le DT3.B indique une rupture moyenne en traction axiale de $35\,\mathrm{daN}$ po
 
 #### Solution
 
-On reprend les repères du DR1 corrigé. L'abscisse $s$ est comptée de $A$ vers $B$. Le sens transversal positif est celui de la force d'arrachement $F$ transmise par le caisson au montant. La compression $Q$ correspond à l'action transmise au contact inférieur. L'étude néglige les charges verticales et le frottement des liaisons.
+On reprend les repères du DR1 corrigé : l'abscisse $s$ est comptée de l'extrémité basse ($s=0$) vers l'extrémité haute. Le sens transversal positif est celui de la force d'arrachement $F$ transmise par le caisson au montant. L'action $Q$, poussée transversale du contact inférieur, est dirigée vers la cloison. L'étude néglige les charges verticales et le frottement des liaisons.
 
 | Point d'application | Position $s$ (m) | Action sur le montant |
 |---|---:|---|
-| $A$ | $0$ | Réaction transversale $R_A$ de l'appui simple |
+| Extrémité basse (lettre $B$ du DT4) | $0$ | Pivot : réaction transversale $R_A$ et composante axiale $R_{A,\parallel}$ |
 | Contact inférieur | $1{,}00$ | $Q$, vers la cloison, $27{,}9\,\mathrm{daN}$ |
 | Fixation supérieure | $1{,}70$ | $F$, vers le caisson, $27{,}9\,\mathrm{daN}$ |
-| $B$ | $2{,}50$ | Réaction transversale $R_B$ et composante axiale $R_{B,\parallel}$ du pivot |
+| Extrémité haute (lettre $A$ du DT4) | $2{,}50$ | Appui simple : réaction transversale $R_B$ seule |
 
-Les liaisons ne transmettent aucun couple dans le plan d'étude. Sur le DT4, les lettres sont inversées par rapport à ce DR1. Le point de départ du tableau est l'appui inférieur.
+Les liaisons ne transmettent aucun couple dans le plan d'étude. Le DT4 place $A$ en haut et $B$ en bas, alors que le DR1 numérote l'origine en bas (son $A$) : les lettres sont inversées. Le pivot est donc en bas ($s=0$) et l'appui simple en haut ($s=2{,}50\,\mathrm m$).
 
 ### Q7
 
 #### Solution
 
-L'équilibre axial donne $R_{B,\parallel}=0$. En prenant $F$ et $Q$ comme des normes, les équations d'équilibre transversal et de moment en $A$ s'écrivent
+L'équilibre axial donne $R_{A,\parallel}=0$, le pivot ne reprenant aucun effort axial. En prenant $F$ et $Q$ comme des normes, les équations d'équilibre transversal et de moment en $A$ s'écrivent
 
 $$R_A-Q+F+R_B=0$$
 
@@ -177,13 +178,13 @@ $$I_{Gz}=\sum_i\left(I_{iz}+S_i d_i^2\right)$$
 | Retour inférieur | $10{,}62$ | $20{,}5$ | $3{,}54$ | $1\,487{,}7$ |
 | Totaux recalculés | $4\,598{,}872$ | | $76{,}30$ | $25\,359{,}4$ |
 
-Les lignes arrondies du tableau donnent **$I_{Gz}\approx 29\,958\,\mathrm{mm^4}$**, soit environ $3{,}00\times 10^4\,\mathrm{mm^4}$. La Q11 prescrit $29\,920\,\mathrm{mm^4}$ pour la suite.
+Les lignes arrondies du tableau donnent **$I_{Gz}\approx 29\,958\,\mathrm{mm^4}$**, soit environ $3{,}00\times 10^4\,\mathrm{mm^4}$. Le dossier corrigé retient $29\,920\,\mathrm{mm^4}$ pour la Q11 ; l'énoncé imprime $25\,520\,\mathrm{mm^4}$ (voir Q11).
 
 ### Q11
 
 #### Solution
 
-On emploie le moment majoré de Q9 et l'inertie imposée de $29\,920\,\mathrm{mm^4}$. La fibre extrême se trouve à la demi-hauteur de la section.
+On emploie le moment majoré de Q9 et l'inertie de $29\,920\,\mathrm{mm^4}$ retenue par le dossier corrigé. La fibre extrême se trouve à la demi-hauteur de la section.
 
 $$\nu=\frac{46{,}5}{2}\,\mathrm{mm}$$
 
@@ -196,6 +197,8 @@ $$|\sigma_{\max}|=\frac{105\,462\times 23{,}25}{29\,920}\,\mathrm{N/mm^2}$$
 $$\boxed{|\sigma_{\max}|\approx 82{,}0\,\mathrm{MPa}}$$
 
 Les contraintes aux deux fibres extrêmes sont opposées, l'une de traction et l'autre de compression.
+
+Le dossier corrigé imprime $83{,}6\,\mathrm{MPa}$, que ces données ne reproduisent pas. L'énoncé donne $I_{Gz}=25\,520\,\mathrm{mm^4}$ : avec cette valeur, $|\sigma_{\max}|\approx 96{,}1\,\mathrm{MPa}$, et la conclusion de la Q12 ne change pas.
 
 ### Q12
 

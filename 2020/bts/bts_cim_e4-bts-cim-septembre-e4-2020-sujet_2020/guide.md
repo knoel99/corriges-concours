@@ -1,10 +1,11 @@
-# BTS CIM — e4 bts cim septembre — e4 2020 sujet 2020 · Corrigé guidé
+# BTS CIM — E4 : conception préliminaire d’un système microtechnique — 20-CDE4CP-ME1 2020 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b75ab201598fbe88d379c78e82544db6148dbda4#diff-7ed194d1d915e2d0d12741e9d1b8d641295a5292af2c47418b06c44f2ca35a37) |
 
 ## Présentation du sujet
 
@@ -274,7 +275,7 @@ $$\boxed{U_{\mathrm{MCU\_VREF}}\simeq 0{,}143\ \mathrm V}$$
 
 #### Solution
 
-Utiliser **une sortie analogique en tension**, fournie par un convertisseur numérique-analogique, pour établir la consigne de $0{,}143\ \mathrm V$.
+Utiliser **une sortie analogique en tension**, fournie par un convertisseur numérique-analogique, pour établir la consigne de $0{,}143\ \mathrm V$. Le sujet ne décrit pas ce convertisseur : le microcontrôleur n’annonce que des sorties logiques à 3,3 V. S’il n’en possède pas, une **sortie MLI (PWM)** de rapport cyclique $0{,}143/3{,}3\approx 4{,}3\ \%$, lissée par un filtre passe-bas RC, donne la même tension moyenne.
 
 ## Activité 4 — Conception de la communication et du traitement de l’information
 
@@ -423,7 +424,7 @@ Les trois solutions utilisent le même réducteur jusqu’à la roue 3. Les effo
 **Choix de la solution 3.** L’excentrique réalise le cycle dans un seul sens et demande le couple maximal le plus faible. La deuxième solution se classe devant la première grâce à son couple plus faible.
 
 > [!METHODE]
-> Pour l’excentrique, le couple varie avec l’angle. Le DT13 donne des valeurs échantillonnées sur deux secondes. La comparaison utilise le plus grand échantillon, vers 1,52 s, car le réducteur et la motorisation doivent fournir les pointes rencontrées au cours du cycle.
+> Pour l’excentrique, le couple varie avec l’angle. Le DT13 donne des valeurs échantillonnées sur deux secondes. La comparaison utilise le plus grand échantillon, à 1,60 s (0,041185 N·m), car le réducteur et la motorisation doivent fournir les pointes rencontrées au cours du cycle.
 
 ## Activité 6 — Choix de l’actionneur de la chaîne d’énergie du coupe étiquette
 
@@ -579,7 +580,7 @@ $$P_{\min}\simeq 175\ \mathrm{mW}$$
 **Le Mabuchi RF-300EA-8Z485 est retenu.** Il fournit la vitesse nécessaire tout en respectant la limite de courant au point demandé. Le cycle prend environ 1,6 s selon $t=60/(\lvert r\rvert N_m)$.
 
 > [!PIEGE]
-> Le courant croît avec la charge dans le graphique du DT14. Le point à vide s’applique à un couple nul. Sur le DR6, les trois moteurs sont comparés au couple imposé de $0{,}50\ \mathrm{mN\,m}$. La puissance des candidats est la puissance mécanique utile, que l’on peut recouper par $P=C_m\omega_m$ pour la lecture du DT14.
+> Le courant croît avec la charge dans le graphique du DT14. Le point à vide s’applique à un couple nul. Sur le DR6, les trois moteurs sont comparés au couple imposé de $0{,}50\ \mathrm{mN\,m}$. Pour le RF-300EA-8Z485, $P=C_m\omega_m$ redonne environ 220 mW, comme la lecture du DT14. Pour les deux autres, la même relation donne environ 303 et 309 mW, un peu moins que les 330 et 350 mW du DR6 : le seuil de 175 mW reste franchi dans les trois cas.
 
 ## Activité 7 — Recherche d’une solution pour actionner le détecteur « Fin de découpe »
 

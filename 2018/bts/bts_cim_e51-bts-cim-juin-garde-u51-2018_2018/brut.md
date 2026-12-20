@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/60b66f9fb0cdb38069c7156b79ac9edf1991ac13#diff-38a7dff64c1040df2a4e7d3ecdd6f619351fa0c12bb130da72abc20624368b5c) |
 
 ## Présentation du sujet
 
-La sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS Conception et industrialisation en microtechniques, session 2018, dure 4 heures, coefficient 2. La calculatrice est autorisée et aucun document personnel n'est autorisé. Le dossier Travail demandé (TD1 à TD4), le Dossier technique (DT1 à DT20) et les Documents réponses (DR1 à DR12) portent le code 18-CDE5PI-ME1 indiqué sur la garde. Les documents réponses sont à rendre, y compris ceux laissés vierges.
+La sous-épreuve E51 « Conception détaillée – Pré-industrialisation » du BTS Conception et industrialisation en microtechniques, session 2018, dure 4 heures, coefficient 2. La calculatrice est autorisée et aucun document n'est autorisé. Le dossier Travail demandé (TD1 à TD4), le Dossier technique (DT1 à DT20) et les Documents réponses (DR1 à DR12) portent le code 18-CDE5PI-ME1 indiqué sur la garde. Les documents réponses sont à rendre, y compris ceux laissés vierges.
 
 Les six études portent sur le bras de tangage d'un stabilisateur de téléphone, proposé en métal et en plastique. Elles abordent le choix du matériau, l'adaptation de l'assemblage au plastique injecté, le moule d'injection métal, le montage de reprise, la phase d'usinage et sa rentabilité.
 
@@ -110,7 +111,7 @@ Au démoulage, dégager le tiroir transversal, ouvrir le moule avec retrait du t
 
 #### Solution
 
-**Deux butées fixes simples hautes 25-115** assurent les contacts latéraux 4 et 5 du DT15. Leur hauteur de bridage de 7,5 mm permet d'atteindre le flanc de la pièce surélevée de 3 mm par les plots. Le flanc rectiligne permet d'utiliser des butées fixes. Une butée double haute 25-120 convient si ses deux touches coïncident avec les appuis prévus.
+**Deux butées fixes simples hautes 25-115** assurent les contacts latéraux 4 et 5 du DT15. Leur hauteur de bridage de 7,5 mm permet d'atteindre le flanc de la pièce surélevée de 3 mm par les plots. Le flanc rectiligne permet d'utiliser des butées fixes. Une butée double haute 25-120 convient si ses deux touches coïncident avec les appuis prévus. Les butées orientables 25-125 et 25-130 ne sont pas retenues : le flanc est rectiligne et les deux appuis fixes suffisent, sans réglage d'orientation.
 
 ### Q4-2
 

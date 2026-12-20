@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6fddb5eaeed9b91752e24a80785f0dd1ad79dc84#diff-14728aa7a1b42a5636b440b31b87474dd5c11d4ed7f66e5c3b608f1935f9d07f) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@
 - **I.C et I.D (Q23–Q35).** On passe à l’ordre $n$. Les outils décisifs sont l’évaluation des polynômes en des points distincts et la multiplication par blocs.
 - **II (Q36–Q48).** On résout d’abord la récurrence pour $a=0$ à l’aide de I.B.3. L’étude pour $a$ quelconque utilise ensuite l’isomorphisme des conditions initiales, les racines d’un polynôme et un test de déterminant.
 
-**Organisation possible.** Réserver environ 2 h 25 à la partie I, 1 h 20 à la partie II et 15 minutes aux vérifications. La difficulté tient moins à la longueur des calculs qu’aux distinctions à maintenir : matrice dans deux bases différentes, multiplicité d’une racine et dimension propre, suite de raison nulle et suite nulle. Les Q1–Q8, Q24–Q26 et Q40–Q42 sont accessibles sans calcul lourd. Si la forme annoncée en Q21 pose problème, la partie II peut être abordée avec la seule réduction obtenue en Q20.
+**Organisation possible.** Réserver environ 2 h 25 à la partie I, 1 h 20 à la partie II et 15 minutes aux vérifications. La difficulté tient moins à la longueur des calculs qu’aux distinctions à maintenir : matrice dans deux bases différentes, multiplicité d’une racine et dimension propre, suite de raison nulle et suite nulle. Les Q1–Q8, Q24–Q26 et Q40–Q42 sont accessibles sans calcul lourd. La forme annoncée en Q21 est inexacte (voir la solution de cette question) ; la partie II n’en dépend pas, car elle n’utilise que la réduction obtenue en Q20.
 
 ## Partie I — Commutant d’une matrice
 
@@ -303,7 +304,12 @@ Le critère de trigonalisation sur $\mathbb R$ s’applique car $\chi_G$ y est s
 #### Solution
 
 Un vecteur de la droite propre de $-2$ est de la forme $(s,-2s,4s)$. Sa première composante impose $s=1$. De même un vecteur de la droite propre de $1$ s’écrit $(t,t,t)$ et il faut $t=1$. Les vecteurs sont donc uniques :
-$$\boxed{u=(1,-2,4),\qquad v=(1,1,1).}$$
+$$
+\boxed{\begin{aligned}
+u&=(1,-2,4),\\
+v&=(1,1,1).
+\end{aligned}}
+$$
 
 ### Q19
 > [!INDICATION]
@@ -345,7 +351,7 @@ On lit ainsi les colonnes $(-2,0,0)$, $(0,1,0)$ et $(0,1,1)$ de $T$. Autrement d
 
 #### Solution
 
-Notons $e_1,e_2,e_3$ les colonnes canoniques dans lesquelles est écrit $T$. Si $Tx=\lambda x$ et si $M'$ commute avec $T$, alors $T(M'x)=\lambda M'x$. Ainsi, **chaque sous-espace propre doit être stable par $M'$**.
+Notons $e_1,e_2,e_3$ les vecteurs colonnes canoniques de $\mathbb R^3$, sur lesquels agit $T$. Si $Tx=\lambda x$ et si $M'$ commute avec $T$, alors $T(M'x)=\lambda M'x$. Ainsi, **chaque sous-espace propre doit être stable par $M'$**.
 
 Les espaces propres de $T$ se lisent sur ses coefficients : celui de $-2$ est $\mathbb R e_1$, celui de $1$ est $\mathbb R e_2$. On doit donc avoir $M'e_1=a e_1$ et $M'e_2=b e_2$. En particulier, la deuxième colonne ne peut pas comporter de terme non nul suivant $e_3$.
 
@@ -354,7 +360,7 @@ $$(T-I_3)M'e_3=M'e_2.$$
 À gauche, les composantes sont $(-3x,z,0)$ ; à droite, ce sont $(0,b,0)$. Donc $x=0$, $z=b$, et $y$ est libre. Réciproquement, ces relations assurent la commutation sur chacun des trois vecteurs de base, donc sur tout l’espace. La réponse correcte est
 $$M'\in C_T\quad\Longleftrightarrow\quad M'=\begin{pmatrix}a&0&0\\0&b&c\\0&0&b\end{pmatrix}\quad\text{pour des réels }a,b,c.$$
 
-**L’énoncé transmis autorise à tort un coefficient $d$ libre en position $(3,2)$.** Un contre-exemple à sa réciproque est $E_{32}$ : cette matrice envoie $e_2$ sur $e_3$, qui n’appartient pas à l’espace propre de $1$.
+**L’énoncé du sujet autorise à tort un coefficient $d$ libre en position $(3,2)$.** Un contre-exemple à sa réciproque est $E_{32}$ : cette matrice envoie $e_2$ sur $e_3$, qui n’appartient pas à l’espace propre de $1$.
 
 ### Q22
 > [!INDICATION]
@@ -702,7 +708,12 @@ Ce nombre n’est pas nul, y compris pour $a=-1$. Par Q41, **les trois suites de
 #### Solution
 
 Pour $a=-3$, le facteur $X-a-1$ devient $X+2$, déjà présent une première fois. Il reste un unique facteur $X-1$. L’équation caractéristique s’écrit donc $(x+2)^2(x-1)=0$ et l’on a
-$$\boxed{r_0=-2\ \text{de multiplicité }2,\qquad r_1=1\ \text{de multiplicité }1.}$$
+$$
+\boxed{\begin{aligned}
+r_0&=-2\ \text{de multiplicité }2,\\
+r_1&=1\ \text{de multiplicité }1.
+\end{aligned}}
+$$
 On ne dispose ici que de deux suites géométriques distinctes alors que $F$ est de dimension $3$.
 
 ### Q46

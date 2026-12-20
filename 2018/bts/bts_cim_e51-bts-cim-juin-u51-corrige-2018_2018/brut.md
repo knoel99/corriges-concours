@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c657653d3640fc49458363479ffadb77ce655fbb#diff-1814c549cce2f4693e72cbe78ff71350eb3ade26904850bc2366aa49e134e20d) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ On classe séparément chaque famille à partir des graphes DT7 à DT9. La note 
 
 #### Solution
 
-Sur la coupe du DR3, prolonger la molette par un **moyeu moulé d'une seule pièce**, au centre de l'alésage du bras. Sa portée cylindrique tourne directement dans l'alésage avec un **ajustement glissant**. Repérer en couleur les deux surfaces cylindriques en regard, sur le moyeu et dans le bras.
+Sur la coupe du DR3, prolonger la molette par un **moyeu moulé d'une seule pièce**, au centre de l'alésage du bras, à la place de l'axe de verrouillage supprimé par la contrainte 3. Sa portée cylindrique tourne directement dans l'alésage avec un **ajustement glissant**. Repérer en couleur les deux surfaces cylindriques en regard, sur le moyeu et dans le bras.
 
 Le sommet du moyeu reprend le méplat qui s'engage dans la spirale conservée et transmet la rotation. Une **seule vis autoformeuse**, introduite dans l'axe par la spirale, mord dans l'avant-trou du moyeu et solidarise axialement la spirale et la molette.
 
@@ -127,7 +128,7 @@ Pour les deux plots, reporter la tolérance **H7** sur le logement et **m6** sur
 
 En position A, la broche accède aux trous M2 et à la portée Ø12 H7. En position B, elle accède, côté moteur, à la portée d'axe Ø8 H7 et aux deux diamètres Ø32 H7 et Ø32,5. La pièce reste bridée pendant l'indexation.
 
-| Opération | Désignation et outil | Changement ou rotation |
+| Opération | Désignation et outil | Changement ou rotation (avant l'opération) |
 |---|---|---|
 | 20-01 | Pointer les neuf trous M2 au foret à pointer Ø4. | Mise en position A. |
 | 20-02 | Percer les neuf avant-trous au foret Ø1,6 sur 5 mm de profondeur (DT4/20). | Changer d'outil. |

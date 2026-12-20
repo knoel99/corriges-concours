@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c3bc5f5db4da6e43676a5ab1cc558f28e8e0f2d1#diff-16bc6e606a8e808b5c57e7b6163b6cb5a4ff7bea0f0fc717d8f19ad402c95227) |
 
 ## Présentation du sujet
 
@@ -104,7 +105,7 @@ m_{\text{imputée}} &= 1{,}66625\ \mathrm{g}.
 \end{aligned}
 $$
 
-**Temps de presse.** Pour le lot mensuel de $N_L$ supports, on ajoute à l’injection une heure de montage, réglage et démontage. Le taux de 60 €/h est appliqué à toute l’occupation de la presse, comme au DC2.
+**Temps de presse.** Pour le lot mensuel de $N_L$ supports, on ajoute à l’injection une heure de montage, réglage et démontage. Le taux de 60 €/h est appliqué à toute l’occupation de la presse, comme au DC2. Le dossier ne donne ce taux que pour le montage du moule : son application à l’injection est une hypothèse de calcul.
 
 $$
 \begin{aligned}
@@ -319,7 +320,7 @@ On inscrit 1 pour l’emplacement préféré sur chaque critère et 0 pour l’a
 ### Q4.2
 #### Solution
 
-**On retient l’emplacement 2, au milieu du grand côté.** À poids égaux, il remporte deux critères sur trois. La perte de charge maximale diminue de 55,3 bar et le temps maximal avant éjection de 3,984 s. L’emplacement 1 conserve l’avantage sur la valeur maximale de gaine libre.
+**On retient l’emplacement 2, au milieu du grand côté.** À poids égaux, il remporte deux critères sur trois. La perte de charge maximale diminue de 55,3 bar et le temps maximal avant éjection de 3,984 s. L’emplacement 1 conserve l’avantage sur la valeur maximale de gaine libre. La seconde simulation porte aussi une épaisseur modifiée (libellé des cartes du DT5 à DT7) : les cartes ne permettent donc pas d’isoler l’effet du seul déplacement du seuil.
 
 ## Partie 5 — Choisir une solution d’injection plastique
 

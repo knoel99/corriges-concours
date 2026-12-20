@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c5a69723cbdad70091adbd3621b1b66a6cc49cba#diff-67e524d3d8ecd8f5f1180033a8c5063d97362928b65a0eb74c4f902836ea22f7) |
 
 ## Présentation du sujet
 
@@ -487,7 +488,7 @@ La caméra transmet les trames Ethernet par un câble à paires torsadées muni 
 | À la sortie de la caméra | Cuivre 10/100Base-T | 10 ou 100 Mbit/s | 100 m |
 | Entre les locaux | Fibre optique 1000Base-SX | 1 Gbit/s | 500 m |
 
-Sur le DT12, la distance entre le hall et le poste de supervision dépasse la longueur de la barre d’échelle de 100 m. **Le passage du cuivre à la fibre permet de franchir cette distance** en conservant les trames Ethernet et les adresses IP. Un autre convertisseur assure le raccordement au poste.
+Sur le DT12, la distance entre le hall et le poste de supervision dépasse la longueur de la barre d’échelle de 100 m. **Le passage du cuivre à la fibre permet de franchir cette distance** en conservant les trames Ethernet et les adresses IP. Au poste, la liaison reste en fibre 1000Base-SX depuis le concentrateur (DT8) : les convertisseurs se trouvent du côté des caméras.
 
 ### Q1.19
 

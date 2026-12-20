@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/49bc9361f95325f9079e3dd12624961d9003e3f6#diff-1a0a61611857f7bca7d2b1e72828c654e6bb385f33352fc7c92c0cf68dbcd23d) |
 
 ## Présentation du sujet
 
-La dictée dure 20 minutes et vaut 10 points. Le passage est adapté d’*Uranus* de Marcel Aymé (1948). À Blémont, les élèves suivent les cours dans des cafés après la destruction de leur collège. Le récit suit le changement d’attitude de Léopold, le patron du café du Progrès. Les difficultés portent surtout sur les terminaisons verbales, les accords à distance et la ponctuation des phrases longues.
+La dictée dure 20 minutes et vaut 10 points. Elle se compose sur la même copie que l’épreuve de grammaire et de compréhension. Le passage est adapté d’*Uranus* de Marcel Aymé (1948). À Blémont, les élèves suivent les cours dans des cafés après la destruction de leur collège. Le récit suit le changement d’attitude de Léopold, le patron du café du Progrès. Les difficultés portent surtout sur les terminaisons verbales, les accords à distance et la ponctuation des phrases longues.
 
 La première lecture permet de suivre le récit. Pendant la dictée, écrivez une ligne sur deux et notez la ponctuation annoncée. Les liaisons sont marquées pendant la dictée et la dernière lecture. Le tableau fournit les graphies « Blémont », « Saint-Euloge » et « Progrès », ainsi que la référence du texte. Écrivez les nombres du passage en lettres. Le dictionnaire et la calculatrice sont interdits.
 
@@ -30,7 +31,7 @@ D’après Marcel Aymé, *Uranus*, 1948.
 
 ## Rappels de cours
 
-**Accords et formes composées.** Dans « Le collège de Blémont étant détruit », « détruit » s’accorde avec « le collège », masculin singulier. À la fin du texte, « étaient venus » prend la marque du masculin pluriel avec « les élèves », « s’était rapidement éveillée » la marque du féminin singulier avec « sa curiosité » et « était devenu » la marque du masculin singulier avec « Léopold ». Avec l’auxiliaire « avoir », le participe passé s’accorde avec le complément d’objet direct si celui-ci le précède. Ici, « réquisitionné », « vu », « retenti » et « bougé » gardent leur forme de base. Dans « avait réquisitionné certains cafés », le complément d’objet direct « certains cafés » vient après le participe.
+**Accords et formes composées.** Dans « Le collège de Blémont étant détruit », « détruit » s’accorde avec « le collège », masculin singulier. Dans les deux dernières phrases, « étaient venus » prend la marque du masculin pluriel avec « les élèves », « s’était rapidement éveillée » la marque du féminin singulier avec « sa curiosité » et « était devenu » la marque du masculin singulier avec « Léopold ». Avec l’auxiliaire « avoir », le participe passé s’accorde avec le complément d’objet direct si celui-ci le précède. Ici, « réquisitionné », « vu », « retenti » et « bougé » gardent leur forme de base. Dans « avait réquisitionné certains cafés », le complément d’objet direct « certains cafés » vient après le participe.
 
 **Participes présents et subjonctif.** « Étant », « affectant » et « trompant » sont des participes présents. Ils restent invariables. « Affectant » se rapporte à Léopold, qui feint de croire que les élèves en veulent à ses bouteilles. « Trompant » se rapporte à « sa curiosité ». Dans « qu’on disposât ainsi de son établissement », « on » commande la troisième personne du singulier. Le texte emploie l’imparfait du subjonctif « disposât », avec un accent circonflexe, après « avait vu d’un très mauvais œil que », qui exprime la désapprobation.
 

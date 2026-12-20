@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/246e33b310fc552d9e8b7296d8c7d08afac24299#diff-582a945a6e15df4f4c8576a3704be564d8aac8febf4f5eb2eb71250c252cab22) |
 
 ## Présentation du sujet
 
@@ -52,7 +53,7 @@ L'accélération est constante sur [1 ; 4] : le mouvement y est uniformément ac
 
 L'intégrale de la vitesse entre 0 s et 50 s est l'aire comprise entre la courbe et l'axe des temps. Le carré hachuré du document n°1, de côtés 5 s et $5\ \mathrm{m\cdot s^{-1}}$, vaut 25 u.a. : une unité d'aire correspond donc à 1 s multipliée par $1\ \mathrm{m\cdot s^{-1}}$, soit 1 m parcouru.
 
-On estime cette aire par morceaux, en remplaçant chaque portion courbe par un segment de droite qui laisse autant de surface au-dessus qu'en dessous de lui.
+On estime cette aire par morceaux, en remplaçant chaque portion courbe par un segment de droite. Sur les portions en S, de 10 s à 50 s, la surface gagnée au-dessus compense à peu près celle perdue en dessous ; sur [0 ; 5], la courbe monte puis se stabilise, sans cette symétrie, et l'estimation y est moins sûre.
 
 | Intervalle (s) | Forme approchée sous la courbe | Aire (u.a.) |
 |---|---|---|
@@ -297,7 +298,7 @@ D'après le document n°8, l'atténuation est pratiquement la même, de 19,2 à 
 - Le fondamental et les harmoniques les plus intenses du spectre, situés en dessous de 2 500 Hz, sont atténués de la même façon : leurs proportions sont conservées.
 - Les harmoniques aigus, visibles entre 3 000 Hz et 3 700 Hz environ sur le document n°7, sont un peu moins atténués que les autres : ils ressortent légèrement plus.
 
-**La voix est donc perçue moins fort (environ 19 dB de moins), à la même hauteur, avec un timbre légèrement modifié du côté des aigus.**
+**Oui, mais légèrement : la voix est perçue moins fort (environ 19 dB de moins) et son timbre est un peu modifié du côté des aigus ; sa hauteur, elle, ne change pas.**
 
 ## Exercice 3 — Mathématiques (4 points)
 

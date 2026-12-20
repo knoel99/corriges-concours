@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/03008b65216947723db101324ffa7c5c2825d065#diff-7d2cda9b6d59d4e96493deb89480093bc4d69d9ed5d7f54c1d4138e05897adfe) |
 
 ## Présentation du sujet
 
@@ -325,7 +326,7 @@ $$I_{\mathrm{cc,3}}\simeq5{,}73\ \mathrm{kA}$$
 **Dans ces lectures, le pouvoir de coupure de 25 kA de 201JA est supérieur au courant calculé pour le défaut en aval du câble.**
 
 > [!METHODE]
-> Pour un défaut entre deux phases, la tension d’alimentation de la boucle est composée. Dans le modèle par phase, le courant parcourt une phase à l’aller et l’autre au retour. Pour le court-circuit triphasé équilibré, on ramène en revanche le calcul à une seule impédance de phase sous tension simple. La valeur $16\ \mathrm{m}\Omega$ est cohérente avec une impédance par phase obtenue à partir des 4 % de tension de court-circuit du DT9. Le résultat par phase est donc celui à retenir si ces impédances sont entendues au sens usuel.
+> Pour un défaut entre deux phases, la tension d’alimentation de la boucle est composée. Dans le modèle par phase, le courant parcourt une phase à l’aller et l’autre au retour. Pour le court-circuit triphasé équilibré, on ramène en revanche le calcul à une seule impédance de phase sous tension simple. La valeur $16\ \mathrm{m}\Omega$ est cohérente avec une impédance par phase obtenue à partir des 4 % de tension de court-circuit du DT9. La réponse retenue suit le modèle additif de l’énoncé : 9,93 kA. Avec deux impédances de phase en série pour un défaut entre phases, le courant tombe à 4,96 kA. Dans les deux cas, le pouvoir de coupure de 25 kA suffit.
 
 ### Q16
 
@@ -522,7 +523,7 @@ Sur le module d’entrées, raccorder l’alimentation 24 V aux bornes 17 (+24 V
 > Lire les instants d’appui, de relâchement et de changement de mode par rapport à la graduation de 100 ms. Déduire les étapes actives à l’aide du DR4.
 
 > [!INDICATION]
-> Utiliser le début de tracé déjà rempli pour prolonger le comptage. Distinguer la présence du signal à l’entrée du TON et sa sortie après le délai.
+> Utiliser le début de tracé déjà rempli pour le décompte de X2, puis repartir de zéro à l’entrée de X3. Distinguer la présence du signal à l’entrée du TON et sa sortie après le délai.
 
 #### Solution
 
@@ -538,10 +539,10 @@ Sur le module d’entrées, raccorder l’alimentation 24 V aux bornes 17 (+24 V
 
 Les impulsions marquent les franchissements de 3 vers 1. Le premier appui avant dure seulement $0{,}20\ \mathrm{s}$, de sorte que la sortie avant reste à 0. La sortie arrière est active de $1{,}60$ à $2{,}30\ \mathrm{s}$ en manuel.
 
-Le tracé prérempli redémarre le comptage à l’entrée de X3. Le listing DT12 maintient l’entrée du TON à 1 lors du passage de X2 à X3. Avec ce seul listing, le comptage se poursuit et les fins de X3 interviendraient vers $0{,}80\ \mathrm{s}$, puis dès le passage par X3 à $2{,}30\ \mathrm{s}$ à un cycle automate près.
+Le tracé prérempli redémarre le comptage à l’entrée de X3. Le listing DT12 maintient l’entrée du TON à 1 lors du passage de X2 à X3. Si l’on suit seulement le listing, sans repartir de zéro, X3 s’achève dès $0{,}80\ \mathrm{s}$ ; au second passage à $2{,}30\ \mathrm{s}$, %TM0.Q est déjà à 1 et X3 ne dure qu’un cycle automate.
 
 > [!METHODE]
-> Pour compléter le chronogramme, placer d’abord les bascules des étapes. Reporter ensuite le niveau du TON au bout de cinq graduations de 100 ms selon le décompte déjà amorcé. Au passage en automatique, le nouvel appui appartient à la branche droite. Il active X23 avant toute mise en mouvement, et le délai n’est pas écoulé sur le reste du tracé fourni.
+> Pour compléter le chronogramme, placer d’abord les bascules des étapes. Reporter ensuite le niveau du TON au bout de cinq graduations de 100 ms après le début de X2 ou de X3, le décompte repartant à l’entrée de X3 comme sur le tracé prérempli. Au passage en automatique, le nouvel appui appartient à la branche droite. Il active X23 avant toute mise en mouvement, et le délai n’est pas écoulé sur le reste du tracé fourni.
 
 ### Q26
 

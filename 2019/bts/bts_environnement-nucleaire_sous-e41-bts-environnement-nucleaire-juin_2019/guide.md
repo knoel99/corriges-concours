@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d56c08aa3ba5e8597e58b4692b06043cc91264e7#diff-d1602ff28fbd432f08f89f040edcb5fd3f127a385cb8e2324480d01662c5a0c3) |
 
 ## Présentation du sujet
 
@@ -135,7 +136,7 @@ $$\boxed{S_t\simeq126\ \mathrm{kVA}}$$
 
 #### Solution
 
-Le calcul demandé assimile la part énergétique de 60 % à la part du besoin apparent appelé en régime nominal simultané. Cette hypothèse revient, si la proportion s’applique à la puissance active, à prendre le même facteur de puissance global pour la découpe et pour l’ensemble de l’opération.
+Le calcul proposé assimile la part énergétique de 60 % à la part du besoin apparent appelé en régime nominal simultané. Cette hypothèse revient, si la proportion s’applique à la puissance active, à prendre le même facteur de puissance global pour la découpe et pour l’ensemble de l’opération.
 
 $$S_{\mathrm{RGV}}=\frac{S_t}{0{,}60}$$
 
@@ -188,13 +189,16 @@ Le photon accompagne la formation du noyau de cobalt 60. Les données bêta de l
 
 #### Solution
 
-Le défaut de masse positif correspond à la masse des nucléons séparés diminuée de la masse du noyau lié. On utilise $m_{\mathrm{Co}}$ comme une masse nucléaire conformément à l’énoncé.
+Le défaut de masse positif correspond à la masse des nucléons séparés diminuée de la masse du noyau lié. L’énoncé appelle $m_{\mathrm{Co}}$ « masse du noyau » : on suit cette donnée, dont la remarque ci-dessous précise la nature.
 
 $$\Delta m=Zm_p+Nm_n-m_{\mathrm{Co}}$$
 
 $$\Delta m=(27\times1{,}007277+32\times1{,}008665-58{,}93319)\ \mathrm u$$
 
 $$\boxed{\Delta m\simeq0{,}54057\ \mathrm u}$$
+
+> [!PIEGE]
+> La donnée $58{,}93319$ u est en réalité la masse de l’atome de $^{59}\mathrm{Co}$, électrons compris. Avec la masse nucléaire, soit $58{,}93319-27\times0{,}00054858\approx58{,}91838$ u, on trouve $\Delta m\approx0{,}55538$ u, $E_\ell\approx517$ MeV et environ $8{,}77$ MeV par nucléon. Les valeurs du corrigé suivent l’énoncé.
 
 ### Q2.1.4
 
@@ -308,7 +312,7 @@ Hors écran et en assimilant le dépôt à une source ponctuelle, le même rayon
 
 $$\dot H_0(1{,}2\ \mathrm m)=\dot H_0(1\ \mathrm m)\left(\frac{1\ \mathrm m}{1{,}2\ \mathrm m}\right)^2$$
 
-$$\dot H_0(1{,}2\ \mathrm m)\simeq68{,}1\ \mathrm{\mu Sv\,h^{-1}}$$
+$$\dot H_0(1{,}2\ \mathrm m)\simeq68\ \mathrm{\mu Sv\,h^{-1}}$$
 
 On utilise ensuite la transmission obtenue en retenant la raie principale la plus pénétrante.
 
@@ -519,7 +523,7 @@ $$\boxed{L'\simeq86\ \mathrm{dB}}$$
 
 #### Solution
 
-Le diagramme donne une plage satisfaisante de 75 à 80 dB à l’oreille. Avec environ 86 dB au poste de commande, il faut donc un affaiblissement compris entre environ 6 et 11 dB. Dans le modèle simplifié de l’annexe, on retranche l’affaiblissement $a$ du niveau extérieur.
+Le diagramme donne une plage satisfaisante de 75 à 80 dB à l’oreille. Avec environ 86 dB au poste de commande, il faut donc un affaiblissement compris entre environ 6 et 11 dB. Dans un modèle simplifié, on retranche l’affaiblissement $a$ du niveau extérieur.
 
 $$L_{\mathrm{oreille}}=L'-a$$
 
@@ -530,7 +534,7 @@ $$L_{\mathrm{oreille}}=L'-a$$
 | Bouchons standard | 25 dB | 61 dB | Protection excessive |
 | Bouchons moulés individualisés | 10 dB | **76 dB** | **Satisfaisant** |
 
-**Les bouchons moulés individualisés de 10 dB satisfont le critère demandé.** Le diagramme distingue le niveau cible qui maintient l’audibilité de l’environnement et la valeur limite d’exposition qui y est également indiquée.
+**Les bouchons moulés individualisés de 10 dB satisfont le critère demandé.** Sans protection, les 86 dB tombent dans la zone « insuffisante », au-delà de 85 dB, juste sous la valeur limite d’exposition de 87 dB ; la protection ramène le niveau dans la zone « satisfaisante ».
 
 ### 5.2 Confinement dynamique par déprimogène
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f600dcf3fdbf7fb813538db45b1a6a71ccb42d72#diff-821d3a69ffffdcbafd081c65229c3a467b8d96768700fcca29be1896f3081daf) |
 
 ## Présentation du sujet
 
@@ -69,7 +70,7 @@ Les mesures se rapportent à 2 000 lx, 3 200 K et une cible de réflectance 89,9
 
 **1.1.4. Rapport signal sur bruit**
 
-L’annexe 1 donne **62 dB** pour l’AJ-PX5000G et l’annexe 2 **59 dB** pour l’AG-HPX610, avec le renvoi au mode LOW LIGHT. Le rapport le plus élevé correspond au bruit le plus faible à signal égal. **L’AJ a l’avantage de 3 dB sur les valeurs publiées.**
+L’annexe 1 donne **62 dB** pour l’AJ-PX5000G et l’annexe 2 **59 dB** pour l’AG-HPX610, les deux valeurs étant relevées en mode standard. Le rapport le plus élevé correspond au bruit le plus faible à signal égal. **L’AJ a l’avantage de 3 dB sur les valeurs publiées.**
 
 ### Q5
 
@@ -445,7 +446,7 @@ La ligne Intel Xeon E5-2630 v3 de l’annexe 12 indique les caractéristiques su
 
 **3.1.3. Capacité de mémoire vive**
 
-Les **32 Go** installés correspondent à la configuration standard Avid de huit barrettes de 4 Go. La fiche HP annonce **jusqu’à 1 To de DDR4 ECC** pour la Z840. Elle indique huit logements mémoire avec un processeur et seize avec deux. Les 32 Go ne constituent donc pas le plafond de la gamme.
+Les **32 Go** installés correspondent à la configuration standard Avid de huit barrettes de 4 Go. Elle vise deux processeurs (annexe 13) ; avec un seul, comme le décrit l’énoncé, elle n’est pas prévue. La fiche HP annonce **jusqu’à 1 To de DDR4 ECC** pour la Z840. Elle indique huit logements mémoire avec un processeur et seize avec deux. Les 32 Go ne constituent donc pas le plafond de la gamme.
 
 Davantage de RAM permet de conserver plus d’images, de tampons et de données d’effets en mémoire et de **réduire les échanges avec le disque** lorsque les applications saturent la mémoire disponible.
 

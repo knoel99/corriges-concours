@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/41b99f418c16951b07ab523ccb6367492bda51e0#diff-4b908ed96a1e28ec525c668290358220d94f2e4fc11e71e6d8482b2eae7170f5) |
 
 ## Présentation du sujet
 
@@ -268,7 +269,7 @@ Les cinq apports extérieurs indiqués dans le DT8 sont
 
 #### Solution
 
-Un débit volumique constant vérifie $Q=V/t$. On retient le volume net de 21 m³, donné aussi comme volume à traiter. La surverse et le refoulement ont chacun un débit de 13 m³ par heure. Ils représentent les deux passages successifs du même circuit d’eau.
+Un débit volumique constant vérifie $Q=V/t$. On retient le volume net de 21 m³, donné aussi comme volume à traiter. La surverse et le refoulement ont chacun un débit de 13 m³ par heure. Ces deux débits sont identiques : c’est le même flux de boucle, mesuré à la sortie S puis au retour E.
 
 $$t=\frac{V}{Q}$$
 
@@ -475,7 +476,7 @@ $$\boxed{N_{\mathrm{libres}}=223}$$
 
 Les 223 adresses sont libres avant l’installation du Wi-Fi. Un point d’accès ayant une adresse de gestion sur ce même LAN laisse donc **au plus 222 tablettes**. Pour plusieurs points d’accès ainsi adressés, retrancher une adresse par point d’accès. Le nombre obtenu est une limite du plan d’adressage. La couverture et la capacité radio déterminent la capacité de connexion effective.
 
-Les visiteurs pourraient accéder à un parcours multimédia sur leur téléphone grâce à un accès Wi-Fi distinct de la supervision. Des contenus liés à chaque bassin les aideraient à identifier les espèces et à comprendre les milieux qu’elles occupent.
+Les visiteurs pourraient accéder à un parcours multimédia sur leur téléphone grâce à un accès Wi-Fi distinct de la supervision. Des contenus liés à chaque bassin les aideraient à identifier les espèces et à comprendre les milieux qu’elles occupent. Cet usage renforcerait l’attractivité de l’aquarium.
 
 ## Bilan
 

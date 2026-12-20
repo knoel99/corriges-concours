@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a9d84d08cb78ea2836553fd86efd00960813ba24#diff-b4e9be8ac732524c26b6dfa67da6e97f03450592042ab92449a146fc49742f97) |
 
 ## Présentation du sujet
 
@@ -130,7 +131,7 @@ $$\boxed{\eta_g\approx0{,}79}$$
 
 #### Solution
 
-Le schéma donne **35 %** pour la chaîne du bus, du gazole fourni à la station-service jusqu’aux roues, contre environ **79 %** pour l’ensemble moteur–réducteur du tramway. Au point de fonctionnement étudié, la chaîne représentée pour le tramway convertit donc en puissance mécanique utile une part plus importante de la puissance qu’elle reçoit.
+Le schéma donne **35 %** pour la chaîne du bus, du gazole fourni à la station-service jusqu’aux roues, contre environ **79 %** pour l’ensemble moteur–réducteur du tramway. Au point de fonctionnement étudié, la chaîne représentée pour le tramway convertit donc en puissance mécanique utile une part plus importante de la puissance qu’elle reçoit. L’écart tient surtout au moteur à combustion interne du bus, dont une grande part de l’énergie du gazole est perdue en chaleur. Les frontières ne sont toutefois pas identiques. La chaîne du tramway part de l’électricité absorbée par le moteur et ne compte pas les pertes des transformateurs, du redresseur et des onduleurs, que le sujet ne chiffre pas.
 
 ### Q1.13
 
@@ -205,7 +206,7 @@ Le LM92 mesure la température du moteur dans la plage spécifiée et transmet l
 
 #### Solution
 
-Le Citadis 302 renforce l’offre de transport collectif sur des axes où les bus étaient saturés. Sa traction électrique, associée à la récupération au freinage, limite l’énergie électrique nette prélevée à environ **5,82 kWh** sur le trajet type. Avec le mix français retenu dans le sujet, son bilan d’émissions d’usage par passager-kilomètre est plus favorable que celui du bus. Les **quatre moteurs** satisfont le besoin d’effort au démarrage avec l’adhérence étudiée. À $38\ \mathrm{km\,h^{-1}}$, la chaîne moteur–réducteur a un **rendement d’environ 79 %**. La mesure de température et sa transmission permettent la surveillance en exploitation.
+Le Citadis 302 renforce l’offre de transport collectif sur des axes où les bus étaient saturés. Sa traction électrique, associée à la récupération au freinage, limite l’énergie électrique nette prélevée à environ **5,82 kWh** sur le trajet type. Avec le mix français retenu dans le sujet, son bilan d’émissions d’usage par passager-kilomètre est plus favorable que celui du bus. Sur les lignes remplacées, il évite les gaz d’échappement des bus diesel, classés cancérogènes par le CIRC (DT2), et il est silencieux (DT3). Il répond donc aussi à l’objectif de santé posé en introduction de la partie 1. Les **quatre moteurs** satisfont le besoin d’effort au démarrage avec l’adhérence étudiée. À $38\ \mathrm{km\,h^{-1}}$, la chaîne moteur–réducteur a un **rendement d’environ 79 %**. La mesure de température et sa transmission permettent la surveillance en exploitation.
 
 ## PARTIE 2 — Ligne de contact pour l’alimentation en énergie
 

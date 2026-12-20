@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d0760be54c3ca480cd55eea0bc0f5363240b9c4e#diff-cd87d4dad98c255df7efc84f911f5e533229756252fadd4b6b619afc5d9f9b27) |
 
 ## Présentation du sujet
 
@@ -26,7 +27,7 @@ Le dossier commence par une comparaison d’énergies annuelles, puis change d�
 
 #### Solution
 
-Le plus haut bâton du DT1 (figure 5) correspond à **513,1 TWh consommés en 2010**. Le total des productions de la figure 6 vaut
+Sur les dix dernières années (2005–2014), le plus haut bâton du DT1 (figure 5) correspond à **513,1 TWh consommés en 2010**. Le total des productions de la figure 6 vaut
 
 $$
 E_{\text{produite}} = (415{,}9 + 27{,}0 + 68{,}2 + 17{,}0 + 5{,}9 + 6{,}6)\,\mathrm{TWh}
@@ -67,7 +68,7 @@ $$
 \boxed{t \simeq 16{,}9\,\%}
 $$
 
-En classant toute la rubrique « autres sources d’énergie » parmi les renouvelables, on obtiendrait au plus $97{,}7/540{,}6$, soit **18,1 %**. La production électrique représentée est **en deçà de l’objectif de 23 %** pris comme référence dans l’exercice. La comparaison porte sur le mix électrique du DT1, tandis que l’objectif cité vise le bouquet énergétique.
+En classant toute la rubrique « autres sources d’énergie » parmi les renouvelables, on obtiendrait au plus $97{,}7/540{,}6$, soit **18,1 %**. **Réponse : non, la transition énergétique n’est pas respectée sur ces données.** La production électrique représentée est **en deçà de l’objectif de 23 %** pris comme référence dans l’exercice. La comparaison porte sur le mix électrique du DT1, tandis que l’objectif cité vise le bouquet énergétique.
 
 ### Q1.3
 
@@ -154,7 +155,7 @@ $$
 
 #### Solution
 
-Environ **un dixième de la puissance** de départ est dissipé par effet Joule dans l’hypothèse du sujet. Implanter des moyens de production renouvelable près des foyers de consommation, par exemple une production hydrolienne ou éolienne en Bretagne, réduirait l’appel aux lignes de transport et augmenterait la part des renouvelables dans la production. Des interconnexions permettraient de compléter cet apport quand la production locale baisse.
+Environ **un dixième de la puissance** de départ est dissipé par effet Joule dans l’hypothèse du sujet. Ces pertes sont donc importantes. Implanter des moyens de production renouvelable près des foyers de consommation, par exemple une production hydrolienne ou éolienne en Bretagne, réduirait l’appel aux lignes de transport et augmenterait la part des renouvelables dans la production. Des interconnexions permettraient de compléter cet apport quand la production locale baisse.
 
 À section et matériau identiques, la résistance est proportionnelle à la longueur. En réduisant l’intensité du courant importé sur les grandes distances, on agit en plus sur le terme au carré de la puissance dissipée. Le choix d’une filière renouvelable agit simultanément sur le mix de production.
 
@@ -413,7 +414,7 @@ Alignez la verticale sur le centre du repère de l’heure. Pour la courbe en ti
 | 9 h | ≈ 4 000 | ≈ 3 150 | ≈ +850 | 0 |
 | 11 h | ≈ 3 400 | ≈ 3 900 | ≈ −500 | ≈ 500 |
 
-**Les groupes électrogènes fournissent le déficit instantané.** Sans stockage, une surproduction hydrolienne à une heure donnée est indisponible pour couvrir un déficit ultérieur. Le taux journalier de la Q2.2.5 porte sur la production totale.
+**Les groupes électrogènes fournissent le déficit instantané.** Sans stockage, une surproduction hydrolienne à une heure donnée est indisponible pour couvrir un déficit ultérieur. Le taux journalier de la Q2.2.5 porte sur la production totale. **Conclusion :** les deux sources sont complémentaires : les hydroliennes ne couvrent pas la consommation à toutes les heures (déficit à 6 h et à 11 h), et l’excédent de 9 h et de 16 h ne peut pas être stocké. Les groupes électrogènes restent donc indispensables.
 
 > [!METHODE]
 > Le complément des groupes est nul si les hydroliennes couvrent déjà l’appel de puissance. À chaque instant, la puissance hydrolienne effectivement utilisée est la plus petite des deux valeurs, production et consommation. Pour calculer l’énergie fournie à l’île sur la journée, il faudrait cumuler cette puissance utile sur les durées correspondantes.
@@ -548,7 +549,7 @@ Les trois bits remis à zéro sont les bits d’hôte. La même opération sur l
 
 Les trois bits d’hôte offrent huit adresses. `192.168.1.0` désigne le réseau et `192.168.1.7` est l’adresse de diffusion. Les **six adresses d’hôtes**, de `192.168.1.1` à `192.168.1.6`, permettent d’adresser quatre hydroliennes, le routeur et le serveur.
 
-Le DT7 attribue par erreur l’adresse de diffusion au serveur. En donnant au serveur l’adresse libre `192.168.1.1`, les six adresses utilisables sont occupées. **La supervision de plus de quatre hydroliennes exige de modifier le plan d’adressage.**
+Le DT7 attribue par erreur l’adresse de diffusion au serveur. En donnant au serveur l’adresse libre `192.168.1.1`, les six adresses utilisables sont occupées. **Réponse : non.** Seule l’adresse `192.168.1.1` est libre, mais le serveur doit recevoir une adresse d’hôte valide : il ne reste alors aucune adresse pour une cinquième hydrolienne. La supervision de plus de quatre hydroliennes exige donc de modifier le plan d’adressage.
 
 > [!METHODE]
 > Pour un sous-réseau IPv4 de ce type, avec $h$ bits d’hôte, on compte $2^h-2$ adresses attribuables. Déduire ensuite celles des équipements de service. Le routeur mobilise ici une adresse pour son interface côté ferme, et le serveur en mobilise une autre.
@@ -649,7 +650,7 @@ Le facteur $1/2$ partage l’effort d’un côté entre deux élingues. La divis
 
 #### Solution
 
-Le montage s’effectue à l’extérieur. Avec le coefficient 3, la charge limite de travail requise par élingue vaut au moins
+Le montage s’effectue à terre, donc à l’extérieur. Avec le coefficient 3, la charge limite de travail requise par élingue vaut au moins
 
 $$
 \mathrm{CLT}_{\min} = 3F_{\text{élingue}}
@@ -661,7 +662,7 @@ $$
 
 La GPL 50 est limitée à 500 kN. La **GPL 80**, dont la charge limite est **800 kN** d’après le DT8, est la première référence du tableau qui satisfait le critère.
 
-L’incertitude de lecture du DR4 laisse la charge requise entre les deux capacités.
+Pour un effort $F_A$ compris entre 430 et 470 kN, la charge requise reste entre 670 et 730 kN : la GPL 50 (500 kN) est insuffisante et la GPL 80 (800 kN) convient dans tous les cas.
 
 ## Bilan
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd4be4bc1d4491475008854053201c98a2908d0e#diff-3ad6f402bcf23933d48694a282585136d0f69703442f8fe849aeda8ba0aeb43b) |
 
 ## Présentation du sujet
 
@@ -185,7 +186,7 @@ Sur le Gantt, suivre la rehausse A jusqu’en ZT, puis le cadre et la trappe jus
 | T5 | 190 | 210 |
 | T3 | 210 | 250 |
 
-La grille s’arrête à 240 s. Noircir le créneau visible de T3 de 210 à 240 s et prolonger sa lecture de 10 s puisque T3 dure 40 s. **En suivant le planning fourni, la trappe A est palettisée 250 s après le lancement de sa fabrication.** Dans un démarrage à vide replanifié, avec T6 réalisée pendant T2 et les zones aval disponibles, T42 pourrait démarrer dès 75 s et T3 finir à 210 s.
+La grille s’arrête à 240 s. Noircir le créneau visible de T3 de 210 à 240 s et prolonger sa lecture de 10 s puisque T3 dure 40 s. **En suivant le planning fourni, la trappe A est palettisée 250 s après le lancement de sa fabrication.** Le diagramme du document ressource 2 subordonne aussi T7 à la fin du T3 de la trappe précédente, qui occupe 135 à 175 s sur le tracé. T7 de A, placé à 170 s, devance donc cette fin de 5 s : une lecture stricte décale T7 à 175 s et donne 255 s. Dans un démarrage à vide replanifié, avec T6 réalisée pendant T2 et les zones aval disponibles, T42 pourrait démarrer dès 75 s et T3 finir à 210 s.
 
 ### Q11
 
@@ -424,14 +425,14 @@ Sur la vue de dessus du document réponse 5, les grandes planches portent les fa
 
 | Solution | Surfaces de prise et effet du serrage |
 |---|---|
-| **S1** | Une face parmi 1, 2, 3 et 4. Sur 2 ou 4, la traction normale à la face est transverse à l’axe des pattes d’agrafe. La prise sur une seule planche laisse les angles transmettre le poids du reste de la trappe. |
-| **S2** | Les deux faces d’une même planche. Choisir 1 et 5, 3 et 7, 2 et 6 ou 4 et 8 selon l’orientation. Le pincement est local, mais les angles restent sollicités par la prise excentrée. |
+| **S1** | **Aucune.** La ventouse agit sur une seule face, sans réaction opposée. Sur 1 ou 3, elle tire la grande planche dans l’axe des pattes (arrachement). Sur 2 ou 4, elle tire la petite planche transversalement (cisaillement). La prise sur une seule planche laisse aussi les angles transmettre le poids du reste de la trappe. |
+| **S2** | Les deux faces d’une même planche. **Convient : 1 et 5 ou 3 et 7**, le serrage se faisant dans l’axe des pattes. Sur 2 et 6 ou 4 et 8, le serrage cisaille les agrafes, comme en S3. Le pincement est local, mais les angles restent sollicités par la prise excentrée. |
 | **S3** | Prendre les faces **1 et 3** pour resserrer les grandes planches contre les chants des petites. Un serrage sur 2 et 4 solliciterait les agrafes en cisaillement. |
-| **S4** | Les faces 5 et 7 donnent un effort d’écartement qui favorise l’arrachement. Les faces 6 et 8 écartent les petites planches et sollicitent les pattes en cisaillement. |
-| **S5** | Pincer simultanément les couples **1/5 et 3/7**. Un outil orienté et réglé pour les petites planches pince les couples **2/6 et 4/8**. Le serrage se referme dans l’épaisseur de chaque planche. L’encombrement écarte S5. |
+| **S4** | **Aucune.** Les faces 5 et 7 donnent un effort d’écartement qui favorise l’arrachement. Les faces 6 et 8 écartent les petites planches et sollicitent les pattes en cisaillement. |
+| **S5** | Pincer simultanément les couples **1/5 et 3/7**. Un outil orienté et réglé pour les petites planches pince les couples **2/6 et 4/8**, qui cisaillent les agrafes. Le serrage se referme dans l’épaisseur de chaque planche. L’encombrement écarte S5. |
 | **S6** | Les mêmes couples de faces qu’en S5. Les appuis extérieurs reprennent la poussée des vérins placés à l’intérieur, ce qui évite d’écarter les planches au serrage. |
 
-**Retenir S6**, par exemple en pinçant simultanément les couples 1/5 et 3/7. Cette prise répartit la charge sur deux côtés et respecte le jeu de palettisation. **S3 sur 1 et 3 est une autre possibilité** si le dégagement des mors et l’effort de serrage sont vérifiés. Pour ces deux solutions, la résistance des assemblages aux efforts de levage reste à vérifier.
+**Retenir S6**, par exemple en pinçant simultanément les couples 1/5 et 3/7. Cette prise répartit la charge sur deux côtés et respecte le jeu de palettisation. S2 serre les mêmes faces, mais sur une seule planche avec une prise excentrée : elle est écartée. **S3 sur 1 et 3 est une autre possibilité** si le dégagement des mors et l’effort de serrage sont vérifiés. Pour ces deux solutions, la résistance des assemblages aux efforts de levage reste à vérifier.
 
 ### Q21
 

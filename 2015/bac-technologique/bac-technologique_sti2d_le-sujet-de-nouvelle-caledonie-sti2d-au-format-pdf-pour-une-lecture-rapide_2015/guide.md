@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/11359ec9f65bc44e0f97f747ab9a1fef96efe36c#diff-6faa421be4b6a49686b523031e53345651feb42654de19577cc361cd2578eb62) |
 
 ## Présentation du sujet
 
@@ -541,7 +542,7 @@ E_{\mathrm{sup}}&=N e\\
 \end{aligned}
 $$
 
-Le surcoût énergétique est de **91 250 kWh par an** pour l’ensemble des deux robots. La donnée par vache est déjà annuelle.
+Le surcoût énergétique est de **91 250 kWh par an** pour l’ensemble du troupeau de 250 vaches. La donnée par vache est déjà annuelle.
 
 ### Q1.4.8
 
@@ -580,7 +581,7 @@ E_{\mathrm{reste}}&=E_{\mathrm{sup}}-E_{\mathrm{apport}}\\
 \end{aligned}
 $$
 
-**Le projet compense un peu plus du tiers de la surconsommation.** Seul le prérefroidissement réduit directement la consommation de la ferme. Toute la production solaire est injectée sur le réseau. Le pourcentage mesure une compensation annuelle en énergie.
+**Le projet présente un intérêt réel.** Il **compense un peu plus du tiers de la surconsommation** et va dans le sens de l’objectif de réduction de l’empreinte carbone de la ferme. Il laisse toutefois un solde de **56 250 kWh par an**. Seul le prérefroidissement réduit directement la consommation de la ferme. Toute la production solaire est injectée sur le réseau. Le pourcentage mesure une compensation annuelle en énergie.
 
 ## Partie 2 — La structure du bâtiment peut-elle supporter l’ajout des panneaux photovoltaïques ?
 

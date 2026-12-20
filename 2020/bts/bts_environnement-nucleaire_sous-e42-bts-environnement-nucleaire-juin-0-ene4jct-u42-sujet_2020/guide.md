@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a19127a555df153140f391a23491159479e0a8a#diff-aa788006a5609a533d5108595871cbe09605948e6f2f6b954f8e7cc6e175452e) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ Le circuit de refroidissement du réacteur à l’arrêt, dit RRA, prélève de 
 - **Partie B, QB1.1 à QB3.3.** Passer d’une pression à une force, vérifier le cisaillement de l’axe, exploiter le tracé du DR2 pour l’actionneur et calculer la puissance de manœuvre.
 - **Partie C, QC1.1 à QC1.7.** Interpréter un signal 4–20 mA, retenir les références compatibles dans les tableaux et compléter le DR3 pour la mesure de température.
 
-QA2, QA3, QB1.1 à QB1.3 et QB3.1 à QB3.3 rapportent des points avec peu de lectures d’annexes. Une répartition possible des quatre heures est de consacrer 25 minutes à la partie A, 1 h 55 à B, 1 h 10 à C et 30 minutes à la lecture initiale et à la vérification des trois documents-réponses. Les cotes et les références retrouvées dans le PDF local sont données avec la précision qu’autorise le document.
+Une répartition possible des quatre heures est de consacrer 25 minutes à la partie A, 1 h 55 à B, 1 h 10 à C et 30 minutes à la lecture initiale et à la vérification des trois documents-réponses. Les cotes et les références retrouvées dans le PDF local sont données avec la précision qu’autorise le document.
 
 ## Partie A — Analyse et compréhension
 
@@ -168,7 +169,7 @@ $$
 
 #### Solution
 
-Le DT1 bis associe l’axe de diamètre $25{,}4\ \mathrm{mm}$, repère 3, à la nuance **X6 Cr 17**. Dans le DT4, elle correspond à l’inox **1.4016**, AISI 430. Dans le tableau des caractéristiques mécaniques, on lit la colonne de la limite d’élasticité conventionnelle à 0,2 %.
+Le DT1 bis associe l’axe repère 3 à la nuance **X6 Cr 17**. Dans le DT4, elle correspond à l’inox **1.4016**, AISI 430. Dans le tableau des caractéristiques mécaniques, on lit la colonne de la limite d’élasticité conventionnelle à 0,2 %.
 
 $$
 \boxed{R_e=260\ \mathrm{MPa}}
@@ -322,6 +323,8 @@ Le rapport des unités donne des $\mathrm{N}\cdot\mathrm{mm}^{-2}$, donc des mé
 $$
 \boxed{G\simeq(8\ \text{à}\ 9)\times10^3\ \mathrm{MPa}}
 $$
+
+Ce résultat est près de dix fois inférieur à l’ordre de grandeur d’un acier, environ $80\ \mathrm{GPa}$ : il n’est pas retenu comme module du matériau. Comme $d$ intervient à la puissance quatre, la lecture du fil est la première cote à reprendre sur le dessin. Avec $n\simeq18$ et $D\simeq102\ \mathrm{mm}$, un fil de $10$ à $11\ \mathrm{mm}$ en vraie grandeur, soit environ $1{,}7$ à $1{,}8\ \mathrm{mm}$ sur le dessin au 1:6, redonnerait l’ordre de grandeur de l’acier.
 
 > [!METHODE]
 > Mesurer l’épaisseur du fil sur plusieurs sections visibles. Une faible différence sur $d$ change sensiblement le résultat parce que le dénominateur contient $d^4$. L’ordre de grandeur usuel du module de cisaillement d’un acier est voisin de $80\ \mathrm{GPa}$. L’écart avec la valeur tirée du tracé appelle à vérifier les cotes et la compression associée aux $571\ \mathrm{N}$ avant d’identifier une propriété du matériau.

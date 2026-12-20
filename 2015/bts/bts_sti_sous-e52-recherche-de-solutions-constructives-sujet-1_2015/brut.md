@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/566098147b9997d43bf02ab04399e0479e390d58#diff-800ed5d3bc8ee7640c20a3b390918cac1ae5f0310b7ac06c424b06bc7dbfd927) |
 
 ## Présentation du sujet
 
@@ -97,7 +98,7 @@ En appliquant strictement la formule imprimée, **le plafond atteint au plus 65*
 
 Le besoin bioclimatique de **70 points** est inférieur à 79,68 points, avec une marge de 9,68 points pour les deux logements retenus. La consommation de **120 kWhEP/(m²·an)** dépasse même le plafond de 65 de la formule imprimée, de 55 kWhEP/(m²·an). **La construction échoue donc au contrôle de consommation selon cette formule.**
 
-Si l’on rétablit le terme géographique, 120 dépasse 110 et reste inférieur à 125. **Les deux critères étudiés sont satisfaits dans cette lecture seulement si la bonification bois est acquise.** La production d’ECS et la formule doivent être confirmées avant de valider le dossier.
+Si l’on rétablit le terme géographique, 120 dépasse 110 et reste inférieur à 125. **Les deux critères étudiés sont satisfaits dans cette lecture seulement si la bonification bois est acquise. Le dossier ne précise que le chauffage au bois : la conformité n’est donc pas établie.** La production d’ECS et la formule doivent être confirmées avant de valider le dossier.
 
 ## Partie 2 — Recherche de l’entraxe des montants d’ossature
 
@@ -285,7 +286,7 @@ $$\mathrm{HR}_k\ (\%)=100\frac{p_k}{p_{\mathrm{sat},k}}$$
 ### Q10
 #### Solution
 
-**DR2 — Diagramme des pressions.** Les points A à I du DR1 se lisent de gauche à droite, de l’extérieur vers l’intérieur. **S** désigne la pression saturante et **p** la pression partielle. Les abscisses séparent les interfaces sans représenter les épaisseurs à l’échelle. Les ordonnées sont en **Pa**.
+**DR2 — Diagramme des pressions.** Les points A à I du DR1 se lisent de gauche à droite, de l’extérieur vers l’intérieur. **S** désigne la pression saturante et **p** la pression partielle. Les abscisses séparent les interfaces sans représenter les épaisseurs à l’échelle. Les ordonnées sont en **Pa**. Les graduations « MPa » imprimées sur le DR2 sont une coquille : le DR1 et le tableau DT2.4 sont en Pa.
 
 ```text
   Pa
@@ -413,7 +414,7 @@ $$d_{\mathrm{pied}}=(3{,}43-1{,}90)\ \mathrm m$$
 | Ouverture de la porte de la chambre | 0,80 m de largeur nominale | 0,93 m | **Oui** sur la largeur nominale |
 | Largeur du couloir | 0,90 m | 1,31 m | **Oui** |
 
-Les seuils de la porte intérieure et de la circulation sont les valeurs usuelles de cours, non détaillées dans l’extrait DT5. Le passage utile de 0,77 m minimum reste à contrôler porte ouverte à 90° sur le bloc-porte choisi. Le plan montre l’aire de rotation de diamètre 1,50 m au pied du lit.
+Les seuils de la porte intérieure et de la circulation sont les valeurs usuelles de cours, non détaillées dans l’extrait DT5. Le passage utile de 0,77 m minimum reste à contrôler porte ouverte à 90° sur le bloc-porte choisi. Le plan montre l’aire de rotation de diamètre 1,50 m au pied du lit. Les données sur les fenêtres (éléments de manœuvre à mi-hauteur, allège de 0,90 m) n’ont pas de ligne dans le DR4 : elles ne sont pas contrôlées ici.
 
 **Il manque 6 cm côté couloir.** L’exemple 2 du DT5 requiert 1,20 m de chaque côté et ne convient pas davantage.
 

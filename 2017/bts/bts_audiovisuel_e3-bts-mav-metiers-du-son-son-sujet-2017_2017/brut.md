@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac5406083dd8dc16173a48ad2ae14fb90365c242#diff-17dded5a68d9ea510737fae44c74d0278102486055de2ffc11b39ac10f7cb826) |
 
 ## Présentation du sujet
 
@@ -165,7 +166,7 @@ $$\boxed{R_s=B-S}$$
 
 #### Solution
 
-**1.15 — Propriétés du matriçage.** **Trois signaux suffisent pour former cinq sorties** avec un ensemble compact et une bonne cohérence temporelle. Si les composantes sont accessibles, le dosage de S règle l’ouverture. En revanche, la demi-somme avant redonne C et les deux différences gauche-droite valent $2S$. Les cinq signaux sont donc liés par construction. L’information latérale est commune à l’avant et à l’arrière.
+**1.15 — Propriétés du matriçage.** **Trois signaux suffisent pour former cinq sorties** avec un ensemble compact et une bonne cohérence temporelle. Si les composantes sont accessibles, le dosage de S règle l’ouverture. En revanche, la demi-somme avant redonne C et les deux différences gauche-droite valent $2S$. Les cinq signaux sont donc liés par construction. L’information latérale est commune à l’avant et à l’arrière. **Inconvénient** : les cinq sorties ne sont pas indépendantes, si bien qu’on ne règle pas séparément la largeur avant et la largeur arrière, et une erreur de gain ou de polarité sur S se répercute sur les quatre voies gauche et droite, avant et arrière.
 
 ### Q16
 
@@ -345,7 +346,7 @@ Sans la réserve, les sept emplacements affectés représentent 16,128 Mbit/s de
 
 $$N=4\times2+8+6+N_{\mathrm{GE}}$$
 
-On identifie **22 voies plus celles du flux allemand**. En comptant les six voies VO représentées, on aurait **28 voies** si le programme allemand est en 5.1 seul, ou **30 voies** si ce 5.1 est accompagné d’une paire supplémentaire. Si l’on compte la capacité maximale des trois flux Dolby E à huit voies chacun, on obtient **32 canaux** hors réserve. Le synoptique ne fixe pas un nombre unique de voies effectivement encodées à l’entrée.
+Le décompte lisible est donc **22 canaux**, auxquels s’ajoutent ceux du Dolby E GE, non détaillés sur le synoptique. Si ce flux porte un 5.1 seul, le total serait de **28 canaux** ; s’il porte un 5.1 et une paire, de **30 canaux**. En ajoutant les huit canaux PCM à la capacité maximale des trois flux Dolby E (huit canaux chacun, soit 24), on obtient **32 canaux** hors réserve : le synoptique ne fixe pas le nombre réel encodé à l’entrée.
 
 ### Q36
 
@@ -818,46 +819,8 @@ $$\boxed{TR_{60}=0{,}384\,\mathrm{s}}$$
 
 En reliant les points, on obtient un minimum à 500 Hz, puis une remontée jusqu’à 0,34 s à 4 kHz.
 
-Les points **A** (avant) et **B** (après) sont superposés ici pour comparer les deux tracés du DR3. Les graduations verticales sont espacées de 0,01 s. Le premier point B est arrondi au centième sur ce schéma.
+Sur un même repère, la courbe « avant » dépasse la limite haute du gabarit à 125 Hz (0,60 s pour 0,391 s) et à 250 Hz (0,38 s pour 0,368 s), alors que la courbe « après » reste dans la bande de ±15 % sur les six bandes.
 
-```text
-TR60 (s)
-0,60 | A
-     | ·
-     |  ·
-     |  ·
-     |   ·
-0,55 |   ·
-     |    ·
-     |    ·
-     |     ·
-     |     ·
-0,50 |      ·
-     |      ·
-     |      ·
-     |       ·
-     |       ·
-0,45 |        ·
-     |        ·
-     |         ·
-     |         ·
-     |          ·
-0,40 |          ·
-     |           ·
-0,38 | B-        A·
-     |   -         ····
-     |    -            ···
-0,35 |     --             ·A·
-0,34 |       -               ····                   -----B
-0,33 |        -                  ···-B---------B----
-0,32 |         --               ----·A··
-0,31 |           B-----      ---        ·····
-0,30 |                 ----B-                ··A·········A
-     |
-     |
-     +-|---------|---------|---------|---------|---------|-
-       125       250       500       1000      2000      4000 Hz
-```
 
 ### Q80
 

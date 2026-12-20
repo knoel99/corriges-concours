@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/34677353e1c47050ddcc4e775bec5363a2b40c84#diff-ec06dae7cc058adce2b4ad0f43d726064c30eca14bc42b0778e8bc7a979211a8) |
 
 ## Présentation du sujet
 
@@ -31,14 +32,19 @@ $$\boxed{(n,l,m_l,m_s)=(5,3,-3,+1/2)}$$
 ### Q3
 #### Solution
 
-L'électroneutralité impose $4x-2y=0$, soit **$\mathrm{PuO_2}$** pour la formule minimale. Pour chaque espèce, le nombre d'ions en propre est la somme des contributions des sommets (poids $1/8$), des arêtes ($1/4$), des faces ($1/2$) et de l'intérieur ($1$).
+L'électroneutralité impose $4x-2y=0$, soit $y=2x$ : la formule minimale est $\mathrm{PuO_2}$. Pour chaque espèce, le nombre d'ions en propre est la somme des contributions des sommets (poids $1/8$), des arêtes ($1/4$), des faces ($1/2$) et de l'intérieur ($1$).
 
-La maille conventionnelle de type **fluorine** de cet oxyde contient :
+**Structure A** (type **fluorine**) :
 
-- pour $\mathrm{Pu}^{4+}$, aux sommets et aux centres des faces : $8/8+6/2=4$ ions ;
-- pour $\mathrm{O}^{2-}$, dans les huit sites tétraédriques intérieurs : $8$ ions.
+- ions des sommets et des centres des faces : $8/8+6/2=4$ ;
+- ions des huit sites tétraédriques, tous intérieurs : $8$.
 
-Elle contient donc **quatre motifs $\mathrm{PuO_2}$**. C'est le dessin donnant deux fois plus d'anions que de cations qu'il faut retenir. Les positions des ions dans les dessins A et B ne sont pas reproduites dans l'extrait : on ne peut ni attribuer la lettre ni chiffrer le décompte de la maille écartée.
+**Structure B** (type chlorure de sodium) :
+
+- ions des sommets et des centres des faces : $8/8+6/2=4$ ;
+- ions des milieux des arêtes et du centre : $12/4+1=4$.
+
+La structure B contient autant d'ions de chaque sorte : elle correspond à un composé $1:1$, de formule « PuO », incompatible avec la neutralité pour $\mathrm{Pu}^{4+}$ et $\mathrm{O}^{2-}$. Seule la **structure A** convient, avec deux fois plus d'ions dans les sites tétraédriques que dans le réseau cubique à faces centrées. Les quatre ions du réseau cubique à faces centrées sont $\mathrm{Pu}^{4+}$, les huit ions des sites tétraédriques sont $\mathrm{O}^{2-}$ : l'oxyde est **$\mathrm{PuO_2}$** et la maille contient **quatre motifs $\mathrm{PuO_2}$**.
 
 ### Q4
 #### Solution
@@ -78,13 +84,25 @@ L'identité $\Delta_r G^\circ=-RT\ln K^\circ$ donne, avec les grandeurs standard
 
 $$\log_{10}K^\circ=-\frac{\Delta_r H^\circ}{R\ln 10}\frac1T+\frac{\Delta_r S^\circ}{R\ln 10}.$$
 
-Si $s$ et $b$ sont la pente et l'ordonnée à l'origine de la droite de $\log_{10}K^\circ$ en fonction de $1/T$, alors
+Les points de la figure 4 sont alignés : $\log_{10}K^\circ$ est une fonction affine de $1/T$, de pente $s$ et d'ordonnée à l'origine $b$. L'identification donne
 
-$$\boxed{\Delta_r H^\circ=-R\ln(10)\,s}$$
+$$\Delta_r H^\circ=-R\ln(10)\,s$$
 
-$$\boxed{\Delta_r S^\circ=R\ln(10)\,b}$$
+$$\Delta_r S^\circ=R\ln(10)\,b$$
 
-L'extrait donne les graduations, mais pas deux points du tracé : **les deux valeurs numériques ne sont pas déterminables**. La déshydrogénation de l'éthylbenzène est **endothermique** (inverse de l'hydrogénation exothermique de la double liaison) : la pente attendue est négative. Une entropie standard de réaction **positive** est attendue qualitativement puisqu'une mole de gaz en donne deux ; ce comptage n'est pas une formule de calcul de l'entropie.
+Deux points lus sur le tracé, $(1/T,K^\circ)=(1{,}00\times10^{-3}\ \mathrm{K^{-1}},\,0{,}6)$ et $(2{,}50\times10^{-3}\ \mathrm{K^{-1}},\,4\times10^{-10})$, fournissent
+
+$$s=\frac{\log_{10}(4\times10^{-10})-\log_{10}(0{,}6)}{(2{,}50-1{,}00)\times10^{-3}\ \mathrm{K^{-1}}}\simeq-6{,}1\times10^{3}\ \mathrm K$$
+
+$$b=\log_{10}(0{,}6)-s\times1{,}00\times10^{-3}\ \mathrm{K^{-1}}\simeq5{,}9$$
+
+D'où, avec $R\ln 10\simeq19{,}1\ \mathrm{J\,K^{-1}\,mol^{-1}}$ :
+
+$$\boxed{\Delta_r H^\circ\simeq+1{,}2\times10^{2}\ \mathrm{kJ\,mol^{-1}}}$$
+
+$$\boxed{\Delta_r S^\circ\simeq+1{,}1\times10^{2}\ \mathrm{J\,K^{-1}\,mol^{-1}}}$$
+
+Ces valeurs viennent d'une lecture graphique : compter au mieux $\pm3\ \mathrm{kJ\,mol^{-1}}$ sur $\Delta_r H^\circ$ et $\pm5\ \mathrm{J\,K^{-1}\,mol^{-1}}$ sur $\Delta_r S^\circ$. $K^\circ$ croît avec $T$ (pente négative en $1/T$) et $\Delta_r H^\circ>0$ : la réaction est **endothermique**. Le signe de $\Delta_r S^\circ$ se prévoit sans calcul : la réaction fait passer d'une à deux moles de gaz, le désordre augmente et $\Delta_r S^\circ>0$ ; l'ordonnée à l'origine positive le confirme.
 
 ### Q8
 #### Solution
@@ -134,9 +152,16 @@ Une mole d'acide dose une mole d'hydroxyde.
 ### Q13
 #### Solution
 
-Prélever $50{,}0\ \mathrm{mL}$ de solution sans billes à la pipette jaugée avec propipette. Placer le prélèvement dans un bécher sous agitation magnétique ; verser l'acide chlorhydrique avec une burette graduée. Utiliser un pH-mètre étalonné muni d'une **électrode de verre** indicatrice, dont le potentiel dépend du pH, et d'une **électrode de référence** de potentiel stable, ou d'une **électrode combinée** réunissant les deux. Relever le pH en fonction du volume d'acide versé et repérer l'inflexion du saut.
+Prélever $50{,}0\ \mathrm{mL}$ de solution sans billes à la pipette jaugée avec propipette. Placer le prélèvement dans un bécher sous agitation magnétique ; verser l'acide chlorhydrique avec une burette graduée. Relever le pH en fonction du volume d'acide versé et repérer l'inflexion du saut.
 
-Les numéros 1 à 4 de la figure 6 sont lisibles, mais pas les capteurs eux-mêmes : **l'identification par numéro n'est pas possible**.
+Capteurs de la figure 6 :
+
+- **capteur 1** : cellule de conductimétrie (deux lames de platine) ;
+- **capteur 2** : électrode de référence au calomel saturé (ECS), de potentiel stable ;
+- **capteur 3** : électrode de verre, dont le potentiel dépend du pH ;
+- **capteur 4** : électrode métallique fine, de type platine, pour les dosages redox.
+
+On utilise ici un pH-mètre étalonné avec les **capteurs 3 et 2** : l'électrode de verre est l'électrode indicatrice, l'ECS fournit la référence de potentiel ; une électrode combinée réunirait les deux. Les capteurs 1 et 4 ne servent pas à un suivi pH-métrique.
 
 ### Q14
 #### Solution
@@ -375,7 +400,7 @@ $$\boxed{\partial_t B=\frac{1}{\mu_0\sigma}\partial_x^2 B}$$
 ### Q39
 #### Solution
 
-Le coefficient de diffusion $D=1/(\mu_0\sigma)$ a la dimension d'une surface par temps. Comme $\delta^2=2D/\omega$, **$\delta$ a la dimension d'une longueur**. C'est l'épaisseur de peau.
+Dans l'équation de Q38, $D\,\partial_x^2B$ et $\partial_tB$ ont la même dimension : le coefficient de diffusion $D=1/(\mu_0\sigma)$ est une surface par temps. Comme $\delta^2=2D/\omega$, **$\delta$ a la dimension d'une longueur**. C'est l'épaisseur de peau.
 
 ### Q40
 #### Solution
@@ -393,11 +418,13 @@ $$\langle P_{\mathrm{vol}}\rangle=\frac{\sigma}{2}|g(x)|^2.$$
 
 Elle est paire, nulle au centre car $g$ est impaire, et positive de part et d'autre. Lorsque $\omega$ augmente, $\delta$ diminue comme $\omega^{-1/2}$ : les courants induits et le chauffage se concentrent près des bords (**effet de peau**). Pour $a\gg\delta$, l'amplitude décroît vers l'intérieur sur la longueur $\delta$ et son carré sur $\delta/2$.
 
+La figure 11 le confirme. À $a/\delta=0{,}6$, le profil est presque plat et très faible, environ $0{,}2$ sur les bords : à basse fréquence, le champ électrique induit, proportionnel à $\omega$, reste petit. Pour $a/\delta=2{,}0$, $2{,}8$ puis $3{,}4$, la valeur sur les bords passe d'environ $2{,}6$ à $4{,}9$ puis $7{,}4$ (unité arbitraire), tandis que la puissance reste quasi nulle près du centre, pour $|x|/a\lesssim0{,}25$.
+
 À la fréquence $\nu\simeq10\ \mathrm{MHz}$, en prenant $\omega=2\pi\nu$, on trouve
 
 $$\delta=\sqrt{\frac{2}{\mu_0\sigma\,2\pi\nu}}\simeq 5\ \mathrm{mm}.$$
 
-Ainsi $a/\delta\simeq2$ pour $a=1\ \mathrm{cm}$. Le **chauffage périphérique** est compatible avec l'anneau lumineux mentionné en vue axiale. Contrairement au modèle non collisionnel, la dissipation par effet Joule permet un apport moyen d'énergie susceptible d'entretenir le plasma ; le modèle plan ne prédit pas quantitativement la photographie de la torche cylindrique.
+Ainsi $a/\delta\simeq2$ pour $a=1\ \mathrm{cm}$, soit la courbe $a/\delta=2{,}0$ de la figure 11. Le **chauffage périphérique** est compatible avec l'anneau lumineux mentionné en vue axiale. Contrairement au modèle non collisionnel, la dissipation par effet Joule permet un apport moyen d'énergie susceptible d'entretenir le plasma ; le modèle plan ne prédit pas quantitativement la photographie de la torche cylindrique.
 
 ## Bilan
 

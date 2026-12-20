@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/73dae5cc98a630d1f8d92ce89d476fcd15687392#diff-f84075e5e97fbbc4f72c80db56fb34b35cfe62591297ded981ba5dc32f87e4f7) |
 
 ## Présentation du sujet
 
@@ -903,7 +904,7 @@ En divisant par 1 024 octets par kibioctet, on trouve **312,5 Kio**. En conventi
 
 L’exigence de 15 °C à 1 °C près impose de maintenir l’air **entre 14 et 16 °C**. La chaîne d’acquisition transmet à l’automate les mesures des deux zones. En zone 1, la valeur ponctuelle de 14,2 °C décodée en Q2.3 appartient bien à cette plage. Il reste à contrôler le cycle complet.
 
-- **Au démarrage**, la température passe sous 14 °C avant que le circulateur soit commandé. Pendant que l’eau réchauffe les échangeurs, l’air continue à se refroidir. Le minimum du DR5 est inférieur à la limite basse.
+- **Au démarrage**, la température passe sous 14 °C et déclenche le circulateur. Pendant que l’eau réchauffe les échangeurs, l’air continue à se refroidir. Le minimum du DR5 est inférieur à la limite basse.
 - **À l’arrêt**, la ventilation cesse lorsque la température dépasse 16 °C. La chaleur déjà transférée conduit encore à une hausse de la température sur le relevé.
 
 **Les réglages ne garantissent pas le respect de l’exigence.** Il faut démarrer plus tôt en relevant le seuil bas et couper plus tôt en abaissant le seuil haut. Un écart entre ces deux seuils reste nécessaire pour limiter les commutations. On vérifiera sur un nouveau relevé que les extrema restent dans la plage prescrite.

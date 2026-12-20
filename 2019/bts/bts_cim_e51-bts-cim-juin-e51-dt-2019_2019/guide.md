@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c3bc5f5db4da6e43676a5ab1cc558f28e8e0f2d1#diff-7776e050279c5ab6dba7a0c678b9457019b0f6b9b9d1c6fbf0249d5eac81f482) |
 
 ## Présentation du sujet
 
@@ -21,7 +22,7 @@ Les **19 questions** suivent les deux pages du fascicule « Travail demandé » 
 | 5 | Coupe du logement, choix des éléments du moule, éjection et gamme de fabrication | 95 min |
 | 6 et 7 | Lecture d’un diagramme de matériaux et d’une table de correction angulaire | 25 min |
 
-La coupe de Q5.3 et les croquis de Q5.4 demandent le plus de soin. Les questions 3.1 et 3.2 se traitent directement à partir du DT4 même si le calcul de coût reste inachevé. Les trois dernières questions sont indépendantes de l’étude du support.
+La coupe de Q5.3 et les croquis de Q5.4 demandent le plus de soin. Les questions 3.1 et 3.2 se traitent directement à partir du DT4, sans attendre le calcul de coût. Les trois dernières questions sont indépendantes de l’étude du support.
 
 ## Partie 1 — Estimer le coût de production du support
 
@@ -163,7 +164,7 @@ m_{\text{imputée}} &= 1{,}66625\ \mathrm{g}.
 \end{aligned}
 $$
 
-**Temps de presse.** Pour le lot mensuel de $N_L$ supports, on ajoute à l’injection une heure de montage, réglage et démontage. Le taux de 60 €/h est appliqué à toute l’occupation de la presse, comme au DC2.
+**Temps de presse.** Pour le lot mensuel de $N_L$ supports, on ajoute à l’injection une heure de montage, réglage et démontage. Le taux de 60 €/h est appliqué à toute l’occupation de la presse, comme au DC2. Le dossier ne donne ce taux que pour le montage du moule : son application à l’injection est une hypothèse de calcul.
 
 $$
 \begin{aligned}
@@ -473,7 +474,7 @@ Les 2 000 bars de l’ARBURG caractérisent la pression d’injection. Sa force 
 
 ## Partie 4 — Exploiter les données rhéologiques du support
 
-**Rappel de cours.** Le seuil est la zone d’entrée du polymère dans une empreinte. La perte de charge mesure la chute de pression au cours du remplissage. Au contact des parois froides, le polymère se solidifie progressivement. La gaine libre désigne l’épaisseur du cœur encore fluide. Pour pouvoir éjecter toute la pièce, il faut attendre que la zone la plus lente ait suffisamment refroidi.
+**Rappel de cours.** Le seuil est la zone d’entrée du polymère dans une empreinte. La perte de charge mesure la chute de pression au cours du remplissage. Au contact des parois froides, le polymère se solidifie progressivement. La gaine libre est une grandeur lue sur les cartes ; le dossier n’en donne pas de définition. Pour pouvoir éjecter toute la pièce, il faut attendre que la zone la plus lente ait suffisamment refroidi.
 
 ### Q4.1
 > [!INDICATION]
@@ -501,7 +502,7 @@ On inscrit 1 pour l’emplacement préféré sur chaque critère et 0 pour l’a
 | 1 | 0 | 0 | 1 | **1** |
 | 2 | 1 | 1 | 0 | **2** |
 
-**Portée du critère de gaine libre.** La légende du premier cas va de 0 à 1,917 mm. Celle du second va de 0,276 à 1,405 mm. Le point donné au cas 1 dans le DC5 correspond à la comparaison des valeurs hautes. Une comparaison des seuls minima conduirait à une autre lecture. Les valeurs hautes ne décrivent donc ni l’épaisseur moyenne ni l’uniformité du cœur fluide.
+**Portée du critère de gaine libre.** La légende du premier cas va de 0 à 1,917 mm. Celle du second va de 0,276 à 1,405 mm. Le point donné au cas 1 dans le DC5 correspond à la comparaison des valeurs hautes. Une comparaison des seuls minima conduirait à une autre lecture. Les valeurs hautes ne donnent donc ni la valeur moyenne ni l’uniformité de la gaine libre sur la pièce.
 
 > [!METHODE]
 > Un contrôle rapide du tableau consiste à sommer les deux notes de chaque colonne. Un critère départageant les deux solutions doit distribuer exactement un point.

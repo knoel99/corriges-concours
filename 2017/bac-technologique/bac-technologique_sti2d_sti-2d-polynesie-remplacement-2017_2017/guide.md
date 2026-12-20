@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a6203dfc2d675f1824a53c97c89f829af5a95a8d#diff-42c63ac162683d1a45210e659945e31a872b718b2b0c20ffde51bf02fac9b35b) |
 
 ## Présentation du sujet
 
@@ -153,7 +154,7 @@ Le **capteur tout ou rien** suffit. Ses deux niveaux de sortie se représentent 
 
 #### Solution
 
-La température varie de façon continue. La gestion du chauffage a besoin d’une mesure qui puisse prendre des valeurs intermédiaires et être comparée à la consigne de 19 °C. Le capteur analogique du DT5 fournit **une tension continue variable entre 0 et 5 V, proportionnelle à la température**. Chaque variation de température se traduit ainsi par une variation de tension sur la plage de mesure.
+La température varie de façon continue. La gestion du chauffage a besoin d’une mesure qui puisse prendre des valeurs intermédiaires et être comparée à la consigne de 19 °C. Le capteur analogique du DT5 fournit **une tension variable de façon continue entre 0 et 5 V, proportionnelle à la température**. Chaque variation de température se traduit ainsi par une variation de tension sur la plage de mesure.
 
 ### Q1.11
 
@@ -261,7 +262,7 @@ $$
 \boxed{R_t\approx 5{,}27\,\mathrm{m^2{\cdot}K/W}}
 $$
 
-L’isolant apporte à lui seul $5{,}00\,\mathrm{m^2{\cdot}K/W}$. Déplacer l’isolant de l’intérieur vers l’extérieur conserve les deux termes de couche et les termes d’échange. **Les deux résistances sont identiques pour la paroi courante.** L’effet des jonctions se traite à la Q1.18.
+L’isolant apporte à lui seul $5{,}00\,\mathrm{m^2{\cdot}K/W}$. Déplacer l’isolant de l’intérieur vers l’extérieur conserve les deux termes de couche et les termes d’échange. **Les deux résistances sont identiques pour la paroi courante.** La couche d’acier de 5 mm du tableau DT7 n’entre pas dans ce calcul : son terme $e/\lambda$ vaut $0{,}0001\,\mathrm{m^2{\cdot}K/W}$, négligeable, et la question ne vise que le mur et l’isolant. L’effet des jonctions se traite à la Q1.18.
 
 ### Q1.17
 
@@ -344,7 +345,7 @@ Le tirant est articulé en A et B, et son poids est négligé. Les deux actions 
 > Chercher le point où se croisent les supports des deux forces déjà dirigées. Utiliser l’équilibre des moments pour en déduire la droite support de la troisième force.
 
 > [!INDICATION]
-> À partir de la flèche connue dans la zone des forces, fermer un triangle avec des côtés parallèles aux deux supports trouvés. Mesurer le côté du tirant et tenir compte de la symétrie du module.
+> À partir de la flèche connue dans la zone des forces, fermer un triangle avec des côtés parallèles aux deux supports trouvés. Mesurer le côté qui représente l’action du tirant en B et tenir compte de la symétrie du module.
 
 #### Solution
 
@@ -563,7 +564,7 @@ $$
 U_{\max,\mathrm{sin}}\approx 325{,}3\,\mathrm{V}
 $$
 
-Pour la tension simulée à commutations, c’est la lecture du repère graphique qui établit la valeur demandée. La relation entre crête et valeur efficace dépend de la forme d’onde.
+Le repère de 325 V du DT13 confirme cette valeur, à la précision d’une lecture graphique, la tension simulée étant à commutations et non sinusoïdale.
 
 ### Q2.5
 
@@ -681,7 +682,7 @@ Le produit vaut 24,48 g. **Environ 24 g de ces matières sont évités en août 
 
 #### Solution
 
-La production photovoltaïque locale couvre une partie de la production électrique qu’aurait fournie le réseau. Les facteurs de l’énoncé traduisent le bénéfice de cette substitution en deux grandeurs. Pour août 2012, elle correspond à **environ 640 kg de CO₂** et **24 g de matières hautement radioactives à longue durée de vie** évités. Ces estimations concernent l’électricité remplacée en phase d’exploitation.
+La production photovoltaïque locale couvre une partie de la production électrique qu’aurait fournie le réseau. Les facteurs de l’énoncé traduisent le bénéfice de cette substitution en deux grandeurs. Pour août 2012, elle correspond à **environ 640 kg de CO₂** et **24 g de matières hautement radioactives à longue durée de vie** évités.
 
 ## Bilan
 

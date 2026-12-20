@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ca9188048ed4e79c36bfa65ee105df974b7dbd15#diff-870136d1f635f8bd3d9468799df4cb9f721d567a4aa07b61a83bd2fdae293016) |
 
 **Problématique** : Comment, dès le premier regard échangé en classe, le dialogue entre le maître et ses élèves peut-il conduire chacun à se découvrir ?
 

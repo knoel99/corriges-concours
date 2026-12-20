@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8401c42cd4e0a821407d301e660e1edb374e1a49#diff-e1d010740423ee8e1131f49d287ba8c8cea9d1536e0ee6e3114d1b35efe08e69) |
 
 ## Présentation du sujet
 
@@ -387,7 +388,7 @@ La lame en acier de 0,3 mm assure deux fonctions. Ses joues guident l’axe du g
 
 L’axe est porté par deux trous de Ø 1,5 percés dans les joues. Sur une joue plane, la longueur de contact ne peut guère dépasser les 0,3 mm de tôle. Doubler l’épaisseur de toute la bande modifierait fortement la raideur du ressort.
 
-**Je propose deux collets obtenus par relevage des bords vers l’extérieur.** La coupe A-A montre deux petits tubes alignés sur le même axe. Sur le détail B, raccorder chaque tube à sa joue par un rayon, en conservant la continuité de la matière.
+**Je propose deux collets obtenus par relevage des bords vers l’extérieur.** Sur la coupe A-A, dessiner deux petits tubes alignés sur le même axe. Sur le détail B, raccorder chaque tube à sa joue par un rayon, en conservant la continuité de la matière.
 
 ```text
  extérieur     joue      galet      joue     extérieur
@@ -475,7 +476,7 @@ Sur le développé du DR 3/5, les deux paliers se trouvent sur la barre horizont
 
 **Je trace une double flèche horizontale parallèle à la droite des deux paliers.** La priorité retenue est de former les quatre plis sans amorce de crique. Le rayon intérieur indicatif de D est de 0,1 mm pour une épaisseur de 0,3 mm. Ce pli à 90° est particulièrement sévère.
 
-En service, la flexion répétée sollicite au contraire les branches dans leur longueur, sensiblement verticale sur le développé. Un fibrage longitudinal leur serait favorable, mais serait parallèle à C et D. Si la tenue en fatigue devient déterminante, une disposition à 45° mérite un essai de pliage et d’endurance. Le dossier ne donne pas de courbe de fatigue permettant de quantifier ce compromis.
+En service, la flexion répétée sollicite les branches dans leur longueur. Après pliage, cette longueur est la hauteur des joues, perpendiculaire aux plis : sur le développé, elle est horizontale. Le fibrage horizontal retenu leur est donc aussi favorable, sans compromis à chercher. Le dossier ne donne pas de courbe de fatigue : seul un essai de pliage et d’endurance permettrait de confirmer ce choix.
 
 > [!PIEGE]
 > Reporter la flèche sur la vue dépliée de Q3.3. La vue de Q3.2 présente la pièce sous une autre orientation. Copier une direction horizontale d’une vue sur l’autre changerait la direction matérielle retenue.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8518380c8e405158ce20f6bffc4710453e5c73e9#diff-b84f5c3f7d8f36ec2819a5473aa385666832c7d21a187da7abba02fe0e3aa789) |
 
 ## Présentation du sujet
 
@@ -223,7 +224,7 @@ $$\boxed{H_{\max}=55\ \mathrm{mm}}$$
 
 #### Solution
 
-Dans la gamme DFM à paliers lisses du document ressource 6, les alésages jusqu’à 25 mm offrent au plus 100 mm de course. L’alésage de 32 mm permet une course de 125 mm, supérieure aux 120 mm nécessaires. Il satisfait aussi la condition d’effort de Q11. La hauteur de 47 mm indiquée dans les éléments de correction est inférieure aux 55 mm disponibles.
+Dans la gamme DFM à paliers lisses du document ressource 6, les alésages jusqu’à 25 mm offrent au plus 100 mm de course. L’alésage de 32 mm permet une course de 125 mm, supérieure aux 120 mm nécessaires. Il satisfait aussi la condition d’effort de Q11. La hauteur de 47 mm, valeur de référence du modèle de 32 mm, ne figure pas dans les planches fournies : elle est inférieure aux 55 mm disponibles.
 
 La référence est **DFM-32-125-P-A-GF**. Le vérin guidé est à double effet. Le code **P** indique l’amortissement élastique des deux côtés, **A** la détection par capteurs de proximité et **GF** les paliers lisses.
 

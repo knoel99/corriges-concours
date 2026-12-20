@@ -1,10 +1,11 @@
-# Bac technologique STI2D — bac sti2d polynesie 2019 2019 · Corrigé guidé
+# Bac technologique STI2D — Enseignements technologiques transversaux 2019 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0b32633d393833cfbba1946a8a1efb24effd2aee#diff-5b0440ee3f5de6c016914751258ecff91674f768efaf62da0b6d1ef3ed178dd8) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@ Enseignements technologiques transversaux, session 2019 (19ET2D, 4 h, coefficien
 - La première partie (3 h, Q1.1.1 à Q1.4.6) combine transferts thermiques, bilans de production et de consommation, lecture de signaux, décodage d’une trame et dimensionnement d’une cogénération.
 - La seconde (1 h, Q2.1 à Q2.8) compare les matériaux de l’ossature par leurs déformations, leur tenue au feu et leur bilan carbone, puis vérifie la résistance d’une barre de contreventement.
 
-Les calculs de résistance thermique, la conversion de la mesure de température et le bilan de carburant se traitent directement à partir des données. Pour les questions de lecture, rapproche chaque DT de la question et du DR correspondant. Les parties sont indépendantes et la durée conseillée par le sujet permet de réserver la fin de chacune à sa synthèse. Les DR1 à DR6 sont à rendre avec la copie.
+Les calculs de résistance thermique, la conversion de la mesure de température et le bilan de carburant se traitent directement à partir des données. Pour les questions de lecture, rapproche chaque DT de la question et du DR correspondant. Difficulté moyenne : les calculs sont élémentaires, c’est la lecture des documents (organigramme, graphes, trames) qui demande du soin. Longueur : 31 questions pour 4 h. Questions abordables à ne pas laisser passer : Q1.1.3, Q1.2.5, Q1.3.2, Q1.4.1, Q1.4.4, Q2.1 et Q2.7, qui demandent peu de calcul une fois les données repérées. Gestion du temps : le sujet fixe 3 h à la partie 1 et 1 h à la partie 2 ; les deux parties étant indépendantes, leur ordre est libre. Les DR1 à DR6 sont à rendre avec la copie.
 
 Cherche chaque question à partir de ses documents. En cas de blocage, lis une indication, reprends le calcul ou la lecture, puis vérifie ta démarche dans la solution.
 
@@ -155,7 +156,7 @@ $$V_{\mathrm{jour}} = 120\times 11{,}6\,\mathrm{L}$$
 
 $$V_{\mathrm{jour}} = 1\,392\,\mathrm{L}$$
 
-Un litre d’eau liquide a une masse voisine d’un kilogramme, donc le débit journalier correspond à environ $1\,392\,\mathrm{kg}$ d’eau. La même masse passe de l’état solide à l’état liquide. La fusion absorbe de l’énergie à température constante. L’énergie massique $q$ additionne le chauffage de la glace de $-10$ à $0\,^\circ\mathrm{C}$, sa fusion et le chauffage de l’eau de $0$ à $10\,^\circ\mathrm{C}$.
+Un litre d’eau liquide a une masse voisine d’un kilogramme, donc la consommation journalière représente environ $1\,392\,\mathrm{kg}$ d’eau. La même masse passe de l’état solide à l’état liquide. La fusion absorbe de l’énergie à température constante. L’énergie massique $q$ additionne le chauffage de la glace de $-10$ à $0\,^\circ\mathrm{C}$, sa fusion et le chauffage de l’eau de $0$ à $10\,^\circ\mathrm{C}$.
 
 $$q = (5{,}72+92{,}5+11{,}7)\,\mathrm{Wh\,kg^{-1}}$$
 
@@ -197,7 +198,7 @@ Entre les deux périodes de charge, le **−** déjà inscrit correspond à la d
 
 #### Solution
 
-De 15 h à 19 h, l’effectif total augmente et la salle commune atteint 120 occupants vers 18–19 h. Le DR3 présente un pic de consommation proche de 14 kW vers 19 h. L’éclairage, la cuisine et la ventilation de la salle commune contribuent à cette demande.
+De 15 h à 18 h, l’effectif total augmente et la salle commune atteint 120 occupants vers 18–19 h. Le DR3 présente un pic de consommation proche de 14 kW vers 19 h. Les documents n’attribuent pas ce pic à une pièce : l’éclairage, la cuisine et la ventilation de la salle commune en sont des causes plausibles.
 
 En soirée, les occupants passent dans les dortoirs. L’effectif reste de 120 personnes, tandis que la puissance appelée retombe vers 5 à 6 kW. Vers 2–3 h, environ 96 occupants sont de nouveau dans la salle commune et la puissance remonte vers 11 kW. Elle redescend à l’approche de 5 h, au moment où la salle commune se vide et où l’effectif total baisse. **À effectif égal, la répartition entre dortoirs et salle commune modifie la demande électrique.**
 
@@ -475,7 +476,7 @@ Avec la masse journalière nominale, dix journées consomment environ 399 kg et 
 
 #### Solution
 
-Pour une production équivalente d’électricité et de chaleur, le DT10 donne les consommations suivantes. Les intervalles sont comptés en journées entières avec un apport maximal de 400 kg de combustible.
+Pour une production équivalente d’électricité et de chaleur, le DT10 donne les consommations des groupes électrogènes et des chaudières ; la cogénération diesel reprend la masse journalière calculée à la question Q1.4.4. Les intervalles sont comptés en journées entières avec un apport maximal de 400 kg de combustible.
 
 | Solution | Combustible par jour | Intervalle maximal |
 |---|---:|---:|
@@ -573,13 +574,13 @@ $$m = L_0\mu$$
 
 $$m = 3\,000\,\mathrm{kg}$$
 
-À raison de 500 kg par trajet chargé, le nombre de voyages aller-retour vaut
+À raison de 500 kg par voyage aller-retour, le nombre de voyages vaut
 
 $$N = \frac{3\,000}{500}$$
 
 $$N = 6$$
 
-Les émissions sont exprimées dans le DR6 en kg éq. CO₂. Chaque trajet représente 184 kg éq. CO₂. La fabrication de 3 tonnes de lamellé-collé est comptabilisée à −917 kg éq. CO₂ par tonne.
+Les émissions sont exprimées dans le DR6 en kg éq. CO₂. Chaque aller-retour en hélicoptère représente 184 kg éq. CO₂. La fabrication de 3 tonnes de lamellé-collé est comptabilisée à −917 kg éq. CO₂ par tonne.
 
 | Case à compléter sur le DR6 | Bois lamellé-collé |
 |---|---:|

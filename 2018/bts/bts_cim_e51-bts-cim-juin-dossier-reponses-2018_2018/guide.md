@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/80d4c6cd66760c4f7174aea209cf20c6b8caa02b#diff-1221ce62fc3b7ce0bc78a300737316c2098fcee204e860101dec5b12ec695f9f) |
 
 ## Présentation du sujet
 
@@ -12,7 +13,7 @@ La sous-épreuve E51 de conception détaillée et de pré-industrialisation dure
 
 Les quatorze questions passent de la sélection des matériaux à la conception des formes injectées, puis à l’outillage, aux conditions de coupe et à la comparaison des coûts. Les repères DR, TD et DT désignent respectivement les documents-réponses, le travail demandé et le dossier technique de la session. Repérer d’abord dans DT5 l’emplacement des quatre géométries étudiées et dans TD3 les modifications imposées à la version plastique. Réserver le plus de temps aux vues de l’étude 2 et aux coupes du montage. Les calculs des études 5 et 6 peuvent être menés indépendamment des croquis.
 
-Chercher chaque question sur son DR. En cas de blocage, ouvrir une indication et reprendre le dessin ou le calcul avant de lire la solution. Les schémas de la correction indiquent les reports à effectuer sur les planches d’origine.
+Chercher chaque question sur son DR. En cas de blocage, ouvrir une indication et reprendre le dessin ou le calcul avant de lire la solution. Les tableaux et schémas de la correction indiquent les reports à effectuer sur les planches d’origine.
 
 ## Étude 1 — Choix d’un matériau pour chacune des versions métallique et plastique
 
@@ -138,7 +139,7 @@ Sur la vue de face, tracer les cercles des portées libres et le profil non circ
 > Associer les formes à leurs fonctions dans DT5. Pour la petite fixation, choisir un diamètre du tableau DT16 et identifier les cotes qui en dépendent.
 
 > [!INDICATION]
-> Sur DR5, commencer par la vue en plan. Suivre la trace A–A pour repérer le fût de vis à couper et préserver la surface qui guidera la molette.
+> Sur DR5, commencer par la vue en plan. Suivre la trace A–A pour repérer le fût de vis à figurer en coupe et préserver la surface qui guidera la molette.
 
 #### Solution
 
@@ -413,7 +414,7 @@ Coût (k€)
                                  Nombre de pièces (milliers)
 ```
 
-La droite S part de l’origine et monte plus vite. Elle croise A vers **17 100 pièces**, pour un coût proche de **429 000 €**.
+La droite S part de l’origine et monte plus vite. Elle croise A vers **17 143 pièces**, pour un coût proche de **429 000 €**.
 
 > [!METHODE]
 > Une droite est déterminée par deux points. Utiliser un troisième point du tableau pour contrôler le tracé. Le procédé 5 axes doit commencer à 120 k€ puis monter de 18 k€ par millier de pièces. Le procédé classique doit monter de 25 k€ par millier de pièces. Les deux droites se coupent à un volume positif puisque le procédé qui part le plus haut a la pente la plus faible.

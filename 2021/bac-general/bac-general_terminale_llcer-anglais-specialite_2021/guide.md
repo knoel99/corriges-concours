@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/77eb74b4793b0aea40f965c636ef80a7e24b02a0#diff-94ecc4ada6497b8cc377fe4ecaeed3db8334b209b311be26873ee86b3cbecf6e) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ La légende identifie une huile sur toile et indique que Charnine, artiste fran�
 
 L’homme occupe deux emplois et économise pour faire venir Mamacita et le petit garçon. L’épisode du taxi donne à son arrivée une forte présence sensorielle grâce aux couleurs, au parfum, aux répétitions et à la surprise de la voix qui raconte. Mamacita disparaît ensuite de la rue. Les voisins avancent plusieurs explications et la voix narrative suppose qu’elle craint de parler anglais. Les quelques mots qu’elle connaît l’aident surtout à faire face aux visites. L’anecdote du père, qui a mangé le même plat pendant trois mois faute de vocabulaire, montre qu’une restriction de ce genre peut évoluer.
 
-La photographie de la maison rose et les chansons de la radio espagnole font vivre le pays quitté dans l’appartement. La peinture des murs recrée la couleur et laisse entier le manque. Le dialogue fait entendre deux usages de *home*. L’homme affirme qu’ils sont chez eux là où ils vivent désormais. Pour Mamacita, la maison de la photographie reste le lieu du retour désiré. Dans la dernière scène, la publicité chantée en anglais par son enfant rend ce conflit de langue intime.
+La photographie de la maison rose et les chansons de la radio espagnole font vivre le pays quitté dans l’appartement. La peinture des murs recrée la couleur et laisse entier le manque. Le texte fait entendre deux usages de *home*. L’homme affirme qu’ils sont chez eux là où ils vivent désormais. Pour Mamacita, la maison de la photographie reste le lieu du retour désiré. Dans la dernière scène, la publicité chantée en anglais par son enfant rend ce conflit de langue intime.
 
 ### Document C — Chang-Rae Lee, *Gesture Life*, 1999
 
@@ -167,7 +168,7 @@ La légende précise que Roberta Breitmore est un personnage fictif créé par L
 
 #### Solution
 
-La locutrice mentionne d’abord la surprise d’autres femmes et le gabarit du mannequin, puis décrit l’attention des hommes. Leur fascination revient dans deux strophes et la comparaison avec les abeilles souligne la manière dont elle les voit à son tour. Elle énumère ses traits physiques en les associant à des mouvements, du pas à l’ondulation de la taille, et à des perceptions comme le bruit des talons. Ces listes et le rythme du refrain impriment une allure à la voix. Le mystère intérieur demeure hors d’atteinte des hommes qui l’observent. À la fin, la locutrice s’adresse directement à un *you* et l’invite à partager la fierté que signale sa tête haute.
+La locutrice mentionne d’abord l’interrogation d’autres femmes sur son secret et le gabarit du mannequin, puis décrit l’attention des hommes. Leur fascination revient dans deux strophes et la comparaison avec les abeilles souligne la manière dont elle les voit à son tour. Elle énumère ses traits physiques en les associant à des mouvements, du pas à l’ondulation de la taille, et à des perceptions comme le bruit des talons. Ces listes et le rythme du refrain impriment une allure à la voix. Le mystère intérieur demeure hors d’atteinte des hommes qui l’observent. À la fin, la locutrice s’adresse directement à un *you* et l’invite à partager la fierté que signale sa tête haute.
 
 ## Problématique
 

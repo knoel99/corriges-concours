@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/03008b65216947723db101324ffa7c5c2825d065#diff-38b2da46b558e359b310b3aec83b669bf2d880e0e49bbfc172e380e4299e6586) |
 
 ## Présentation du sujet
 
@@ -354,7 +355,7 @@ Sur le module d’entrées, raccorder l’alimentation 24 V aux bornes 17 (+24 V
 
 Les impulsions marquent les franchissements de 3 vers 1. Le premier appui avant dure seulement $0{,}20\ \mathrm{s}$, de sorte que la sortie avant reste à 0. La sortie arrière est active de $1{,}60$ à $2{,}30\ \mathrm{s}$ en manuel.
 
-Le tracé prérempli redémarre le comptage à l’entrée de X3. Le listing DT12 maintient l’entrée du TON à 1 lors du passage de X2 à X3. Avec ce seul listing, le comptage se poursuit et les fins de X3 interviendraient vers $0{,}80\ \mathrm{s}$, puis dès le passage par X3 à $2{,}30\ \mathrm{s}$ à un cycle automate près.
+Le tracé prérempli redémarre le comptage à l’entrée de X3. Le listing DT12 maintient l’entrée du TON à 1 lors du passage de X2 à X3. Si l’on suit seulement le listing, sans repartir de zéro, X3 s’achève dès $0{,}80\ \mathrm{s}$ ; au second passage à $2{,}30\ \mathrm{s}$, %TM0.Q est déjà à 1 et X3 ne dure qu’un cycle automate.
 
 ### Q26
 

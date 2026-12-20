@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/18d24641bada09845f33cfec07a9c974920295e2#diff-2e61d871a7e42efe450dae1af18529f25ba2fca5d3babdb0799a13265cd30d48) |
 
 ## Présentation du sujet
 
@@ -306,17 +307,17 @@ $$\boxed{\theta_{\mathrm{edc}} = 43\,^\circ\mathrm{C}}$$
 
 La contenance de $90\,\mathrm{L}$ du DT3 correspond à $90\,\mathrm{kg}$ d’eau. L’eau passe de $23$ à $43\,^\circ\mathrm{C}$.
 
-$$Q_E = m_{\mathrm{eau}}\,C_{\mathrm{eau}}\,(\theta_{\mathrm{edc}}-\theta_{\mathrm{retour}})$$
-
-$$Q_E = 90 \times 4\,185 \times (43-23)\,\mathrm{J}$$
-
-$$\boxed{Q_E = 7\,533\,000\,\mathrm{J}}$$
-
 La conversion du volume précède le bilan de chaleur.
 
 $$V_{\mathrm{eau}} = 0{,}090\,\mathrm{m^3}$$
 
 $$m_{\mathrm{eau}} = \rho_{\mathrm{eau}}\,V_{\mathrm{eau}}$$
+
+$$Q_E = m_{\mathrm{eau}}\,C_{\mathrm{eau}}\,(\theta_{\mathrm{edc}}-\theta_{\mathrm{retour}})$$
+
+$$Q_E = 90 \times 4\,185 \times (43-23)\,\mathrm{J}$$
+
+$$\boxed{Q_E = 7\,533\,000\,\mathrm{J}}$$
 
 La température du retour est celle de l’eau à réchauffer. L’écart de $20\,^\circ\mathrm{C}$ s’applique aux $90\,\mathrm{kg}$ de la contenance de la chaudière dans le modèle étudié.
 
@@ -415,21 +416,21 @@ Il y a $30$ créneaux de $20\,\mathrm s$ sur dix minutes. Un temps cumulé de mi
 
 #### Solution
 
-À $\lambda_{\mathrm{réf}}=1{,}3$, le DT9 donne **$A/G \approx 7{,}7$**. Pour $75\,\mathrm g$ de granulés, soit $0{,}075\,\mathrm{kg}$, on obtient
+À $\lambda_{\mathrm{réf}}=1{,}3$, le DT9 donne **$A/G \approx 7{,}8$** (la droite du DT9 suit $A/G \approx 6\lambda$). Pour $75\,\mathrm g$ de granulés, soit $0{,}075\,\mathrm{kg}$, on obtient
 
 $$m_{\mathrm{air}} = \frac{A}{G}\,m_{\text{granulés}}$$
 
-$$m_{\mathrm{air}} \approx 7{,}7 \times 0{,}075\,\mathrm{kg}$$
+$$m_{\mathrm{air}} \approx 7{,}8 \times 0{,}075\,\mathrm{kg}$$
 
-$$\boxed{m_{\mathrm{air}} \approx 0{,}58\,\mathrm{kg}}$$
+$$\boxed{m_{\mathrm{air}} \approx 0{,}585\,\mathrm{kg}}$$
 
 Le volume d’air correspondant est donné par
 
 $$V_{\mathrm{air}} = \frac{m_{\mathrm{air}}}{\rho_{\mathrm{air}}}$$
 
-$$V_{\mathrm{air}} \approx \frac{0{,}5775}{1{,}204}\,\mathrm{m^3}$$
+$$V_{\mathrm{air}} \approx \frac{0{,}585}{1{,}204}\,\mathrm{m^3}$$
 
-$$\boxed{V_{\mathrm{air}} \approx 0{,}48\,\mathrm{m^3}}$$
+$$\boxed{V_{\mathrm{air}} \approx 0{,}486\,\mathrm{m^3}}$$
 
 > [!METHODE]
 > Le rapport $A/G$ est sans dimension lorsque les deux masses sont dans la même unité. La Q4.8 fixe une dose de $75\,\mathrm g$ pour son propre point de fonctionnement. Avec la masse volumique de l’air en $\mathrm{kg\,m^{-3}}$, le passage par les kilogrammes donne directement un volume en $\mathrm{m^3}$.
@@ -445,9 +446,9 @@ Le débit horaire s’obtient en rapportant ce volume à un cycle de $20\,\mathr
 
 $$D_{\mathrm{air}} = \frac{V_{\mathrm{air}}}{t_{\mathrm{cycle}}}$$
 
-$$D_{\mathrm{air}} \approx \frac{0{,}480}{20/3\,600}\,\mathrm{m^3\,h^{-1}}$$
+$$D_{\mathrm{air}} \approx \frac{0{,}486}{20/3\,600}\,\mathrm{m^3\,h^{-1}}$$
 
-$$\boxed{D_{\mathrm{air}} \approx 86\,\mathrm{m^3\,h^{-1}}}$$
+$$\boxed{D_{\mathrm{air}} \approx 87\,\mathrm{m^3\,h^{-1}}}$$
 
 Le maximum indiqué par le DT3 est $290\,\mathrm{m^3\,h^{-1}}$. **Le moto-ventilateur peut fournir le débit demandé.**
 

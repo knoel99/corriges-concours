@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cd9fae5382b9ba158db45a0bac62c268768ead08#diff-30d65b506820235607c736ab0eb8b127f2cba6fbdbae52c5ee45ae9e595f53f8) |
 
 ## Présentation du sujet
 
 L’épreuve 18ET2DNC3 d’enseignements technologiques transversaux dure 4 heures et est de coefficient 8. La calculatrice est autorisée. Les 28 questions portent sur le tramway de Reims et sont réparties en deux parties indépendantes.
 
-- **Partie 1 · 3 heures.** Les deux premières questions exploitent le diagramme des usages et le dossier de presse. Viennent ensuite le bilan d’énergie d’un trajet, les émissions associées et la chaîne de traction. La fin de la partie suit l’information du capteur de température jusqu’à la supervision.
+- **Partie 1 · 3 heures.** Les deux premières questions exploitent le diagramme des cas d’utilisation et le dossier de presse. Viennent ensuite le bilan d’énergie d’un trajet, les émissions associées et la chaîne de traction. La fin de la partie suit l’information du capteur de température jusqu’à la supervision.
 - **Partie 2 · 1 heure.** Le poids d’une portée de caténaire sert à modéliser son action sur le bras. Les directions et les intensités des efforts se déterminent par statique graphique, puis la contrainte simulée dans le rétreint est comparée à la limite élastique.
 
 Les questions de lecture et de conversion donnent des points d’appui rapides (1.3, 1.13, 1.14, 1.17, 2.1 et 2.6). Réserver du temps aux tracés du DR3 et du DR4, où il faut placer chaque palier ou chaque vecteur à la bonne position. Pour les deux exercices du DR3, les repères 1.19 et 1.21 imprimés sur la planche correspondent aux questions 1.16 et 1.18 du dossier sujet.
@@ -360,7 +361,7 @@ Les ajouts suivent les bits d’origine 7 et 14. Ils occupent les cases 8 et 16 
 **Trame à reporter** — 1 0 1 1 1 1 1 **0** 1 1 0 0 0 0 0 **1** 0 1 1 1 1 0 1
 
 > [!PIEGE]
-> Les positions se décalent à chaque ajout. Le bit de bourrage occupe une nouvelle case, ce qui conserve le cinquième bit identique et décale les bits suivants.
+> Les positions se décalent à chaque ajout. Le bit de bourrage s’insère après le cinquième bit identique, sans le remplacer, et décale d’une case les bits suivants.
 
 ### Q1.19
 
@@ -382,7 +383,7 @@ La supervision bénéficie d’une transmission différentielle, qui réduit l�
 
 - **Service et cadre de vie.** La rame de 160 places à plancher plat constitue une offre de capacité accrue sur un itinéraire où la ligne de bus H était saturée. L’exploitation s’accompagne d’aménagements urbains, d’une desserte renforcée et des retombées économiques attendues dans le DT3.
 - **Énergie et environnement.** Le trajet type consomme environ 5,82 kWh nets après récupération au freinage, pour environ 0,40 kg d’équivalent CO₂ lié à la production d’électricité. L’estimation de 53 g par kilomètre et par passager place le tramway sous les valeurs du bus et des voitures du graphique. La traction électrique évite les émissions d’échappement le long de la ligne.
-- **Motorisation.** Quatre moteurs permettent de fournir les 80 kN de démarrage à l’adhérence minimale retenue. Au palier, le rendement moteur-réducteur d’environ 79 % est supérieur à celui de la chaîne du bus donnée dans le sujet.
+- **Motorisation.** Quatre moteurs permettent de fournir les 80 kN de démarrage à l’adhérence minimale retenue. Le rendement moteur-réducteur d’environ 79 % est supérieur à celui de la chaîne du bus donnée dans le sujet, sur des périmètres différents (cf. Q1.12).
 - **Information de sécurité.** Les capteurs et les cartes envoient les mesures à la supervision. Le bus différentiel et le bourrage contribuent à la fiabilité de ce transport d’information.
 
 ## Partie 2 — Ligne de contact pour l’alimentation en énergie
@@ -506,7 +507,7 @@ Le DT9 donne $203\,943\,000\ \mathrm{N/m^2}$ pour la limite élastique, soit $20
 
 $$s=\frac{R_e}{\sigma_{\max}}$$
 
-$$s\approx\frac{203{,}943}{26{,}257598}$$
+$$s\approx\frac{203{,}943}{26{,}257\,598}$$
 
 $$\boxed{s\approx 7{,}77}$$
 

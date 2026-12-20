@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f5291451ff71358ffcf96791a11b5a42ca020c9d#diff-fba9339ca5f98a20ec0986f186b1f4684f2bd9e0ae4ed121834b3dc24abd4f51) |
 
 ## Présentation du sujet
 
@@ -212,7 +213,7 @@ $$\boxed{G_T(t)=\mathbb P(T=0)+g(at^2)\qquad(-1\le t\le1)}$$
 
 #### Solution
 
-Pour $p\ne1/2$, on a $a<1/4$. La série entière en $t$ obtenue en Q10 est absolument convergente dès que $a|t|^2<1/4$. Cela inclut un intervalle ouvert de rayon $1/(2\sqrt a)$ **strictement supérieur à $1$**.
+Pour $p\ne1/2$, on a $a<1/4$. Par Q9, $\sum C_nx^n$ converge absolument pour $|x|\le1/4$. La série entière en $t$ obtenue en Q10 est donc absolument convergente dès que $a|t|^2\le1/4$. Cela inclut un intervalle ouvert de rayon $1/(2\sqrt a)$ **strictement supérieur à $1$**.
 
 Rappelons qu'une série entière se dérive terme à terme à l'intérieur de son intervalle de convergence. Sa série dérivée converge donc ici en $t=1$. On obtient
 

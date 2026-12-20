@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Corrigé — sti2d polynesie septembre 2018 2018 · Corrigé
+# Bac technologique STI2D — Corrigé — Polynésie, septembre 2018 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/254620d004504512b92d0c176d0d905688342026#diff-573c4ffd96599473e9615049cc5f054b312adb746b92260054a2339ad2673517) |
 
 ## Présentation du sujet
 
@@ -16,7 +17,7 @@ L’épreuve d’enseignements technologiques transversaux 18ET2D dure quatre he
 
 #### Solution
 
-Le maximum de consommation annuelle lu sur le DT1 est de **513,1 TWh en 2010**. L’énergie totale produite représentée dans le même document vaut
+Sur les dix dernières années du DT1 (2005 à 2014), le maximum de consommation annuelle est de **513,1 TWh en 2010**. L’énergie totale produite représentée dans le même document vaut
 
 $$
 E_{\mathrm{prod}}=(415{,}9+27{,}0+68{,}2+17{,}0+5{,}9+6{,}6)\ \mathrm{TWh}.
@@ -44,7 +45,7 @@ $$
 \frac{91{,}1+6{,}6}{540{,}6}\times100\ \%\approx18{,}1\ \%.
 $$
 
-**La part renouvelable reste inférieure à la cible de 23 % dans les deux cas.**
+**La transition énergétique n’est donc pas respectée : la part renouvelable reste inférieure à la cible de 23 % dans les deux cas.**
 
 ### Q1.3
 
@@ -235,14 +236,15 @@ $$
 t=100\ \%\times\frac{E_{\mathrm{produite}}}{E_{\text{consommée}}}.
 $$
 
-| Nombre d’hydroliennes | Énergie imprimée au DR2 (kWh) | Part calculée |
-| ---: | ---: | ---: |
+| Nombre d’hydroliennes | Énergie (kWh) | Part calculée |
+| --- | ---: | ---: |
 | 1 | 16 995 | **20,12 %** |
 | 2 | 33 990 | **40,24 %** |
 | 4 | 67 980 | **80,48 %** |
-| 6 | 135 960 | **160,95 %** |
+| 6, valeur imprimée au DR2 | 135 960 | 160,95 % |
+| 6, six productions unitaires (retenu) | 101 970 | **120,72 %** |
 
-La dernière énergie imprimée vaut huit fois la production unitaire. En conservant l’hypothèse de productions unitaires identiques, six machines produiraient **101 970 kWh**, soit **120,72 %** de la consommation moyenne.
+La dernière énergie imprimée vaut huit fois la production unitaire, ce qui semble être une erreur de l’énoncé. En conservant l’hypothèse de productions unitaires identiques, six machines produiraient **101 970 kWh**, soit **120,72 %** de la consommation moyenne : c’est ce pourcentage qu’il faut reporter sur le DR2.
 
 ### Q2.2.5
 
@@ -273,7 +275,7 @@ Surligner sur le DR2 **la courbe orange en tirets et points des quatre hydrolien
 | 9 h | ≈ 4 000 | ≈ 3 100 | ≈ +900 | **0** |
 | 11 h | ≈ 3 400 | ≈ 4 000 | ≈ −600 | **≈ 600** |
 
-**Les groupes couvrent le déficit instantané.** Sans stockage électrique, un excédent ne peut couvrir un déficit ultérieur. Il peut être valorisé sur place, par exemple pour chauffer de l’eau, ou la production peut être limitée.
+**Les groupes couvrent le déficit instantané : l’hydrolienne et les groupes sont complémentaires, leur somme devant couvrir la consommation à chaque instant.** Sans stockage électrique, un excédent ne peut couvrir un déficit ultérieur. Il peut être valorisé sur place, par exemple pour chauffer de l’eau, ou la production peut être limitée.
 
 **Partie 2.3 — Assurer l’ancrage de l’hydrolienne**
 
@@ -293,7 +295,7 @@ Les signes lus dans le DT5 correspondent à des forces dirigées vers le bas.
 
 #### Solution
 
-L’effort d’appui est minimal pour chacun des deux pieds avant. Cela donne la plus petite empreinte et, puisque la courbe du DR3 est croissante, le plus faible enfoncement. Avec une résistance du sol de $25\ \mathrm{MPa}$,
+L’effort d’appui est minimal pour chacun des deux pieds avant. Cela donne la plus petite empreinte et, puisque la courbe du DR3 est croissante, le plus faible enfoncement, ce qui en fait le cas le plus défavorable pour l’accroche. Avec une résistance du sol de $25\ \mathrm{MPa}$,
 
 $$
 S=\frac{|F_z|}{R_{\mathrm{sol}}}.
@@ -427,7 +429,7 @@ $$
 
 #### Solution
 
-Le levage étudié a lieu à l’extérieur. La charge limite de travail à exiger par élingue se calcule avec le coefficient 3.
+Le levage se fait à terre, donc en extérieur. La charge limite de travail à exiger par élingue se calcule avec le coefficient 3.
 
 $$
 F_{\text{exigée}}=3F_{\text{élingue}}.

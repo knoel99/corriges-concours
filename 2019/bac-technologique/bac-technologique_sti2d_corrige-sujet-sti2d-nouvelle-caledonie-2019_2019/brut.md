@@ -1,10 +1,11 @@
-# Bac technologique STI2D — corrige sujet sti2d nouvelle caledonie 2019 2019 · Corrigé
+# Bac technologique STI2D — Romanche-Gavet - Nouvelle-Calédonie 2019 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3614a01afa876a9f3713ad53a599b7c41c8f861c#diff-abfbec1122ba9ce2e6d55640a456f7e7a9e200ce5823ba41a16b8e29b973e00d) |
 
 ## Présentation du sujet
 
@@ -45,6 +46,8 @@ Le barrage interrompt la remontée des poissons. Une passe leur permet de franch
 | Coût | +1 | +1 | −1 | −2 |
 | Espace occupé | +1 | +1 | +2 | −1 |
 | **Total** | **4** | **2** | **1** | **1** |
+
+Les valeurs +2 (espace occupé par les écluses) et −2 (coût de la rivière artificielle) sont déjà imprimées sur le DR1. Elles sortent de la règle ±1 : on les garde telles quelles dans le total.
 
 Les quatre solutions permettent le passage de poissons migrants. Les ralentisseurs conviennent surtout aux grands poissons. La rivière artificielle s’intègre le mieux au paysage, mais sa faible pente exige un long chenal.
 
@@ -196,7 +199,7 @@ E_{\mathrm{mois}} &= P_{\text{élec}}\,\Delta t\\
 \end{aligned}
 $$
 
-Les deux cases communes du DR3 indiquent 273 m de chute et un rendement de 0,866. Pour les huit mois hors pleine charge, on conserve les données imprimées. Certaines puissances s’écartent du calcul à rendement constant. Ainsi, en janvier, le tableau indique 29,83 MW pour 34,82 MW hydrauliques, soit environ 85,7 %.
+Les deux cases communes du DR3 indiquent 273 m de chute et un rendement de 0,866. Pour les huit mois hors pleine charge, on conserve les données imprimées. Les huit puissances imprimées s’écartent toutes du calcul à rendement constant : en janvier, le tableau indique 29,83 MW pour 34,82 MW hydrauliques, soit environ 85,7 %. À l’arrondi près, les huit mois imprimés suivent tous un rapport voisin de 0,857, et non de 0,866 ; l’énoncé n’en donne pas la cause.
 
 | Mois | Débit turbiné (m³/s) | Puissance hydraulique (MW) | Puissance électrique (MW) | Énergie électrique (MWh) |
 |---|---:|---:|---:|---:|
@@ -227,7 +230,7 @@ $$
 
 #### Solution
 
-Le rendement à plein débit atteint **86,6 %**. La production annuelle passe de 405 à 566 GWh environ, soit **161 GWh de plus (+39,8 %)**. Le rendement antérieur reste inconnu faute de bilan hydraulique.
+Le rendement à plein débit atteint **86,6 %**. La production annuelle passe de 405 à 566 GWh environ, soit **161 GWh de plus (+39,8 %)**. La nouvelle centrale produit donc nettement plus, grâce à son débit de 41 m³/s sous 273 m de chute et à son rendement global. Le rendement de l’ancienne installation reste inconnu faute de bilan hydraulique.
 
 ## Étude 3 — Comment réguler le débit d’eau dans la turbine pour optimiser la production d’électricité ?
 
@@ -394,7 +397,7 @@ $$
 
 #### Solution
 
-Le pas angulaire de **0,044°** est inférieur à 0,5°. En prenant 20 ms comme délai maximal, les **17,28 ms** de transmission des dix valeurs laissent une marge de **2,72 ms**. **Les deux critères sont satisfaits dans le modèle de trame fourni.**
+Le pas angulaire de **0,044°** est inférieur à 0,5°. Le cahier des charges écrit « temps minimum » : seule une borne supérieure a un sens ici. En prenant 20 ms comme délai maximal, les **17,28 ms** de transmission des dix valeurs laissent une marge de **2,72 ms**. **Les deux critères sont satisfaits dans le modèle de trame fourni.**
 
 ## Partie 2 — Les vérins choisis sont-ils correctement dimensionnés ?
 
@@ -443,7 +446,7 @@ $$\vec F_C+\vec F_B+\vec F_A=\vec 0.$$
 | Réaction en A | Vers la droite et le bas | 6,4 cm | **640 kN** |
 | Traction en B | Vers le haut et la gauche | 2,3 cm | **230 kN** |
 
-La réaction en A compense à la fois la poussée de l’eau et la composante horizontale de la traction en B. **Sa norme dépasse donc 567 kN.** À la précision du tracé, les deux intensités de 643 kN et 227 kN se rapportent respectivement à A et à B.
+La réaction en A compense à la fois la poussée de l’eau et la composante horizontale de la traction en B. **Sa norme dépasse donc 567 kN.** À la précision du tracé, les deux intensités de 643 kN et 227 kN se rapportent respectivement à A et à B : les cases imprimées du DR5 corrigé les intervertissent, car la réaction en A doit à elle seule dépasser 567 kN, ce que 227 kN ne peut pas fournir.
 
 ### Q2.4
 

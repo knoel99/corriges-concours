@@ -5,10 +5,11 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d6d5d379070797cdaa6004e35bd2262d8b55455#diff-9f3e02403f891ffea0cbe012de280b008fe6dc18720d0fe55c55bab7ca133342) |
 
 ## Présentation du sujet
 
-Le **4 mai 2021**, les candidats de la voie technologique disposent de **3 heures** pour contracter un seul texte de Georges Gusdorf (sujet 303, HEC Paris). La consigne fixe la longueur à **400 mots** avec une tolérance de **5 %**, soit **380 à 420 mots**, bornes incluses. La copie, entièrement rédigée et impersonnelle, doit porter un repère **tous les 50 mots** et indiquer le total exact à la fin. L’épreuve se déroule sans document, calculatrice ni matériel électronique.
+Le **4 mai 2021**, de 14 h à 17 h, les candidats des quatre options de la BCE (scientifique, économique, technologique, littéraire) disposent de **3 heures** pour contracter un seul texte de Georges Gusdorf (sujet 303, HEC Paris). La consigne fixe la longueur à **400 mots** avec une tolérance de **5 %**, soit **380 à 420 mots**, bornes incluses. La copie, entièrement rédigée et impersonnelle, doit porter un repère **tous les 50 mots** et indiquer le total exact à la fin. L’épreuve se déroule sans document, calculatrice ni matériel électronique.
 
 Comment résumer un plaidoyer pour le dialogue où les élèves ne disent presque rien ? Pour le comprendre, suivons ce qui se passe avant même que le cours commence. Le plan en trois mouvements proposé ici est un découpage possible. La problématique et les titres servent à préparer la copie. Lus à la suite, les trois passages rédigés dans les solutions forment la contraction complète.
 
@@ -64,12 +65,12 @@ Les pages indiquées sont celles du sujet. Les deux changements de mouvement cor
 
 #### Solution
 
-- **I.1 — Pousser une hypothèse à sa limite.** Le manuel corrigé, la radio et l’enregistrement ont la même fonction dans le raisonnement. Un seul exemple suffit. Le conditionnel et l’exclamation conservent l’ironie du calcul financier.
+- **I.1 — Pousser une hypothèse à sa limite.** Le manuel corrigé, la radio et l’enregistrement ont la même fonction dans le raisonnement. Un seul exemple suffit. Le « si » et le conditionnel gardent l’ironie du calcul financier, sans exclamation : la contraction reste neutre dans sa forme.
 - **I.2 — Inverser l’expérience.** On peut imaginer un enfant qui saurait tout son manuel sans avoir été éduqué. Or, à midi, le nouvel écolier a vécu une transformation décisive sans avoir acquis de savoir. Le mot *inversement* relie les deux expériences. L’émotion de l’enfant, le soulagement des parents et les habitudes du maître expliquent pourquoi cette initiation passe inaperçue.
 
 **Rédaction possible en 114 mots**
 
-Enseigner, c’est d’abord dialoguer. Si, comme le laissent croire tant de pédagogues, il suffisait que le maître expose sa leçon et que l’élève la récite fidèlement, quelle économie ! Un seul professeur, enregistré une fois pour toutes, instruirait chez eux tous les enfants du pays, génération après génération. // (50) Certes, les examens récompensent la récitation et les diplômes ont leur prix. Pourtant, apprendre tout un manuel en dormant abolirait l’éducation.
+Enseigner, c’est d’abord dialoguer. Si, comme le laissent croire tant de pédagogues, il suffisait que le maître expose sa leçon et que l’élève la récite fidèlement, l’économie serait considérable. Un seul professeur, enregistré une fois pour toutes, instruirait tous les enfants du pays, génération après génération. // (50) Certes, les examens récompensent la récitation et les diplômes ont leur prix. Pourtant, apprendre tout un manuel en dormant abolirait l’éducation.
 
 Inversement, après sa première matinée de classe, l’enfant, sans avoir rien appris, a changé pour toujours. Privé du refuge familial, il se découvre en découvrant les autres. // (100) Cette initiation, que la routine voue bientôt à l’oubli, préfigure toute l’éducation.
 
@@ -112,7 +113,7 @@ Tel l’officier donnant son premier ordre, le maître, seul face au nombre, doi
 
 **Rédaction possible en 150 mots**
 
-Mais enseigner exige davantage. La classe, même silencieuse, participe à la parole du maître. L’orateur séduit des adultes libres de le contredire. Le maître doit former des enfants qui lui prêtent l’infaillibilité jadis reconnue à leurs parents. Comment avouer ses limites sans déchoir quand on incarne la vérité ? // (300)
+Mais enseigner exige davantage. La classe, même silencieuse, participe à la parole du maître. L’orateur séduit des adultes libres de le contredire. Le maître doit former des enfants qui lui prêtent l’infaillibilité jadis reconnue à leurs parents. Il ne peut avouer ses limites sans déchoir, incarnant la vérité. // (300)
 
 En se levant, les élèves rendent hommage à la sagesse et à la culture que représente tout maître, même médiocre. De la maternelle à l’université, chaque leçon ravive cette attente d’humanité qu’aucune ne comble.
 

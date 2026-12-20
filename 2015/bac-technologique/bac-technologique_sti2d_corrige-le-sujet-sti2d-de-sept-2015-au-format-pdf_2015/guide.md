@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4ee851ea3bf26e81c8c79d9df1514b07f490a66e#diff-ef84b69768718bfa9c92a35044304446ed187632ee008c6b92d27494ea072b19) |
 
 ## Présentation du sujet
 
@@ -81,7 +82,7 @@ Pour un diamètre $d$ de 0,375 m, la section est
 
 $$S=\frac{\pi d^2}{4}$$
 
-Sa valeur est d’environ 0,11045 m². Le DT3 donne 81 % pour le collecteur, 91 % pour le diffuseur rond et 98 % pour le convoyeur court. Le flux transmis vaut
+Sa valeur est d’environ 0,11045 m². Le DT3 donne 81 % pour le collecteur, 91 % pour le diffuseur rond et 98 % pour un convoyeur de 0,60 à 1,20 m (les trois lignes correspondantes du DT3 donnent 98 % pour 375 mm). Le flux transmis vaut
 
 $$F_t=E_{\mathrm{ext}}\,S\,T_1\,T_2\,\eta$$
 
@@ -124,9 +125,9 @@ La figure 2 du DT1 montre que la zone du séjour qui était la plus sombre attei
 
 $$\Delta E = (51-34)\ \mathrm{kWh}$$
 
-**L’économie annuelle est de 17 kWh**, soit environ un tiers de la consommation d’éclairage initiale. La durée d’éclairage artificiel baisse de 687 h et la durée de confort augmente de 423 h. La lumière est captée en toiture, ce qui préserve l’absence d’ouverture côté rue dans le séjour.
+**L’économie annuelle est de 17 kWh**, soit environ un tiers de la consommation d’éclairage initiale. La durée d’éclairage artificiel baisse de 687 h et la durée de confort augmente de 423 h. Les cases mensuelles de consommation des DT4 et DT5 totalisent 45 et 27 kWh, et non 51 et 34 kWh comme les cases annuelles : l’économie de 17 kWh retient ces dernières, la somme mensuelle donnerait 18 kWh. La lumière est captée en toiture, ce qui préserve l’absence d’ouverture côté rue dans le séjour.
 
-## Partie 2 — Le chauffe-eau solaire individuel (CESI) – Atlantic Solerio
+## Partie 2 — Le chauffe-eau solaire individuel (CESI)
 
 L’étude suit le trajet de l’énergie depuis les capteurs jusqu’aux usages. Après le bilan solaire et la comparaison économique, elle porte sur le stockage dans le ballon, puis sur la commande du circulateur.
 
@@ -212,7 +213,7 @@ $$\boxed{E_{\mathrm{inst}}\approx5{,}42\ \mathrm{kWh\,j^{-1}}}$$
 
 La puissance moyenne sur 24 h est d’environ **226 W**, obtenue en divisant 5,42 kWh par 24 h. Les données fournissent un bilan journalier.
 
-Les coefficients lus sur les abaques restent approximatifs. Le facteur d’un demi est fourni par l’énoncé et fait déjà partie de l’estimation de l’énergie récupérée.
+Les coefficients lus sur les abaques restent approximatifs. Le facteur 1/2 vient directement de la formule donnée par l’énoncé : il n’est pas lu sur un abaque.
 
 > [!PIEGE]
 > La surface extérieure du panneau vaut 2,30 m², alors que sa surface utile d’entrée vaut 2,00 m². Les unités se simplifient par multiplication par la surface utile et donnent des kWh par jour. Une puissance moyenne suppose de préciser la durée retenue.
@@ -318,7 +319,7 @@ Sur l’axe du DR3, 2012 correspond à la première année comptabilisée. Place
 
 Le coût du chauffe-eau électrique classique est donné par
 
-$$C_{\mathrm{élec}}(x)=950+359{,}32x$$
+$$C_{\text{élec}}(x)=950+359{,}32x$$
 
 Le surcoût initial de 1 550 € est compensé par une économie annuelle de 252,20 €, soit au bout d’environ **6,15 ans**. Sur le DR3, le CESI à appoint électrique devient moins coûteux vers **2018** que le chauffe-eau électrique classique et vers **2027** que le chauffe-eau au gaz. La droite du CESI à appoint gaz a une pente plus faible, de 57,68 €/an. Elle passe sous celle du CESI électrique vers **2021–2022**, selon la lecture du graphique.
 
@@ -341,7 +342,7 @@ Sur les deux graphiques du DT8, les barres correspondant à l’**utilisation** 
 
 #### Solution
 
-Le solaire réduit la dépense annuelle d’énergie et permet au CESI électrique de devenir moins coûteux que les deux chauffe-eau classiques dans le scénario du DT7. L’investissement initial est plus élevé, un appoint reste nécessaire une partie de l’année et le CESI à appoint gaz devient moins coûteux à long terme.
+Le solaire réduit la dépense annuelle d’énergie et permet au CESI électrique de devenir moins coûteux que le chauffe-eau électrique à partir de 2018 et que le chauffe-eau gaz à partir de 2027, dans le scénario du DT7. L’investissement initial est plus élevé, un appoint reste nécessaire une partie de l’année et le CESI à appoint gaz devient moins coûteux à long terme.
 
 Dans la comparaison du DT8, le CESI électrique présente **les plus faibles émissions de CO₂ équivalent**. En consommation d’énergie primaire non renouvelable, il se classe **troisième sur quatre**, devant le chauffe-eau électrique classique, derrière les deux solutions au gaz.
 
@@ -483,7 +484,7 @@ Pour une même durée de marche, le régime minimal consomme **45 % d’énergie
 
 #### Solution
 
-Le transfert peut aussi se faire **du ballon vers le capteur**. En situation de fort ensoleillement, la pompe peut d’abord évacuer la chaleur du capteur vers le ballon, sous la limite de sécurité de 85 °C du ballon. Quand le capteur devient ensuite plus froid que le ballon, la circulation peut extraire de la chaleur du ballon et la dissiper par le capteur. Le sens du transfert thermique est alors inversé.
+**Non.** Le transfert peut aussi se faire **du ballon vers le capteur**. En situation de fort ensoleillement, la pompe peut d’abord évacuer la chaleur du capteur vers le ballon, sous la limite de sécurité de 85 °C du ballon. Quand le capteur devient ensuite plus froid que le ballon, la circulation peut extraire de la chaleur du ballon et la dissiper par le capteur. Le sens du transfert thermique est alors inversé.
 
 Le DT10 illustre des cycles de protection autour de 120 °C et 110 °C. En mode de protection du capteur, la circulation reprend au seuil haut si le ballon peut recevoir de la chaleur. Elle cesse après une baisse de 10 °C ou à la limite de sécurité du ballon.
 

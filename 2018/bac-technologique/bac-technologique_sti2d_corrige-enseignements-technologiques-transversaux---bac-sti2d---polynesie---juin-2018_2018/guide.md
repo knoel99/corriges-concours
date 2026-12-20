@@ -1,16 +1,17 @@
-# Bac technologique STI2D — Corrigé — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 2018 · Corrigé guidé
+# Bac technologique STI2D — Corrigé — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2e8131ec7d4aab607198a061cb9097e6fb5ad649#diff-d4973480c73c7030d507b2ebf081697b8dec2b929efc5eaec762710e3426be8b) |
 
 ## Présentation du sujet
 
 L’épreuve 18ET2D dure quatre heures, avec calculatrice autorisée. Le dossier propose trois heures pour l’avion et une heure pour le hangar. Les parties sont indépendantes. La première mobilise le bilan d’énergie, les rendements, les caractéristiques photovoltaïques et le choix d’une structure. La seconde utilise la géométrie, le bilan de forces et la résistance en traction.
 
-Le classement des avions, les bilans de la journée et de la nuit, la vérification de flèche et le calcul de masse fournissent des points d’appui rapides. Garder du temps pour les constructions sur le DR3 et le DR4 et pour les conclusions intermédiaires. Les graphiques et le schéma statique sont à consulter dans les PDF locaux. Dans le texte, on peut refaire les calculs à partir des lectures indiquées.
+Le classement des avions, les bilans de la journée et de la nuit, la vérification de flèche et le calcul de masse fournissent des points d’appui rapides. Garder du temps pour les constructions sur le DR3 et le DR4 et pour les conclusions intermédiaires. Les graphiques et le schéma statique se lisent dans le dossier sujet. Dans le texte, on peut refaire les calculs à partir des lectures indiquées.
 
 ## Partie 1 — Comment rendre un avion autonome en énergie sur une distance illimitée par bonnes conditions météorologiques ?
 
@@ -76,7 +77,7 @@ Dans un barème à cinq critères, une seule note négative fait perdre deux poi
 
 #### Solution
 
-Le jour, la production solaire permet de monter de 5 000 à 10 000 m tout en rechargeant les batteries. L’altitude acquise permet ensuite de planer environ quatre heures en début de nuit. En descendant vers 5 000 m, l’avion vole avec ses moteurs au ralenti. **Le vol plané réduit l’énergie prélevée sur les batteries et donc la capacité à embarquer.**
+Le jour, la production solaire permet de monter de 5 000 à 10 000 m tout en rechargeant les batteries. L’altitude acquise permet ensuite de planer environ quatre heures en début de nuit. En descendant vers 5 000 m, l’avion vole avec ses moteurs au ralenti. **Le vol plané réduit l’énergie prélevée sur les batteries et donc la capacité de batteries à embarquer.**
 
 > [!METHODE]
 > L’altitude acquise pendant la montée correspond à une augmentation de l’énergie potentielle de pesanteur. Entre 18 h et 22 h sur le DT3, l’avion mobilise cette énergie en descendant. Les batteries alimentent toujours les équipements et les moteurs au ralenti, avec une puissance appelée plus faible.
@@ -235,13 +236,13 @@ Avec les rendements retenus dans le bilan, la valeur obtenue dépasse la valeur 
 
 #### Solution
 
-**Le rendement de référence de la chaîne, 66,3 %, satisfait l’exigence de 65 %.** Il utilise le rendement maximal de l’hélice. Avec le réducteur 9:1 et le moteur à 4 000 tr·min⁻¹, l’hélice tourne vers 444 tr·min⁻¹. Le DT5 indique alors un rendement d’hélice d’environ 0,78, ce qui donne un rendement global voisin de 65 %, sans établir avec précision le franchissement du seuil à ce régime. L’efficacité de la chaîne dépend des rendements de chaque composant et de l’adaptation de leurs vitesses.
+**Au rendement de référence, la chaîne atteint 66,3 %, ce qui satisfait l’exigence de 65 %.** Ce calcul suppose le rendement maximal de l’hélice. Avec le réducteur 9:1 et le moteur à 4 000 tr·min⁻¹, l’hélice tourne vers 444 tr·min⁻¹. Le DT5 indique alors un rendement d’hélice d’environ 0,78, soit un rendement global d’environ 64,6 %, juste sous le seuil. La conformité n’est donc pas démontrée à ce régime. Pour la garantir, il faut améliorer le rendement de chaque composant (contrôleur, moteur, réducteur, hélice) et adapter leurs vitesses de rotation.
 
 L’estimation au régime moteur optimal illustre l’effet du choix catalogue. Avec le rapport 9:1, la valeur de $\gamma$ est voisine de 0,045. La lecture d’environ 0,78 sur le DT5 donne
 
 $$0{,}99\times0{,}91\times0{,}92\times0{,}78\simeq0{,}646$$
 
-Ce résultat reste une estimation graphique proche de 0,65. Le calcul de la Q1.11 donne le résultat attendu aux valeurs de référence. Une validation au régime retenu demanderait des rendements plus précis à ce point de fonctionnement.
+Ce résultat, légèrement inférieur à 0,65, reste une estimation graphique. Le calcul de la Q1.11 donne le résultat attendu aux valeurs de référence. Une validation au régime retenu demanderait des rendements plus précis à ce point de fonctionnement.
 
 ### Q1.13
 

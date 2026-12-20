@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2fc34ed95a1bb861683f1239565328a826985ef8#diff-32d9de6bdeccc249924711d8d01f60e2d96ae95a00770332d22d7ac6e19a22e0) |
 
 ## Présentation du sujet
 
@@ -13,6 +14,10 @@ L’épreuve du 7 juin 2021 dure quatre heures, sans calculatrice ni dictionnair
 La dissertation mobilise des connaissances organisées autour d’une démonstration. L’étude critique part des documents, en identifie les points de vue et les éclaire avec des connaissances précises. Pour choisir, vérifiez que vous pouvez expliquer au moins deux exemples par idée importante en dissertation et relever au moins deux indices exploitables par document dans l’étude critique.
 
 Vous pouvez consacrer dix minutes à la lecture et au choix, une heure cinquante à chaque exercice, puis dix minutes à la relecture. Dans le temps de chaque exercice, réservez un quart d’heure environ au brouillon. Notez la question directrice et l’idée que chaque partie doit établir. Pour l’étude critique, relevez les dates, la source et les éléments de chaque document qui serviront votre argument.
+
+Pour préparer une dissertation, transformez chaque exemple en un argument complet. Reliez une décision ou un instrument à des acteurs, à un effet observable et à sa portée. Pour préparer une étude critique, travaillez ensemble l’identification du document, l’indice qui étaye votre lecture, la connaissance qui l’éclaire et la limite de ce que la source permet d’établir.
+
+À la relecture, vérifiez que vos deux numéros de sujet figurent sur la copie, que la conclusion de chaque exercice répond à sa consigne et que les citations courtes sont attribuées au bon auteur. Accordez la même attention aux deux exercices, qui comptent chacun pour la moitié de la note.
 
 ## Sujet 1 — Quels sont les moyens pour construire la paix depuis 1648 ?
 
@@ -292,7 +297,7 @@ Les documents donnent des informations différentes. L’entretien expose plusie
 
 ##### Solution
 
-L’extrait est un entretien de presse. Le journaliste ouvre sur une scène attribuée à Melina Mercouri et à un ancien directeur du British Museum, puis interroge le directeur en exercice. Sa première phrase sur les sculptures « captives » donne une orientation à l’entrée dans le débat. Les questions font entendre la revendication grecque et l’argument de l’unité de l’œuvre. Les réponses exposent la position de l’institution qui conserve les sculptures de Londres.
+L’extrait est un entretien de presse. Le journaliste ouvre sur une scène attribuée à Melina Mercouri et à un ancien directeur du British Museum, puis interroge le directeur en exercice. La phrase sur les sculptures « captives », qui clôt le premier paragraphe, donne une orientation à l’entrée dans le débat. Les questions font entendre la revendication grecque et l’argument de l’unité de l’œuvre. Les réponses exposent la position de l’institution qui conserve les sculptures de Londres.
 
 L’argument de Fischer change de registre au fil de l’entretien. Il reconnaît l’attachement grec à l’œuvre et la proximité du nouveau musée de l’Acropole avec le site. Il défend ensuite la mise en relation d’objets de cultures différentes à Londres et présente le déplacement comme un « acte créatif ». Enfin, il rappelle la responsabilité des commissaires envers la collection. Dans les conditions de prêt qu’il énonce, le bénéficiaire doit reconnaître la propriété du musée et rendre les pièces à l’issue du prêt.
 
@@ -465,9 +470,3 @@ Le plan suit la progression indiquée par la consigne, de l’accès au savoir �
 ### Bilan
 
 Pour prolonger l’exercice, comparez les conditions de la transmission scolaire et de la diffusion scientifique. Dans le premier cas, reprenez la question du public et des institutions d’enseignement. Dans le second, expliquez comment des résultats circulent entre équipes et accèdent à une reconnaissance publique. Vérifiez que vous pouvez utiliser une date de loi et un passage du discours pour éclairer chacune de ces questions.
-
-## Bilan
-
-Pour préparer une dissertation, transformez chaque exemple en un argument complet. Reliez une décision ou un instrument à des acteurs, à un effet observable et à sa portée. Pour préparer une étude critique, travaillez ensemble l’identification du document, l’indice qui étaye votre lecture, la connaissance qui l’éclaire et la limite de ce que la source permet d’établir.
-
-À la relecture, vérifiez que vos deux numéros de sujet figurent sur la copie, que la conclusion de chaque exercice répond à sa consigne et que les citations courtes sont attribuées au bon auteur. Accordez la même attention aux deux exercices, qui comptent chacun pour la moitié de la note.

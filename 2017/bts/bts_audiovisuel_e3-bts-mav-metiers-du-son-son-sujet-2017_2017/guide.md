@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac5406083dd8dc16173a48ad2ae14fb90365c242#diff-c153e28ca8bc3bbb76dcb3886aa1fe134138ee990082bf547440bdc34b98635c) |
 
 ## Présentation du sujet
 
@@ -310,7 +311,7 @@ $$\boxed{R_s=B-S}$$
 
 #### Solution
 
-**Trois signaux suffisent pour former cinq sorties** avec un ensemble compact et une bonne cohérence temporelle. Si les composantes sont accessibles, le dosage de S règle l’ouverture. En revanche, la demi-somme avant redonne C et les deux différences gauche-droite valent $2S$. Les cinq signaux sont donc liés par construction. L’information latérale est commune à l’avant et à l’arrière.
+**Trois signaux suffisent pour former cinq sorties** avec un ensemble compact et une bonne cohérence temporelle. Si les composantes sont accessibles, le dosage de S règle l’ouverture. En revanche, la demi-somme avant redonne C et les deux différences gauche-droite valent $2S$. Les cinq signaux sont donc liés par construction. L’information latérale est commune à l’avant et à l’arrière. **Inconvénient** : les cinq sorties ne sont pas indépendantes, si bien qu’on ne règle pas séparément la largeur avant et la largeur arrière, et une erreur de gain ou de polarité sur S se répercute sur les quatre voies gauche et droite, avant et arrière.
 
 Le canal central peut être retrouvé à partir des voies avant, ce qui explique notamment qu’il faille garder une marge de niveau si on le réinjecte dans le mixage stéréo.
 
@@ -642,7 +643,7 @@ $$\boxed{D_{\mathrm{audio}}=18{,}432\,\mathrm{Mbit/s}}$$
 Sans la réserve, les sept emplacements affectés représentent 16,128 Mbit/s de capacité utile.
 
 > [!PIEGE]
-> Les entrées de voix hors champ et de silence dessinées en dessous arrivent par d’autres liaisons. Elles ne figurent pas dans l’entrée SDI étudiée.
+> Les entrées de voix hors champ et de silence, dessinées en amont du mélangeur, arrivent par d’autres liaisons. Elles ne figurent pas dans l’entrée SDI étudiée.
 
 ### Q35
 
@@ -660,7 +661,7 @@ Les quatre paires PCM donnent huit canaux. Le schéma montre huit canaux issus d
 
 $$N=4\times2+8+6+N_{\mathrm{GE}}$$
 
-On identifie **22 voies plus celles du flux allemand**. En comptant les six voies VO représentées, on aurait **28 voies** si le programme allemand est en 5.1 seul, ou **30 voies** si ce 5.1 est accompagné d’une paire supplémentaire. Si l’on compte la capacité maximale des trois flux Dolby E à huit voies chacun, on obtient **32 canaux** hors réserve. Le synoptique ne fixe pas un nombre unique de voies effectivement encodées à l’entrée.
+Le décompte lisible est donc **22 canaux**, auxquels s’ajoutent ceux du Dolby E GE, non détaillés sur le synoptique. Si ce flux porte un 5.1 seul, le total serait de **28 canaux** ; s’il porte un 5.1 et une paire, de **30 canaux**. En ajoutant les huit canaux PCM à la capacité maximale des trois flux Dolby E (huit canaux chacun, soit 24), on obtient **32 canaux** hors réserve : le synoptique ne fixe pas le nombre réel encodé à l’entrée.
 
 **Contrôle du décompte sur l’annexe 7**
 
@@ -1433,7 +1434,7 @@ $$f_{0,4,0}=\frac{4c}{2y}$$
 $$\boxed{f_{0,4,0}\simeq148\,\mathrm{Hz}}$$
 
 > [!METHODE]
-> Le tableau permet une vérification directe. Le cinquième mode de longueur est cinq fois le premier, proche de 27 Hz. Le quatrième mode de largeur est quatre fois le premier, proche de 37 Hz.
+> Le tableau permet une vérification directe. Le premier mode de longueur vaut environ 27 Hz : le cinquième en est cinq fois la valeur, soit 135 Hz. Le premier mode de largeur vaut 37 Hz : le quatrième en est quatre fois la valeur, soit 148 Hz.
 
 ### Q76
 
@@ -1533,46 +1534,8 @@ On reporte sur le graphique inférieur du DR3 la valeur de 125 Hz calculée en 3
 
 En reliant les points, on obtient un minimum à 500 Hz, puis une remontée jusqu’à 0,34 s à 4 kHz.
 
-Les points **A** (avant) et **B** (après) sont superposés ici pour comparer les deux tracés du DR3. Les graduations verticales sont espacées de 0,01 s. Le premier point B est arrondi au centième sur ce schéma.
+Sur un même repère, la courbe « avant » dépasse la limite haute du gabarit à 125 Hz (0,60 s pour 0,391 s) et à 250 Hz (0,38 s pour 0,368 s), alors que la courbe « après » reste dans la bande de ±15 % sur les six bandes.
 
-```text
-TR60 (s)
-0,60 | A
-     | ·
-     |  ·
-     |  ·
-     |   ·
-0,55 |   ·
-     |    ·
-     |    ·
-     |     ·
-     |     ·
-0,50 |      ·
-     |      ·
-     |      ·
-     |       ·
-     |       ·
-0,45 |        ·
-     |        ·
-     |         ·
-     |         ·
-     |          ·
-0,40 |          ·
-     |           ·
-0,38 | B-        A·
-     |   -         ····
-     |    -            ···
-0,35 |     --             ·A·
-0,34 |       -               ····                   -----B
-0,33 |        -                  ···-B---------B----
-0,32 |         --               ----·A··
-0,31 |           B-----      ---        ·····
-0,30 |                 ----B-                ··A·········A
-     |
-     |
-     +-|---------|---------|---------|---------|---------|-
-       125       250       500       1000      2000      4000 Hz
-```
 
 > [!METHODE]
 > À 125 Hz, placer le point légèrement sous la limite supérieure. Pour les bandes suivantes, vérifier la légère remontée à partir de 500 Hz. Un tracé systématiquement décroissant trahirait une erreur de lecture.
@@ -1605,4 +1568,4 @@ Le traitement réduit la durée à 125 Hz de 0,216 s, soit 36 % de la durée ini
 
 **Pour vérifier les trois documents réponses**, on doit retrouver deux blancs à l’intérieur du triangle des primaires sur le DR1, un projecteur hors de la zone hachurée sur le DR2 et six points dans la bande de tolérance après travaux sur le DR3.
 
-Pour réviser, refaire le décodage du double MS en ne gardant que les sommes et différences de voies (Q13 à Q15), retrouver le débit d’une ligne vidéo à partir de sa durée (Q32 et Q33) et recalculer l’absorption par différence entre deux revêtements (Q77). Dans chaque cas, un second calcul court permet de déceler une erreur de signe, de facteur deux ou de comptage.
+Pour réviser, refaire le décodage du double MS en ne gardant que les sommes et différences de voies (Q13 à Q15), retrouver le débit HD-SDI et la part de l’image active (Q32 et Q33) et recalculer l’absorption par différence entre deux revêtements (Q77). Dans chaque cas, un second calcul court permet de déceler une erreur de signe, de facteur deux ou de comptage.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63bbfce68b834e9172a9f51f45d673f8ffc1d54f#diff-79ae8303ca26129d9ecaad7b1038aa3c61d944738ab4706373f896c501d80d44) |
 
 ## Présentation du sujet
 
@@ -264,7 +265,7 @@ L’éventuel litige oppose le salarié à la production au sujet d’un droit d
 
 Si l’atteinte est établie, le producteur s’expose à des **dommages-intérêts** en réparation du préjudice. Le juge peut aussi ordonner le retrait de la séquence ou interdire sa diffusion.
 
-Au pénal, une personne physique encourt jusqu’à un an d’emprisonnement et 45 000 € d’amende si les conditions de l’atteinte à l’intimité de la vie privée sont réunies. Sont notamment visées la captation sans consentement de l’image d’une personne dans un lieu privé ou de paroles prononcées à titre privé ou confidentiel, et l’utilisation d’un enregistrement ainsi obtenu. Le seul désaccord ultérieur sur la diffusion de l’interview ne suffit pas à établir ces conditions.
+Au pénal, une personne physique encourt jusqu’à un an d’emprisonnement et 45 000 € d’amende si les conditions de l’atteinte à l’intimité de la vie privée sont réunies. Sont notamment visées la captation sans consentement de l’image d’une personne dans un lieu privé ou de paroles prononcées à titre privé ou confidentiel, et l’utilisation d’un enregistrement ainsi obtenu. Le seul désaccord ultérieur sur la diffusion de l’interview ne suffit pas à établir ces conditions. Le producteur est une SARL, personne morale : elle ne répond pénalement que dans les cas prévus par la loi (article 121-2 du Code pénal) et, lorsque c’est le cas, son amende maximale est multipliée par cinq (article 131-38), soit 225 000 €. Les personnes physiques qui ont accompli les actes restent exposées à titre personnel.
 
 > [!METHODE]
 > Commencer par les sanctions civiles, qui répondent directement au litige décrit. Traiter le pénal sous forme conditionnelle. La présence de l’interview au montage documente un usage prévu et laisse ouverte la question des conditions de prise de vues.
@@ -429,7 +430,9 @@ $$
 \boxed{79{,}5\ \mathrm{kW}<120\ \mathrm{kW}}
 $$
 
-**Le TwinPack est adapté**, y compris avec un groupe indisponible.
+**Le TwinPack est adapté en puissance**, y compris avec un groupe indisponible : un seul groupe, de 120 kW, couvre les 79,5 kW.
+
+Réserve : ce calcul porte sur les groupes. La liaison entre le TwinPack et le car régie est une alimentation de 75 A par phase (Q1.6), soit $3 \times 230 \times 75 \approx 51{,}75\ \mathrm{kVA}$. Si les 50 kW du car et les 29,5 kW du plateau transitent tous deux par cette liaison, leur somme la dépasse nettement : cette liaison doit être vérifiée avant de conclure.
 
 > [!METHODE]
 > Ce calcul vérifie le dimensionnement en régime de service après une panne simple. Il complète le calcul de Q1.8, qui portait sur la limite des départs du car régie.
@@ -443,9 +446,9 @@ $$
 
 | Équipement | Protection assurée |
 |---|---|
-| **Interrupteur différentiel** | Ouvre le circuit s’il détecte un courant de fuite dû à un défaut d’isolement. Il contribue à la protection des personnes. |
-| **Disjoncteur magnétothermique** | La partie thermique protège contre les surcharges et la partie magnétique contre les courts-circuits. |
-| **Parafoudre** | Limite les surtensions transitoires, par exemple celles liées à la foudre, en écoulant le courant de surtension vers la terre. |
+| **Interrupteur différentiel** | **Protection des personnes.** Ouvre le circuit s’il détecte un courant de fuite dû à un défaut d’isolement. |
+| **Disjoncteur magnétothermique** | **Protection des biens.** La partie thermique protège contre les surcharges et la partie magnétique contre les courts-circuits. |
+| **Parafoudre** | **Protection des biens.** Limite les surtensions transitoires, par exemple celles liées à la foudre, en écoulant le courant de surtension vers la terre. |
 
 > [!METHODE]
 > Les causes orientent le choix de la protection. Un défaut d’isolement crée un courant de fuite. Une surcharge ou un court-circuit provoque une surintensité. Un événement transitoire, notamment lié à la foudre, peut provoquer une surtension.
@@ -457,7 +460,7 @@ $$
 
 #### Solution
 
-**30 mA** est le courant différentiel résiduel assigné. L’interrupteur compare les courants qui circulent dans les conducteurs actifs du circuit. Une partie du courant qui s’écoule vers la terre crée un déséquilibre. Le dispositif coupe l’alimentation au seuil de déclenchement associé à cette sensibilité.
+**30 mA** est le courant différentiel résiduel assigné. L’interrupteur compare les courants qui circulent dans les conducteurs actifs du circuit. Une partie du courant qui s’écoule vers la terre crée un déséquilibre. Le dispositif coupe l’alimentation dans une plage de 15 mA à 30 mA de courant de fuite : il ne doit pas déclencher en deçà de 15 mA et doit déclencher au plus tard à 30 mA. C’est ce seuil qui assure la protection des personnes contre l’électrisation.
 
 La plaque de l’annexe 7 indique également un courant assigné de 80 A. Les 80 A caractérisent le courant de service de l’appareil. Les 30 mA caractérisent la sensibilité au courant différentiel résiduel.
 
@@ -878,5 +881,5 @@ Une seconde contient 96 000 échantillons de 3 octets chacun en mono. Les 3 120 
 
 - Dans un plan de financement, identifier la contribution, sa nature et l’assiette utilisée pour chaque seuil. Pour appliquer un seuil horaire à un documentaire, convertir sa durée en heures.
 - En droit, distinguer la propriété du bâtiment, le droit d’auteur sur l’architecture, le droit à l’image de la personne et l’autorisation d’accès aux lieux. Dans une clause de cession, nommer les droits et borner leur destination, leur territoire et leur durée.
-- Pour dimensionner une alimentation, séparer la capacité de la source, les limites de chaque départ et la marge disponible en cas de panne. Revoir les relations de puissance en triphasé et les fonctions des protections.
+- Pour dimensionner une alimentation, séparer la capacité de la source, celle de la liaison, les limites de chaque départ et la marge disponible en cas de panne. Revoir les relations de puissance en triphasé et les fonctions des protections.
 - Pour un débit vidéo, partir des pixels actifs, de la cadence d’images et du nombre moyen de bits par pixel. Pour une taille audio, partir des échantillons par seconde, de leur taille, de la durée et du nombre de pistes. Terminer par la conversion dans l’unité demandée.

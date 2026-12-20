@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/117479a2e702b9e7c52196ecfb6578e768dcaef2#diff-9b9e75be14cf6acab6b0dac593b76f6c9b473d8c765a3076e74d95ff9fa5a39b) |
 
 ## Présentation du sujet
 
@@ -244,7 +245,7 @@ $$
 \rho_{\text{méthanol}}=d_{\text{méthanol}}\rho_{\mathrm{eau}}
 $$
 
-Elle vaut $0{,}79\,\mathrm{g\,mL^{-1}}$. On en déduit
+Elle vaut $0{,}79\,\mathrm{g\,mL^{-1}}$. Avec le volume $V=35\,\mathrm{mL}$ introduit à l’étape a, on en déduit
 
 $$
 n_{\text{méthanol}}=\frac{\rho_{\text{méthanol}}V_{\text{méthanol}}}{M_{\text{méthanol}}}
@@ -330,7 +331,7 @@ $$
 [\mathrm{MMA}](t_{1/2})\simeq \frac{[\mathrm{MMA}](0)}{2}
 $$
 
-Avec le tableau de la figure 2, l’ordonnée à reporter est $259\,\mathrm{mmol\,L^{-1}}$. On va horizontalement jusqu’à la courbe pointillée de la figure 3, puis verticalement vers l’axe des temps. **On lit $t_{1/2}$ entre environ $1{,}0$ et $1{,}1\,\mathrm h$.** La moitié du monomère est consommée à l’échelle de l’heure. Au bout de 6 h, les $14{,}4\,\mathrm{mmol\,L^{-1}}$ restants représentent environ 3 % de la quantité initiale.
+Avec le tableau de la figure 2, l’ordonnée à reporter est $259\,\mathrm{mmol\,L^{-1}}$. On va horizontalement jusqu’à la courbe pointillée de la figure 3, puis verticalement vers l’axe des temps. **On lit $t_{1/2}$ d’environ $1{,}2\,\mathrm h$.** Le point à 1 h est encore à $311\,\mathrm{mmol\,L^{-1}}$, au-dessus de $259\,\mathrm{mmol\,L^{-1}}$. La moitié du monomère est consommée à l’échelle de l’heure. Au bout de 6 h, les $14{,}4\,\mathrm{mmol\,L^{-1}}$ restants représentent environ 3 % de la quantité initiale.
 
 ### Q3.4
 
@@ -348,14 +349,14 @@ $$
 v_p=-\frac{\mathrm d[\mathrm{MMA}]}{\mathrm dt}
 $$
 
-On trace la tangente à la courbe pointillée de la figure 3 à $t=0$. Le lissage commence près de $490\,\mathrm{mmol\,L^{-1}}$. À $1{,}0\,\mathrm h$, la tangente passe au voisinage de $190\,\mathrm{mmol\,L^{-1}}$. Ces deux lectures permettent d’estimer la pente.
+On trace la tangente à la courbe pointillée de la figure 3 à $t=0$. Elle part de $(0\,\mathrm h\,;\,518\,\mathrm{mmol\,L^{-1}})$ et passe au voisinage de $(1{,}0\,\mathrm h\,;\,310\,\mathrm{mmol\,L^{-1}})$. Ces deux lectures permettent d’estimer la pente. La figure 4 confirme l’ordre de grandeur : son point d’abscisse $518\,\mathrm{mmol\,L^{-1}}$ a une ordonnée voisine de $207\,\mathrm{mmol\,L^{-1}\,h^{-1}}$.
 
 $$
-v_{p,0}\simeq -\frac{190-490}{1{,}0-0}\,\mathrm{mmol\,L^{-1}\,h^{-1}}
+v_{p,0}\simeq -\frac{310-518}{1{,}0-0}\,\mathrm{mmol\,L^{-1}\,h^{-1}}
 $$
 
 $$
-\boxed{v_{p,0}\simeq 3{,}0\times10^2\,\mathrm{mmol\,L^{-1}\,h^{-1}}}
+\boxed{v_{p,0}\simeq 2{,}1\times10^2\,\mathrm{mmol\,L^{-1}\,h^{-1}}}
 $$
 
 > [!PIEGE]
@@ -504,7 +505,7 @@ $$
 E_{\mathrm p}=mgz
 $$
 
-Elle est élevée au départ, décroît avec $z$ pendant la descente et passe par un minimum au point bas avant d’augmenter à nouveau. **C’est la courbe B.**
+Elle est élevée au départ, diminue pendant la descente, quand $z$ décroît, et passe par un minimum au point bas avant d’augmenter à nouveau. **C’est la courbe B.**
 
 Quand l’élastique est détendu, l’énergie mécanique se réduit à la somme de ces deux énergies. Elle reste à peu près constante pendant la chute libre, où le poids est la seule force prise en compte. **L’énergie mécanique correspond à la courbe A.**
 

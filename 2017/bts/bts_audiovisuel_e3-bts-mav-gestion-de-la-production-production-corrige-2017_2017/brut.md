@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63bbfce68b834e9172a9f51f45d673f8ffc1d54f#diff-62db0f20b057b48ec7565ee35c76aa466df8eaf55b5f3affc781685e808ac592) |
 
 ## Présentation du sujet
 
@@ -146,7 +147,7 @@ En 2017, le **tribunal de grande instance** est la juridiction civile compétent
 
 Si l’atteinte est établie, le producteur s’expose à des **dommages-intérêts** en réparation du préjudice. Le juge peut aussi ordonner le retrait de la séquence ou interdire sa diffusion.
 
-Au pénal, une personne physique encourt jusqu’à un an d’emprisonnement et 45 000 € d’amende si les conditions de l’atteinte à l’intimité de la vie privée sont réunies. Sont notamment visées la captation sans consentement de l’image d’une personne dans un lieu privé ou de paroles prononcées à titre privé ou confidentiel, et l’utilisation d’un enregistrement ainsi obtenu. Le seul désaccord ultérieur sur la diffusion de l’interview ne suffit pas à établir ces conditions.
+Au pénal, une personne physique encourt jusqu’à un an d’emprisonnement et 45 000 € d’amende si les conditions de l’atteinte à l’intimité de la vie privée sont réunies. Sont notamment visées la captation sans consentement de l’image d’une personne dans un lieu privé ou de paroles prononcées à titre privé ou confidentiel, et l’utilisation d’un enregistrement ainsi obtenu. Le seul désaccord ultérieur sur la diffusion de l’interview ne suffit pas à établir ces conditions. Le producteur est une SARL, personne morale : elle ne répond pénalement que dans les cas prévus par la loi (article 121-2 du Code pénal) et, lorsque c’est le cas, son amende maximale est multipliée par cinq (article 131-38), soit 225 000 €. Les personnes physiques qui ont accompli les actes restent exposées à titre personnel.
 
 ## Partie n°2 — Technologie des équipements et supports
 
@@ -191,7 +192,7 @@ Le matériel est adapté aux conditions usuelles d’un **plateau mobile extéri
 
 #### Solution
 
-L’annexe 7 demande une alimentation **triphasée 230/400 V à 50 Hz, 75 A par phase, avec neutre et terre**. Les 400 V sont mesurés entre phases. Pour le câble, le tableau Maréchal DS 90 A donne le couple de détrompage 17 en 3P+N+T, **3164017 côté femelle et 3168017 côté mâle**.
+L’annexe 7 demande une alimentation **triphasée 230/400 V à 50 Hz, 75 A par phase, avec neutre et terre**. Les 400 V sont mesurés entre phases. Pour le câble, le tableau Maréchal DS 90 A donne le couple de détrompage 17 en 3P+N+T, **3164017 côté femelle et 3168017 côté mâle**. La variante 3164197 / 3168197 (détrompage 97, ligne 380–440 V simples et 660–690 V composées) ne correspond pas à ce réseau 230/400 V et n’est pas retenue.
 
 ### Q1.7
 
@@ -243,7 +244,9 @@ $$
 \boxed{79{,}5\ \mathrm{kW}<120\ \mathrm{kW}}
 $$
 
-**Le TwinPack est adapté**, y compris avec un groupe indisponible.
+**Le TwinPack est adapté en puissance**, y compris avec un groupe indisponible : un seul groupe, de 120 kW, couvre les 79,5 kW.
+
+Réserve : ce calcul porte sur les groupes. La liaison entre le TwinPack et le car régie est une alimentation de 75 A par phase (Q1.6), soit $3 \times 230 \times 75 \approx 51{,}75\ \mathrm{kVA}$. Si les 50 kW du car et les 29,5 kW du plateau transitent tous deux par cette liaison, leur somme la dépasse nettement : cette liaison doit être vérifiée avant de conclure.
 
 ### Q1.10
 
@@ -251,15 +254,15 @@ $$
 
 | Équipement | Protection assurée |
 |---|---|
-| **Interrupteur différentiel** | Ouvre le circuit s’il détecte un courant de fuite dû à un défaut d’isolement. Il contribue à la protection des personnes. |
-| **Disjoncteur magnétothermique** | La partie thermique protège contre les surcharges et la partie magnétique contre les courts-circuits. |
-| **Parafoudre** | Limite les surtensions transitoires, par exemple celles liées à la foudre, en écoulant le courant de surtension vers la terre. |
+| **Interrupteur différentiel** | **Protection des personnes.** Ouvre le circuit s’il détecte un courant de fuite dû à un défaut d’isolement. |
+| **Disjoncteur magnétothermique** | **Protection des biens.** La partie thermique protège contre les surcharges et la partie magnétique contre les courts-circuits. |
+| **Parafoudre** | **Protection des biens.** Limite les surtensions transitoires, par exemple celles liées à la foudre, en écoulant le courant de surtension vers la terre. |
 
 ### Q1.11
 
 #### Solution
 
-**30 mA** est le courant différentiel résiduel assigné. L’interrupteur compare les courants qui circulent dans les conducteurs actifs du circuit. Une partie du courant qui s’écoule vers la terre crée un déséquilibre. Le dispositif coupe l’alimentation au seuil de déclenchement associé à cette sensibilité.
+**30 mA** est le courant différentiel résiduel assigné. L’interrupteur compare les courants qui circulent dans les conducteurs actifs du circuit. Une partie du courant qui s’écoule vers la terre crée un déséquilibre. Le dispositif coupe l’alimentation dans une plage de 15 mA à 30 mA de courant de fuite : il ne doit pas déclencher en deçà de 15 mA et doit déclencher au plus tard à 30 mA. C’est ce seuil qui assure la protection des personnes contre l’électrisation.
 
 ## 2. Étude des caméras Sony HDC2400 du plateau
 
@@ -512,4 +515,4 @@ $$
 
 ## Bilan
 
-Le plan de financement respecte les seuils de l’annexe. Le tournage et la diffusion mobilisent des autorisations distinctes pour l’architecture, l’accès au site et les interviews. Le car régie dispose de la puissance requise pour le plateau et le TwinPack maintient une réserve en cas de panne d’un groupe. Les calculs donnent un débit vidéo actif d’environ 1,04 Gbit/s et environ 857 Mio pour la voix off mono.
+Le plan de financement respecte les seuils de l’annexe. Le tournage et la diffusion mobilisent des autorisations distinctes pour l’architecture, l’accès au site et les interviews. Le car régie dispose de la puissance requise pour le plateau, sous réserve de la liaison de 75 A, et le TwinPack maintient une réserve en cas de panne d’un groupe. Les calculs donnent un débit vidéo actif d’environ 1,04 Gbit/s et environ 857 Mio pour la voix off mono.

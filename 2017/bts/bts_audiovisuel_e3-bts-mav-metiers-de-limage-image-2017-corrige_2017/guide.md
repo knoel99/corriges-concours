@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b90abcdad972cf3c1338b1a4f9d0f6022cc9ee3d#diff-9b06b401db5982789188a6bcd92bf06292ff6a311e1dba023dc79b8b8ce29ac1) |
 
 ## Présentation du sujet
 
@@ -12,7 +13,7 @@ L’épreuve U3 part d’un cas de production en studio. Quatre caméras Sony HD
 
 Le sujet comporte 39 questions de technologie et 27 questions de physique, avec trois heures conseillées par partie. La calculatrice autonome est autorisée. Commencez chaque partie par les relevés et calculs directs, puis réservez du temps aux abaques et aux deux documents-réponses. En technologie, les dimensions des écrans, les familles de projecteurs et la lecture des menus se traitent assez vite. En physique, l’inventaire des puissances et le décompte des codes DMX peuvent être menés indépendamment des tracés.
 
-Cherchez d’abord avec les annexes. Si vous bloquez, ouvrez la première indication et reprenez le calcul ou le tracé. Les lectures d’abaque sont des estimations. Les cotes et coordonnées fournies permettent de reconstruire les deux tracés demandés même lorsque les figures disparaissent dans la version texte.
+Cherchez d’abord avec les annexes. Si vous bloquez, ouvrez la première indication et reprenez le calcul ou le tracé. Les lectures d’abaque sont des estimations. Les cotes et coordonnées fournies permettent de reconstruire les deux tracés demandés.
 
 ## Première partie – Technologie des équipements et supports
 
@@ -235,7 +236,7 @@ Les 2,0 m proviennent de la différence entre les cotes 7,6 m et 5,6 m du plan. 
 
 #### Solution
 
-En comparant le champ horizontal donné aux focales minimales par les annexes 5 et 6 au seuil de 66,5°, **seuls le Canon HJ17ex6,2B IRSE/IASE et le Fujinon HA18×5,5 BERM/BERD** conviennent. Ils atteignent respectivement environ 75,5° et 82°10′. Les deux autres zooms documentés, le Canon HJ40×10B et le Fujinon HA18×7,6, atteignent respectivement 51,3° et 64°30′.
+En comparant le champ horizontal donné aux focales minimales par les annexes 5 et 6 au seuil de 66,5°, **seuls le Canon HJ17ex6,2B IRSE S/IASE S et le Fujinon HA18×5,5 BERM/BERD** conviennent. Ils atteignent respectivement environ 75,5° et 82°10′. Les deux autres zooms documentés, le Canon HJ40×10B et le Fujinon HA18×7,6, atteignent respectivement 51,3° et 64°30′.
 
 ### Q3.1.4
 
@@ -331,7 +332,7 @@ L’annexe 7 repose sur un cercle de confusion $c$ de 0,008 mm. Avec $h\simeq17{
 
 $$N\simeq\frac{f'^2}{c\,h}$$
 
-La lecture au demi-cran le plus proche et le choix d’un cran qui garantit une limite calculée à au moins 7 m répondent à deux exigences légèrement différentes. La section 3.3 fixe explicitement $f/8$ comme borne pratique à utiliser.
+Avec $f'=34\ \mathrm{mm}$, $c=0{,}008\ \mathrm{mm}$ et $h=17\,500\ \mathrm{mm}$, on obtient $N\simeq 8{,}3$. La lecture au demi-cran le plus proche et le choix d’un cran qui garantit une limite calculée à au moins 7 m répondent à deux exigences légèrement différentes. La section 3.3 fixe explicitement $f/8$ comme borne pratique à utiliser.
 
 ## 3.3. Choix du niveau de lumière à produire sur le plateau
 
@@ -437,7 +438,7 @@ $$d_{\max}=5\ \mathrm{m}\sqrt{\frac{488}{500}}$$
 
 $$\boxed{d_{\max}\simeq 4{,}94\ \mathrm{m}}$$
 
-On retient **environ 5 m** dans le modèle photométrique usuel.
+On retient **environ 5 m** : à 5 m, le diffuseur standard donne 488 lx, soit 2,4 % de moins que 500 lx, écart acceptable pour « environ 500 lx ».
 
 ## 4.3. Câblage et contrôle à distance des projecteurs
 
@@ -702,9 +703,9 @@ Pour une feuille lambertienne, l’exitance vaut $\pi L_3$. Elle est aussi égal
 
 $$E_3=\frac{\pi L_3}{\rho_W}$$
 
-$$\boxed{E_3\simeq 1{,}44\times 10^3\ \mathrm{lx}}$$
+$$\boxed{E_3\simeq 1{,}45\times 10^3\ \mathrm{lx}}$$
 
-La luminance à atteindre ici est celle d’une surface blanche d’albédo 0,9 sous lumière incidente. L’éclairement obtenu dépend de la luminance imposée au mur. La valeur nominale de la partie technologie se rapporte à un mur dont le niveau a été ajusté par les réglages d’image et à une autre façon de définir l’exposition du plateau.
+La luminance à atteindre ici est celle d’une surface blanche d’albédo 0,9 sous lumière incidente. L’éclairement obtenu dépend de la luminance imposée au mur.
 
 ## 1.3. Emplacement des projecteurs d’éclairage
 
@@ -724,7 +725,7 @@ Sur la coupe du document-réponse 2, placer $C'$ symétrique de $C$ derrière le
 
 Hachurer, côté plateau, la région entre les deux prolongements. **P est au-dessus du rayon incident supérieur. Le projecteur est invisible par réflexion dans le mur.**
 
-Pour refaire le dessin sans le fond de page, choisir l’origine au pied du plan vertical du mur. En abscisse, compter positivement vers le plateau. La caméra est en $(7\,;\,1{,}6)$, son symétrique en $(-7\,;\,1{,}6)$ et le projecteur en $(5{,}3\,;\,4)$, en mètres. Les extrémités du miroir se placent à l’abscisse 0. Ce repère suffit pour reporter les deux trajets extrêmes à l’échelle, avec des flèches du plateau vers le miroir puis du miroir vers $C$.
+Pour refaire le dessin à partir des seules cotes, choisir l’origine au pied du plan vertical du mur. En abscisse, compter positivement vers le plateau. La caméra est en $(7\,;\,1{,}6)$, son symétrique en $(-7\,;\,1{,}6)$ et le projecteur en $(5{,}3\,;\,4)$, en mètres. Les extrémités du miroir se placent à l’abscisse 0. Ce repère suffit pour reporter les deux trajets extrêmes à l’échelle, avec des flèches du plateau vers le miroir puis du miroir vers $C$.
 
 ### Q1.3.2
 
@@ -964,7 +965,7 @@ $$q_1=\frac{1\,000}{2^8-1}\ \mathrm{lx}$$
 
 $$q_2=\frac{1\,000}{2^{16}-1}\ \mathrm{lx}$$
 
-Les pas valent **environ 3,9 lx en mode 1** et **0,015 lx en mode 2**. La convention $1\,000/2^n$ du corrigé source donne les mêmes valeurs arrondies.
+Les pas valent **environ 3,9 lx en mode 1** et **0,015 lx en mode 2**. La convention $1\,000/2^n$ donne les mêmes valeurs arrondies.
 
 Pour rapprocher le calcul de l’annexe, le premier code commande 0 % et le dernier 100 %. Entre les deux, un code sur seize bits change le niveau d’environ un soixante-cinq millième de la pleine échelle. Le passage de huit à seize bits réduit le pas d’un facteur proche de 256.
 

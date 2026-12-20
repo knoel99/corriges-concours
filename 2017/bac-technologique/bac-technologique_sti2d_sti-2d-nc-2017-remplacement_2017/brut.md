@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d408330b91a7e7fd13bdbe39c2689303f4e7897#diff-4a5eea5d58b03ba2431c55756a2da09100d3c6be3114d1227f85e6fb9ff772fe) |
 
 ## Présentation du sujet
 
@@ -86,7 +87,7 @@ $$
 
 #### Solution
 
-**Le report modal étudié contribue à l’objectif de réduction des émissions du PDU.** Il économiserait environ 854 tonnes de CO₂ par an sur les déplacements domicile-travail d’un axe qui représente 20 % des GES routiers de la zone. À l’échelle de tout le PDU, la figure 2 du DT1 indique une baisse des émissions routières de 475 à 440 kilotonnes d’équivalent CO₂ entre 2010 et 2013. Le graphique mesure une évolution globale du trafic routier. Le calcul du report modal chiffre un effet de moindre ampleur, limité aux trajets transférés dans le scénario.
+**Le report modal étudié contribue à l’objectif de réduction des émissions du PDU.** Il économiserait environ 854 tonnes de CO₂ par an sur les déplacements domicile-travail d’un axe qui représente 20 % des GES routiers de la zone. À l’échelle de tout le PDU, la figure 2 du DT1 indique une baisse des émissions routières de 475 à 440 kilotonnes d’équivalent CO₂ entre 2010 et 2013. Le graphique mesure une évolution globale des émissions de GES du transport routier de la zone. Le calcul du report modal chiffre un effet de moindre ampleur, limité aux trajets transférés dans le scénario.
 
 **Étude 1.2 — Comment faciliter l’accès au tram-train des passagers PMR ?**
 
@@ -300,7 +301,7 @@ Chaque créneau donne une impulsion de distance comptée. La roue possède 64 cr
 
 #### Solution
 
-En roulement sans glissement, un tour correspond à la circonférence de la roue du tram-train, de diamètre $D$.
+En roulement sans glissement, un tour correspond à la circonférence de la roue du tram-train, de diamètre $D = 0{,}6\,\mathrm{m}$, valeur donnée par l’énoncé.
 
 $$
 d_{\mathrm{tour}} = \pi D
@@ -384,7 +385,7 @@ $$
 
 #### Solution
 
-Si l’événement d’ouverture est associé à une gare connue, le recalage étudié dans cette question rétablit la position de référence à chaque arrêt. **L’erreur s’accumule alors sur un seul trajet intergare**, au lieu d’atteindre environ 110 m sur toute la ligne à dérive constante. L’odométrie est donc pertinente pour estimer la position entre deux gares avec ce recalage. Dans la stratégie B décrite par le DT10, le calcul odométrique sert au suivi du parcours et les annonces restent déclenchées manuellement par le conducteur.
+Si l’événement d’ouverture est associé à une gare connue, le recalage étudié dans cette question rétablit la position de référence à chaque arrêt. **L’erreur s’accumule alors sur un seul trajet intergare**, au lieu d’atteindre environ 110 m sur toute la ligne à dérive constante. L’odométrie est donc pertinente pour estimer la position entre deux gares avec ce recalage. Dans la stratégie B décrite par le DT10, le calcul odométrique sert au suivi du parcours et les annonces restent déclenchées manuellement par le conducteur. Ce raisonnement suppose que l’ouverture des portes recale la position à chaque gare. Or le DT10 exclut cette synchronisation en stratégie B après deux minutes de trajet : la conclusion vaut donc pour les intergares parcourues dans ce délai.
 
 ## Partie 2 — Étude du pont Foch
 
@@ -392,7 +393,7 @@ Si l’événement d’ouverture est associé à une gare connue, le recalage é
 
 #### Solution
 
-Le DT12 indique que le pont est franchi par **les automobilistes, les piétons, les cyclistes, les usagers en camion et les voyageurs du tram-train**.
+Le DT12 classe les usagers qui franchissent le pont en quatre catégories : **les usagers en voiture** (automobilistes), **les usagers légers** (piétons et cyclistes), **les usagers spéciaux** (camions) et **les usagers en transports en commun** (voyageurs du tram-train).
 
 ### Q2.2
 

@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 2018 · Corrigé guidé
+# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/afa637999430929db0162386085d0802278fa54e#diff-6c06bd37bd7508e3384bca903f5494aa3005e49846596b8f4ab98129345747b1) |
 
 ## Présentation du sujet
 
@@ -95,7 +96,7 @@ $$m_{\mathrm{charge}}=\min(\rho V_{\mathrm{caisse}},m_{\mathrm{utile}})$$
 
 #### Solution
 
-Le coefficient de transport est de $0{,}0125$ tep par tonne pour 50 km. En posant $k$ égal à ce coefficient par tonne-kilomètre, l'énergie équivalente du transport d'une masse $m$ sur une distance $d$ vaut
+Le coefficient de transport est de $0{,}0125$ tep par tonne pour 50 km. Ramené à la tonne-kilomètre, ce coefficient vaut $k = 0{,}0125/50$, et l'énergie équivalente du transport d'une masse $m$ sur une distance $d$ vaut
 
 $$E = kmd$$
 
@@ -172,7 +173,7 @@ Avec jusqu'à 17 séances et 340 visiteurs par jour, **la billetterie doit gére
 
 #### Solution
 
-Le numéro `351010036352` est encadré par deux astérisques sous les barres du DT6. Le DT7 attribue ces caractères de début et de fin au **Code 39**, compatible avec une suite de chiffres de longueur variable. Chaque symbole se lit en cinq barres et quatre espaces.
+Le numéro `351010036352` est encadré par deux astérisques sous les barres du DT6. Le DT7 attribue ces caractères de début et de fin au **Code 39**, compatible avec une suite de chiffres de longueur variable. Chaque symbole se lit en cinq barres et quatre espaces. Les autres codes du DT7 ne décrivent pas de délimiteurs « * », et un code EAN compte 13 chiffres avec sa clé de contrôle, alors que le ticket en porte 12.
 
 > [!METHODE]
 > Plusieurs familles peuvent coder un numéro. Pour les identifier, privilégier une signature du motif, telle que ses caractères de début et de fin ou le nombre d'éléments par symbole.
@@ -323,7 +324,7 @@ $$E_{\text{interprétation 2}}=(35\,357+278\,031)\ \mathrm{Wh}$$
 
 $$E_{\mathrm{administration}}=(95\,657+215\,469)\ \mathrm{Wh}$$
 
-L'administration émet davantage par son matériel. L'écart d'éclairage place finalement l'espace d'interprétation 2 en tête.
+L'administration émet davantage par son matériel. L'écart d'éclairage place finalement l'espace d'interprétation 2 en tête, mais de peu : sans le quart d'heure ajouté au vidéoprojecteur, l'administration passerait devant (311 126 Wh contre 310 174 Wh).
 
 > [!PIEGE]
 > Les durées de fonctionnement figurant derrière les cases renseignées du DT8 peuvent varier suivant les locaux. Utiliser les valeurs fournies pour ces cases et calculer les seules cases manquantes.
@@ -442,12 +443,12 @@ Avec la chaudière de 200 kW, deux plages justifient l'appoint du DR6. Environ l
 
 **Je retiens la proposition 2 du DT12**, avec une chaudière à plaquettes de 200 kW et la chaudière fioul existante de 150 kW en appoint.
 
-- Les **350 kW installés** couvrent le pic de 330 kW. L'appoint de 150 kW couvre l'écart maximal de 130 kW en pointe et prend le relais lorsque le besoin est trop faible pour la chaudière bois.
+- Les **350 kW installés** couvrent le pic de 330 kW, alors que les propositions 1 et 3 n'en installent que 300 kW. L'appoint de 150 kW couvre l'écart maximal de 130 kW en pointe et prend le relais lorsque le besoin est trop faible pour la chaudière bois.
 - Les **plaquettes fournissent environ 93 %** des 660 552 kWh/an indiqués pour cette offre. Les émissions du couple bois-fioul atteignent 21,7 t de CO₂ par an, contre 44,6 t pour la proposition 1 et 50,1 t pour la proposition 3.
-- Le **réemploi de la chaudière existante** contribue à limiter l'investissement à 103 800 € HT de travaux. Le retour sur investissement annoncé est de 11,4 ans, le plus court du tableau.
+- Les travaux s'élèvent à 103 800 € HT ; le **réemploi de la chaudière fioul existante**, commun aux propositions 1 à 3, limite l'investissement à réaliser. Le retour sur investissement annoncé est de 11,4 ans, le plus court du tableau.
 - Les propositions 4 et 5 affichent chacune 8,6 t de CO₂ par an. Leurs travaux coûtent respectivement 205 600 € HT et 185 148 € HT. Leurs temps de retour annoncés sont de 55,7 ans et de plus de 100 ans.
 
-Pour la proposition 2, le DT12 affiche 22 545 € HT de dépenses annuelles totales, tandis que les postes détaillés s'additionnent à 25 545 € HT. La couverture de la demande, le réemploi et le retour annoncé justifient le choix au vu de cet écart.
+Pour la proposition 2, le DT12 affiche 22 545 € HT de dépenses annuelles totales, tandis que les postes détaillés s'additionnent à 25 545 € HT. Des écarts apparaissent aussi pour les propositions 1, 3 et 5 : le total de la proposition 5 ne retient que les combustibles. Le choix repose donc d'abord sur la couverture de la demande, puis sur le retour annoncé.
 
 La proposition 4 a une puissance nominale suffisante en pointe. Pour le régime décrit par le DT11, la chaudière bois de 350 kW s'arrête quand le besoin descend sous 100 kW. Couvrir aussi cette plage avec la proposition 4 demanderait un dispositif complémentaire.
 
@@ -549,7 +550,7 @@ Les deux planchers intègrent une dalle en béton armé de 68 mm pour l'acoustiq
 
 Le détail B du DT16 montre un assemblage articulé par axe. On modélise la liaison du ridoir (3) à l'axe à double platine (4) par **une liaison pivot**, autour de l'axe de l'articulation.
 
-Dans le modèle plan du treillis, les seules actions sur le ridoir dont le poids est négligé sont celles des attaches en $A$ et en $B$. À l'équilibre, leur somme vectorielle est nulle.
+Dans le modèle plan du treillis, le poids du ridoir étant négligé, seules les attaches agissent sur lui : elles sont en $A$ et en $B$. À l'équilibre, leur somme vectorielle est nulle.
 
 $$\vec{F}_A+\vec{F}_B=\vec{0}$$
 

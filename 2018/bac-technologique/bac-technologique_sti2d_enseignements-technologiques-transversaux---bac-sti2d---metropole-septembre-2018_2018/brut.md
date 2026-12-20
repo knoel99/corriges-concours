@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 2018 · Corrigé
+# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/afa637999430929db0162386085d0802278fa54e#diff-d5b1a7d1b9918355f62f59600b22b064f1b7ec495dba8ebfbb0ba3e9cf29ad99) |
 
 ## Présentation du sujet
 
@@ -59,7 +60,7 @@ $$V = \frac{m}{\rho}$$
 
 #### Solution
 
-Le coefficient de transport est de $0{,}0125$ tep par tonne pour 50 km. En posant $k$ égal à ce coefficient par tonne-kilomètre, l'énergie équivalente du transport d'une masse $m$ sur une distance $d$ vaut
+Le coefficient de transport est de $0{,}0125$ tep par tonne pour 50 km. Ramené à la tonne-kilomètre, ce coefficient vaut $k = 0{,}0125/50$, et l'énergie équivalente du transport d'une masse $m$ sur une distance $d$ vaut
 
 $$E = kmd$$
 
@@ -107,7 +108,7 @@ Avec jusqu'à 17 séances et 340 visiteurs par jour, **la billetterie doit gére
 
 #### Solution
 
-Le numéro `351010036352` est encadré par deux astérisques sous les barres du DT6. Le DT7 attribue ces caractères de début et de fin au **Code 39**, compatible avec une suite de chiffres de longueur variable. Chaque symbole se lit en cinq barres et quatre espaces.
+Le numéro `351010036352` est encadré par deux astérisques sous les barres du DT6. Le DT7 attribue ces caractères de début et de fin au **Code 39**, compatible avec une suite de chiffres de longueur variable. Chaque symbole se lit en cinq barres et quatre espaces. Les autres codes du DT7 ne décrivent pas de délimiteurs « * », et un code EAN compte 13 chiffres avec sa clé de contrôle, alors que le ticket en porte 12.
 
 ### Q2.4
 
@@ -184,13 +185,13 @@ $$E_{\mathrm{vidéo}} = 250\times5{,}5\times\frac{180}{7}\ \mathrm{Wh}$$
 
 $$\boxed{E_{\mathrm{vidéo}} \approx 35\,357\ \mathrm{Wh}}$$
 
-En ajoutant les deux vidéoprojecteurs des espaces d'interprétation aux autres valeurs de la colonne « Matériel » du DT8, on obtient
+Les autres valeurs du DT8 supposent des durées de fonctionnement propres à chaque local (5 h pour l'accueil-boutique : 465 W × 5 h × 25,71 jours = 59 786 Wh) ; elles sont reprises telles quelles. En ajoutant à la colonne « Matériel » du DT8 les deux vidéoprojecteurs des espaces d'interprétation, calculés ici sur 5,5 h, on obtient
 
 $$E_{\mathrm{matériel}} = (59\,786+25\,714+25\,714+2\times35\,357+15\,429+95\,657)\ \mathrm{Wh}$$
 
 $$\boxed{E_{\mathrm{matériel}} \approx 293\,014\ \mathrm{Wh}}$$
 
-Matériel et éclairage réunis, **l'espace d'interprétation 2 est le plus émissif**, avec environ 313 388 Wh, devant l'administration (311 126 Wh). L'éclairage de cet espace fournit l'essentiel de l'apport, soit 278 031 Wh.
+Matériel et éclairage réunis, **l'espace d'interprétation 2 est le plus émissif**, avec environ 313 388 Wh, devant l'administration (311 126 Wh). L'éclairage de cet espace fournit l'essentiel de l'apport, soit 278 031 Wh. Ce classement tient au quart d'heure ajouté au seul vidéoprojecteur : sur 5 heures, l'espace d'interprétation 2 ne ferait que 310 174 Wh, sous l'administration (311 126 Wh).
 
 ### Q2.12
 
@@ -265,12 +266,12 @@ $$\boxed{t_{\mathrm{appoint},1}\approx 1\,100\ \mathrm{h/an}}$$
 
 **Je retiens la proposition 2 du DT12**, avec une chaudière à plaquettes de 200 kW et la chaudière fioul existante de 150 kW en appoint.
 
-- Les **350 kW installés** couvrent le pic de 330 kW. L'appoint de 150 kW couvre l'écart maximal de 130 kW en pointe et prend le relais lorsque le besoin est trop faible pour la chaudière bois.
+- Les **350 kW installés** couvrent le pic de 330 kW, alors que les propositions 1 et 3 n'en installent que 300 kW. L'appoint de 150 kW couvre l'écart maximal de 130 kW en pointe et prend le relais lorsque le besoin est trop faible pour la chaudière bois.
 - Les **plaquettes fournissent environ 93 %** des 660 552 kWh/an indiqués pour cette offre. Les émissions du couple bois-fioul atteignent 21,7 t de CO₂ par an, contre 44,6 t pour la proposition 1 et 50,1 t pour la proposition 3.
-- Le **réemploi de la chaudière existante** contribue à limiter l'investissement à 103 800 € HT de travaux. Le retour sur investissement annoncé est de 11,4 ans, le plus court du tableau.
+- Les travaux s'élèvent à 103 800 € HT ; le **réemploi de la chaudière fioul existante**, commun aux propositions 1 à 3, limite l'investissement à réaliser. Le retour sur investissement annoncé est de 11,4 ans, le plus court du tableau.
 - Les propositions 4 et 5 affichent chacune 8,6 t de CO₂ par an. Leurs travaux coûtent respectivement 205 600 € HT et 185 148 € HT. Leurs temps de retour annoncés sont de 55,7 ans et de plus de 100 ans.
 
-Pour la proposition 2, le DT12 affiche 22 545 € HT de dépenses annuelles totales, tandis que les postes détaillés s'additionnent à 25 545 € HT. La couverture de la demande, le réemploi et le retour annoncé justifient le choix au vu de cet écart.
+Pour la proposition 2, le DT12 affiche 22 545 € HT de dépenses annuelles totales, tandis que les postes détaillés s'additionnent à 25 545 € HT. Des écarts apparaissent aussi pour les propositions 1, 3 et 5 : le total de la proposition 5 ne retient que les combustibles. Le choix repose donc d'abord sur la couverture de la demande, puis sur le retour annoncé.
 
 ### Q2.18
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/49127e39d5820220b9b91e3da9a70c6f5f2b0696#diff-387f26cba5c861470393827af602297ac22a56e12d67be61f79078b820f17e0f) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ La partie 1, prévue pour 3 heures, comporte 22 questions sur le bilan environne
 
 Dans la première partie, suivre d’abord les puissances depuis le combustible jusqu’aux deux productions utiles. Passer ensuite du mouvement du tambour au volume de combustible livré. Dans l’étude incendie, le détecteur et la caméra utilisent deux réseaux distincts. Dans la seconde partie, suivre la charge depuis la dalle jusqu’au sol.
 
-Les bilans de puissance, les conversions de débit et les lectures de documents alternent. Les calculs courts de Q1.3, Q1.6, Q1.10, Q1.16 et Q2.4 peuvent servir de points d’appui. Garder du temps pour les trois conclusions argumentées de la première partie et celle sur la structure. Les indications aident à choisir la méthode avant d’ouvrir chaque solution.
+Les bilans de puissance, les conversions de débit et les lectures de documents alternent. Les calculs courts de Q1.3, Q1.6, Q1.10, Q1.16 et Q2.4 peuvent servir de points d’appui. Garder du temps pour les deux conclusions argumentées de la première partie (Q1.9 et Q1.22) et celle sur la structure (Q2.8). Les indications aident à choisir la méthode avant d’ouvrir chaque solution.
 
 ## Partie 1 — Problématique 1 · Impact environnemental et performance énergétique
 
@@ -27,12 +28,12 @@ Un bilan carbone suit les flux de CO₂ sur le périmètre choisi. Un bilan éne
 
 #### Solution
 
-Le bois est une ressource renouvelable lorsque les peuplements se renouvellent. Le carbone libéré à la combustion correspond, dans le cycle simplifié décrit par le DT1, au carbone fixé par les arbres au cours de leur croissance. Utiliser du bois à la place d’une énergie fossile évite de mobiliser le carbone de cette dernière. Une exploitation raisonnée favorise aussi le renouvellement et l’entretien des peuplements, la protection des sols contre l’érosion et la préservation des milieux naturels et de la biodiversité.
+Le bois est une ressource renouvelable lorsque les peuplements se renouvellent. Le carbone libéré à la combustion correspond, dans le cycle simplifié décrit par le DT1, au carbone fixé par les arbres au cours de leur croissance. Utiliser du bois à la place d’une énergie fossile évite de mobiliser le carbone de cette dernière et contribue ainsi à la lutte contre l’effet de serre. Une exploitation raisonnée favorise aussi le renouvellement et l’entretien des peuplements, la protection des sols contre l’érosion et la préservation des milieux naturels et de la biodiversité.
 
-Selon le DT1, le bois utilisé ne contient ni chlore ni soufre et des équipements modernes et efficaces limitent les rejets de monoxyde de carbone, d’oxydes d’azote, de composés organiques volatils et de poussières. Le recours à la filière bois évite par ailleurs certains risques propres aux hydrocarbures, comme les marées noires.
+Selon le DT1, le bois utilisé ne contient ni chlore ni soufre et des équipements modernes et efficaces limitent les rejets de monoxyde de carbone, d’oxydes d’azote, de composés organiques volatils et de poussières. Le recours à la filière bois évite par ailleurs les risques propres aux hydrocarbures : réchauffement du climat, marées noires et pollutions urbaines.
 
 > [!METHODE]
-> Pour exploiter un document argumentatif, rattacher chaque avantage à son mécanisme. Le renouvellement de la ressource relève du cycle du carbone. La réduction des rejets de fumées relève des équipements de combustion et de traitement.
+> Pour exploiter un document argumentatif, rattacher chaque avantage à son mécanisme. Le renouvellement de la ressource relève de la gestion forestière, et le CO₂ rejeté relève du cycle du carbone. La réduction des rejets de fumées relève des équipements de combustion et de traitement.
 
 ### Q1.2
 
@@ -201,7 +202,7 @@ Lorsque la bande adhère au tambour, sa vitesse égale la vitesse tangentielle a
 
 #### Solution
 
-Le rapport de réduction $r$ est le quotient de la fréquence de rotation du tambour par celle du moteur. Donc
+Le rapport de réduction $r=\frac{1}{30}$ (donné sur la chaîne cinématique) est le quotient de la fréquence de rotation du tambour par celle du moteur. Donc
 
 $$N_{\mathrm{tambour}}=rN_{\mathrm{moteur}}$$
 
@@ -435,7 +436,7 @@ Une charge surfacique s’exprime en force par unité de surface. Sur une bande 
 
 #### Solution
 
-La rotation du groupe turbo-alternateur (GTA) impose des sollicitations périodiques. L’amplitude peut devenir importante si leur fréquence est proche d’une fréquence propre de la structure. **La masse de la table en béton armé permet de décaler les fréquences propres** et de réduire le risque de résonance. **Les boîtes à ressorts intercalées entre la table et les têtes des poteaux assurent une isolation vibratoire**, ce qui limite la transmission aux poteaux dans les conditions de fonctionnement prévues.
+La rotation du groupe turbo-alternateur (GTA) impose des sollicitations périodiques. L’amplitude peut devenir importante si leur fréquence est proche d’une fréquence propre de la structure. **La masse de la table en béton armé permet de décaler les fréquences propres** et de réduire le risque de résonance. **Les boîtes à ressorts intercalées entre la table et les têtes des poteaux jouent le rôle d’étouffeurs de vibration (absorbeurs dynamiques) et assurent une isolation vibratoire**, ce qui limite la transmission aux poteaux dans les conditions de fonctionnement prévues.
 
 > [!METHODE]
 > Dans un modèle simple à un degré de liberté, la fréquence propre dépend de la masse et de la raideur. À raideur inchangée, augmenter la masse abaisse cette fréquence. Les ressorts modifient la souplesse de l’appui et leur choix doit tenir compte de la fréquence à laquelle la machine excite la structure.
@@ -536,7 +537,7 @@ $M_{\mathrm{fond}}=136\times4{,}60\ \mathrm{kN}\cdot\mathrm{m}$
 $\boxed{M_{\mathrm{fond}}=625{,}6\ \mathrm{kN}\cdot\mathrm{m}}$
 
 > [!METHODE]
-> Le poids propre et l’effort vertical de tête suivent l’axe du poteau dans le schéma étudié. Leur bras de levier par rapport au centre de la section d’encastrement est nul. Les charges de tête de cette étude sont celles imposées dans l’énoncé après la simulation de Q2.3.
+> Le poids propre et l’effort vertical de tête suivent l’axe du poteau dans le schéma étudié. Leur bras de levier par rapport au centre de la section d’encastrement est nul. Les charges de tête de cette étude sont celles imposées par l’énoncé pour l’étude sous charges totales.
 
 ### Q2.6
 

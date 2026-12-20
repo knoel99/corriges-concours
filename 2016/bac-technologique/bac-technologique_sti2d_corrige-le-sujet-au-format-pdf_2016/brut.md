@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/49127e39d5820220b9b91e3da9a70c6f5f2b0696#diff-88749ab083a8f2fe73028aa3c993e0eca1a088083a9ac47c7f30af155f00beee) |
 
 ## Présentation du sujet
 
@@ -18,9 +19,9 @@ La partie 1, prévue pour 3 heures, comporte 22 questions sur le bilan environne
 
 #### Solution
 
-Le bois est une ressource renouvelable lorsque les peuplements se renouvellent. Le carbone libéré à la combustion correspond, dans le cycle simplifié décrit par le DT1, au carbone fixé par les arbres au cours de leur croissance. Utiliser du bois à la place d’une énergie fossile évite de mobiliser le carbone de cette dernière. Une exploitation raisonnée favorise aussi le renouvellement et l’entretien des peuplements, la protection des sols contre l’érosion et la préservation des milieux naturels et de la biodiversité.
+Le bois est une ressource renouvelable lorsque les peuplements se renouvellent. Le carbone libéré à la combustion correspond, dans le cycle simplifié décrit par le DT1, au carbone fixé par les arbres au cours de leur croissance. Utiliser du bois à la place d’une énergie fossile évite de mobiliser le carbone de cette dernière et contribue ainsi à la lutte contre l’effet de serre. Une exploitation raisonnée favorise aussi le renouvellement et l’entretien des peuplements, la protection des sols contre l’érosion et la préservation des milieux naturels et de la biodiversité.
 
-Selon le DT1, le bois utilisé ne contient ni chlore ni soufre et des équipements modernes et efficaces limitent les rejets de monoxyde de carbone, d’oxydes d’azote, de composés organiques volatils et de poussières. Le recours à la filière bois évite par ailleurs certains risques propres aux hydrocarbures, comme les marées noires.
+Selon le DT1, le bois utilisé ne contient ni chlore ni soufre et des équipements modernes et efficaces limitent les rejets de monoxyde de carbone, d’oxydes d’azote, de composés organiques volatils et de poussières. Le recours à la filière bois évite par ailleurs les risques propres aux hydrocarbures : réchauffement du climat, marées noires et pollutions urbaines.
 
 ### Q1.2
 
@@ -130,7 +131,7 @@ La centrale à bois valorise une ressource renouvelable issue d’une gestion fo
 
 #### Solution
 
-Le rapport de réduction $r$ est le quotient de la fréquence de rotation du tambour par celle du moteur. Donc
+Le rapport de réduction $r=\frac{1}{30}$ (donné sur la chaîne cinématique) est le quotient de la fréquence de rotation du tambour par celle du moteur. Donc
 
 $$N_{\mathrm{tambour}}=rN_{\mathrm{moteur}}$$
 
@@ -276,7 +277,7 @@ Le détecteur infrarouge reconnaît la signature d’un feu carboné et produit 
 
 #### Solution
 
-La rotation du groupe turbo-alternateur (GTA) impose des sollicitations périodiques. L’amplitude peut devenir importante si leur fréquence est proche d’une fréquence propre de la structure. **La masse de la table en béton armé permet de décaler les fréquences propres** et de réduire le risque de résonance. **Les boîtes à ressorts intercalées entre la table et les têtes des poteaux assurent une isolation vibratoire**, ce qui limite la transmission aux poteaux dans les conditions de fonctionnement prévues.
+La rotation du groupe turbo-alternateur (GTA) impose des sollicitations périodiques. L’amplitude peut devenir importante si leur fréquence est proche d’une fréquence propre de la structure. **La masse de la table en béton armé permet de décaler les fréquences propres** et de réduire le risque de résonance. **Les boîtes à ressorts intercalées entre la table et les têtes des poteaux jouent le rôle d’étouffeurs de vibration (absorbeurs dynamiques) et assurent une isolation vibratoire**, ce qui limite la transmission aux poteaux dans les conditions de fonctionnement prévues.
 
 ### Q2.2
 

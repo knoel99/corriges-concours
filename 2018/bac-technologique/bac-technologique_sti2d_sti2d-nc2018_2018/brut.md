@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cd9fae5382b9ba158db45a0bac62c268768ead08#diff-13d5acf086e2cebbb26f6d9ae596500e58ac56675e7e281dd298f492e3942cf4) |
 
 ## Présentation du sujet
 
@@ -134,7 +135,7 @@ Le schéma donne un rendement de 35 % pour la chaîne du bus, de l’énergie du
 ### Q1.13
 #### Solution
 
-Le tableau du DT7 documente des températures allant de **−55 °C à +130 °C**. Ce sont les bornes de la plage retenue pour l’épreuve.
+Le tableau du DT7 documente des températures allant de **−55 °C à +130 °C**. Ce sont les bornes des valeurs documentées au DT7.
 
 ### Q1.14
 #### Solution
@@ -259,7 +260,7 @@ La limite élastique $R_e$ indiquée au DT9 vaut $203{,}943\ \mathrm{MPa}$. Le c
 
 $$s=\frac{R_e}{\sigma_{\max}}$$
 
-Le quotient de $203{,}943$ par $26{,}257598$ donne
+Le quotient de $203{,}943$ par $26{,}257\,598$ donne
 
 $$\boxed{s\approx 7{,}77}$$
 

@@ -1,10 +1,11 @@
-# Bac technologique STI2D — bac sti2d polynesie 2019 2019 · Corrigé
+# Bac technologique STI2D — Enseignements technologiques transversaux 2019 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0b32633d393833cfbba1946a8a1efb24effd2aee#diff-c6bd79531bbdeb2494e24f2314554ce76994ed7629e2a7fa079fc738c1614d66) |
 
 ## Présentation du sujet
 
@@ -126,7 +127,7 @@ Entre les deux périodes de charge, le **−** déjà inscrit correspond à la d
 
 #### Solution
 
-De 15 h à 19 h, l’effectif total augmente et la salle commune atteint 120 occupants vers 18–19 h. Le DR3 présente un pic de consommation proche de 14 kW vers 19 h. L’éclairage, la cuisine et la ventilation de la salle commune contribuent à cette demande.
+De 15 h à 18 h, l’effectif total augmente et la salle commune atteint 120 occupants vers 18–19 h. Le DR3 présente un pic de consommation proche de 14 kW vers 19 h. Les documents n’attribuent pas ce pic à une pièce : l’éclairage, la cuisine et la ventilation de la salle commune en sont des causes plausibles.
 
 En soirée, les occupants passent dans les dortoirs. L’effectif reste de 120 personnes, tandis que la puissance appelée retombe vers 5 à 6 kW. Vers 2–3 h, environ 96 occupants sont de nouveau dans la salle commune et la puissance remonte vers 11 kW. Elle redescend à l’approche de 5 h, au moment où la salle commune se vide et où l’effectif total baisse. **À effectif égal, la répartition entre dortoirs et salle commune modifie la demande électrique.**
 
@@ -300,7 +301,7 @@ Avec la masse journalière nominale, dix journées consomment environ 399 kg et 
 
 #### Solution
 
-Pour une production équivalente d’électricité et de chaleur, le DT10 donne les consommations suivantes. Les intervalles sont comptés en journées entières avec un apport maximal de 400 kg de combustible.
+Pour une production équivalente d’électricité et de chaleur, le DT10 donne les consommations des groupes électrogènes et des chaudières ; la cogénération diesel reprend la masse journalière calculée à la question Q1.4.4. Les intervalles sont comptés en journées entières avec un apport maximal de 400 kg de combustible.
 
 | Solution | Combustible par jour | Intervalle maximal |
 |---|---:|---:|
@@ -360,13 +361,13 @@ $$m = L_0\mu$$
 
 $$m = 3\,000\,\mathrm{kg}$$
 
-À raison de 500 kg par trajet chargé, le nombre de voyages aller-retour vaut
+À raison de 500 kg par voyage aller-retour, le nombre de voyages vaut
 
 $$N = \frac{3\,000}{500}$$
 
 $$N = 6$$
 
-Les émissions sont exprimées dans le DR6 en kg éq. CO₂. Chaque trajet représente 184 kg éq. CO₂. La fabrication de 3 tonnes de lamellé-collé est comptabilisée à −917 kg éq. CO₂ par tonne.
+Les émissions sont exprimées dans le DR6 en kg éq. CO₂. Chaque aller-retour en hélicoptère représente 184 kg éq. CO₂. La fabrication de 3 tonnes de lamellé-collé est comptabilisée à −917 kg éq. CO₂ par tonne.
 
 | Case à compléter sur le DR6 | Bois lamellé-collé |
 |---|---:|

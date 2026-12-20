@@ -1,10 +1,11 @@
-# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 2018 · Corrigé guidé
+# Bac technologique STI2D — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/25f87d430cd8de136916cf6f376cc2a5e015d73d#diff-7f42cf4bd772c1145f76774dccbb2fa6d8d27b9cc416d48d74df93302fde260f) |
 
 ## Présentation du sujet
 
@@ -307,7 +308,7 @@ $$
 \eta_{\mathrm{h,min}}\simeq 0{,}784
 $$
 
-**Le montage du catalogue donne une estimation très proche du seuil**, légèrement en dessous avec la lecture de 0,78. La comparaison stricte à 65 % dépend de la lecture de la courbe au régime réellement obtenu.
+**Le montage du catalogue reste légèrement sous le seuil selon cette lecture** : avec 0,78, la chaîne vaut environ 64,6 %, alors qu'il faudrait au moins 0,784 pour atteindre le seuil. La comparaison stricte à 65 % dépend de la lecture de la courbe au régime réellement obtenu.
 
 ### Q1.13
 

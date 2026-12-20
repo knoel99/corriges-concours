@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b88e1ae6eef77372540971c2ac2895b6bbbf2e4b#diff-45df10679fd371e13acb0c2a3bccf849cf562c4adf9ddbbe253d5fa5eab5ebd6) |
 
 ## Présentation du sujet
 
 L’épreuve U4.1 « Pré-étude et modélisation » dure **4 h** et compte pour un **coefficient 3**. Elle suit une intervention sur le circuit de refroidissement du réacteur à l’arrêt (RRA), depuis la prévision des doses jusqu’à la vérification des performances après intervention. Le document ENE4MOD de 2020 est un corrigé de douze pages. Les 34 solutions ci-dessous portent chacune le repère correspondant dans ce document.
 
-| Partie | Questions | Travail à mener | Temps conseillé |
+| Partie | Questions | Travail à mener | Temps indicatif (proposition) |
 |---|---|---|---:|
 | A · Robinet 1 RRA 013 VP | Q1 à Q17 | Calculer les doses, exploiter les échos ultrasonores et vérifier la commande du robinet | 1 h 45 |
 | B · Échangeurs RRA / RRI | Q18 à Q29 | Estimer l’autonomie en air et interpréter un incident de contamination | 1 h 20 |
@@ -166,6 +167,8 @@ $$g=\frac{E_{\max,\mathrm{initiale}}-E_{\max,\text{optimisée}}}{E_{\max,\mathrm
 $$g=\frac{1\,011{,}5-770{,}7}{1\,011{,}5}$$
 
 $$\boxed{g\simeq24\,\%}$$
+
+La dose collective reste de 2 143 H·µSv, et l’écart entre intervenants tombe à 86,8 µSv : la disparité devient minime.
 
 Avec les mêmes rôles à chaque intervention, C recevrait en douze interventions une dose de $12\times770{,}7$ µSv, soit **9,25 mSv** pour ce seul travail. Le dossier envisage **au plus une telle intervention par mois**, avec des travaux très peu exposants le reste du temps. Cette fréquence est une hypothèse de planification propre au cas étudié.
 
@@ -756,7 +759,7 @@ La pondération égale à un conserve ici la valeur numérique. L’unité chang
 
 **B.3.3 — Contribution gamma à 1 m et à 10 cm**
 
-Le débit de dose dû à une raie est proportionnel à l’activité, à l’énergie du photon et à la probabilité d’émission. Les deux valeurs de la page 10 se retrouvent avec la relation approchée suivante à 1 m. On y exprime $A$ en MBq, $E_i$ en MeV et $I_i$ en fraction.
+Le débit de dose dû à une raie est proportionnel à l’activité, à l’énergie du photon et à la probabilité d’émission. Les deux valeurs de la page 10 se retrouvent avec la relation approchée suivante à 1 m. Son coefficient 0,13 n’est pas donné par le dossier : il reproduit ses deux valeurs. On y exprime $A$ en MBq, $E_i$ en MeV et $I_i$ en fraction.
 
 $$\dot D_{\gamma i}(1\ \mathrm{m})\simeq0{,}13\,A\,E_i\,I_i$$
 

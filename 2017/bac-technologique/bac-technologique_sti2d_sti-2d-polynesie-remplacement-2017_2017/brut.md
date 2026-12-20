@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a6203dfc2d675f1824a53c97c89f829af5a95a8d#diff-72ca4056c7ea93d084036b689331308c808f4dce3f671e526007278a42341b70) |
 
 ## Présentation du sujet
 
@@ -147,7 +148,7 @@ $$
 \boxed{R_t\approx 5{,}27\,\mathrm{m^2{\cdot}K/W}}
 $$
 
-À matériaux et épaisseurs identiques, **les deux positions de l’isolant donnent la même résistance thermique de la paroi courante**. L’ordre des deux couches laisse la somme inchangée.
+À matériaux et épaisseurs identiques, **les deux positions de l’isolant donnent la même résistance thermique de la paroi courante**. L’ordre des deux couches laisse la somme inchangée. La couche d’acier de 5 mm du tableau DT7 n’entre pas dans ce calcul : son terme $e/\lambda$ vaut $0{,}0001\,\mathrm{m^2{\cdot}K/W}$, négligeable, et la question ne vise que le mur et l’isolant.
 
 ### Q1.17
 
@@ -329,7 +330,7 @@ $$
 \boxed{U_{\max}\approx 325\,\mathrm{V}}
 $$
 
-Pour une tension sinusoïdale de 230 V efficaces, le calcul $U_{\max}=\sqrt{2}\,U_{\mathrm{eff}}$ donne aussi 325 V à l’unité près. Sur la forme d’onde à commutations du DT13, la valeur est lue directement.
+Pour une tension sinusoïdale de 230 V efficaces, le calcul $U_{\max}=\sqrt{2}\,U_{\mathrm{eff}}$ donne aussi 325 V à l’unité près. Le repère de 325 V du DT13 confirme cette valeur, à la précision d’une lecture graphique, la tension simulée étant à commutations.
 
 ### Q2.5
 

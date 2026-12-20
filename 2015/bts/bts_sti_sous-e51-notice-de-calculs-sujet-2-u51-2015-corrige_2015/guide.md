@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f3ee0a2bb1ab7e230a2ef8374bb525614e29d7b#diff-a969fc0a4f30aef99f830753172ca44199b56b3010136e7384359757047b19fc) |
 
 ## Présentation du sujet
 
@@ -83,7 +84,7 @@ $$P_t=(85{,}2+110{,}4)\,\mathrm{daN}$$
 
 $$\boxed{P_t=195{,}6\,\mathrm{daN}}$$
 
-Cette valeur correspond à $1\,956\,\mathrm N$. La question suivante comporte aussi une valeur propre à son modèle de statique.
+Cette valeur correspond à $1\,956\,\mathrm N$. Le croquis de la Q4 porte une autre valeur, $1\,920\,\mathrm N$, que la statique de cette question utilise.
 
 ## 2 — Choix des fixations du caisson
 
@@ -107,11 +108,11 @@ $$2F_x\times 0{,}70-P_t\times 0{,}20=0$$
 
 $$F_x=\frac{P_t\times 0{,}20}{2\times 0{,}70}$$
 
-Le croquis de statique fixe le poids à $1\,920\,\mathrm N$. L'effort total vaut donc $548{,}57\,\mathrm N$ et l'effort d'arrachement par fixation vaut
+Le croquis de l'énoncé porte $P_t=1\,920\,\mathrm N$. L'effort total vaut donc $548{,}57\,\mathrm N$ et l'effort d'arrachement par fixation vaut
 
 $$\boxed{F_x\approx 27{,}43\,\mathrm{daN}}$$
 
-Si l'on reprend le poids de $1\,956\,\mathrm N$ calculé à la Q3, la même relation donne $27{,}94\,\mathrm{daN}$ par fixation. À partir de la Q6, le sujet impose $27{,}9\,\mathrm{daN}$ au montant étudié.
+Si l'on reprend le poids de $1\,956\,\mathrm N$ calculé à la Q3, la même relation donne $27{,}94\,\mathrm{daN}$ par fixation. À partir de la Q6, le sujet impose $27{,}9\,\mathrm{daN}$ au montant étudié. Le dossier corrigé écrit $557{,}7\,\mathrm N$ pour l'effort total : ce nombre ne correspond ni à $1\,920\,\mathrm N$ ni à $1\,956\,\mathrm N$, mais il redonne $27{,}9\,\mathrm{daN}$ par fixation.
 
 > [!METHODE]
 > Le bras de levier est la distance perpendiculaire entre le point où l'on calcule le moment et la ligne d'action de la force. Cette distance explique pourquoi la composante verticale des fixations disparaît de l'équation choisie.
@@ -123,9 +124,9 @@ Si l'on reprend le poids de $1\,956\,\mathrm N$ calculé à la Q3, la même rela
 
 #### Solution
 
-La fiche DT3.A décrit une cheville métallique HM à expansion pour support creux. Le tableau DT3.B associe au type HM 4 une valeur de $35\,\mathrm{daN}$ en traction axiale sur une plaque de carton-plâtre BA13. Cette valeur dépasse la sollicitation d'une cheville, que l'on adopte le poids du croquis ou celui obtenu à la Q3. **On retient donc le type HM 4 pour le choix demandé par l'épreuve.**
+La fiche DT3.A décrit une cheville métallique HM à expansion pour support creux. Le tableau DT3.B associe au type HM 4 une valeur de $35\,\mathrm{daN}$ en traction axiale sur une plaque de carton-plâtre BA13. Cette valeur dépasse l'effort d'une fixation, que l'on prenne le poids du croquis ($27{,}43\,\mathrm{daN}$) ou celui de la Q3 ($27{,}94\,\mathrm{daN}$). **On retient donc le type HM 4 pour le choix demandé par l'épreuve.**
 
-Les $35\,\mathrm{daN}$ correspondent à une moyenne à la rupture dans les conditions de l'essai. Pour dimensionner une pose, la comparaison se fait avec une charge admissible pour le support utilisé. La référence de longueur se détermine à partir de la plage de serrage compatible avec l'épaisseur traversée.
+Les $35\,\mathrm{daN}$ correspondent à une moyenne à la rupture dans les conditions de l'essai. La marge n'est donc que de $35/27{,}9\approx 1{,}25$, sans coefficient de sécurité. Pour dimensionner une pose, la comparaison se fait avec une charge admissible pour le support utilisé, et une cheville de 65 daN (HM 5, HM 6 ou HM 8, marge d'environ $2{,}3$) serait plus prudente. La référence de longueur se détermine à partir de la plage de serrage compatible avec l'épaisseur traversée : pour une plaque BA13 de 13 mm, la HM 4×46 (plage 5 à 18 mm) convient.
 
 ## 3 — Vérification de la résistance d’un montant
 
@@ -147,16 +148,16 @@ $$F=27{,}9\,\mathrm{daN}$$
 
 $$Q=27{,}9\,\mathrm{daN}$$
 
-On oriente le sens transversal positif vers le caisson. Comme sur le DR1 corrigé, on compte $s$ de $A$ vers $B$ en partant de l'appui inférieur. Le DT4 donne aux deux appuis les lettres inverses. Les positions physiques se repèrent grâce aux cotes.
+On oriente le sens transversal positif vers le caisson. Comme sur le DR1 corrigé, on compte $s$ à partir de l'extrémité basse. Le DT4 place $A$ en haut et $B$ en bas, lettres inverses de celles du DR1 : l'appui simple est donc en haut ($s=2{,}50\,\mathrm m$, lettre $A$ du DT4) et le pivot en bas ($s=0$, lettre $B$ du DT4). Les positions physiques se repèrent grâce aux cotes : le contact bas est à $1{,}00\,\mathrm m$ de l'extrémité basse, la fixation haute à $1{,}70\,\mathrm m$.
 
 | Action à dessiner | $s$ (m) | Direction et sens initial |
 |---|---:|---|
-| Réaction en $A$ | $0$ | Une flèche transversale, supposée positive |
+| Réaction du pivot, en bas ($s=0$) | $0$ | Une flèche transversale supposée positive et une flèche parallèle au montant |
 | Effort de contact $Q$ | $1{,}00$ | Une flèche transversale vers la cloison |
 | Effort d'arrachement $F$ | $1{,}70$ | Une flèche transversale vers le caisson |
-| Réaction en $B$ | $2{,}50$ | Une flèche transversale supposée positive et une flèche parallèle au montant |
+| Réaction de l'appui simple, en haut ($s=2{,}50$) | $2{,}50$ | Une flèche transversale supposée positive, sans flèche axiale |
 
-On note $R_A$ et $R_B$ les composantes transversales et $R_{B,\parallel}$ la composante axiale en $B$. Le sens supposé des inconnues fixe la convention. Leur signe après résolution donnera le sens réel. Dans le modèle, on néglige la transmission des efforts verticaux du caisson au montant.
+On note $R_A$ (en bas) et $R_B$ (en haut) les composantes transversales, et $R_{A,\parallel}$ la composante axiale du pivot. Le sens supposé des inconnues fixe la convention. Leur signe après résolution donnera le sens réel. Dans le modèle, on néglige la transmission des efforts verticaux du caisson au montant.
 
 ### Q7
 
@@ -165,9 +166,9 @@ On note $R_A$ et $R_B$ les composantes transversales et $R_{B,\parallel}$ la com
 
 #### Solution
 
-Aucune force donnée n'agit suivant l'axe longitudinal du montant. L'appui simple ne fournit qu'une composante transversale. La projection axiale donne donc
+L'appui simple ne fournit qu'une composante transversale, et aucune force donnée n'agit suivant l'axe longitudinal du montant. La projection axiale donne donc
 
-$$R_{B,\parallel}=0$$
+$$R_{A,\parallel}=0$$
 
 La résultante transversale est nulle. Avec $Q$ et $F$ désignant des normes, elle donne
 
@@ -235,7 +236,7 @@ Le dernier segment remonte de $6{,}2496\,\mathrm{daN\,m}$ jusqu'à zéro. Relier
 
 #### Solution
 
-Le maximum du module de $M$ vaut $7{,}812\,\mathrm{daN\,m}$. Il est atteint au niveau de $Q$. Le calcul de dimensionnement conserve la valeur intégrale et y ajoute $35\,\%$ de cette valeur.
+Le maximum du module de $M$ vaut $7{,}812\,\mathrm{daN\,m}$. Il est atteint au niveau de $Q$. Le dimensionnement garde cette valeur telle quelle et y ajoute $35\,\%$.
 
 $$M_{f,\max}=(1+0{,}35)\,\max_s|M(s)|$$
 
@@ -298,7 +299,7 @@ $$I_{Gz}=(4\,598{,}872+25\,359{,}4)\,\mathrm{mm^4}$$
 
 $$\boxed{I_{Gz}\approx 29\,958\,\mathrm{mm^4}}$$
 
-Le tableau permet de retrouver un ordre de grandeur de $3{,}00\times 10^4\,\mathrm{mm^4}$. Pour la Q11, on emploie la valeur prescrite dans le dossier demandé, $29\,920\,\mathrm{mm^4}$.
+Le tableau permet de retrouver un ordre de grandeur de $3{,}00\times 10^4\,\mathrm{mm^4}$. Pour la Q11, on emploie la valeur $29\,920\,\mathrm{mm^4}$ du dossier corrigé (voir la remarque de la Q11).
 
 > [!PIEGE]
 > Le décalage pour Huygens se mesure perpendiculairement à l'axe d'inertie étudié. La coordonnée $Z_i$ sert au calcul du barycentre suivant $Z$. Le décalage $d_i$ pour $I_{Gz}$ vient des coordonnées suivant $Y$.
@@ -320,7 +321,7 @@ Le décanewton apporte un facteur $10$ et le mètre un facteur $1\,000$ lors de 
 
 $$M_{f,\max}=10{,}5462\times 10^4\,\mathrm{N\,mm}$$
 
-Avec $I_{Gz}$ fixé à $29\,920\,\mathrm{mm^4}$, la valeur absolue maximale de la contrainte vaut
+Avec $I_{Gz}=29\,920\,\mathrm{mm^4}$ du dossier corrigé, la valeur absolue maximale de la contrainte vaut
 
 $$|\sigma_{\max}|=\frac{M_{f,\max}\nu}{I_{Gz}}$$
 
@@ -329,6 +330,8 @@ $$|\sigma_{\max}|=\frac{105\,462\times 23{,}25}{29\,920}\,\mathrm{N/mm^2}$$
 $$\boxed{|\sigma_{\max}|\approx 82{,}0\,\mathrm{MPa}}$$
 
 Le quotient donne environ $81{,}95\,\mathrm{N/mm^2}$. Un $\mathrm{N/mm^2}$ vaut un MPa. Les deux fibres extrêmes subissent des contraintes de même module et de signes opposés.
+
+Le dossier corrigé imprime $83{,}6\,\mathrm{MPa}$, que ces données ne reproduisent pas. L'énoncé donne $I_{Gz}=25\,520\,\mathrm{mm^4}$ : avec cette valeur, $|\sigma_{\max}|\approx 96{,}1\,\mathrm{MPa}$, et la conclusion de la Q12 ne change pas.
 
 ### Q12
 

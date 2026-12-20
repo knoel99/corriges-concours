@@ -1,10 +1,11 @@
-# Bac technologique STI2D — corrige sujet sti2d nouvelle caledonie 2019 2019 · Corrigé guidé
+# Bac technologique STI2D — Romanche-Gavet - Nouvelle-Calédonie 2019 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3614a01afa876a9f3713ad53a599b7c41c8f861c#diff-8430e6ddf677776d61e08f61651737454a2f1773866d144cf791d6093692a67b) |
 
 ## Présentation du sujet
 
@@ -151,7 +152,7 @@ P_c &= \frac{P_{\text{méca}}}{\eta_2}\\
 \end{aligned}
 $$
 
-Le DR2 demande les totaux des deux groupes. Par turbine, on obtient 53,2 MW en entrée et 50 MW en sortie.
+Le DR2 porte les puissances totales des deux groupes. Par turbine, on obtient 53,2 MW en entrée et 50 MW en sortie.
 
 > [!METHODE]
 > Vérifier dans le sens des flèches que la puissance diminue à chaque conversion, de 106,4 MW à 100 MW puis à 95 MW.
@@ -355,7 +356,7 @@ E_{\mathrm{an}} &= \sum_m E_m\\
 $$
 
 > [!PIEGE]
-> En janvier, 86,6 % de 34,82 MW donnent 30,15 MW, alors que le DR3 indique 29,83 MW. Pour le bilan annuel, conserver les huit énergies fournies, dont les 21 476 MWh de janvier.
+> En janvier, 86,6 % de 34,82 MW donnent 30,15 MW, alors que le DR3 indique 29,83 MW. Les huit mois imprimés suivent tous, à l’arrondi près, un rapport voisin de 0,857. Pour le bilan annuel, conserver les huit énergies fournies, dont les 21 476 MWh de janvier.
 
 ### Q1.14
 
@@ -364,7 +365,7 @@ $$
 
 #### Solution
 
-Le rendement atteint **86,6 %** à plein débit. La production passe de 405 à 565,997 GWh par an, soit **39,8 % de plus**. Sans l’énergie hydraulique reçue auparavant, on ne peut comparer les rendements.
+Le rendement atteint **86,6 %** à plein débit. La production passe de 405 à 565,997 GWh par an, soit **39,8 % de plus**. La nouvelle centrale produit donc nettement plus, grâce à son débit de 41 m³/s sous 273 m de chute et à son rendement global. Sans l’énergie hydraulique reçue auparavant, on ne peut comparer les rendements.
 
 > [!METHODE]
 > En GWh, le gain relatif se calcule par $(565{,}997-405)/405$. Une hausse de production peut venir d’une hauteur de chute plus grande, d’un débit exploité plus élevé ou de pertes plus faibles.
@@ -635,7 +636,7 @@ On compte uniquement les champs de la figure 6, sans attente entre les trames.
 
 Le pas angulaire de **0,044°** est environ onze fois plus petit que le seuil de 0,5°. Le critère de résolution est donc satisfait.
 
-La Q1.23 demande d’étudier le cas le plus défavorable. On interprète donc les 20 ms comme le délai maximal pour acheminer les dix mesures.
+La Q1.23 demande d’étudier le cas le plus défavorable. Le sujet écrit « temps minimum », formulation qui ne peut viser qu’une borne supérieure : on interprète donc les 20 ms comme le délai maximal pour acheminer les dix mesures.
 
 $$
 \begin{aligned}
@@ -666,7 +667,7 @@ On étudie la poussée de l’eau au début de la manœuvre. Le poids de la vann
 
 #### Solution
 
-L’exigence 1.1.2 du DT3 précise que chaque voie comporte une vanne de hauteur **$h=3{,}4\,\mathrm{m}$** et de largeur **$L=10\,\mathrm{m}$**.
+L’exigence 1.1.1 du DT3 précise que chaque voie comporte une vanne de hauteur **$h=3{,}4\,\mathrm{m}$** et de largeur **$L=10\,\mathrm{m}$**.
 
 Dans le modèle du sujet, la pression croît de zéro en surface à $\rho_{\mathrm{eau}}gh$ au bas de la vanne. On multiplie sa valeur moyenne par la surface $Lh$.
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a19127a555df153140f391a23491159479e0a8a#diff-ae3c7f57f4317c79ce146a31dc383339db3bcc0ea2365bd13e5cf690f2985619) |
 
 ## Présentation du sujet
 
@@ -221,6 +222,8 @@ Avec $k\simeq6{,}3\ \mathrm{N}\cdot\mathrm{mm}^{-1}$, la lecture du plan conduit
 $$
 \boxed{G\simeq(8\ \text{à}\ 9)\times10^3\ \mathrm{MPa}}
 $$
+
+Ce résultat est près de dix fois inférieur au module d’un acier, voisin de $8\times10^4\ \mathrm{MPa}$. Il ne peut donc pas être retenu comme propriété du matériau. Le calcul est très sensible au diamètre du fil, élevé à la puissance quatre : avec $n\simeq18$ et $D\simeq102\ \mathrm{mm}$, un fil de $10$ à $11\ \mathrm{mm}$ en vraie grandeur, soit environ $1{,}7$ à $1{,}8\ \mathrm{mm}$ sur le dessin au 1:6, redonne l’ordre de grandeur de l’acier. La lecture de $d$ sur le DT6 et le comptage des spires sont donc à reprendre avant de conclure sur le ressort.
 
 ### QB2.6
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0fbdae6a0757166061ec868372ea45d5ae7f8b9a#diff-e719df61677c51f3f1b6dd28e932ed712b2aac290e117208f1dca73af547cb88) |
 
 ## Présentation du sujet
 
@@ -116,7 +117,7 @@ $$
 \frac{Z_{\mathrm{in}}}{Z_{\mathrm{s}}}\simeq33{,}3
 $$
 
-L’entrée charge peu le microphone. **L’adaptation en tension est satisfaisante** et l’impédance de sortie reste dans la plage prévue pour cette entrée.
+L’entrée charge peu le microphone. **L’adaptation en tension est satisfaisante** et l’impédance de sortie (120 Ω) reste très inférieure aux 600 Ω pour lesquels l’entrée micro est conçue (annexe 4).
 
 En assimilant ces impédances à des résistances, la fraction de tension transmise est donnée par $Z_{\mathrm{in}}/(Z_{\mathrm{in}}+Z_{\mathrm{s}})$. Ici elle vaut environ 97 %. L’adaptation en impédance ne dit pas si l’entrée supporte la tension maximale du signal.
 
@@ -269,7 +270,7 @@ $$
 R=M-kS
 $$
 
-La sommation mono redonne $2M$ et le coefficient $k$ permet d’ajuster la largeur stéréo au mixage. La coïncidence donne une image précise construite surtout par différences de niveau. Le couple fournit peu d’indices temporels de largeur et d’ambiance comparé à un couple espacé. La réponse dans le grave dépend des capsules et du décodage.
+La sommation mono redonne $2M$ et le coefficient $k$ permet d’ajuster la largeur stéréo au mixage. La coïncidence donne une image précise construite surtout par différences de niveau. **Avantages** : compatibilité mono, localisation précise et largeur réglable au mixage. **Inconvénients** : peu d’indices temporels de largeur et d’ambiance, donc peu d’effet de salle, et rendu des graves limité.
 
 Une source dans l’axe médian alimente principalement M. Une source déportée contribue à S avec un signe qui dépend de son côté. Le décodage renforce alors un canal et réduit l’autre. Pour contrôler la compatibilité mono, les deux contributions latérales doivent être sommées avec des gains égaux.
 
@@ -318,7 +319,7 @@ Les notions de gauche et de droite sont celles du dispositif. Le canal central r
 
 #### Solution
 
-Le matriçage livre **cinq canaux directement prêts à enregistrer et à diffuser**. Il occupe cinq pistes au lieu des trois signaux de capsules. Pour retrouver la liberté d’ajuster séparément la part latérale au mixage, on dématrice les sorties, en tenant compte des gains. Avec les gains de Q14, on peut récupérer $M$ par le centre, puis
+**Avantage** : le matriçage livre **cinq canaux directement prêts à enregistrer et à diffuser**. **Inconvénients** : il occupe cinq pistes au lieu des trois signaux de capsules, et la part latérale ne s’ajuste plus directement au mixage. Pour retrouver la liberté d’ajuster séparément la part latérale au mixage, on dématrice les sorties, en tenant compte des gains. Avec les gains de Q14, on peut récupérer $M$ par le centre, puis
 
 $$
 S=\frac{L-R}{2}
@@ -399,7 +400,7 @@ Le coefficient $1/\sqrt2$ correspond à environ −3 dB. Les deux contributions 
 
 #### Solution
 
-Sous l’hypothèse de capsules coïncidentes, la sommation n’introduit **aucun filtrage en peigne dû à un délai inter-capsules**. Les contributions directes captées au même point arrivent simultanément. Selon le mixage, la modification des poids des voies et de leur équilibre spectral peut toutefois changer le timbre perçu.
+**Non, par phasage** : sous l’hypothèse de capsules coïncidentes, la sommation n’introduit **aucun filtrage en peigne dû à un délai inter-capsules**. Les contributions directes captées au même point arrivent simultanément. Selon le mixage, la modification des poids des voies et de leur équilibre spectral peut toutefois changer le timbre perçu.
 
 Avec deux capsules espacées, la différence de trajet pour une même source fournit un retard et peut créer des annulations à certaines fréquences. Dans le double MS idéal, ce mécanisme disparaît. Des voies d’ambiance différentes, des filtres ou des écarts réels de phase restent susceptibles de modifier le résultat.
 
@@ -670,7 +671,7 @@ La valeur inclut l’emplacement de réserve dans la capacité. Chaque emplaceme
 
 #### Solution
 
-L’entrée du MIXER MAIN montre quatre paires PCM, trois flux Dolby E (FR, VO et GE) et un emplacement de réserve. En comptant deux voies par paire PCM, huit par flux Dolby E au maximum et deux pour la réserve utilisée en PCM, le calcul redonne le chiffre du corrigé d’époque.
+L’entrée du MIXER MAIN montre quatre paires PCM, trois flux Dolby E (FR, VO et GE) et un emplacement de réserve. En comptant deux voies par paire PCM, huit par flux Dolby E au maximum et deux pour la réserve utilisée en PCM, le calcul donne 34 voies.
 
 $$
 N_{\text{capacité}}=4\times2+3\times8+2
@@ -975,7 +976,7 @@ $$
 \boxed{E(128)\simeq502\,\mathrm{lx}}
 $$
 
-Le code se situe à un demi-pas au-dessus du milieu de la plage. L’approximation du corrigé d’époque qui traite 128 comme la moitié de 256 donne 500 lx.
+Le code se situe à un demi-pas au-dessus du milieu de la plage. Traiter 128 comme la moitié de 256 donnerait 500 lx, à 2 lx près.
 
 ### Q51
 
@@ -1033,7 +1034,7 @@ $$
 \boxed{q_2\simeq0{,}0153\,\mathrm{lx}}
 $$
 
-La convention $1000/2^n$ du corrigé d’époque divise la plage en cases de quantification. Ici on calcule l’écart entre codes avec un modèle qui atteint exactement les deux bornes. Les deux conventions donnent 3,9 lx et 0,015 lx au degré d’arrondi du corrigé.
+La convention $1000/2^n$ divise la plage en $2^n$ cases de quantification. Ici on calcule l’écart entre codes avec un modèle qui atteint exactement les deux bornes. Les deux conventions donnent 3,9 lx et 0,015 lx à l’arrondi près.
 
 ### Q54
 
@@ -1376,7 +1377,7 @@ Les réflexions successives entretiennent un champ sonore après la coupure. Le 
 
 On utilise le tracé demandé en 3.8. La limite haute vaut 0,391 s à 125 Hz et 0,368 s à partir de 250 Hz. Les points à **125 et 250 Hz** dépassent ces limites, alors que le point à 500 Hz est en dessous. **Le problème se situe dans le grave, jusqu’aux environs de 300 Hz d’après le tracé**, avec une limite dépendante de la liaison des points.
 
-On calcule la limite haute de chaque bande en multipliant la cible par 1,15. Le franchissement se trouve entre 250 et 500 Hz. La courbe lissée du corrigé d’époque le situe vers 300 Hz. Une interpolation par segments sur l’axe logarithmique donne environ 330 Hz.
+On calcule la limite haute de chaque bande en multipliant la cible par 1,15. Le franchissement se trouve entre 250 et 500 Hz. Une lecture à l’œil du tracé le situe vers 300 Hz. Une interpolation par segments sur l’axe logarithmique donne environ 330 Hz.
 
 ### Q73
 
@@ -1542,7 +1543,7 @@ La baisse est la plus nette à 125 Hz, où le temps passe de **0,60 s à 0,38 s*
 
 Les deux courbes et le gabarit se comparent point par point sur le même repère. Garder les ordonnées en secondes et le même espacement d’une octave permet de mesurer visuellement l’effet du traitement.
 
-Aperçu des points sur un axe fréquentiel logarithmique. A représente l’état avant correction, B l’état après correction et × un recouvrement à l’arrondi graphique de 0,02 s.
+Aperçu des points sur un axe fréquentiel logarithmique. A représente l’état avant correction, B l’état après correction.
 
 ```text
   s

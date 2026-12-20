@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/246e33b310fc552d9e8b7296d8c7d08afac24299#diff-1ed28af401c4a8e4e64aa4b4db90d52381d4ea5f3d9ad76fa2ec64e884e5e1dd) |
 
 ## Présentation du sujet
 
@@ -21,7 +22,7 @@ Le barème annonce 14 points pour la physique-chimie et 6 points pour les mathé
 
 **Difficulté et longueur.** Les questions sont courtes et aucun calcul n'est long. La difficulté tient à la lecture des documents (graphique, oscillogrammes, spectre, tableaux) et à la justification des réponses. Le sujet précise que la clarté des raisonnements et la qualité de la rédaction comptent, et que toute trace de recherche, même incomplète, est prise en compte.
 
-**Questions à ne pas laisser passer.** Ce sont les applications directes d'une relation fournie : exercice 1, Q2 et Q7 ; exercice 2, Q2 et Q7 ; exercice 3, Q1 et Q3 à Q5 ; exercice 4, Q1, Q2, Q6 à Q8 et Q13. Trois questions « montrer que » donnent leur résultat (exercice 2, Q4 ; exercice 4, Q6 et Q8) : même sans avoir abouti, on réutilise la valeur annoncée dans la suite.
+**Questions à ne pas laisser passer.** Ce sont les applications directes d'une relation fournie : exercice 1, Q2 et Q7 ; exercice 2, Q2 et Q7 ; exercice 3, Q1 et Q3 à Q5 ; exercice 4, Q1, Q2, Q6 à Q8 et Q13. Quatre questions demandent d'établir une valeur annoncée : « montrer que » (exercice 2, Q4 ; exercice 4, Q6), « démontrer que » (exercice 3, Q2) et « en déduire que » (exercice 4, Q8). Même sans avoir abouti, on réutilise la valeur annoncée dans la suite.
 
 **Gestion du temps.** Trois heures pour 20 points, cela fait environ 9 minutes par point. Compter 35 minutes pour chacun des exercices 1 et 3, 50 minutes pour chacun des exercices 2 et 4, et garder une dizaine de minutes pour relire et vérifier que le document-réponse est complété.
 
@@ -103,7 +104,7 @@ $$
 
 L'aire lue en u.a. est directement la distance en mètre.
 
-**Estimation.** On remplace chaque portion courbe par un segment de droite qui laisse autant de surface au-dessus qu'en dessous de lui ; les courbes en S du document s'y prêtent bien.
+**Estimation.** On remplace chaque portion courbe par un segment de droite. Sur les portions en S, de 10 s à 50 s, la surface gagnée au-dessus compense à peu près celle perdue en dessous ; sur [0 ; 5], la courbe monte puis se stabilise, sans cette symétrie, et l'estimation y est moins sûre.
 
 | Intervalle (s) | Segment de remplacement | Forme | Calcul de l'aire | Aire (u.a.) |
 |---|---|---|---|---|
@@ -507,7 +508,7 @@ D'après le document n°8, l'atténuation est pratiquement la même, de 19,2 à 
 - **Harmoniques principaux.** Le fondamental et les harmoniques les plus intenses du spectre, situés en dessous de 2 500 Hz, sont atténués de la même façon : leurs proportions sont conservées.
 - **Harmoniques aigus.** Ceux que l'on voit entre 3 000 Hz et 3 700 Hz environ sur le document n°7 sont un peu moins atténués que les autres : ils ressortent légèrement plus.
 
-**La voix est donc perçue moins fort (environ 19 dB de moins), à la même hauteur, avec un timbre légèrement modifié du côté des aigus.**
+**Oui, mais légèrement : la voix est perçue moins fort (environ 19 dB de moins) et son timbre est un peu modifié du côté des aigus ; sa hauteur, elle, ne change pas.**
 
 > [!METHODE]
 > Pour dire si un son est modifié, examiner séparément son niveau (l'atténuation), sa hauteur (la fréquence du fondamental) et son timbre (les amplitudes relatives des harmoniques).

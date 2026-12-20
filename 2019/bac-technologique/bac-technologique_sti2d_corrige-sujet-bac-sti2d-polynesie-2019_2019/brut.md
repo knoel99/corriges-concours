@@ -1,10 +1,11 @@
-# Bac technologique STI2D — corrige sujet bac sti2d polynesie 2019 2019 · Corrigé
+# Bac technologique STI2D — Enseignements technologiques transversaux, Polynésie 2019 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f321721fe3789c250571a3bde9efc9a155c71ed4#diff-43c93e9cb53f478740df1b2ee80cda54f3f99cda3c360d536b7951c82d5fe7c0) |
 
 ## Présentation du sujet
 
@@ -163,6 +164,8 @@ E_{\text{jour}} &= m(e_{\text{neige}}+e_{\text{fusion}}+e_{\text{eau}}) \\
 &\approx \boxed{153\ \mathrm{kWh}}.
 \end{aligned}
 $$
+
+Le DT5 affiche 154 kWh pour ce même poste : l’écart d’environ 1 kWh ne se retrouve pas avec les valeurs du DT2, et le calcul demandé donne 153 kWh.
 
 ### Q1.2.3
 

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0fbdae6a0757166061ec868372ea45d5ae7f8b9a#diff-1ef539fa716b6213c48de4e08e0d911303ea6ee3fadf2f6b3a0583ca4d78084b) |
 
 ## Présentation du sujet
 
@@ -82,7 +83,7 @@ $$
 \frac{Z_{\mathrm{in}}}{Z_{\mathrm{s}}}\simeq33{,}3
 $$
 
-L’entrée charge peu le microphone. **L’adaptation en tension est satisfaisante** et l’impédance de sortie reste dans la plage prévue pour cette entrée.
+L’entrée charge peu le microphone. **L’adaptation en tension est satisfaisante** et l’impédance de sortie (120 Ω) reste très inférieure aux 600 Ω pour lesquels l’entrée micro est conçue (annexe 4).
 
 ### Q6
 
@@ -196,7 +197,7 @@ $$
 R=M-kS
 $$
 
-La sommation mono redonne $2M$ et le coefficient $k$ permet d’ajuster la largeur stéréo au mixage. La coïncidence donne une image précise construite surtout par différences de niveau. Le couple fournit peu d’indices temporels de largeur et d’ambiance comparé à un couple espacé. La réponse dans le grave dépend des capsules et du décodage.
+La sommation mono redonne $2M$ et le coefficient $k$ permet d’ajuster la largeur stéréo au mixage. La coïncidence donne une image précise construite surtout par différences de niveau. **Avantages** : compatibilité mono, localisation précise et largeur réglable au mixage. **Inconvénients** : peu d’indices temporels de largeur et d’ambiance, donc peu d’effet de salle, et rendu des graves limité.
 
 ### Q14
 
@@ -232,7 +233,7 @@ $$
 
 #### Solution
 
-Le matriçage livre **cinq canaux directement prêts à enregistrer et à diffuser**. Il occupe cinq pistes au lieu des trois signaux de capsules. Pour retrouver la liberté d’ajuster séparément la part latérale au mixage, on dématrice les sorties, en tenant compte des gains. Avec les gains de Q14, on peut récupérer $M$ par le centre, puis
+**Avantage** : le matriçage livre **cinq canaux directement prêts à enregistrer et à diffuser**. **Inconvénients** : il occupe cinq pistes au lieu des trois signaux de capsules, et la part latérale ne s’ajuste plus directement au mixage. Pour retrouver la liberté d’ajuster séparément la part latérale au mixage, on dématrice les sorties, en tenant compte des gains. Avec les gains de Q14, on peut récupérer $M$ par le centre, puis
 
 $$
 S=\frac{L-R}{2}
@@ -290,7 +291,7 @@ On ajuste le gain général selon la marge disponible.
 
 #### Solution
 
-Sous l’hypothèse de capsules coïncidentes, la sommation n’introduit **aucun filtrage en peigne dû à un délai inter-capsules**. Les contributions directes captées au même point arrivent simultanément. Selon le mixage, la modification des poids des voies et de leur équilibre spectral peut toutefois changer le timbre perçu.
+**Non, par phasage** : sous l’hypothèse de capsules coïncidentes, la sommation n’introduit **aucun filtrage en peigne dû à un délai inter-capsules**. Les contributions directes captées au même point arrivent simultanément. Selon le mixage, la modification des poids des voies et de leur équilibre spectral peut toutefois changer le timbre perçu.
 
 ## 2. Plateau : captation microphonique
 
@@ -480,7 +481,7 @@ $$
 
 #### Solution
 
-L’entrée du MIXER MAIN montre quatre paires PCM, trois flux Dolby E (FR, VO et GE) et un emplacement de réserve. En comptant deux voies par paire PCM, huit par flux Dolby E au maximum et deux pour la réserve utilisée en PCM, le calcul redonne le chiffre du corrigé d’époque.
+L’entrée du MIXER MAIN montre quatre paires PCM, trois flux Dolby E (FR, VO et GE) et un emplacement de réserve. En comptant deux voies par paire PCM, huit par flux Dolby E au maximum et deux pour la réserve utilisée en PCM, le calcul donne 34 voies.
 
 $$
 N_{\text{capacité}}=4\times2+3\times8+2

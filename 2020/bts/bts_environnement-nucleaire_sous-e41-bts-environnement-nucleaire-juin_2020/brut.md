@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b88e1ae6eef77372540971c2ac2895b6bbbf2e4b#diff-1d387cba26bc27dfc157ba5ffee56b462572929e68a55862ddd3612d0893a015) |
 
 ## Présentation du sujet
 
@@ -108,7 +109,7 @@ $$g=\frac{E_{\max,\mathrm{initiale}}-E_{\max,\text{optimisée}}}{E_{\max,\mathrm
 
 $$g=\frac{1\,011{,}5-770{,}7}{1\,011{,}5}$$
 
-La rotation réduit donc le maximum de **240,8 µSv, soit environ 24 %**. À raison de douze interventions identiques avec cette répartition, C cumulerait déjà $12\times770{,}7$ µSv, soit **9,25 mSv**. Le dossier retient **au plus une intervention de ce type par mois** et des travaux très peu exposants le reste du temps.
+La rotation réduit donc le maximum de **240,8 µSv, soit environ 24 %**. La dose collective reste de 2 143 H·µSv, et l’écart entre intervenants tombe à 86,8 µSv : la disparité devient minime. À raison de douze interventions identiques avec cette répartition, C cumulerait déjà $12\times770{,}7$ µSv, soit **9,25 mSv**. Le dossier retient **au plus une intervention de ce type par mois** et des travaux très peu exposants le reste du temps.
 
 ## A.2 — Expertise de l’obturateur
 
@@ -436,7 +437,7 @@ La dose équivalente locale représente $1\,496/500$, soit **environ trois fois 
 
 **B.3.1 — Portée maximale des particules bêta dans l’air**
 
-Dans la relation empirique de portée, $u$ est la valeur numérique de l’énergie maximale en MeV. L’énergie de 318 keV donne $u=0{,}318$. L’exposant vaut
+Le dossier ne donne pas de relation de portée : on en emploie une relation empirique, qui reproduit ses valeurs $n = 1{,}37$ et $R = 66$ cm. Dans cette relation, $u$ est la valeur numérique de l’énergie maximale en MeV. L’énergie de 318 keV donne $u=0{,}318$. L’exposant vaut
 
 $$n=1{,}265-0{,}0954\ln u$$
 
@@ -450,7 +451,7 @@ $$R\simeq\frac{0{,}0853}{1{,}29\times10^{-3}}\ \mathrm{cm}$$
 
 $$\boxed{R\simeq66\ \mathrm{cm}}$$
 
-Les particules les plus énergétiques peuvent atteindre 10 cm. Elles n’atteignent pas 1 m.
+Les particules les plus énergétiques parcourent au plus 66 cm dans l’air : elles atteignent 10 cm, mais pas 1 m.
 
 ### Q26
 
@@ -476,7 +477,7 @@ $$\boxed{\dot H_\beta(10\ \mathrm{cm})=3{,}1\ \mathrm{mSv/h}}$$
 
 **B.3.3 — Contribution gamma à 1 m et à 10 cm**
 
-Pour chaque raie, le débit de dose absorbée est proportionnel à l’activité $A$, à l’énergie $E_i$ et à l’intensité $I_i$. Les valeurs à 1 m se retrouvent avec le coefficient approché 0,13 pour $A$ en MBq, $E_i$ en MeV et le débit en µGy/h. Les intensités de 100 % entrent chacune pour l’unité.
+Pour chaque raie, le débit de dose absorbée est proportionnel à l’activité $A$, à l’énergie $E_i$ et à l’intensité $I_i$. Les valeurs à 1 m se retrouvent avec le coefficient approché 0,13 (non donné par le dossier, qui reproduit ainsi ses deux valeurs) pour $A$ en MBq, $E_i$ en MeV et le débit en µGy/h. Les intensités de 100 % entrent chacune pour l’unité.
 
 $$\dot D_{\gamma i}(1\ \mathrm{m})\simeq0{,}13\,A\,E_i\,I_i$$
 

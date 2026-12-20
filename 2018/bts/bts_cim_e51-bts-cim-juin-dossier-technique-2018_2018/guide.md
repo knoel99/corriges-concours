@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/751aacc9263bd929a198b5656fcbbf40826bb1c4#diff-637bb585dc147b412a7b67df9c6bbac82fc5a89d85b5a4cda18d17d9016db6d3) |
 
 ## Présentation du sujet
 
@@ -33,7 +34,7 @@ Le tableau classe des familles de matériaux. Une fois les critères classés, D
 > Dans chaque diagramme, lire le critère sur l’axe des ordonnées. Repérer son sens de préférence.
 
 > [!INDICATION]
-> Comparer les domaines d’une même famille. Lorsque deux domaines se recouvrent fortement, préciser la convention qui conduit à l’ex æquo.
+> Comparer tous les domaines sur ce critère, métaux et polymères compris. Lorsque deux domaines se recouvrent fortement, préciser la convention qui conduit à l’ex æquo.
 
 #### Solution
 
@@ -41,16 +42,16 @@ On classe les domaines de DT7 à DT9 sur l’axe vertical, critère par critère
 
 | Critère | Ti | Zn (Zamak) | Mg | Al (Alpax) | PA | ABS |
 |---|---:|---:|---:|---:|---:|---:|
-| Limite élastique | 4 | 3 | 1 | 2 | 2 | 1 |
-| Masse volumique | 2 | 1 | 4 | 3 | 1 | 2 |
+| Limite élastique | 5 | 4 | 3 | 4 | 2 | 1 |
+| Masse volumique | 2 | 1 | 4 | 3 | 5 | 5 |
 | Usinabilité | 1 | 4 | 4 | 3 | 2 | 2 |
-| Coulabilité | 1 | 4 | 3 | 3 | 2 | 2 |
-| **Poids total** | **8** | **12** | **12** | **11** | **7** | **7** |
+| Coulabilité | 2 | 4 | 3 | 3 | 1 | 1 |
+| **Poids total** | **10** | **13** | **14** | **13** | **10** | **9** |
 
 La différence de masse volumique entre les deux polymères est faible. L’ordre retenu correspond à la position centrale des domaines. Le titane domine en limite élastique et le magnésium en légèreté parmi les métaux.
 
 > [!METHODE]
-> Un diagramme d’aide au choix décrit des domaines de propriétés pour des familles. Une note de 4 signifie seulement que la famille est classée en tête sur ce critère. Un essai sur une nuance identifiée donnerait une valeur utilisable pour calculer une contrainte admissible. Avec la convention qui saute un rang après un ex æquo en tête, l’aluminium obtient 2 en usinabilité et un total de 10. Le départage reste identique.
+> Un diagramme d’aide au choix décrit des domaines de propriétés pour des familles. Une note n’est qu’un rang relatif : elle indique la place du domaine sur le critère, pas la valeur de la propriété. Un essai sur une nuance identifiée donnerait une valeur utilisable pour calculer une contrainte admissible.
 
 > [!PIEGE]
 > Le prix est l’abscisse des diagrammes. Ajouter une ligne « prix » modifierait la pondération fixée par DR2. Pour la masse volumique, le domaine situé le plus bas reçoit la meilleure note. Pour les autres critères, le sens est inverse.
@@ -61,24 +62,24 @@ La différence de masse volumique entre les deux polymères est faible. L’ordr
 > Entourer les meilleurs totaux de chaque version, puis comparer leurs lignes dans DT12.
 
 > [!INDICATION]
-> Pour départager des totaux égaux, chercher quelles opérations et quels composants disparaissent. Réserver une vérification à la contrainte de masse.
+> Comparer les totaux, puis chercher quelles opérations et quels composants disparaissent. Vérifier la contrainte de masse avant de valider le choix.
 
 #### Solution
 
-DT12 départage les ex æquo. **L’alliage de zinc (Zamak) est retenu pour la version métal.** La géométrie 2 devient un pivot intégré sans roulements. Le magnésium requiert une reprise sur chacune des quatre géométries. Le Zamak conserve les reprises 1, 3 et 4.
+**L’alliage de magnésium est retenu pour la version métal.** Il obtient le total le plus élevé (14), devant le zamak et l’aluminium (13). Il se moule en chambre chaude (DT6, § 4-3) et exige une reprise sur chacune des quatre géométries, comme la gamme de référence de DT12 et DT13. Le zamak est écarté par la masse, comme indiqué ci-dessous.
 
-**Le polyamide (PA) est retenu pour la version plastique.** Les deux polymères admettent des avant-trous moulés pour vis auto-formeuses, ainsi que le surmoulage de la cloche, de l’aimant et de l’axe central. Le PA permet en plus d’intégrer le pivot sans roulements, conformément à l’évolution de l’étude 2.
+**Le polyamide (PA) est retenu pour la version plastique.** Il totalise 10 contre 9 pour l’ABS. Les deux polymères admettent des avant-trous moulés pour vis auto-formeuses, ainsi que le surmoulage de la cloche, de l’aimant et de l’axe central. Le PA permet en plus d’intégrer le pivot sans roulements, conformément à l’évolution de l’étude 2.
 
-Ces choix issus de la pondération restent soumis à la masse maximale de 40 g. Pour le volume net $V$ du bras et la masse volumique $\rho$ de l’alliage ou du polymère choisi, la vérification s’écrit
+La masse maximale de 40 g (DT3) se vérifie par la relation suivante, où $V$ est le volume de matière du bras et $\rho$ la masse volumique du matériau :
 
 $$
 \rho V \le 40\,\mathrm{g}
 $$
 
-Le volume net de chaque définition reste à établir pour valider la masse et les parois doivent rester entre 1 et 2 mm.
+Ordre de grandeur, pour une emprise d’environ 60 × 45 mm, une hauteur d’environ 20 mm (lecture approchée de DT4) et une paroi de 1,5 mm (DT3) : le volume de matière avoisine 10 cm³. Le zamak (environ 7 g/cm³) donne environ 72 g, il est donc exclu. L’aluminium donne environ 28 g et le magnésium environ 19 g : les deux respectent la limite. Le magnésium, plus léger que l’aluminium, est retenu : c’est ce qu’exige la consigne « le plus léger possible » (DT3). Nervures et bossages ne sont pas comptés ; le volume net reste à établir sur le dessin de définition.
 
 > [!METHODE]
-> La masse dépend du matériau et de la géométrie finale. Pour une nuance de masse volumique connue, diviser la masse autorisée par la masse volumique pour obtenir le volume admissible. Prendre des unités compatibles, par exemple le gramme et le gramme par centimètre cube. Le Zamak, plus dense, est particulièrement sensible à cette vérification.
+> La masse dépend du matériau et de la géométrie finale. Pour une nuance de masse volumique connue, diviser la masse autorisée par la masse volumique pour obtenir le volume admissible. Prendre des unités compatibles, par exemple le gramme et le gramme par centimètre cube. Pour le zamak, le volume admissible tombe à environ 5,7 cm³, alors que la coque estimée dépasse 10 cm³.
 
 ## Étude 2 — Modifications du sous-ensemble de tangage en version plastique
 
@@ -326,7 +327,7 @@ Les deux demi-finitions coaxiales sont regroupées. Les six outils sont appelés
 > Une fraise brise-copeaux enlève la matière de demi-finition en laissant une réserve régulière. Pour l’interpolation circulaire, le rayon de la trajectoire du centre de fraise est la moitié de la différence entre les diamètres de l’alésage et de l’outil. L’alésoir finit le Ø8 avec une faible réserve et doit pouvoir déboucher. La fraise brise-copeaux Ø6 proposée a une longueur taillée de 13 mm (DT17). Vérifier cette longueur et les dégagements avant de valider la gamme.
 
 > [!PIEGE]
-> L’étude de choix du matériau conduit à une variante zinc avec pivot intégré. DR9 et DR10 demandent de traiter la gamme de référence de DT12–DT13, qui comprend la portée de roulements Ø12. Adapter la gamme de production du zinc à sa définition et valider ses outils pour la nuance retenue.
+> Ne pas reprendre à la version métal le pivot intégré de l’étude 2, qui concerne la version plastique. Le magnésium garde les roulements de la géométrie 2 et la portée Ø12 H7 de la gamme de référence, qui s’applique sans changement. Vérifier que les outils conviennent à cette nuance : l’alésoir de DT17 est indiqué pour l’aluminium et le magnésium.
 
 ### Q5-2
 
@@ -368,7 +369,7 @@ Le foret d’avant-trou du M2 × 0,4 est de diamètre nominal $D_{\mathrm{foret}
 Les réglages déjà donnés sur DR10 sont conservés. La fréquence théorique utilise le diamètre de l’outil, donc Ø10 pour la finition de l’alésage Ø12.
 
 > [!METHODE]
-> Le facteur 1 000 convertit le diamètre en millimètres pour une vitesse de coupe en mètres par minute. Pour la fraise à deux dents, 0,068 mm/dent donne 0,136 mm/tr. À 6 366 tr/min, on obtient environ 866 mm/min. Pour le taraudage, synchroniser le déplacement axial avec la broche. À 3 180 tr/min, chaque tour avance ici de 0,40 mm, d’où 1 272 mm/min.
+> Le facteur 1 000 convertit la vitesse de coupe de mètres en millimètres par minute ; le diamètre est déjà en millimètres. Pour la fraise à deux dents, 0,068 mm/dent donne 0,136 mm/tr. À 6 366 tr/min, on obtient environ 866 mm/min. Pour le taraudage, synchroniser le déplacement axial avec la broche. À 3 180 tr/min, chaque tour avance ici de 0,40 mm, d’où 1 272 mm/min.
 
 ## Étude 6 — Comparaison de rentabilité des procédés
 

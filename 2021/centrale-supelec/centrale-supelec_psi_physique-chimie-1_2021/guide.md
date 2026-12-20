@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8e2cd170a5cadad055ce84bc341e75e3812c9029#diff-11f6843bb0a128ec0542ddaab938c187d905e40720b8d58a8f15c28018c4e0dd) |
 
 ## Présentation du sujet
 
@@ -381,7 +382,7 @@ La droite de pente $-2$ passe par l’origine ; cette première intersection cor
 
 $$\boxed{c=\sqrt{\frac{X\kappa D}{T_i-T_\infty}}\simeq2{,}8\times10^{-5}\ \mathrm{m\,s^{-1}}}$$
 
-En multipliant par $3600$, on obtient **$0{,}10\ \mathrm{m\,h^{-1}}$**. Le front parcourt dix centimètres en une heure environ, alors que le temps diffusif sur la même longueur était voisin d’une journée. C’est cohérent avec la conclusion de Q14.
+En multipliant par $3600$, on obtient **$0{,}10\ \mathrm{m\,h^{-1}}$**. Le front parcourt dix centimètres en une heure environ, alors que le temps diffusif sur la même longueur était voisin d’une journée. C’est cohérent avec la conclusion de Q14. Cette vitesse est très faible : la conduction seule ne peut pas expliquer la rapidité de propagation d’un incendie réel, qui tient surtout à la convection et au rayonnement (Q11).
 
 ### Q22
 > [!INDICATION]
@@ -504,7 +505,7 @@ Les activités des solides purs valent 1. Puisque le coefficient du dioxygène e
 
 $$y_{\rm eq}=RT\ln\left(\frac{P_{\mathrm O_2,eq}}{P^\circ}\right)=-RT\ln K^\circ.$$
 
-La méthode graphique consiste à se placer à **$298\ \mathrm K$** et à lire $y$ sur la frontière **Pb/PbO**. Les traits ne permettent pas une mesure précise dans l’extraction ; l’ordonnée se reconstitue comme $\Delta_rH^\circ-T\Delta_rS^\circ$, soit environ $-376\ \mathrm{kJ\,mol^{-1}}$. Une lecture graphique voisine de $-3{,}8\times10^2\ \mathrm{kJ\,mol^{-1}}$ conduit à **$K^\circ$ de l’ordre de $10^{66}$**.
+La méthode graphique consiste à se placer à **$298\ \mathrm K$** et à lire $y$ sur la frontière **Pb/PbO**. Le trait plein de cette frontière part de $-438\ \mathrm{kJ\,mol^{-1}}$ à $T=0$ ; à $298\ \mathrm K$ on lit environ $-3{,}8\times10^2\ \mathrm{kJ\,mol^{-1}}$, en accord avec $\Delta_rH^\circ-T\Delta_rS^\circ\simeq-376\ \mathrm{kJ\,mol^{-1}}$ (Q27). Cette lecture conduit à **$K^\circ$ de l’ordre de $10^{66}$**.
 
 > [!METHODE]
 > Sur un diagramme en $RT\ln(P/P^\circ)$, l’ordonnée est une énergie molaire. Il faut la mettre dans l’unité de $RT$ avant de prendre l’exponentielle. Une lecture graphique ne justifie pas plusieurs chiffres significatifs sur $K^\circ$.
@@ -558,13 +559,13 @@ Le visible correspond à quelques $\mathrm{eV}$, et non à des dizaines de $\mat
 
 #### Solution
 
-Les deux énergies explicitement données, **$10{,}5$ et $12{,}6\ \mathrm{keV}$**, correspondent aux groupes de raies du plomb **$L_\alpha$ et $L_\beta$**, respectivement. Dans la partie du spectre de plus haute énergie accessible avec la source au cadmium, on identifierait **$K_\alpha$ près de $74\ \mathrm{keV}$** et **$K_\beta$ près de $85\ \mathrm{keV}$** par comparaison avec Q32. Les tracés de la figure 5 ne sont pas lisibles ici : on peut attribuer les signatures sans dresser un inventaire expérimental des maxima de chaque tracé.
+Les pics sont étiquetés sur les deux tracés de la figure 5. Le spectre de gauche (basse énergie) porte **$10{,}50$, $12{,}60$ et $14{,}70\ \mathrm{keV}$** : ce sont des raies du groupe **L** du plomb (arrivée dans la couche L), les deux premières étant $L_\alpha$ et $L_\beta$ dans la nomenclature usuelle. Le spectre de droite (haute énergie) porte **$74{,}20$ et $85{,}40\ \mathrm{keV}$** : ce sont les raies **$K_\alpha$** ($L\to K$) et **$K_\beta$** ($M\to K$), à moins de $1\ \%$ des $73{,}7$ et $85{,}0\ \mathrm{keV}$ obtenus en Q32. Elles exigent une excitation d’au moins $88\ \mathrm{keV}$ : c’est la source au cadmium 109.
 
 Avec un seul niveau par couche, le tableau prévoit pour $M\to L$ :
 
 $$E_\gamma=(-3{,}0)-(-14{,}3)=11{,}3\ \mathrm{keV}.$$
 
-Cette énergie a le bon ordre de grandeur, mais **une seule différence ne peut produire les deux pics observés**. Les couches L et M comportent en réalité des sous-couches d’énergies différentes ; plusieurs transitions vers les sous-couches L sont possibles, y compris depuis des couches plus externes. La simplification en trois niveaux efface cette structure.
+Cette énergie a le bon ordre de grandeur, mais **une seule différence ne peut produire les deux pics observés**, à $10{,}5$ et $12{,}6\ \mathrm{keV}$ de part et d’autre de $11{,}3\ \mathrm{keV}$. Les couches L et M comportent en réalité des sous-couches d’énergies différentes (nombres quantiques $\ell$ et $j$, couplage spin-orbite) ; plusieurs transitions entre sous-couches de M et de L sont possibles. La simplification en trois niveaux efface cette structure. Le troisième pic, vers $14{,}7\ \mathrm{keV}$, est voisin de l’énergie de liaison de L ($14{,}3\ \mathrm{keV}$) : c’est une transition depuis une couche plus externe.
 
 ## Partie III — L’eau
 
@@ -657,7 +658,7 @@ Même le second volume est considérable par rapport aux $0{,}167\ \mathrm{m^3}$
 
 #### Solution
 
-En l’absence de perspective et en assimilant le jet à une trajectoire balistique dans le plan de l’image, on prend $X$ horizontal et $H$ vertical, mesurés depuis la lance. Si une hauteur de $30\ \mathrm m$ d’arc-boutant correspond à $\ell_{\rm ref}$ sur la photo, une longueur d’image $\ell$ représente $30\,\ell/\ell_{\rm ref}$ mètres. Il faut utiliser la **même référence d’échelle** pour les déplacements du jet.
+En l’absence de perspective et en assimilant le jet à une trajectoire balistique dans le plan de l’image, on prend $X$ horizontal et $H$ vertical, mesurés depuis la lance. Si une hauteur connue de l’édifice, par exemple $69\ \mathrm m$ pour les tours (ou $30\ \mathrm m$ pour un arc-boutant), correspond à $\ell_{\rm ref}$ sur la photo, une longueur d’image $\ell$ représente $69\,\ell/\ell_{\rm ref}$ mètres. Il faut utiliser la **même référence d’échelle** pour les déplacements du jet.
 
 Notons $\beta$ l’angle de la tangente initiale avec l’horizontale. Les équations de la trajectoire d’une parcelle d’eau, traînée négligée, sont :
 
@@ -674,7 +675,11 @@ Si le jet rencontre la charpente avant ce sommet, on prend un autre point lisibl
 
 $$\boxed{V_e=\frac{X}{\cos\beta}\sqrt{\frac{g}{2(X\tan\beta-H)}}}$$
 
-Les mesures $X,H,\beta$ ou $h,\beta$ ne figurent pas dans l’extraction. **Une estimation chiffrée tirée de la photographie n’est donc pas possible ici.** La hauteur de la nacelle par rapport au sol ne remplace pas la hauteur acquise par l’eau après éjection.
+Pour le jet de premier plan (nacelle en bas à droite), une lecture approximative de la figure 6, à l’échelle des tours, donne une montée $h\simeq20\ \mathrm m$ au-dessus de la lance pour un angle initial $\beta\simeq55^\circ$ :
+
+$$\boxed{V_e\simeq\frac{\sqrt{2\times9{,}81\times20}}{\sin55^\circ}\simeq24\ \mathrm{m\,s^{-1}}}$$
+
+C’est un **ordre de grandeur**, à $30\ \%$ près : de $20$ à $30\ \mathrm{m\,s^{-1}}$. Deux contrôles l’encadrent. Les frottements de l’air exigent une vitesse initiale plus grande pour atteindre la même hauteur : la valeur est plutôt une borne basse. Une pression de service de $6\ \mathrm{bar}$ (Q46) ne peut guère donner plus de $\sqrt{2\times5\times10^5/10^3}\simeq32\ \mathrm{m\,s^{-1}}$. La hauteur de la nacelle par rapport au sol ne remplace pas la hauteur acquise par l’eau après éjection.
 
 ### Q39
 > [!INDICATION]
@@ -686,7 +691,7 @@ Le débit vaut $Q=0{,}500/60=8{,}33\times10^{-3}\ \mathrm{m^3\,s^{-1}}$. Dans un
 
 $$\boxed{V_{\rm tuyau}=\frac{4Q}{\pi d^2}\simeq2{,}17\ \mathrm{m\,s^{-1}}}$$
 
-À cette vitesse, même une éjection verticale sans traînée ne permettrait de s’élever que de $V_{\rm tuyau}^2/(2g)\simeq0{,}24\ \mathrm m$. Pour un jet ascendant à l’échelle du chevet, **$V_e$ doit être nettement supérieure à la vitesse dans le tuyau**. La contraction de la section dans la lance donne $S_eV_e=S_{\rm tuyau}V_{\rm tuyau}$ : c’est la même quantité d’eau qui traverse en une seconde une ouverture plus petite.
+À cette vitesse, même une éjection verticale sans traînée ne permettrait de s’élever que de $V_{\rm tuyau}^2/(2g)\simeq0{,}24\ \mathrm m$. Pour un jet ascendant à l’échelle du chevet, **$V_e$ doit être nettement supérieure à la vitesse dans le tuyau** : avec $V_e\simeq24\ \mathrm{m\,s^{-1}}$ (Q38), le rapport $V_e/V_{\rm tuyau}$ vaut environ $11$. La contraction de la section dans la lance donne $S_eV_e=S_{\rm tuyau}V_{\rm tuyau}$ : c’est la même quantité d’eau qui traverse en une seconde une ouverture plus petite. Ici $S_e\simeq3{,}5\times10^{-4}\ \mathrm{m^2}$, soit un diamètre de sortie d’environ $2\ \mathrm{cm}$ au lieu de $7\ \mathrm{cm}$ ; l’énergie de pression est convertie en énergie cinétique (Bernoulli).
 
 À titre de **contrôle indépendant de la photo**, si l’on prenait la pression de service de Q46 égale à $6\ \mathrm{bar}$ absolus juste avant une buse idéale débouchant à $1\ \mathrm{bar}$, la conversion de pression en énergie cinétique donnerait une vitesse de l’ordre de $30\ \mathrm{m\,s^{-1}}$. Ce n’est pas une mesure du jet de Q38.
 
@@ -762,7 +767,7 @@ $$f=\frac{2dJ}{\rho V^2}\simeq\frac{2\times0{,}070\times550}{1000\times(2{,}17)^
 
 #### Solution
 
-À diamètre fixé, $\mathrm{Re}=5\times10^5$ correspond à $V=\mathrm{Re}\,\eta/(\rho d)\simeq7{,}1\ \mathrm{m\,s^{-1}}$, soit environ $1650\ \mathrm{L\,min^{-1}}$. C’est légèrement au-delà du tableau. Or, à $200\ \mathrm m$, on passe de $1{,}1$ à $4{,}4$ puis $9{,}9\ \mathrm{bar}$ pour des débits dans le rapport $1:2:3$. La perte est donc pratiquement proportionnelle à $V^2$ sur cette plage. On estime **$f\simeq0{,}0164$** encore valable près du Reynolds demandé.
+À diamètre fixé, $\mathrm{Re}=5\times10^5$ correspond à $V=\mathrm{Re}\,\eta/(\rho d)\simeq7{,}1\ \mathrm{m\,s^{-1}}$, soit environ $1650\ \mathrm{L\,min^{-1}}$. C’est légèrement au-delà du tableau. Or, à $200\ \mathrm m$, on passe de $1{,}1$ à $4{,}4$ puis $9{,}9\ \mathrm{bar}$ pour des débits dans le rapport $1:2:3$. La perte est donc pratiquement proportionnelle à $V^2$ sur cette plage. La dernière ligne ($1500\ \mathrm{L\,min^{-1}}$, $V\simeq6{,}5\ \mathrm{m\,s^{-1}}$, $\mathrm{Re}\simeq4{,}5\times10^5$) donne d’ailleurs directement, à $200\ \mathrm m$, $J=9{,}9\times10^5/200\simeq4950\ \mathrm{Pa\,m^{-1}}$ et $f=2dJ/(\rho V^2)\simeq0{,}0164$. On retient **$f\simeq0{,}0164$** au Reynolds demandé.
 
 La formule de Colebrook s’inverse ici sans itération, car c’est la rugosité et non $f$ qui est cherchée :
 

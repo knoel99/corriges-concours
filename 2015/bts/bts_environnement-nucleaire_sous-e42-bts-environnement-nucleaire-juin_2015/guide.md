@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f7d0686aa581d6dbb05269e6d4a2031c82bb090f#diff-a8527485491e59ad39b7af0cf2ba6c55c4dc7658f9acda595f24eef83d0acf99) |
 
 ## Présentation du sujet
 
@@ -526,11 +527,11 @@ Le blocage est surveillé en marche avant. Quand « moteur bloqué » devient vr
 
 **Réceptivités de Gsd_m à reporter sur DR4.**
 
-- **21 → 24, à gauche.** Le moteur se débloque avant que le blocage ne dépasse 0,8 s. La commande revient directement au broyage.
-- **21 → 22, à droite.** Le moteur est toujours bloqué et la temporisation 1 est écoulée. L’étape 22 commande l’arrêt et lance la temporisation 2.
+- **21 → 24, à gauche.** Réceptivité : `/Moteur bloqué`. Le moteur se débloque avant que le blocage ne dépasse 0,8 s. La commande revient directement au broyage.
+- **21 → 22, à droite.** Réceptivité : `Moteur bloqué` et `fin tempo 1`. Le moteur est toujours bloqué et la temporisation 1 est écoulée. L’étape 22 commande l’arrêt et lance la temporisation 2.
 - **22 → 23.** La machine est à l’arrêt et la temporisation 2 de 3 s est terminée.
-- **23 → 24.** La marche arrière est active (M2) et la temporisation 3 est terminée.
-- **Sortie de 24.** La marche avant est rétablie (M3). La surveillance reprend.
+- **23 → 24.** Réceptivité imprimée sur DR4 : `fin tempo 3`. La marche arrière est déjà active à cette étape.
+- **Sortie de 24.** Réceptivité à compléter sur DR4 : `1` (retour sans condition à la surveillance). La marche avant est rétablie (M3). La surveillance reprend.
 
 **Actions à compléter.**
 

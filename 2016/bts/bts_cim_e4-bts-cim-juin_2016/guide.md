@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/29ab517b7fbb64a9457f36cdbbdb6aa3afc1201d#diff-717db307c5b2dd44e8e3550b0695904d33c00a75dbfec5b42a0075d4ed6d6f68) |
 
 ## Présentation du sujet
 
@@ -112,7 +113,7 @@ D3 ne fournit que 22,4 mcd au point documenté. Aucune autre caractéristique de
 
 En prenant pour référence la couleur annoncée dans les intitulés, **D1 est le choix le plus économique et le plus compact**. Ses 80 mcd valent deux fois le minimum. La ligne « Rouge » de son tableau contredit cependant l’intitulé.
 
-**Si la couleur doit être attestée par les caractéristiques détaillées, on choisit D2.** Elle dépasse le seuil de 10 mcd et sa couleur jaune est cohérente dans tout DT4. Son boîtier prend plus de place. Aucune cote maximale ne l’exclut explicitement.
+**Faute de confirmation de la couleur jaune de D1, on retient D2.** Elle dépasse le seuil de 10 mcd et sa couleur jaune est cohérente dans tout DT4. Son boîtier prend plus de place. Aucune cote maximale ne l’exclut explicitement.
 
 > [!METHODE]
 > Pour justifier un choix sur catalogue, séparer les exigences vérifiables, les critères de préférence et les données contradictoires. Ici, la couleur change le classement, tandis que le courant à commuter reste de 20 mA dans les deux choix possibles.

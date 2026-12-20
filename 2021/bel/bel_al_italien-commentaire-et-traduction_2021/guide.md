@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7dc4794aa04a80dcf3408b632cd45abdfbc76750#diff-cf019979bf914a3e87f647434fb004d9c81f6dc312b47b26e04f3ec32972419a) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@ L’épreuve de la Banque d’épreuves littéraires dure **6 heures**. Le dicti
 - **Q1** demande de commenter **en italien** les deux pages, de la rencontre des fillettes à la robe qu’Artemisia ne voudra plus porter (l. 1 à 57).
 - **Q2** porte sur la traduction **en français** du début. La borne « lo incrina appena. » se trouve **à l’intérieur de la ligne 21**.
 
-À Rome, Cecilia Nari, malade, voit venir à sa fenêtre Artemisia Gentileschi, fille d’un peintre. La note identifie la future artiste. Le roman donne à voir ce qui peut se jouer, entre deux enfants, dans le désir de retenir le regard de l’autre. Une difficulté tient à l’écart entre ce que le lecteur sait dès les premières lignes et ce qu’Artemisia découvre beaucoup plus tard.
+À Rome, Cecilia Nari, malade, voit venir, de l’autre côté du précipice qui s’ouvre sous sa fenêtre, Artemisia Gentileschi, fille d’un peintre. La note identifie la future artiste. Le roman donne à voir ce qui peut se jouer, entre deux enfants, dans le désir de retenir le regard de l’autre. Une difficulté tient à l’écart entre ce que le lecteur sait dès les premières lignes et ce qu’Artemisia découvre beaucoup plus tard.
 
 On peut consacrer 30 minutes à lire l’ensemble et à repérer les deux scènes, 1 h 30 à la version, 45 minutes au plan du commentaire, 2 h 45 à sa rédaction et 30 minutes aux deux relectures. Traduire d’abord permet d’entendre les échos de la première scène dans la seconde.
 

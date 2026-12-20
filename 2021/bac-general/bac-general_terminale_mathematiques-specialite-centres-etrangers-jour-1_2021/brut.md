@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d9cd1ddf0ca6851eed364229d2a165bef7a24d9#diff-91993bd8b3d91ef9f789dfaba8c19e706481fd46cf2402412b6938b0ceee1796) |
 
 ## Présentation du sujet
 
@@ -46,7 +47,7 @@ $$\boxed{N=220}$$
 
 #### Solution
 
-La courbe de $f'$ sur la page 2 du PDF coupe l’axe des abscisses en $2$ et $5$. Elle est sous l’axe sur $[0\,;2[$ et $]5\,;7]$, et au-dessus sur $]2\,;5[$.
+La courbe de $f'$ sur la page 2 du sujet coupe l’axe des abscisses en $2$ et $5$. Elle est sous l’axe sur $[0\,;2[$ et $]5\,;7]$, et au-dessus sur $]2\,;5[$.
 
 La fonction décroît donc sur $[0\,;2]$, croît sur $[2\,;5]$ et décroît sur $[5\,;7]$.
 
@@ -74,7 +75,7 @@ $$\boxed{P(A\cap B)=0{,}004}$$
 
 #### Solution
 
-Le tableau de la page 3 du PDF montre que $f$ croît sur $]-\infty\,;-1]$ puis décroît sur $[-1\,;+\infty[$. Sa dérivée est donc positive ou nulle sur $]-\infty\,;-1[$ et négative ou nulle sur $]-1\,;+\infty[$.
+Le tableau de la page 3 du sujet montre que $f$ croît sur $]-\infty\,;-1]$ puis décroît sur $[-1\,;+\infty[$. Sa dérivée est donc positive ou nulle sur $]-\infty\,;-1[$ et négative ou nulle sur $]-1\,;+\infty[$.
 
 Comme $f$ est dérivable et atteint un maximum en $-1$, on a $f'(-1)=0$.
 
@@ -274,7 +275,7 @@ Cette dérivée est strictement positive sur $[0\,;+\infty[$. **La fonction $f$ 
 
 Au rang initial, $u_0=1$. On calcule $f(1)$ et on obtient $u_1=3$. La propriété $0\leq u_0\leq u_1\leq4$ est vérifiée.
 
-Supposons $0\leq u_n\leq u_{n+1}\leq4$ pour un entier $n$. On applique $f$, qui est croissante sur $[0\,;+\infty[$. Comme $f(0)=2$ et $f(4)=4$, on obtient
+Supposons $0\leq u_n\leq u_{n+1}\leq4$ pour un entier $n$. Comme $u_{n+1}=f(u_n)$, $u_{n+2}=f(u_{n+1})$ et que $f$ est croissante sur $[0\,;+\infty[$, on applique $f$ à ces inégalités : $f(0)\leq u_{n+1}\leq u_{n+2}\leq f(4)$. Comme $f(0)=2$ et $f(4)=4$, on obtient
 
 $$u_{n+1}\geq 2$$
 

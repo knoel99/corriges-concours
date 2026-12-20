@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7ab3088d6f8430a4a1666ade6ff27ca28b91bf42#diff-d0d55d215a617393600ee2928920414918708159f4575aef603cb2f064d4e1fb) |
 
 ## Présentation du sujet
 
@@ -34,7 +35,7 @@ L’archivage **centralise les mesures et en conserve l’historique**. Leur res
 
 #### Solution
 
-Les trois plus hauts niveaux du relevé d’énergie finale du DT3 correspondent, par ordre décroissant, au **chauffage RT**, à la **bureautique** et à l’**éclairage RT**.
+Les trois usages les plus consommateurs du relevé d’énergie finale du DT3 sont le **chauffage RT**, nettement en tête (environ 500 000 kWh), puis la **bureautique** et l’**éclairage RT**. Ces deux derniers paliers sont voisins (environ 230 000 à 240 000 kWh) : leur ordre ne se lit pas sur le graphique.
 
 ### Q1.5
 
@@ -91,7 +92,7 @@ La température est une grandeur qui peut varier continûment. Le capteur analog
 
 #### Solution
 
-Le convertisseur analogique-numérique **associe une valeur codée en binaire à la tension délivrée par le capteur**. Le microcontrôleur peut ainsi traiter la mesure et la comparer à la consigne.
+Le capteur fournit une information analogique, qui varie continûment avec la température, alors que le microcontrôleur ne traite que des valeurs binaires. Le convertisseur analogique-numérique **associe une valeur codée en binaire à la tension délivrée par le capteur** : le microcontrôleur peut ainsi traiter la mesure et la comparer à la consigne.
 
 ### Q1.12
 
@@ -103,7 +104,7 @@ De 0 à 50 °C inclus, avec un pas de 1 °C, il faut distinguer **51 valeurs**. 
 
 #### Solution
 
-Dans l’organigramme du DR3, on teste d’abord la fermeture de l’ouvrant puis, si l’ouvrant est fermé, le besoin de chauffage. On complète les branches ainsi.
+Dans l’organigramme du DR3, on teste d’abord la fermeture de l’ouvrant puis, si l’ouvrant est fermé, le besoin de chauffage. On complète les branches ainsi : losange 1 `power = 1`, losange 2 `T_int < T_des`, rectangle de gauche (sortie « oui » du second test) `heat input = 1`, rectangle de droite (sorties « non » des deux tests) `heat input = 0`.
 
 ~~~text
 Début
@@ -266,14 +267,14 @@ $$
 E_{\text{élec,j}} \simeq 232{,}26\ \mathrm{kWh/j}
 $$
 
-Le rendement total est le produit des rendements des trois étages.
+Le rendement total est le produit des rendements des trois étages : panneaux $\eta_1 = 0{,}15$, modulateur DC-DC $\eta_2 = 0{,}90$, modulateur DC-AC $\eta_3 = 0{,}96$.
 
 $$
 \eta_{\mathrm{tot}} = \eta_1\eta_2\eta_3
 $$
 
 $$
-\eta_{\mathrm{tot}} = 0{,}1296
+\eta_{\mathrm{tot}} = 0{,}15 \times 0{,}90 \times 0{,}96 = 0{,}1296
 $$
 
 $$
@@ -290,14 +291,14 @@ Cette valeur représente **l’énergie solaire moyenne reçue par l’ensemble 
 
 #### Solution
 
-La puissance crête de la centrale est la somme des puissances crêtes de ses 216 panneaux identiques.
+La puissance crête de la centrale est la somme des puissances crêtes de ses 216 panneaux identiques, chacun de 240 Wc.
 
 $$
 P_{\text{crête}}=N P_{\mathrm{panneau}}
 $$
 
 $$
-\boxed{P_{\text{crête}}=51\,840\ \mathrm{Wc}}
+\boxed{P_{\text{crête}}=216 \times 240\ \mathrm{Wc}=51\,840\ \mathrm{Wc}}
 $$
 
 Cela représente **51,84 kWc**.
@@ -330,7 +331,17 @@ $$
 
 #### Solution
 
-Sur le tracé de la tension de sortie du convertisseur DC-AC (DT13), on lit en régime permanent le niveau maximal positif. **La tension maximale est d’environ 325 V.**
+La tension alternative de sortie a une valeur efficace de 230 V. En supposant une grandeur sinusoïdale, sa valeur maximale vaut la valeur efficace multipliée par $\sqrt{2}$.
+
+$$
+U_{\max}=\sqrt{2}\,U_{\text{eff}}
+$$
+
+$$
+U_{\max}=\sqrt{2}\times 230\ \mathrm{V}\simeq 325\ \mathrm{V}
+$$
+
+**La tension maximale de sortie est donc d’environ 325 V.** Le tracé du DT13, dont l’enveloppe atteint 325 V en régime établi, confirme ce résultat.
 
 ### Q2.5
 

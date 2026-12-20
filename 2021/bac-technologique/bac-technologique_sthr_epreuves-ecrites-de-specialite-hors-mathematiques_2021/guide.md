@@ -5,14 +5,15 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0ed880ec036ffdb6cae973ec5857d01acdd1fbb1#diff-a44e4eaeee1d0bfdf25ab221765cd7ac2520bd905e78aec4d7f18db48c39ab0a) |
 
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 7 juin 2021 (21-HREGHME2, 4 heures, coefficient 16) est une étude de cas. Au gré du vent est un hôtel-restaurant de Besançon. L’hôtel compte 25 chambres et le restaurant 50 places. Le chef propose un menu qui change chaque jour en fonction de la saison et du marché. Madame Grandjean envisage de compléter son offre par la vente à emporter, puis par un service de livraison assuré par un tiers.
 
-Les trois dossiers se traitent indépendamment. Le premier (40 points) demande de passer des comptes au diagnostic par service. Le deuxième (30 points) étudie la rentabilité prévisionnelle à partir des coûts fixes et variables. Le troisième (30 points) s’appuie sur deux documents sur les usages de la restauration pour formuler des actions commerciales adaptées à Besançon. Les annexes A et B sont à rendre avec la copie. Toute information calculée doit être justifiée et les hypothèses doivent être indiquées.
+Les trois dossiers se traitent indépendamment. Le premier (40 points) utilise les comptes pour établir le diagnostic de chaque service. Le deuxième (30 points) étudie la rentabilité prévisionnelle à partir des coûts fixes et variables. Le troisième (30 points) s’appuie sur deux documents sur les usages de la restauration pour formuler des actions commerciales adaptées à Besançon. Les annexes A et B sont à rendre avec la copie. Toute information calculée doit être justifiée et les hypothèses doivent être indiquées.
 
-Les calculs directs des questions 1.2, 1.5 et 2.1 permettent de sécuriser les bases des commentaires. Sur quatre heures, prévoir par exemple 90 minutes pour le premier dossier, 65 minutes pour chacun des deux suivants et 20 minutes pour relire les annexes, les unités et les arrondis. Sur les questions de commentaire, donner le sens de l’évolution, la chiffrer et l’expliquer.
+Difficulté modérée : les calculs restent élémentaires et tirés des annexes ; l’exigence porte sur les justifications, les hypothèses et l’interprétation. Les calculs directs des questions 1.2, 1.5 et 2.1 permettent de sécuriser les bases des commentaires. Sur quatre heures, prévoir par exemple 90 minutes pour le premier dossier, 65 minutes pour chacun des deux suivants et 20 minutes pour relire les annexes, les unités et les arrondis. Sur les questions de commentaire, donner le sens de l’évolution, la chiffrer et l’expliquer.
 
 ## Dossier 1 — Élaborer un diagnostic d’exploitation
 
@@ -228,7 +229,7 @@ Le ratio matières 2020 de 30,76 % augmente de deux points, d’où **32,76 % en
 | Chiffre d’affaires HT | 848 378 € | 100,00 % |
 | Charges variables | 388 640 € | 45,81 % |
 | Marge sur coût variable | 459 738 € | 54,19 % |
-| Charges fixes | 453 069 € | 53,40 % |
+| Charges fixes | 453 069 € | — |
 | **Résultat courant avant impôts** | **6 669 €** | **0,79 %** |
 
 Le CAHT diminué des charges variables (CV) donne la marge sur coût variable (MCV). La MCV diminuée des charges fixes (CF) donne le RCAI.
@@ -252,7 +253,7 @@ $$
 Les pourcentages sont calculés sur le CA HT. Le taux de charges variables est par exemple de 45,81 % après avoir divisé 388 640 € par 848 378 € et multiplié par 100.
 
 > [!PIEGE]
-> Une hausse de deux points s’ajoute au ratio de départ. Les 36 % de personnel et les 24,67 % de frais généraux portent sur l’intégralité de chaque poste, part fixe incluse. Le tableau part des ratios du tableau de gestion de l’annexe 4, qui sont établis sur un périmètre différent des charges de personnel et consommations de tiers des SIG.
+> Une hausse de deux points s’ajoute au ratio de départ. Les 36 % de personnel et les 24,67 % de frais généraux portent sur l’intégralité de chaque poste, part fixe incluse. Ces deux ratios viennent de l’annexe 5, et non de l’annexe 4 : le tableau de gestion de l’annexe 4 (38,28 % de personnel, 25,62 % de frais généraux) est établi sur un périmètre différent de celui des SIG.
 
 ### Q2.4
 

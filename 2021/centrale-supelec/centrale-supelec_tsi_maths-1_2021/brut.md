@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/edc44fd25f03500e9026c377e011cc025049f599#diff-106ddf18d618be53dbc6a6b31c008f589eb89018d3f2010a863fe91e6bd63b0e) |
 
 ## Présentation du sujet
 
@@ -39,7 +40,7 @@ $$\boxed{S_0(x)=\frac{1}{1-x}.}$$
 ### Q4
 #### Solution
 
-Le théorème de dérivation des séries entières affirme que, si $\sum a_n x^n$ a pour rayon $R>0$, sa somme est dérivable sur $]-R,R[$ et sa dérivée y est la somme de $\sum_{n\geq1}n a_n x^{n-1}$, de même rayon.
+Soit $\sum a_n x^n$ une série entière de rayon $R>0$. Le théorème de dérivation des séries entières affirme que sa somme est dérivable sur $]-R,R[$. Sa dérivée y est la somme de $\sum_{n\geq1}n a_n x^{n-1}$, série de même rayon.
 
 Appliqué à $S_0$, il donne $S_0'(x)=1/(1-x)^2$. Comme $\binom{n}{1}=n$, la multiplication de la série dérivée par $x$ donne
 $$\boxed{S_1(x)=\frac{x}{(1-x)^2}\qquad(|x|<1).}$$
@@ -181,7 +182,7 @@ $$
 ### Q14
 #### Solution
 
-La série donnant l’espérance converge puisque $S_1(r)$ est définie. On obtient
+La série des $kCr^k$ pour $k\geq1$ converge puisque $S_1(r)$ est définie. Ses termes étant positifs, elle converge absolument et $X$ admet une espérance. On obtient
 $$
 \begin{aligned}
 \mathbb E(X)&=C S_1(r)\\
@@ -363,7 +364,7 @@ $$\boxed{G_t''(x)=-\pi^2\sum_{n=1}^{\infty}n^2\beta_n(t)\sin(n\pi x)\qquad(x\in\
 ### Q36
 #### Solution
 
-Sur $\Delta$, $U(t,x)=u(t,x)$. La série admise pour $\partial_t U$ représente donc $\partial_t u$, tandis que la série de Q35 représente $\partial_x^2u$, puisque $G_t$ prolonge $g_t$. L’équation de la chaleur donne, pour tout $(t,x)\in\Delta$,
+Sur $\Delta$, $U(t,x)=u(t,x)$. La série admise pour $\partial_t U$ représente donc $\partial_t u$. Comme $G_t$ prolonge $g_t$, la série de Q35 représente $\partial_x^2u$. L’équation de la chaleur donne, pour tout $(t,x)\in\Delta$,
 $$\boxed{\sum_{n=1}^{\infty}\beta_n'(t)\sin(n\pi x)=-\pi^2\sum_{n=1}^{\infty}n^2\beta_n(t)\sin(n\pi x).}$$
 
 ### Q37
@@ -381,4 +382,4 @@ Toute solution de la régularité prescrite a nécessairement cette expression. 
 
 ## Bilan
 
-La somme $S_k$ permet de calculer la loi de $X$, y compris sa masse particulière en 0, puis ses moments : $\mathbb E(X)=1$ et $\operatorname{V}(X)=5/3$. Pour la chaleur, le prolongement impair fait intervenir uniquement les sinus. Chaque coefficient initial $b_n(F)$ est multiplié à l’instant $t$ par $e^{-n^2\pi^2t}$.
+La somme $S_k$ permet de calculer la loi de $X$, y compris sa masse particulière en 0. On en déduit $\mathbb E(X)=1$ et $\operatorname{V}(X)=5/3$. Pour la chaleur, le prolongement impair fait intervenir uniquement les sinus. Chaque coefficient initial $b_n(F)$ est multiplié à l’instant $t$ par $e^{-n^2\pi^2t}$.

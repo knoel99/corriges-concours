@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b8dfe372154b449e2d9bfbce1e8dfbadf162b788#diff-12ab92f409172752621778841763831d8368e65c2fa0a02eff40aab192961461) |
 
 ## Présentation du sujet
 
@@ -72,7 +73,7 @@ Le ressort pousse le plateau vers le châssis et l’axe dans le sens inverse. L
 ### Q2
 
 > [!INDICATION]
-> Ramenez le prix de chaque sachet de pièces à une roue. Exprimez les temps du DR1 dans l’unité utilisée par le taux de main-d’œuvre.
+> Ramenez le prix d’un lot de 1 000 pièces (DT4, « x 1 000 ») à une seule roue. Exprimez les temps du DR1 dans l’unité utilisée par le taux de main-d’œuvre.
 
 #### Solution
 
@@ -194,7 +195,7 @@ $$n_{3/2}=\frac{6\,000}{\frac{347}{3\,000}-\frac{11}{240}}$$
 
 $$n_{3/2}\simeq 85\,918{,}85.$$
 
-**S3 devient moins chère que S1 à partir de 38 510 roues et moins chère que S2 à partir de 85 919 roues.** S2 coûte moins cher que S1 pour tout volume positif ou nul, car son coût fixe et son coût unitaire sont inférieurs. À 50 000 assemblages, S2 vaut 5 783,33 €, contre 8 291,67 € pour S3 et 9 885 € pour S1. **Retenir S2 pour la série annuelle.** Sur les séries renouvelées, S3 devient la moins chère dès 85 919 assemblages cumulés pour une même modification du moule. Ce seuil est franchi sur les 500 000 imprimantes du programme à dix ans décrit au DT10 si le même choix s’applique à toute la série.
+**S3 devient moins chère que S1 à partir de 38 510 roues et moins chère que S2 à partir de 85 919 roues.** S2 coûte moins cher que S1 pour tout volume positif ou nul, car son coût fixe et son coût unitaire sont inférieurs. À 50 000 assemblages, S2 vaut 5 783,33 €, contre 8 291,67 € pour S3 et 9 885 € pour S1. **Retenir S2 pour la série annuelle.** Sur les séries renouvelées, S3 devient la moins chère dès 85 919 assemblages cumulés pour une même modification du moule. Sur les 500 000 imprimantes du programme à dix ans (DT10), S3 coûte 28 916,67 €, contre 57 833,33 € pour S2 et 92 910 € pour S1 : sur toute la série, S3 serait donc la moins chère. L’entreprise retient pourtant S2, car son délai de retour impose une solution sans modification de moule (Q6).
 
 On peut lire le premier seuil comme le nombre de roues nécessaire pour récupérer le surcoût fixe de S3 par rapport à S1. Dans le calcul face à S2, le surcoût fixe est de 6 000 €. Dans les deux cas, S3 ayant la pente la plus faible, elle est la moins chère des deux solutions après le croisement. Le premier entier strictement supérieur à chaque abscisse désigne le premier montage qui procure un coût total inférieur.
 
@@ -533,7 +534,7 @@ La couronne s’obtient en retranchant le disque intérieur du disque extérieur
 
 **La presse satisfait les trois critères du dimensionnement demandé.** La force de fermeture disponible dépasse la force estimée d’environ 21,5 kN.
 
-L’estimation de 228,5 kN est calculée à la pression utilisée pour la matière, soit 850 bar au DT10 et sur la fiche du DT11. La fiche de réglage affiche également un plafond paramétré à 1 300 bar. Ce plafond est distinct de la pression de service et le plafond propre à la presse du DT9 est de 1 250 bar. Les trois vérifications portent sur les besoins de production du sujet.
+L’estimation de 228,5 kN est calculée à la pression utilisée pour la matière, soit 850 bar au DT10 et sur la fiche du DT11. La fiche de réglage affiche également un plafond paramétré à 1 300 bar. Ce plafond est distinct de la pression de service, mais il dépasse le maximum de 1 250 bar de la presse du DT9 : ce réglage ne se reprend pas tel quel sur cette presse. La fiche concerne d’ailleurs une machine A 025T2 à vis de 18 mm, et non la vis de 25 mm de l’Arburg 220S ; son cycle de 14 s et sa pression de 850 bar sont retenus comme réglage validé pour la pièce, non comme caractéristiques de la presse. Les trois vérifications portent sur les besoins de production du sujet.
 
 ## Activité 7 — Estimer les coûts de production
 

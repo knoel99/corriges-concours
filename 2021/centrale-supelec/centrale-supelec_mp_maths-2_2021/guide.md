@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/319f00525756791dc8fd5f18b2f827d1f0cd42bd#diff-6ed31929480028c0ef39cbc0b6ea7d66ed54ca92a7d4f0086246d93170ada7b3) |
 
 ## Présentation du sujet
 
@@ -423,7 +424,7 @@ On construit d'abord une fonction lisse qui devient nulle avec toutes ses dériv
 > Le seul point de raccord est $0$. Sur la demi-droite positive, écrire $u=1/t$ et suivre l'effet d'une dérivation sur un produit $P(u)e^{-u}$.
 
 > [!INDICATION]
-> Ne vérifier pas seulement la limite des expressions dérivées : examiner aussi leur taux d'accroissement au point de raccord.
+> Ne pas se contenter de la limite des expressions dérivées : examiner aussi leur taux d'accroissement au point de raccord.
 
 #### Solution
 
@@ -490,7 +491,7 @@ Le plateau est construit dans la **variable de fréquence** $\xi$. Sa transform�
 
 L'intégrale définissant $r$ converge absolument car $\rho$ est continue et nulle hors de $[-2,2]$. Pour chaque $\xi$, l'intégrande est dérivable en $x$ et sa dérivée est $i\xi e^{ix\xi}\rho(\xi)$. Le module de cette dérivée est $|\xi\rho(\xi)|$, fonction intégrable de $\xi$ à support compact, indépendante de $x$. La dérivation sous le signe intégral est donc justifiée :
 $$\boxed{r'(x)=\frac{1}{2\pi}\int_{\mathbb R} i\xi e^{ix\xi}\rho(\xi)\,d\xi.}$$
-La même domination donne la continuité de $r'$. Le signe est positif car il s'agit de l'intégrale de Fourier **inverse**.
+La même domination donne la continuité de $r'$. Le facteur $i\xi$ (et non $-i\xi$) vient du signe plus de l'exposant dans l'intégrale de Fourier **inverse**.
 
 ### Q32
 > [!INDICATION]
@@ -558,11 +559,11 @@ $$\boxed{\|f'\|_\infty\leq \|r'\|_1\,\lambda\,\|f\|_\infty.}$$
 La constante $C=\|r'\|_1$ est finie et ne dépend que du choix initial de $\rho$. Elle est strictement positive : l'intégrale de $\rho$ est positive, donc $r(0)>0$, alors que Q32 impose $r(x)\to 0$ à l'infini. La fonction $r$ n'est pas constante, si bien que sa dérivée continue n'est pas identiquement nulle. Aucune optimalité de ce choix de $C$ n'est requise.
 
 > [!METHODE]
-> On utilise deux estimations différentes sur les mêmes facteurs. L'intégrabilité de $f$ justifie la dérivation sous l'intégrale ; pour obtenir la norme demandée, on utilise ensuite la bornitude de $f$ et l'intégrabilité du noyau dérivé.
+> On utilise deux estimations différentes sur les mêmes facteurs. L'intégrabilité de $f$ justifie la dérivation sous l'intégrale ; pour obtenir la norme demandée, on utilise ensuite que $f$ est bornée et que le noyau dérivé est intégrable.
 
 ## Bilan
 
 - **Interpolation et dérivation.** Pour estimer une dérivée de polynôme trigonométrique, Q8 en fait une évaluation, Q10 exprime cette évaluation par interpolation, puis Q11 détermine une somme de poids en testant un monôme. Le signe des poids, établi en Q13, permet de passer à la norme sans perdre la constante.
-- **Du cercle au segment.** La substitution $x=\cos\theta$ conserve la norme mais introduit le poids $\sqrt{1-x^2}$ sur la dérivée. Pour retirer ce poids, on n'en divise pas l'inégalité : on transporte l'estimation au bord vers chaque point du segment par $R(X)\mapsto R(tX)$. Les normes de $T_n$ et de $T_n'$ contrôlent ensuite l'optimalité.
+- **Du cercle au segment.** La substitution $x=\cos\theta$ conserve la norme mais introduit le poids $\sqrt{1-x^2}$ sur la dérivée. Pour retirer ce poids, on ne divise pas l'inégalité par celui-ci : on transporte l'estimation au bord vers chaque point du segment par $R(X)\mapsto R(tX)$. Les normes de $T_n$ et de $T_n'$ contrôlent ensuite l'optimalité.
 - **Du spectre à la convolution.** Multiplier par une fonction égale à $1$ sur toutes les fréquences de $f$ ne change pas $\widehat f$. L'inversion traduit cette observation en une identité exacte pour $f$. Le calcul décisif est alors $\|r_\lambda'\|_1=\|r'\|_1$ : il explique pourquoi un seul facteur $\lambda$ subsiste.
 - **Pour s'entraîner.** Refaire Q13 sur la fonction $\sin(n\theta)$ pour contrôler les signes ; puis refaire Q33 et Q34 en notant $K_\lambda(x)=\lambda r(\lambda x)$. Avec cette normalisation, l'identité est $f=f*K_\lambda$, et toute la dépendance en $\lambda$ de la borne se lit sur $\|K_\lambda'\|_1$.

@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/29ab517b7fbb64a9457f36cdbbdb6aa3afc1201d#diff-a4838ca5a03c8f63588801743ae661c1461a95b1f00623bec60aa4727c5026f9) |
 
 ## Présentation du sujet
 

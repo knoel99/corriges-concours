@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/899b4d9b942f0f531c0411479c97c21c72c3a6b5#diff-2c2e9a28db5316f0d16d048bb32c4854995c6609c489c7037e83dcf1589d6fe1) |
 
 ## Présentation du sujet
 
@@ -14,7 +15,7 @@ Comment passer d'une mesure électrique de très faible amplitude à une command
 - **Q20–Q24 : de la loi de vitesse à la mesure.** Une seule équation différentielle relie la concentration, la pente d'une droite expérimentale et le temps de demi-réaction.
 - **Q25–Q46 : du combustible aux deux puissances utiles.** La thermochimie fixe la chaleur de combustion ; les principes de la thermodynamique et le diagramme enthalpique servent ensuite à suivre l'eau dans la centrale. La question décisive pour les signes est : « Quel système reçoit le transfert ? »
 
-**Organisation possible :** 70 min pour la partie I, 20 min pour la partie II, 35 min pour la combustion, 100 min pour la centrale et 15 min de vérification. Les diviseurs de tension, la loi d'ordre un et le bilan de Hess sont de bons points d'entrée. Ne pas bloquer la suite sur une pente graphique illisible : les relations littérales restent exploitables. Dans cet extrait, les courbes des figures 4 et 8 manquent, mais les repères d'enthalpie de l'annexe sont en partie conservés.
+**Organisation possible :** 70 min pour la partie I, 20 min pour la partie II, 35 min pour la combustion, 100 min pour la centrale et 15 min de vérification. Les diviseurs de tension, la loi d'ordre un et le bilan de Hess sont de bons points d'entrée. Ne pas bloquer la suite sur une lecture graphique imprécise : les relations littérales restent exploitables. Trois lectures sont à faire : la figure 4 (moyenne, amplitude et période du signal), la figure 8 (pente de la droite) et les enthalpies repérées par des pointillés sur la figure A.
 
 ## Partie I — Étude de l’indicateur de suivi pH-métrique et de la régulation du pH
 
@@ -85,7 +86,7 @@ Pour un signal $E_0+a\cos(2\pi f_pt+\phi)$, le spectre unilatéral d'amplitude s
 
 Sur un tracé temporel, le milieu des valeurs extrêmes donne $E_0$ et leur demi-écart donne $a$. Entre deux maxima successifs, on mesure $T$, puis on place la seconde raie à $1/T$.
 
-Le modèle fourni plus loin en Q11 donne **$E_0=0{,}20\ \mathrm{mV}$** et **$a=0{,}050\ \mathrm{mV}$**, à la pulsation $10\omega_0$. Ainsi $f_p=10\omega_0/(2\pi)$ pour ce modèle. L'extrait de la figure 4 ne conserve pas les oscillations : on ne peut pas mesurer $T$ ni attribuer une valeur numérique en hertz à cette raie.
+Sur la figure 4, le signal oscille entre $0{,}15$ et $0{,}25\ \mathrm{mV}$ : **$E_0=0{,}20\ \mathrm{mV}$** et **$a=(0{,}25-0{,}15)/2=0{,}050\ \mathrm{mV}$**. Les maxima sont espacés de $0{,}20\ \mathrm s$ (huit périodes en $1{,}6\ \mathrm s$), donc $T\simeq0{,}20\ \mathrm s$ et **$f_p=1/T\simeq5\ \mathrm{Hz}$**. Le spectre comporte donc deux traits : $0{,}20\ \mathrm{mV}$ en $f=0$ et $0{,}050\ \mathrm{mV}$ en $f_p\simeq5\ \mathrm{Hz}$. Ce sont les valeurs du modèle de Q11 ($E$ et $E/4$ pour $E=0{,}20\ \mathrm{mV}$).
 
 > [!PIEGE]
 > Ne pas confondre amplitude crête et amplitude crête-à-crête. En spectre bilatéral, l'amplitude crête de la sinusoïde se répartirait entre les raies de fréquences opposées ; la raie continue, elle, ne se dédouble pas.
@@ -361,9 +362,9 @@ L'ordonnée n'est pas $[S]$, mais $y=\ln([S]/[S]_0)$. La loi trouvée donne $y=-
 
 $$\boxed{k=-\frac{y_b-y_a}{t_b-t_a}}.$$
 
-L'ordonnée est sans dimension et l'axe horizontal est en heures : le résultat est positif et s'exprime en $\mathrm{h^{-1}}$. On pourrait également employer l'origine et un point bien lisible de la droite.
+L'ordonnée est sans dimension et l'axe horizontal est en heures : le résultat est positif et s'exprime en $\mathrm{h^{-1}}$. On peut aussi employer l'origine, qui est sur la droite, et un point bien lisible.
 
-Dans l'extrait, il reste notamment les graduations $100\ \mathrm h$ et $-1$, mais **rien n'indique que le point de coordonnées $(100,-1)$ appartient à la droite**. Aucune valeur numérique de $k$ ne peut être tirée des seules échelles.
+Sur la figure 8, la droite part de l'origine et atteint $y\simeq-1{,}2$ pour $t=100\ \mathrm h$. Il vient **$k\simeq1{,}2/100\ \mathrm h=1{,}2\times10^{-2}\ \mathrm{h^{-1}}$**.
 
 ### Q23
 > [!INDICATION]
@@ -379,7 +380,11 @@ Le logarithme donne le résultat
 
 $$\boxed{t_{1/2}=\frac{\ln 2}{k}}.$$
 
-Pour l'application numérique en heures, le numérateur vaut $0{,}6931$ et le dénominateur doit être le nombre mesuré en $\mathrm{h^{-1}}$ en Q22, absent de l'extrait. Un caractère propre à l'ordre un apparaît : **ce temps ne dépend pas de $[S]_0$**.
+Pour l'application numérique, avec $k\simeq1{,}2\times10^{-2}\ \mathrm{h^{-1}}$ (Q22) :
+
+$$t_{1/2}\simeq\frac{0{,}693}{1{,}2\times10^{-2}\ \mathrm{h^{-1}}}\simeq58\ \mathrm h.$$
+
+Un caractère propre à l'ordre un apparaît : **ce temps ne dépend pas de $[S]_0$**.
 
 ### Q24
 > [!INDICATION]
@@ -391,7 +396,7 @@ Le rapport des concentrations vaut $1/2$, donc l'ordonnée cherchée est
 
 $$y_{1/2}=\ln(1/2)\simeq-0{,}693.$$
 
-Partir de cette ordonnée, entre $-0{,}5$ et $-1$, tracer l'horizontale jusqu'à la droite, puis la verticale jusqu'à l'axe des temps. **Le temps lu doit coïncider avec $\ln 2/k$** à la précision du tracé. En effet, substituer cette abscisse dans $y=-kt$ redonne précisément $-\ln 2$. L'accord théorique est établi ; le relevé et l'écart numérique ne peuvent pas être contrôlés sans la courbe.
+Partir de cette ordonnée, entre $-0{,}5$ et $-1$, tracer l'horizontale jusqu'à la droite, puis la verticale jusqu'à l'axe des temps : on lit **$t_{1/2}\simeq58\ \mathrm h$**. Ce temps coïncide avec le $\ln 2/k\simeq58\ \mathrm h$ de Q23 à la précision du tracé. L'accord est attendu : substituer cette abscisse dans $y=-kt$ redonne précisément $-\ln 2$, et $k$ vient de la même droite.
 
 ## Partie III — Valorisation énergétique des biogaz
 
@@ -588,7 +593,7 @@ log P
   +──────────────────────────→ h
 ```
 
-Les repères d'abscisse conservés sont cohérents avec $h_1\simeq111$, $h_4\simeq1592$ et $h_3\simeq2648$, en $\mathrm{kJ\,kg^{-1}}$. Le point 2 est presque à la verticale de 1 ; aucune abscisse distincte précise pour 2 n'est lisible dans l'extrait.
+Sur la figure A, quatre points bleus marquent déjà les états et les pointillés verticaux donnent $h_1\simeq h_2\simeq111$, $h_4\simeq1592$ et $h_3\simeq2648$, en $\mathrm{kJ\,kg^{-1}}$ : il reste à nommer les points 1 à 4 et à tracer les quatre étapes. Le point 2 est à la verticale de 1.
 
 ### Q36
 > [!INDICATION]
@@ -667,7 +672,7 @@ La différence $h_{g,f}-h_{\ell,f}$ est la chaleur latente massique $L_f=\Delta 
 
 $$\boxed{x_{v4}=\frac{h_4-h_1}{L_f}}.$$
 
-Graphiquement, c'est le rapport entre la longueur horizontale de 1 à 4 et la **largeur totale** de la cloche sur l'isobare froide. La première longueur vaut $1481\ \mathrm{kJ\,kg^{-1}}$ ; la seconde ne figure pas dans les nombres lisibles. Si l'on complète par la valeur tabulée extérieure des tables de saturation de l'eau à $300\ \mathrm K$ (IAPWS-IF97), $L_f\simeq2440\ \mathrm{kJ\,kg^{-1}}$, on trouve **$x_{v4}\simeq0{,}61$**, soit environ 61 % de vapeur en masse. Ce dernier nombre n'est pas une lecture directe de l'annexe extraite.
+Graphiquement, c'est le rapport entre la longueur horizontale de 1 à 4 et la **largeur totale** de la cloche sur l'isobare froide. La première longueur vaut $1592-111=1481\ \mathrm{kJ\,kg^{-1}}$. La seconde se lit sur la figure A : l'isobare $P_f\simeq0{,}035\ \mathrm{bar}$ rejoint le bord vapeur de la cloche vers $h\simeq2550\ \mathrm{kJ\,kg^{-1}}$, soit $L_f\simeq2550-111\simeq2440\ \mathrm{kJ\,kg^{-1}}$, ce que confirment les tables de saturation de l'eau à $300\ \mathrm K$. On trouve **$x_{v4}\simeq1481/2440\simeq0{,}61$**, soit environ 61 % de vapeur en masse, en accord avec la courbe $x=0{,}6$ voisine du point 4.
 
 > [!PIEGE]
 > $h_3$ est bien une enthalpie de vapeur saturée dans la description du cycle, mais à la **haute** pression. Il serait incorrect d'employer $h_3-h_1$ pour la chaleur latente à basse pression.

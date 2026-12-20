@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/117479a2e702b9e7c52196ecfb6578e768dcaef2#diff-cb9a8c476cfcead3a3c5731197f0030cb635a23e98bdd1e289ad6c1b8f181a08) |
 
 ## Présentation du sujet
 
@@ -156,7 +157,7 @@ La distillation fractionnée **isole et purifie le MMA** par différence de temp
 
 #### Solution
 
-Pour l’acide méthacrylique,
+Pour l’acide méthacrylique, avec $m_{\mathrm{acide}}=10{,}0\,\mathrm g$,
 
 $$
 n_{\mathrm{acide}}=\frac{m_{\mathrm{acide}}}{M_{\mathrm{acide}}}
@@ -166,7 +167,7 @@ $$
 \boxed{n_{\mathrm{acide}}\simeq 0{,}116\,\mathrm{mol}}
 $$
 
-Pour le méthanol, la masse volumique vaut $0{,}79\,\mathrm{g\,mL^{-1}}$.
+Pour le méthanol, avec $V_{\text{méthanol}}=35\,\mathrm{mL}$, la masse volumique vaut $0{,}79\,\mathrm{g\,mL^{-1}}$.
 
 $$
 n_{\text{méthanol}}=\frac{\rho_{\text{méthanol}}V_{\text{méthanol}}}{M_{\text{méthanol}}}
@@ -226,7 +227,7 @@ $$
 [\mathrm{MMA}](t_{1/2})\simeq \frac{[\mathrm{MMA}](0)}{2}
 $$
 
-L’horizontale d’ordonnée $259\,\mathrm{mmol\,L^{-1}}$ coupe la courbe pointillée à un temps **$t_{1/2}$ d’environ $1{,}0$ à $1{,}1\,\mathrm h$**. La polymérisation se déroule à l’échelle de l’heure. Après 6 h, il reste environ 3 % du monomère initial.
+L’horizontale d’ordonnée $259\,\mathrm{mmol\,L^{-1}}$ coupe la courbe pointillée à un temps **$t_{1/2}$ d’environ $1{,}2\,\mathrm h$**. Le point à 1 h est encore à $311\,\mathrm{mmol\,L^{-1}}$, au-dessus de $259\,\mathrm{mmol\,L^{-1}}$ : le seuil n’est franchi qu’après 1 h. La polymérisation se déroule à l’échelle de l’heure. Après 6 h, il reste environ 3 % du monomère initial.
 
 ### Q3.4
 
@@ -238,14 +239,14 @@ $$
 v_{p,0}=-\left.\frac{\mathrm d[\mathrm{MMA}]}{\mathrm dt}\right|_0
 $$
 
-On trace la tangente à l’origine de la courbe lissée de la figure 3. Elle passe approximativement par les points de coordonnées $(0\,\mathrm h\,;\,490\,\mathrm{mmol\,L^{-1}})$ et $(1{,}0\,\mathrm h\,;\,190\,\mathrm{mmol\,L^{-1}})$.
+On trace la tangente à l’origine de la courbe lissée de la figure 3. Elle part du point $(0\,\mathrm h\,;\,518\,\mathrm{mmol\,L^{-1}})$ et passe approximativement par $(1{,}0\,\mathrm h\,;\,310\,\mathrm{mmol\,L^{-1}})$. La figure 4 confirme l’ordre de grandeur : son point d’abscisse $518\,\mathrm{mmol\,L^{-1}}$ a une ordonnée voisine de $207\,\mathrm{mmol\,L^{-1}\,h^{-1}}$.
 
 $$
-v_{p,0}\simeq -\frac{190-490}{1{,}0-0}\,\mathrm{mmol\,L^{-1}\,h^{-1}}
+v_{p,0}\simeq -\frac{310-518}{1{,}0-0}\,\mathrm{mmol\,L^{-1}\,h^{-1}}
 $$
 
 $$
-\boxed{v_{p,0}\simeq 3{,}0\times 10^2\,\mathrm{mmol\,L^{-1}\,h^{-1}}}
+\boxed{v_{p,0}\simeq 2{,}1\times 10^2\,\mathrm{mmol\,L^{-1}\,h^{-1}}}
 $$
 
 ### Q3.5
