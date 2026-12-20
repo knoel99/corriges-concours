@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d960d7e85d00377d90dc0acef0ba25d1ec7fda75#diff-6cd903d1c044645e8c121c58718cb8f657dfe173dc73513824d514470d0dde19) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/insp/insp_externe_questions-a-reponses-courtes_2024/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bdd79640ff64055cfba13f94b230b8c13ac038fc#diff-6cd903d1c044645e8c121c58718cb8f657dfe173dc73513824d514470d0dde19) |
 
 ### Question 1 — L’Union européenne laisse-t-elle filer les déficits des États membres ?
 #### Solution
