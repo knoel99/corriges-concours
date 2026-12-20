@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bts/bts_cim_e51-bts-cim-juin-e51-td-2019_2019/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4110bc424579a066bec2ec47ab747441bc6b529d#diff-59b121816f5f139cf62f9c5358b30a5749a9d3738f5bc91ac3635ad9ff12ae60) |
 
 ## Présentation du sujet
 
