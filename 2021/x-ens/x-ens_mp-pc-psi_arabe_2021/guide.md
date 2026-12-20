@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/x-ens/x-ens_mp-pc-psi_arabe_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -47,7 +48,7 @@ Cette question relie l’attention portée aux pratiques anciennes à l’examen
 | Mouvement | Confrontation des documents |
 | --- | --- |
 | I. Observer et conserver l’expérience | Le document 1 montre des savoirs médicaux constitués et les distingue de leur récupération sur les réseaux sociaux. Le document 2 étudie la place plus limitée de l’épidémie comme objet d’histoire. Les auteurs éclairent deux modes de transmission du savoir, la pratique savante et le travail de mémoire. |
-| II. Organiser et accepter la prévention | La mobilisation des autorités et des prédicateurs chez بريش se lit avec les débats sur la quarantaine rapportés par الوزاني. Le dessin transpose la fragilité de la protection au seuil d’une maison. L’article de فرنسيس fournit à ce sentiment un contexte contemporain, celui de mesures nationales dont les résultats restent tributaires de leur maintien. |
+| II. Organiser et accepter la prévention | La mobilisation des autorités et des prédicateurs chez بريش se lit avec les débats sur la quarantaine rapportés par الوزاني. Le dessin transpose la fragilité de la protection au seuil d’une maison. L’article de فرنسيس fournit à ce sentiment un contexte contemporain, celui de mesures nationales dont les résultats restent tributaires de leur respect. |
 | III. Préparer une riposte à l’échelle régionale | Les importations et l’action de la Ligue arabe éclairent les limites du passage des efforts nationaux à une capacité commune. Le modèle d’organisation évoqué par بريش remet en relief la question des institutions. Le diagnostic de فرنسيس rejoint celui de الوزاني sur la difficulté à dépasser une posture de réception, qu’il s’agisse de suivre la crise ou de contribuer à la recherche. |
 
 Pour tenir la limite, la proposition compte environ 80 mots d’introduction, 170 pour le premier mouvement, 180 pour le deuxième, 160 pour le troisième et 40 pour la conclusion. À la relecture, vérifiez que chaque exemple sert une comparaison ou fait avancer le raisonnement.
@@ -68,7 +69,7 @@ Pour tenir la limite, la proposition compte environ 80 mots d’introduction, 17
 
 ويظهر التفاوت بين الخبرة الطبية والجدل حولها في شأن الوقاية. فتنظيم المهنة عند بريش أتاح للسلطات تنبيه السكان ومراقبة الأسواق والاستعانة بالأطباء وخطباء المساجد، إلى جانب تدابير تتعلق بتهوية المنازل ونظافة المحيط. وعند الوزاني لم يكن التعرف إلى إجراء وقائي كالحجر الصحي كافيا لضمان قبوله. فقد نقل سفراء مغاربة خبره قبل اعتماده في بلدهم، ومن ذلك ما أورده ابن عثمان في رحلته إلى إسبانيا، واعترض الناصري على مشروعيته. ويبرز الخطاب الديني هنا بوصفه قناة للتوعية في العرض الأول وإطارا للجدل حول مشروعية تدبير وقائي في العرض الثاني.
 
-وفي رسم الجعفري يضغط رجل بجسده على باب موارب ويستر فمه بيده، فيما تظهر أشكال الفيروس من وراء الباب. ويناشد في لافتة بالعامية هذا الزائر ألا يدخل لأن ما يعانيه أهل الدار يكفيهم. ويجعل الرسم من الوباء عبئا ينضاف إلى أعباء سابقة، وهي هشاشة يتناولها فرنسيس على مستوى الدول. فالأعداد المسجلة في المنطقة آنذاك كانت أقل مما سجل في مناطق أخرى، لكن الكاتب ينقل تحذيرا من تفاقم الإصابات إذا رفعت تدابير العزل والتباعد. ويشير إلى صرامة إجراءات الاحتواء في السعودية وإلى الفحص الاستباقي في الإمارات وإلى جهود الدول المغاربية القريبة من بؤر تفش في أوروبا.
+وفي رسم الجعفري يضغط رجل بجسده على باب موارب ويستر فمه بيده، فيما تظهر أشكال الفيروس من وراء الباب. ويناشد في لافتة بالعامية هذا الزائر ألا يدخل لأن ما يعانيه أهل الدار يكفيهم. ويجعل الرسم من الوباء عبئا ينضاف إلى أعباء سابقة، وهي هشاشة يتناولها فرنسيس على مستوى الدول. فالأعداد المسجلة في المنطقة آنذاك كانت أقل مما سجل في مناطق أخرى، لكن الكاتب ينقل تحذيرا من تفاقم الإصابات إذا خولفت تدابير العزل والتباعد. ويشير إلى صرامة إجراءات الاحتواء في السعودية وإلى الفحص الاستباقي في الإمارات وإلى جهود الدول المغاربية القريبة من بؤر تفش في أوروبا.
 
 * * *
 
