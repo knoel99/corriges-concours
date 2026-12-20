@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens/ens_psi_physique-u_2021/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e326ba083b599ded930a8522b8a8fb91c825c206#diff-facb6e2c84ff840184dee06b4731276432aa80268abbe536f6246892c619713e) |
 
 ## Présentation du sujet
 
