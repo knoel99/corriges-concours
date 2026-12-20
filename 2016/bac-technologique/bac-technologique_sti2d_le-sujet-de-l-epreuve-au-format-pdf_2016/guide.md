@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2016/bac-technologique/bac-technologique_sti2d_le-sujet-de-l-epreuve-au-format-pdf_2016/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb63cb173fa4af64d7fc879847bc85627ab5381b#diff-0a45f6b76fb9e1a0e0c900500c47b2363c0ef5d1983d352329d382cccd3422cb) |
 
 ## Présentation du sujet
 
