@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_histoire-geographie-emc_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -66,7 +67,7 @@ Le témoin est **Robert Hébras**. Il avait 18 ans le 10 juin 1944 et fait parti
 
 **Les victimes du massacre d’Oradour-sur-Glane sont l’ensemble de la population, sans distinction d’âge ou de sexe.**
 
-Sur la plaque, Marie-Thérèse Lamaud, 4 ans, et Maurice Roby, 12 ans, sont des enfants. Marie Lamaud, 47 ans, et François Lamaud, 72 ans, sont des adultes. Ces inscriptions attestent que des victimes de plusieurs âges et des deux sexes sont commémorées.
+Sur la plaque, Marie-Thérèse Lamaud, 4 ans, et Maurice Roby, 12 ans, sont des enfants. Marie Lamaud, 47 ans, et François Lamaud, 72 ans, sont des adultes. Marthe Brandy, 65 ans, et Marie Lamaud, 47 ans, sont des femmes. Jean Lamaud, 47 ans, et François Brandy, 46 ans, sont des hommes. Ces inscriptions attestent que des victimes de plusieurs âges et des deux sexes sont commémorées.
 
 > [!METHODE]
 > L’expression « l’ensemble de la population » désigne ici les catégories d’habitants visées. Robert Hébras figure parmi les rescapés.
@@ -78,7 +79,7 @@ Sur la plaque, Marie-Thérèse Lamaud, 4 ans, et Maurice Roby, 12 ans, sont des 
 
 #### Solution
 
-Robert Hébras raconte que les SS rassemblent les habitants, dont les écoliers, puis enferment des groupes dans des granges. Ils tirent sur son groupe, achèvent des blessés et incendient la grange. La plaque commémore des hommes, des femmes et des enfants. **Ces actes successifs et la diversité des victimes montrent que les SS ont voulu anéantir la population civile du village.**
+Robert Hébras raconte que les SS rassemblent les habitants, dont les écoliers, puis enferment des groupes dans des granges. Ils tirent sur son groupe, achèvent des blessés, puis mettent le feu au foin et aux fagots qui recouvrent les victimes. La plaque commémore des hommes, des femmes et des enfants. **Ces actes successifs et la diversité des victimes montrent que les SS ont voulu anéantir la population civile du village.**
 
 ## Exercice 2. Maîtriser différents langages pour raisonner et utiliser des repères historiques et géographiques (20 points)
 

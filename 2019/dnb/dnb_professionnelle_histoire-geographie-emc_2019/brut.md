@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/dnb/dnb_professionnelle_histoire-geographie-emc_2019/brut.md) |
 
 ## Présentation du sujet
 
@@ -44,13 +45,13 @@ Le témoin est **Robert Hébras**, un des six rescapés du massacre. Il avait 18
 
 **Les victimes du massacre d’Oradour-sur-Glane sont l’ensemble de la population, sans distinction d’âge ou de sexe.**
 
-La plaque commémore des enfants, comme Marie-Thérèse Lamaud, 4 ans, et Maurice Roby, 12 ans. Elle honore aussi des adultes, comme Marie Lamaud, 47 ans, et François Lamaud, 72 ans.
+La plaque commémore des enfants, comme Marie-Thérèse Lamaud, 4 ans, et Maurice Roby, 12 ans. Elle honore aussi des adultes, comme Marie Lamaud, 47 ans, et François Lamaud, 72 ans. Elle honore des femmes, comme Marthe Brandy, et des hommes, comme Jean Lamaud.
 
 ### Q5
 
 #### Solution
 
-Robert Hébras raconte que les SS rassemblent les habitants, dont les écoliers, puis enferment des groupes dans des granges. Ils tirent sur son groupe, achèvent des blessés et incendient la grange. La plaque fait apparaître des hommes, des femmes et des enfants parmi les victimes. **L’organisation du massacre et la diversité des victimes montrent la volonté d’anéantir la population civile du village.**
+Robert Hébras raconte que les SS rassemblent les habitants, dont les écoliers, puis enferment des groupes dans des granges. Ils tirent sur son groupe, achèvent des blessés, puis mettent le feu au foin et aux fagots qui recouvrent les victimes. La plaque fait apparaître des hommes, des femmes et des enfants parmi les victimes. **L’organisation du massacre et la diversité des victimes montrent la volonté d’anéantir la population civile du village.**
 
 ## Exercice 2. Maîtriser différents langages pour raisonner et utiliser des repères historiques et géographiques (20 points)
 
