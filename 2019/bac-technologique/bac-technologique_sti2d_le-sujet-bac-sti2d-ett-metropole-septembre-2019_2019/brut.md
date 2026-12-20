@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/bac-technologique/bac-technologique_sti2d_le-sujet-bac-sti2d-ett-metropole-septembre-2019_2019/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/108fb449e2849a3419d620b7c7ca1ae55d876c90#diff-3a9a5733c614c4c60573a0b3cdfde1b9406096a1f0c8fd8b816fd3fde43c53b2) |
 
 ## Présentation du sujet
 
