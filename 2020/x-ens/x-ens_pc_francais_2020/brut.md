@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_pc_francais_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5862e4d010dadb06af42b7888454876aa319f2bb#diff-c92fbb47fa6d24a26cf4b5bd158537a000769bd42167722a1d89884433a9b6cd) |
 
 **Problématique** : Comment le partage de la parole peut-il fonder la démocratie s’il faut déjà être reconnu comme un égal pour être écouté ?
 
