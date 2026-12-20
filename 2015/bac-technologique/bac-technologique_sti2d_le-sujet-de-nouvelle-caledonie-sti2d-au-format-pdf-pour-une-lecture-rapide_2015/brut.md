@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2015/bac-technologique/bac-technologique_sti2d_le-sujet-de-nouvelle-caledonie-sti2d-au-format-pdf-pour-une-lecture-rapide_2015/brut.md) |
 
 ## Présentation du sujet
 
@@ -315,7 +316,7 @@ p&=100\,\frac{E_{\mathrm{apport}}}{E_{\mathrm{sup}}}\\
 \end{aligned}
 $$
 
-**L’installation compense un peu plus du tiers de la surconsommation** et laisse un solde de **56 250 kWh par an**. Le refroidisseur réduit directement la consommation du tank. L’électricité photovoltaïque est intégralement injectée sur le réseau, donc la compensation s’apprécie sur le bilan énergétique annuel.
+**L’installation présente un intérêt réel.** Elle **compense un peu plus du tiers de la surconsommation** et va dans le sens de l’objectif de réduction de l’empreinte carbone de la ferme. Elle laisse toutefois un solde de **56 250 kWh par an**. Le refroidisseur réduit directement la consommation du tank. L’électricité photovoltaïque est intégralement injectée sur le réseau, donc la compensation s’apprécie sur le bilan énergétique annuel.
 
 ## Partie 2 — La structure du bâtiment peut-elle supporter l’ajout des panneaux photovoltaïques ?
 
