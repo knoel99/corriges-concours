@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/10c1f88648243804b26168137c4b15037f588a04#diff-dd4053cf111bde5a058b00e9b8c928fbdcf7efae641f34bfbe270722a8082ff2) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/centrale-supelec/centrale-supelec_tsi_physique-chimie-2_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -478,7 +479,7 @@ $$\boxed{R_{\text{entrée}}=0}.$$
 Du point de vue du secondaire, on a réalisé précisément la condition $R_m\to0$ étudiée en Q24. Pourtant, la tension **de sortie** peut être non nulle et on peut adapter sa valeur mesurable en choisissant $R_M$, sous réserve de rester hors saturation.
 
 > [!PIEGE]
-> $R_m$ désigne la charge remplacée ; $R_M$ désigne la résistance de contre-réaction. Cette dernière ne se trouve pas en série avec la bobine.
+> $R_m$ désigne la charge remplacée ; $R_M$ désigne la résistance de contre-réaction. Cette dernière est parcourue par le courant de la bobine, mais elle ne la charge pas : la tension aux bornes du secondaire reste nulle.
 
 ### Q27
 > [!INDICATION]
@@ -798,7 +799,7 @@ Numériquement, $\theta_h\simeq0{,}434\ \mathrm{rad}$ et $\omega\simeq1{,}07\tim
 
 Le script ne dérive pas l’abscisse du satellite : il dérive **sa distance au flotteur**. Cette distance décroît dans la première moitié du survol, passe par un minimum égal à l’altitude, puis augmente. La vitesse radiale est donc négative, puis nulle à $T/2\simeq404\ \mathrm s$, puis positive.
 
-Pour chiffrer le tracé sans lecture graphique, posons $\theta(t)=\theta_h-\omega t$. Dans le triangle OFS, la loi des cosinus donne
+Pour retrouver par le calcul les valeurs du tracé, posons $\theta(t)=\theta_h-\omega t$. Dans le triangle OFS, la loi des cosinus donne
 
 $$d^2=r^2+R_T^2-2rR_T\cos\theta.$$
 
@@ -806,7 +807,7 @@ En dérivant, puisque $\dot\theta=-\omega$, on trouve
 
 $$v_r=\dot d=-\frac{rR_T\omega\sin\theta}{d}.$$
 
-À l’horizon, le triangle rectangle donne $d=r\sin\theta_h$. Les valeurs aux deux extrémités sont donc $-\omega R_T$ et $+\omega R_T$, soit environ **$-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$**. La distance est symétrique autour de l’instant médian, sa dérivée est antisymétrique. La valeur nulle au milieu ne signifie pas que le satellite s’arrête : à cet instant, son déplacement est perpendiculaire à la ligne de visée.
+À l’horizon, le triangle rectangle donne $d=r\sin\theta_h$. Les valeurs aux deux extrémités sont donc $-\omega R_T$ et $+\omega R_T$, soit environ **$-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$**. On retrouve les valeurs lues aux deux bords de la figure 12, dont l’axe des temps s’arrête vers 810 s et dont la courbe s’annule vers 400 s. La distance est symétrique autour de l’instant médian, sa dérivée est antisymétrique. La valeur nulle au milieu ne signifie pas que le satellite s’arrête : à cet instant, son déplacement est perpendiculaire à la ligne de visée.
 
 > [!METHODE]
 > Dans le script, `np.diff(distances)` fournit une variation entre deux instants. Diviser par `np.diff(t)` donne la vitesse moyenne sur cet intervalle ; `tder` la place au temps milieu.
