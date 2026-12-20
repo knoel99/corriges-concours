@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/ena/ena_troisieme-concours_questions-sociales_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ba5e606c6637c773f21189ab0c3ff0ae7c9837c6#diff-25b28c97d24f931de97f70bda66fa6fed3108d861d140f0007b4d21c45addb38) |
 
 **Problématique** : L’égalité des droits des enfants exige-t-elle de transférer à l’État le service de l’aide sociale à l’enfance, ou peut-elle être mieux garantie en distinguant ce dont l’État doit répondre et ce que le département doit pouvoir décider au plus près de l’enfant ?
 
