@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-economique-generale_2021/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bb158969e660e8a082cc87afee66c6609f6c8969#diff-27011dba01cb2fa990b99eea6aa1116248e67e195b55f0218ce73fa4d980753b) |
 
 ## Présentation du sujet
 
