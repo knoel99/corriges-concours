@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/68e84e76e8bb52670269613a4683427525596693#diff-cdf7eae48689df9424dfb2376158e5660f04f8e5a207d86c671bd312034cee88) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2024/bce/bce_ecg_culture-generale-emlyon-hec_2024/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c1737d72fd2b07d1e80a82c649cf410676cb329b#diff-cdf7eae48689df9424dfb2376158e5660f04f8e5a207d86c671bd312034cee88) |
 
 **Problématique** : À quoi reconnaître, quand j’ordonne à ma violence d’être sage, que j’ai cessé de lui obéir ?
 
