@@ -5,10 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-
-## Présentation du sujet
-
-L’épreuve dure quatre heures. Les deux textes sont à rédiger en allemand, sans dictionnaire ni traductrice. La synthèse titrée de 600 à 675 mots confronte trois articles et une photographie sur la mémoire de la RDA. Le texte d’opinion de 500 à 600 mots répond à l’éditorial de Kay-Alexander Scholz sur le rôle des générations suivantes dans le rapprochement entre Allemands de l’Est et de l’Ouest.
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_psi_allemand_2020/brut.md) |
 
 ## Première partie (A) — Synthèse de documents
 
@@ -24,9 +21,9 @@ Das Foto zeigt eine ins Pflaster eingelassene Tafel. Sie nennt die Berliner Maue
 
 * * *
 
-Auf ihren Fahrten von Hamburg nach Thüringen machen Jeannette Otto und ihr Mann ihre Töchter immer wieder auf die Stelle aufmerksam, an der früher die innerdeutsche Grenze verlief. Wie die Inschrift verknüpft dieser Hinweis die Geschichte der Teilung mit einem konkreten Ort. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen wohl nie kennengelernt. Selbst als die Töchter das erfahren, bleiben die erhofften Fragen zunächst aus, berichtet Otto 2014 in der *Zeit*.
+Auf ihren langen Autofahrten nach Thüringen machen Jeannette Otto und ihr Mann ihre Töchter immer wieder auf die Stelle aufmerksam, an der früher die innerdeutsche Grenze verlief. Wie die Inschrift verknüpft dieser Hinweis die Geschichte der Teilung mit einem konkreten Ort. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen wohl nie kennengelernt. Selbst als die Töchter das erfahren, bleiben die erhofften Fragen zunächst aus, berichtet Otto 2014 in der *Zeit*.
 
-Bei den Nachwendekindern, denen die *Deutsche Welle* 2019 einen Beitrag widmet, geht die Initiative dagegen von den Jüngeren aus. Beim Mauerfall waren sie schon auf der Welt, konnten den Umbruch aber noch nicht mitgestalten. Inzwischen wollen sie wissen, woran ihre Eltern glaubten und wovon sie träumten. Diese Neugier entspringt dem Wunsch, die eigene Herkunft zu verstehen. Über ihre Familiengeschichte haben die Kinder seit 1990 aus den Medien und im Geschichtsunterricht wenig erfahren. Fragen sie zu Hause nach, stoßen sie häufig auf Abwehr.
+Bei den Nachwendekindern, denen die *Deutsche Welle* 2019 einen Beitrag widmet, geht die Initiative dagegen von den Jüngeren aus. Beim Mauerfall waren sie schon auf der Welt, konnten die Zukunft aber noch nicht mitgestalten. Inzwischen wollen sie wissen, woran ihre Eltern glaubten und wovon sie träumten. Diese Neugier entspringt dem Wunsch, die eigene Herkunft zu verstehen. Über ihre Familiengeschichte haben die Kinder seit 1990 aus den Medien und im Geschichtsunterricht wenig erfahren. Fragen sie zu Hause nach, stoßen sie häufig auf Abwehr.
 
 * * *
 
@@ -34,7 +31,7 @@ So entdeckten Johannes Nichelmann und sein Bruder im Keller eine Uniform und erf
 
 In den Familien hauptamtlicher Stasimitarbeiter, über die *Cicero* 2012 berichtet, gehörte das Schweigen bereits vor dem Mauerfall zum Alltag. Das Ministerium für Staatssicherheit überwachte das eigene Personal bis ins Privatleben hinein. Da selbst das Verhalten der Kinder die berufliche Stellung der Eltern gefährden konnte, standen auch sie unter Beobachtung. Frank Dohrmanns Vater schärfte seinem Sohn immer wieder ein, im Wohnviertel der Stasimitarbeiter bleibe keiner seiner Schritte unbemerkt. Oft wussten die Kinder selbst kaum, was ihr Vater tat. Fragte jemand nach seinem Beruf, sollten sie ihn als Angestellten des Innenministeriums ausgeben.
 
-Der Psychiater Harald Freyberger erlebt in seiner Praxis, wie sehr dieses Misstrauen die Kinder noch als Erwachsene belastet. Anna Warnke brauchte Jahre, um dem Familiengeheimnis nachzugehen. Erst während einer Therapie wagte sie es, den Namen ihres Vaters in eine Suchmaschine einzugeben. Ihr Verdacht bestätigte sich. Der Universitätsprofessor war zugleich Offizier der Staatssicherheit gewesen. Ob er anderen wissentlich geschadet hatte, blieb offen. Wie bei Nichelmann warf die Entdeckung vor allem neue Fragen auf. Viele Betroffene leiden laut *Cicero* stärker darunter, dass ihre Eltern bis heute das Gespräch verweigern, als unter deren früherer Tätigkeit für die Stasi.
+Der Psychiater Harald Freyberger erlebt in seiner Praxis, wie sehr dieses Misstrauen die Kinder noch als Erwachsene belastet. Anna Warnke brauchte Jahre, um sich einzugestehen, dass ihre Probleme aus der Kindheit stammen. Erst während einer Therapie wagte sie es, den Namen ihres Vaters in eine Suchmaschine einzugeben. Ihr Verdacht bestätigte sich. Der Universitätsprofessor war zugleich Offizier der Staatssicherheit gewesen. Ob er anderen wissentlich geschadet hatte, blieb offen. Wie bei Nichelmann warf die Entdeckung vor allem neue Fragen auf. Viele Betroffene leiden laut *Cicero* stärker darunter, dass ihre Eltern bis heute das Gespräch verweigern, als unter deren früherer Tätigkeit für die Stasi.
 
 * * *
 
@@ -46,7 +43,7 @@ Otto wiederum hofft, dass die Schule ihre persönlichen Schilderungen ergänzt u
 
 Die Inschrift im Pflaster nennt 1989 als das Jahr des Mauerfalls. Das Gespräch über die DDR kann in den Familien Jahrzehnte später beginnen, weil die Bereitschaft zu fragen und die Bereitschaft zu erzählen oft zeitlich auseinanderfallen.
 
-*(644 mots)*
+*(649 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -83,9 +80,3 @@ Eine Verlagerung der Produktion etwa konnte in der einen Stadt als Rettung von A
 Damit der Versuch gelingt, müssen sich auch diejenigen zu Wort melden, die damals über Arbeitsplätze entschieden haben. Wir Jüngeren können ihre Entscheidungen hinterfragen. Rechenschaft darüber können nur sie selbst ablegen. Gerade deshalb gefällt mir das Bild vom Westpaket. Die Fragen zur Einheit lassen sich an beide Adressen schicken.
 
 *(565 mots)*
-
-## Bilan
-
-**A.** La plaque commémorative donne à tous les mêmes repères chronologiques. Dans les familles, les questions des enfants et la volonté de témoigner des parents peuvent surgir à des années de distance.
-
-**B.** Les jeunes peuvent confronter les récits de la réunification à l’Est et à l’Ouest. Ceux qui ont pris les décisions économiques de l’époque gardent la responsabilité de les expliquer.

@@ -5,12 +5,13 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_psi_allemand_2020/guide.md) |
 
 ## Présentation du sujet
 
 L’épreuve d’allemand dure **quatre heures**, sans dictionnaire ni traductrice. Les deux textes se rédigent en allemand. Le plan proposé pour chacun est une possibilité.
 
-- **A. Synthèse de documents, 600 à 675 mots, titre obligatoire.** Trois articles et une photographie interrogent ce que les générations suivantes peuvent savoir de la RDA. Un fils cherche à comprendre un choix de son père, d’autres enfants ont dû cacher le métier de leur père avant même de le connaître, une mère cherche à intéresser ses filles à la division du pays. L’image oblige à se demander ce qu’un lieu peut transmettre. Le rapprochement de ces expériences doit rester sans commentaire personnel.
+- **A. Synthèse de documents, 600 à 675 mots, titre obligatoire.** Trois articles et une photographie interrogent ce que les générations suivantes peuvent savoir de la RDA. Un fils cherche à comprendre un choix de son père, d’autres enfants ont dû cacher le métier de leur père avant même de le connaître, une mère cherche à intéresser ses filles à la division du pays. L’image oblige à se demander ce qu’un lieu peut transmettre. Le rapprochement de ces expériences doit mettre en valeur leurs enseignements et leurs enjeux dans le contexte allemand, sans paraphraser les documents et sans commentaire personnel.
 - **B. Texte d’opinion, 500 à 600 mots.** Le 3 octobre 2019, Kay-Alexander Scholz appelle les enfants et petits-enfants à rapprocher les deux parties de l’Allemagne. Il faut discuter les arguments de son éditorial, document 5, en assumant un jugement personnel.
 
 On peut consacrer **45 minutes** à la lecture des documents 1 à 4 et au tableau de confrontation, **85 minutes** au plan et à la rédaction de la synthèse, **25 minutes** à la lecture critique du document 5, **65 minutes** à la rédaction du texte d’opinion et **20 minutes** aux deux décomptes et à la relecture.
@@ -40,9 +41,9 @@ Das Foto zeigt eine ins Pflaster eingelassene Tafel. Sie nennt die Berliner Maue
 
 * * *
 
-Auf ihren Fahrten von Hamburg nach Thüringen machen Jeannette Otto und ihr Mann ihre Töchter immer wieder auf die Stelle aufmerksam, an der früher die innerdeutsche Grenze verlief. Wie die Inschrift verknüpft dieser Hinweis die Geschichte der Teilung mit einem konkreten Ort. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen wohl nie kennengelernt. Selbst als die Töchter das erfahren, bleiben die erhofften Fragen zunächst aus, berichtet Otto 2014 in der *Zeit*.
+Auf ihren langen Autofahrten nach Thüringen machen Jeannette Otto und ihr Mann ihre Töchter immer wieder auf die Stelle aufmerksam, an der früher die innerdeutsche Grenze verlief. Wie die Inschrift verknüpft dieser Hinweis die Geschichte der Teilung mit einem konkreten Ort. Ohne die Grenzöffnung hätten sich die Mutter aus Suhl und der Vater aus Niedersachsen wohl nie kennengelernt. Selbst als die Töchter das erfahren, bleiben die erhofften Fragen zunächst aus, berichtet Otto 2014 in der *Zeit*.
 
-Bei den Nachwendekindern, denen die *Deutsche Welle* 2019 einen Beitrag widmet, geht die Initiative dagegen von den Jüngeren aus. Beim Mauerfall waren sie schon auf der Welt, konnten den Umbruch aber noch nicht mitgestalten. Inzwischen wollen sie wissen, woran ihre Eltern glaubten und wovon sie träumten. Diese Neugier entspringt dem Wunsch, die eigene Herkunft zu verstehen. Über ihre Familiengeschichte haben die Kinder seit 1990 aus den Medien und im Geschichtsunterricht wenig erfahren. Fragen sie zu Hause nach, stoßen sie häufig auf Abwehr.
+Bei den Nachwendekindern, denen die *Deutsche Welle* 2019 einen Beitrag widmet, geht die Initiative dagegen von den Jüngeren aus. Beim Mauerfall waren sie schon auf der Welt, konnten die Zukunft aber noch nicht mitgestalten. Inzwischen wollen sie wissen, woran ihre Eltern glaubten und wovon sie träumten. Diese Neugier entspringt dem Wunsch, die eigene Herkunft zu verstehen. Über ihre Familiengeschichte haben die Kinder seit 1990 aus den Medien und im Geschichtsunterricht wenig erfahren. Fragen sie zu Hause nach, stoßen sie häufig auf Abwehr.
 
 * * *
 
@@ -50,7 +51,7 @@ So entdeckten Johannes Nichelmann und sein Bruder im Keller eine Uniform und erf
 
 In den Familien hauptamtlicher Stasimitarbeiter, über die *Cicero* 2012 berichtet, gehörte das Schweigen bereits vor dem Mauerfall zum Alltag. Das Ministerium für Staatssicherheit überwachte das eigene Personal bis ins Privatleben hinein. Da selbst das Verhalten der Kinder die berufliche Stellung der Eltern gefährden konnte, standen auch sie unter Beobachtung. Frank Dohrmanns Vater schärfte seinem Sohn immer wieder ein, im Wohnviertel der Stasimitarbeiter bleibe keiner seiner Schritte unbemerkt. Oft wussten die Kinder selbst kaum, was ihr Vater tat. Fragte jemand nach seinem Beruf, sollten sie ihn als Angestellten des Innenministeriums ausgeben.
 
-Der Psychiater Harald Freyberger erlebt in seiner Praxis, wie sehr dieses Misstrauen die Kinder noch als Erwachsene belastet. Anna Warnke brauchte Jahre, um dem Familiengeheimnis nachzugehen. Erst während einer Therapie wagte sie es, den Namen ihres Vaters in eine Suchmaschine einzugeben. Ihr Verdacht bestätigte sich. Der Universitätsprofessor war zugleich Offizier der Staatssicherheit gewesen. Ob er anderen wissentlich geschadet hatte, blieb offen. Wie bei Nichelmann warf die Entdeckung vor allem neue Fragen auf. Viele Betroffene leiden laut *Cicero* stärker darunter, dass ihre Eltern bis heute das Gespräch verweigern, als unter deren früherer Tätigkeit für die Stasi.
+Der Psychiater Harald Freyberger erlebt in seiner Praxis, wie sehr dieses Misstrauen die Kinder noch als Erwachsene belastet. Anna Warnke brauchte Jahre, um sich einzugestehen, dass ihre Probleme aus der Kindheit stammen. Erst während einer Therapie wagte sie es, den Namen ihres Vaters in eine Suchmaschine einzugeben. Ihr Verdacht bestätigte sich. Der Universitätsprofessor war zugleich Offizier der Staatssicherheit gewesen. Ob er anderen wissentlich geschadet hatte, blieb offen. Wie bei Nichelmann warf die Entdeckung vor allem neue Fragen auf. Viele Betroffene leiden laut *Cicero* stärker darunter, dass ihre Eltern bis heute das Gespräch verweigern, als unter deren früherer Tätigkeit für die Stasi.
 
 * * *
 
@@ -62,7 +63,7 @@ Otto wiederum hofft, dass die Schule ihre persönlichen Schilderungen ergänzt u
 
 Die Inschrift im Pflaster nennt 1989 als das Jahr des Mauerfalls. Das Gespräch über die DDR kann in den Familien Jahrzehnte später beginnen, weil die Bereitschaft zu fragen und die Bereitschaft zu erzählen oft zeitlich auseinanderfallen.
 
-*(644 mots)*
+*(649 mots)*
 
 #### Analyse du dossier
 
@@ -154,4 +155,4 @@ Bien distinguer *der Mauerfall*, la chute du Mur en 1989, et *die Wiedervereinig
 
 Pour la synthèse, vérifier qu’un même paragraphe met en relation plusieurs documents et que l’image sert à interpréter un texte. Ici, la plaque et le geste des parents désignent tous deux une frontière disparue. L’uniforme et la recherche d’Anna Warnke fournissent deux autres indices dont il faut mesurer la portée.
 
-Pour le texte d’opinion, isoler une formulation de l’auteur, chercher jusqu’où elle reste juste et tirer une conséquence concrète de la réponse. Relire enfin les verbes de chaque subordonnée et recompter séparément les deux textes. La synthèse compte **644 mots** et le texte d’opinion **565 mots**, hors titres.
+Pour le texte d’opinion, isoler une formulation de l’auteur, chercher jusqu’où elle reste juste et tirer une conséquence concrète de la réponse. Relire enfin les verbes de chaque subordonnée et recompter séparément les deux textes. La synthèse compte **649 mots** et le texte d’opinion **565 mots**, hors titres.
