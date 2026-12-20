@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1985/x/x_ta_deuxieme-epreuve-de-mathematiques_1985/guide.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2bf23c5dc58754d5877aef1f070c25e9b9663115#diff-6f6e1bb2202bbdc9b391f5a3ff09fed78db48961343437f858a4dda0221428bd) |
 
 ## Présentation du sujet
 
