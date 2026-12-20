@@ -6,7 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5e0a2c03215eadc1a5c163f698713052792e9058#diff-701ea7fd87b17d65b7cacbe602a813e07dde7d6cfd3beb3a0e295c1a90033846) |
-| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-macroeconomique_2025/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cc0077b47b7692e757ebe84d65da0618964e55ec#diff-701ea7fd87b17d65b7cacbe602a813e07dde7d6cfd3beb3a0e295c1a90033846) |
 
 **Problématique** : À quelles conditions les gains de productivité et d'emploi permis par la réduction des inégalités compensent-ils les effets désincitatifs que peuvent avoir les prélèvements et le retrait des prestations ?
 
