@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/x-ens/x-ens_psi_francais_2020/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/352aae317ca775c4a6481aee5b1917abb520dfb5#diff-dc0cf43033760c12611e2ccf56ba73746d8b708a243ab524b2d2304a686daa16) |
 
 **Problématique** : Comment le partage de la parole peut-il faire du peuple l’auteur de ses décisions, quand ceux qui lui parlent peuvent lui dicter jusqu’à la question qu’il se pose ?
 
