@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/1982/ena/ena_archives-des-concours_culture-generale_1982/brut.md) |
 
 *Premier concours externe — L’irrationnel dans les sociétés contemporaines.*
 
@@ -38,7 +39,7 @@ L’irrationnel n’est donc ni un vestige promis à disparaître avec l’instr
 
 **Problématique** : À qui et par rapport à quel avenir une révolution fait-elle perdre du temps, si elle transforme précisément les fins et les acteurs de l’histoire ?
 
-En faisant commencer l’an I de la République le 22 septembre 1792, le calendrier révolutionnaire français prétendait dater les jours à partir d’une naissance politique. Montherlant retourne cette ambition : « Les Révolutions font perdre du temps ». Là où les acteurs voient un commencement, le moraliste voit un détour. Mais mettre du temps n’est pas perdre du temps. Pour qu’il y ait perte, il faut qu’une autre voie ait permis de parvenir plus tôt au but ; encore faut-il savoir qui fixait le but. La rupture peut incontestablement dissiper des années et des vies. Son procès n’est pourtant équitable que si l’on compte aussi le temps de l’attente et si l’on distingue la brièveté d’une victoire de la durée d’une fondation.
+En faisant commencer l’an I de la République le 22 septembre 1792, le calendrier révolutionnaire français prétendait dater les jours à partir d’une naissance politique. La formule de Montherlant retourne cette ambition : « Les Révolutions font perdre du temps ». Là où les acteurs voient un commencement, le moraliste voit un détour. Mais mettre du temps n’est pas perdre du temps. Pour qu’il y ait perte, il faut qu’une autre voie ait permis de parvenir plus tôt au but ; encore faut-il savoir qui fixait le but. La rupture peut incontestablement dissiper des années et des vies. Son procès n’est pourtant équitable que si l’on compte aussi le temps de l’attente et si l’on distingue la brièveté d’une victoire de la durée d’une fondation.
 
 * * *
 
