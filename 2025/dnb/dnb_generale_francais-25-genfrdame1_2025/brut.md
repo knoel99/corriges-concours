@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Fable 5.2 | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/dnb/dnb_generale_francais-25-genfrdame1_2025/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/74e64a5ea2c8bc3533e6db814055c97431d8513d#diff-a2ba6e74ab09edba91ec4c5fc7e86630c9bc6b0ebeacd6098687ce1c4cda713e) |
 
 ## Présentation du sujet
 
