@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
-| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/dnb/dnb_professionnelle_mathematiques_2021/brut.md) |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6e9174124d409814f5fd95817a57e29827554f84#diff-4a6ac52a3ec5ce9e968b6f19786d834840eb7ce22c4eb4eab3fcf1dc0e80a174) |
 
 ## Présentation du sujet
 
