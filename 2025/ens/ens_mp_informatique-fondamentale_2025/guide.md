@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2775127ba1167b09d3123f6cc29d031de2625d5f#diff-02f512dba5359418915264fae44c0dedf51a277e6d6541f2c398e59e3eadaa75) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2025/ens/ens_mp_informatique-fondamentale_2025/guide.md) |
 
 ## Présentation du sujet
 
@@ -48,6 +49,8 @@ Soient $e$ et $e'$ deux neutres. Par neutralité de $e$ à gauche, $ee'=e'$. Par
 
 #### Solution
 
+La loi de $T(X)$, que le sujet écrit avec un point-virgule épais, est notée ici $\#$.
+
 Prenons une application $u$ de $X$ dans lui-même. Par définition, $\mathrm{id}\mathbin{\#}u=u\circ\mathrm{id}$ et $u\mathbin{\#}\mathrm{id}=\mathrm{id}\circ u$. Ces deux composées valent $u$, donc **l'identité est neutre**.
 
 La fonction $g$ est constante de valeur $a$ et fixe $a$. Ainsi $g\mathbin{\#}g=g$. Comme $g(b)=a$ diffère de $b$, l'unicité de Q1 montre que **$g$ est idempotent sans être neutre**.
@@ -71,7 +74,7 @@ La permutation $f$ échange les deux lettres, donc $f\circ f=\mathrm{id}$. Avec 
  f  | f    id
 ```
 
-Les quatre produits appartiennent à $B$. La restriction à $B$ hérite de l'associativité de la composition. **$(B,\#)$ est un semi-groupe**, dont la loi devient le OU exclusif en codant $\mathrm{id}$ par 0 et $f$ par 1.
+Les quatre produits appartiennent à $\mathbb B$. La restriction à $\mathbb B$ hérite de l'associativité de la composition. **$(\mathbb B,\#)$ est un semi-groupe**, dont la loi devient le OU exclusif en codant $\mathrm{id}$ par 0 et $f$ par 1.
 
 ### Q4
 
@@ -363,7 +366,9 @@ L'arbre central est de hauteur au plus $d+1$. On lui adjoint $x$ à gauche par u
 
 #### Solution
 
-Q13 et Q17 établissent $H(p)$ par récurrence jusqu'à $p=k$. Or $P(w)$ est inclus dans $S$, de cardinal $k$. Par $H(k)$, tout mot non vide possède donc un arbre de factorisation $T_w$ vérifiant
+Q13 et Q17 établissent $H(p)$ par récurrence jusqu'à $p=k$. Or $P(w)$ est inclus dans $S$, de cardinal $k$.
+
+Par $H(k)$, tout mot non vide possède donc un arbre de factorisation $T_w$ dont la hauteur $h(T_w)$ vérifie
 
 $$\boxed{h(T_w)\le 3|S|}$$
 
