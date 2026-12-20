@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2017/bac-technologique/bac-technologique_sti2d_sti2d-nc-nov2017_2017/brut.md) |
 
 ## Présentation du sujet
 
@@ -104,7 +105,7 @@ Sur le DR3, entourer **« Respectée »** dans la colonne de l’alliage d’alu
 
 La masse du garde-corps vaut $m=\rho V$. Avec les données du DR3, on obtient
 
-$$m=2\,700\times 5{,}69\times 10^{-3}\ \mathrm{kg}$$
+$$m=2\,700\times 5{,}69\times 10^{-3}\ \mathrm{kg}=15{,}363\ \mathrm{kg}$$
 
 On multiplie la masse de calcul de 15,363 kg par l’énergie primaire massique de $200\ \mathrm{MJ/kg}$ et par l’empreinte de 13 kg de $\mathrm{CO_2}$ par kilogramme d’alliage. On arrondit les résultats pour le DR3.
 
@@ -147,7 +148,7 @@ $$S_{\mathrm{mur}}=2(3+2)\times 2{,}40\ \mathrm{m^2}$$
 
 $$S_{\mathrm{plafond}}=3\times 2\ \mathrm{m^2}$$
 
-L’écart de température vaut $21-(-10)$, soit **31 K**. Sur l’abaque, on part de 31 K, on rejoint horizontalement la droite de résistance $1{,}2\ \mathrm{m^2\cdot K\cdot W^{-1}}$ puis on remonte jusqu’aux droites des surfaces considérées. La lecture des flux se fait vers la gauche. Elle concorde avec $\phi=S\Delta T/R_{\mathrm{mp}}$.
+L’écart de température vaut $21-(-10)$, soit **31 K**. Sur l’abaque, on part de 31 K, on rejoint horizontalement la droite de résistance $1{,}2\ \mathrm{m^2\cdot K\cdot W^{-1}}$ puis on remonte jusqu’aux droites des surfaces considérées (la droite de 24 m² n’est pas tracée : on l’interpole entre celles de 20 et 25 m²). La lecture des flux se fait vers la gauche. Elle concorde avec $\phi=S\Delta T/R_{\mathrm{mp}}$.
 
 | Paroi | Surface extérieure | Flux de déperdition |
 |---|---:|---:|
