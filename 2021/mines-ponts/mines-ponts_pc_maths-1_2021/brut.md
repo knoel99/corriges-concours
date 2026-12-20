@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_pc_maths-1_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -184,7 +185,7 @@ $$
 
 #### Solution
 
-Appliquons la formule de Taylor avec reste intégral à $L_z$, de classe $\mathcal C^{n+1}$ sur $[0,1]$. Puisque $L_z(0)=0$, le développement à l’ordre $n$ en zéro évalué en $1$ donne
+Appliquons la formule de Taylor avec reste intégral à $L_z$, de classe $\mathcal C^{n+1}$ sur $[0,1]$, à ses parties réelle et imaginaire séparément puisqu’elle est à valeurs complexes. Puisque $L_z(0)=0$, le développement à l’ordre $n$ en zéro évalué en $1$ donne
 
 $$
 \begin{aligned}
@@ -249,11 +250,12 @@ $$
 
 #### Solution
 
-Pour $|t|<\pi$, l’intégration en $u$ donne
+Pour $|t|<\pi$, la fonction $u\mapsto -i/(1+ue^{it})$ est une primitive en $u$ de l’intégrande de Q11. On en déduit
 
 $$
 \begin{aligned}
 F'(t)&=\left[\frac{-i}{1+ue^{it}}\right]_0^1\\
+&=i-\frac{i}{1+e^{it}}\\
 &=\frac{i e^{it}}{1+e^{it}}\\
 &=\frac{i e^{it/2}}{2\cos(t/2)}.
 \end{aligned}
@@ -294,11 +296,12 @@ $$
 &=L_z(1)\\
 &=-\int_0^1\frac{e^{it}}{1+ue^{it}}\,\mathrm du\\
 &=-F(t)\\
+&=-\ln\bigl(2\cos(t/2)\bigr)-\frac{it}{2}\\
 &=-\ln\bigl(2\sin(\theta/2)\bigr)+i\,\frac{\pi-\theta}{2}.
 \end{aligned}
 $$
 
-Les parties réelle et imaginaire donnent respectivement
+La dernière ligne utilise $t/2=\theta/2-\pi/2$, d’où $\cos(t/2)=\sin(\theta/2)$ et $-t/2=(\pi-\theta)/2$. Les parties réelle et imaginaire donnent respectivement
 
 $$
 \boxed{\sum_{n=1}^{+\infty}\frac{\cos(n\theta)}{n}=-\ln\bigl(2\sin(\theta/2)\bigr)}
