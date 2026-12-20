@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_maths-2_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -84,14 +85,16 @@ Les dénominateurs sont non nuls et l'évaluation en $x_j$ donne bien $\delta_{i
 ### Q6
 #### Solution
 
-**La famille $(L_0,\ldots,L_n)$ est une base** de $\mathbb R_n[X]$ : c'est l'image de la base canonique par l'isomorphisme $\varphi^{-1}$. En particulier,
-$$P=\sum_{i=0}^n P(x_i)L_i\qquad(P\in\mathbb R_n[X]).$$
+**La famille $(L_0,\ldots,L_n)$ est une base** de $\mathbb R_n[X]$ : c'est l'image de la base canonique par l'isomorphisme $\varphi^{-1}$.
+
+En particulier, si $P=\sum_i c_iL_i$, l'évaluation en $x_j$ donne $c_j=P(x_j)$, d'où, pour tout $P\in\mathbb R_n[X]$,
+$$P=\sum_{i=0}^n P(x_i)L_i.$$
 
 ### Q7
 #### Solution
 
-Les moments supposés finis assurent l'intégrabilité de tout produit d'un polynôme par $w$. Si la formule est exacte sur $\mathbb R_n[X]$, on l'applique à $L_j$ : sa somme de quadrature vaut $\lambda_j$. Ainsi,
-$$\boxed{\lambda_j=\int_I L_j(x)w(x)\,dx\qquad(0\le j\le n)}.$$
+Les moments supposés finis assurent l'intégrabilité de tout produit d'un polynôme par $w$. Si la formule est exacte sur $\mathbb R_n[X]$, on l'applique à $L_j$ : sa somme de quadrature vaut $\lambda_j$. Ainsi, pour tout $j\in\{0,\ldots,n\}$,
+$$\boxed{\lambda_j=\int_I L_j(x)w(x)\,dx}.$$
 Réciproquement, avec ces valeurs, l'erreur est nulle sur chacun des $L_j$, donc, par linéarité et Q6, sur $\mathbb R_n[X]$.
 
 ### Q8
@@ -132,7 +135,9 @@ C'est bien l'erreur appliquée à $x\mapsto\varphi_m(x,t)$.
 
 Pour $0\le t\le1$, l'intégrale de $\varphi_1(\cdot,t)$ vaut $(1-t)^2/2$ et sa demi-somme aux extrémités vaut $(1-t)/2$. Ainsi,
 $$\boxed{K_1(t)=-\frac{t(1-t)}2}.$$
-Comme $\int_0^1 |K_1(t)|\,dt=1/12$, la formule de Q10 donne
+La formule $I_1$ étant d'ordre $1$, Q10 donne $e(g)=\int_0^1K_1(t)g''(t)\,dt$, donc $|e(g)|\le\sup_{[0,1]}|g''|\int_0^1|K_1(t)|\,dt$. Or $|K_1(t)|=t(1-t)/2$ et
+$$\int_0^1|K_1(t)|\,dt=\frac12\left(\frac12-\frac13\right)=\frac1{12}.$$
+D'où
 $$\boxed{|e(g)|\le\frac1{12}\sup_{[0,1]}|g''|}.$$
 
 ### Q12
@@ -224,8 +229,8 @@ $$\boxed{(p_0,p_1,p_2,p_3)=\left(1,X,X^2-\frac13,X^3-\frac35X\right)}.$$
 ### Q22
 #### Solution
 
-Pour trois nœuds, l'ordre maximal est 5. Par Q20 on choisit les racines de $p_3$, soit $-r,0,r$ avec $r=\sqrt{3/5}$. L'exactitude sur $X$ impose $\lambda_0=\lambda_2$. Sur $X^2$, elle impose $2r^2\lambda_0=2/3$, soit $\lambda_0=5/9$. Sur $1$, la somme des coefficients doit valoir $2$, d'où $\lambda_1=8/9$. La formule demandée est
-$$\boxed{I_2(f)=\frac59 f(-r)+\frac89 f(0)+\frac59 f(r),\qquad r=\sqrt{\frac35}}.$$
+Pour trois nœuds, l'ordre maximal est 5. Par Q20 on choisit les racines de $p_3$, soit $-r,0,r$ avec $r=\sqrt{3/5}$. L'exactitude sur $X$ impose $\lambda_0=\lambda_2$. Sur $X^2$, elle impose $2r^2\lambda_0=2/3$, soit $\lambda_0=5/9$. Sur $1$, la somme des coefficients doit valoir $2$, d'où $\lambda_1=8/9$. La formule demandée, où $r=\sqrt{3/5}$, est
+$$\boxed{I_2(f)=\frac59 f(-r)+\frac89 f(0)+\frac59 f(r)}.$$
 
 ### II.E — Exemple 2
 
@@ -245,22 +250,22 @@ $$\boxed{Q_{n+2}(x)=2xQ_{n+1}(x)-Q_n(x)}.$$
 ### Q25
 #### Solution
 
-La récurrence de Q24 et les deux valeurs initiales montrent que les $Q_n$ sont polynomiales. Si $Q_n$ et $Q_{n+1}$ ont pour degrés $n$ et $n+1$, le terme $2XQ_{n+1}$ est de degré $n+2$, et $-Q_n$ n'en modifie pas le coefficient dominant. Par récurrence, **$\deg Q_n=n$**. Les coefficients dominants vérifient $c_{n+2}=2c_{n+1}$, d'où
-$$\boxed{c_0=1,\qquad c_n=2^{n-1}\ (n\ge1)}.$$
+La récurrence de Q24 et les deux valeurs initiales montrent que les $Q_n$ sont polynomiales. Si $Q_n$ et $Q_{n+1}$ ont pour degrés $n$ et $n+1$, le terme $2XQ_{n+1}$ est de degré $n+2$, et $-Q_n$ n'en modifie pas le coefficient dominant. Par récurrence, **$\deg Q_n=n$**. Les coefficients dominants vérifient $c_{n+2}=2c_{n+1}$, avec $c_0=1$ (à part) et $c_1=1$. D'où, pour tout $n\ge1$,
+$$\boxed{c_n=2^{n-1}}.$$
 
 ### Q26
 #### Solution
 
 Le changement de variable $x=\cos\theta$ donne
 $$\langle Q_i,Q_j\rangle=\int_0^\pi \cos(i\theta)\cos(j\theta)\,d\theta.$$
-Si $i\ne j$, la linéarisation du produit donne des cosinus de fréquences entières non nulles $i-j$ et $i+j$, dont les intégrales sont nulles. Les $Q_n$ sont donc orthogonaux. En les divisant par leurs coefficients dominants et en utilisant l'unicité de la suite unitaire, on obtient
-$$\boxed{p_0=Q_0,\qquad p_n=2^{1-n}Q_n\ (n\ge1)}.$$
+Si $i\ne j$, la linéarisation du produit donne des cosinus de fréquences entières non nulles $i-j$ et $i+j$, dont les intégrales sont nulles. Les $Q_n$ sont donc orthogonaux. En les divisant par leurs coefficients dominants et en utilisant l'unicité de la suite unitaire, on obtient $p_0=Q_0$ et, pour tout $n\ge1$,
+$$\boxed{p_n=2^{1-n}Q_n}.$$
 
 ### Q27
 #### Solution
 
-Par Q20 il faut les racines de $Q_{n+1}$. Les angles $\theta\in]0,\pi[$ annulant $\cos((n+1)\theta)$ sont les $(2k+1)\pi/(2n+2)$ pour $0\le k\le n$. Le cosinus étant décroissant sur cet intervalle, on inverse l'ordre des angles pour obtenir les nœuds **par ordre croissant** :
-$$\boxed{x_j=-\cos\left(\frac{(2j+1)\pi}{2(n+1)}\right)\qquad(0\le j\le n)}.$$
+Par Q20 il faut les racines de $Q_{n+1}$. Les angles $\theta\in]0,\pi[$ annulant $\cos((n+1)\theta)$ sont les $(2k+1)\pi/(2n+2)$ pour $0\le k\le n$. Le cosinus étant décroissant sur cet intervalle, on inverse l'ordre des angles pour obtenir les nœuds **par ordre croissant**, pour $0\le j\le n$ :
+$$\boxed{x_j=-\cos\left(\frac{(2j+1)\pi}{2(n+1)}\right)}.$$
 
 ## Partie III — Accélération de la méthode des trapèzes
 
@@ -276,8 +281,8 @@ Comme $|\alpha_0|=1$, **$q=M/r>0$ convient pour tout $n\in\mathbb N$.**
 ### Q29
 #### Solution
 
-Le produit de Cauchy des séries de $S$ et de $1/S$ vaut $1$. L'identification des coefficients donne $\beta_0=1$, puis
-$$\boxed{\beta_n=-\alpha_n-\sum_{k=1}^{n-1}\alpha_k\beta_{n-k}\qquad(n\ge1)}.$$
+Le produit de Cauchy des séries de $S$ et de $1/S$ vaut $1$. L'identification des coefficients donne $\beta_0=1$, puis, pour tout $n\ge1$,
+$$\boxed{\beta_n=-\alpha_n-\sum_{k=1}^{n-1}\alpha_k\beta_{n-k}}.$$
 La majoration est vraie au rang zéro. Si elle l'est jusqu'au rang $n-1$, la récurrence donne
 $$\begin{aligned}
 |\beta_n|&\le\sum_{k=1}^n q^k(2q)^{n-k}\\
@@ -294,8 +299,8 @@ Définissons les $\beta_n$ par la récurrence de Q29 avec $\beta_0=1$. La même 
 ### Q31
 #### Solution
 
-La série entière $\sum_{k\ge0}z^k/(k+1)!$ a un rayon infini, un terme constant égal à $1$, et sa somme est $(e^z-1)/z$ lorsque $z\ne0$. Par Q30, son inverse possède un développement $\sum_{n\ge0}\beta_nz^n$ sur un disque de rayon $r>0$. Ainsi
-$$\boxed{\frac{z}{e^z-1}=\sum_{n=0}^\infty\frac{b_n}{n!}z^n\quad(0<|z|<r),\qquad b_n=n!\beta_n}.$$
+La série entière $\sum_{k\ge0}z^k/(k+1)!$ a un rayon infini, un terme constant égal à $1$, et sa somme est $(e^z-1)/z$ lorsque $z\ne0$. Par Q30, son inverse possède un développement $\sum_{n\ge0}\beta_nz^n$ sur un disque de rayon $r>0$. Ainsi, en posant $b_n=n!\beta_n$, on a pour $0<|z|<r$
+$$\boxed{\frac{z}{e^z-1}=\sum_{n=0}^\infty\frac{b_n}{n!}z^n}.$$
 La fonction se prolonge par continuité en $0$, et l'unicité des coefficients d'une série entière assure celle de la suite $(b_n)$.
 
 ### Q32
@@ -303,8 +308,8 @@ La fonction se prolonge par continuité en $0$, et l'unicité des coefficients d
 
 Multiplions la série de Q31 par $e^z-1$. Le produit vaut $z$. Pour $n\ge1$, son coefficient d'indice $n$ vaut
 $$\sum_{p=0}^{n-1}\frac{b_p}{p!(n-p)!}.$$
-Il vaut $1$ pour $n=1$, d'où $b_0=1$. Pour $n\ge2$, il est nul. En multipliant par $n!$, on obtient
-$$\boxed{\sum_{p=0}^{n-1}\binom np b_p=0\qquad(n\ge2)}.$$
+Il vaut $1$ pour $n=1$, d'où $b_0=1$. Pour $n\ge2$, il est nul. En multipliant par $n!$, on obtient, pour tout $n\ge2$,
+$$\boxed{\sum_{p=0}^{n-1}\binom np b_p=0}.$$
 
 ### Q33
 #### Solution
@@ -322,8 +327,8 @@ $$\boxed{(b_1,b_2,b_3,b_4)=\left(-\frac12,\frac16,0,-\frac1{30}\right)}.$$
 ### Q34
 #### Solution
 
-Notons $F$ la somme de la série de Q31. Pour $z\ne0$ assez petit, $F(-z)=e^z F(z)=F(z)+z$. Cette identité se prolonge en zéro. La fonction $z\mapsto F(z)+z/2$ est donc paire. Ses coefficients de degrés impairs sont nuls et, à partir du degré 3, ce sont ceux de $F$. Ainsi
-$$\boxed{b_{2p+1}=0\qquad(p\ge1)}.$$
+Notons $F$ la somme de la série de Q31. Pour $z\ne0$ assez petit, $F(-z)=e^z F(z)=F(z)+z$. Cette identité se prolonge en zéro. La fonction $z\mapsto F(z)+z/2$ est donc paire. Ses coefficients de degrés impairs sont nuls et, à partir du degré 3, ce sont ceux de $F$. Ainsi, pour tout $p\ge1$,
+$$\boxed{b_{2p+1}=0}.$$
 
 ### Q35
 #### Solution
@@ -363,13 +368,21 @@ Posons $U_n(g)=\sum_{k=0}^{n-1}(g(k)+g(k+1))/2$, $D_r=g^{(r)}(n)-g^{(r)}(0)$ et
 $$J_r=\int_0^n B_r(\{x\})g^{(r)}(x)\,dx.$$
 Pour $p\ge2$, une primitive de $B_{p-1}(x-k)$ sur chaque maille est $B_p(x-k)/p$. Comme $B_p(1)=B_p(0)=b_p$, les termes de bord des intégrations par parties se télescopent, ce qui donne
 $$J_{p-1}=\frac{b_p}{p}D_{p-1}-\frac1p J_p.$$
-Partant de $\int_0^n g=U_n(g)-J_1$ et substituant cette relation pour $p=2,\ldots,m$, on obtient
+Partant de $\int_0^n g=U_n(g)-J_1$, on procède par récurrence sur $m\ge2$ : au rang $m-1$, le reste vaut $\frac{(-1)^{m-1}}{(m-1)!}J_{m-1}$ (c'est $-J_1$ pour $m=2$).
+
+La relation précédente, prise pour $p=m$, remplace ce reste par
+$$\frac{(-1)^{m-1}b_m}{m!}D_{m-1}+\frac{(-1)^m}{m!}J_m,$$
+d'où le rang $m$ :
 $$\boxed{\int_0^n g(x)\,dx=U_n(g)+\sum_{p=2}^m\frac{(-1)^{p-1}b_p}{p!}D_{p-1}+\frac{(-1)^m}{m!}J_m}.$$
 
 ### Q39
 #### Solution
 
-Posons $\ell=b-a$, $h=\ell/n$ et $g(u)=f(a+hu)$. On a $g^{(r)}(u)=h^r f^{(r)}(a+hu)$. Multiplions la formule de Q38 au rang $2m$ par $h$. Le terme des trapèzes devient $T_n(f)$ et, dans la somme, seuls les indices pairs subsistent par Q34. On obtient
+Posons $\ell=b-a$, $h=\ell/n$ et $g(u)=f(a+hu)$. On a $g^{(r)}(u)=h^r f^{(r)}(a+hu)$.
+
+Multiplions la formule de Q38 au rang $2m$ par $h$. Le terme des trapèzes devient $T_n(f)$ et, dans la somme, les indices impairs $p\ge3$ disparaissent par Q34.
+
+Pour $p=2q$, le signe $(-1)^{p-1}$ vaut $-1$ et l'on a $D_{2q-1}=h^{2q-1}\bigl(f^{(2q-1)}(b)-f^{(2q-1)}(a)\bigr)$ ; multipliée par $h$, cette différence fait apparaître $h^{2q}=\ell^{2q}/n^{2q}$. On obtient
 $$\boxed{\int_a^b f(x)\,dx=T_n(f)-\sum_{p=1}^m\frac{\gamma_{2p}}{n^{2p}}+\rho_{2m}(n)},$$
 avec
 $$\gamma_{2p}=\frac{\ell^{2p}b_{2p}}{(2p)!}\bigl(f^{(2p-1)}(b)-f^{(2p-1)}(a)\bigr).$$

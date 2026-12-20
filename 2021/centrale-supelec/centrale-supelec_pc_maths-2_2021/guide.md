@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/centrale-supelec/centrale-supelec_pc_maths-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -55,7 +56,7 @@ Si le graphe descend sous cette horizontale, les portions correspondantes sont �
 
 L'évaluation en $1/2$ donne la valeur exacte pour $1$ et pour $X$. Par linéarité, toute fonction affine est donc intégrée exactement. Le premier échec apparaît pour $X^2$ :
 $$e(X^2)=\int_0^1 x^2\,dx-\left(\frac12\right)^2=\frac1{12}.$$
-**L'ordre est 1.** L'erreur est l'aire algébrique entre la courbe et la droite d'équation $y=f(1/2)$, de $x=0$ à $x=1$. Voici le dessin pour une fonction affine croissante ; les signes indiqués restent ceux à utiliser pour une courbe quelconque située sous ou sur l'horizontale.
+**L'ordre est 1.** L'erreur est l'aire algébrique entre la courbe et la droite d'équation $y=f(1/2)$, de $x=0$ à $x=1$. Voici le dessin pour une fonction affine croissante ; la règle de signe vaut pour toute courbe : $+$ là où le graphe est au-dessus de l'horizontale, $-$ là où il est au-dessous.
 
 ```text
  y
@@ -126,8 +127,8 @@ Le cas $n=0$ est inclus : le produit vide vaut $1$.
 
 Les $\varphi(L_i)$ forment la base canonique de l'espace d'arrivée. L'image d'une base par un isomorphisme étant une base, l'application $\varphi^{-1}$ montre que **$(L_0,\ldots,L_n)$ est une base de $\mathbb R_n[X]$.**
 
-Cette base a une propriété utile pour la suite : si $P=\sum_i c_iL_i$, l'évaluation en $x_j$ élimine tous les termes sauf $c_j$. On a donc
-$$\boxed{P=\sum_{j=0}^n P(x_j)L_j\qquad(\deg P\le n)}.$$
+Cette base a une propriété utile pour la suite : si $P=\sum_i c_iL_i$, l'évaluation en $x_j$ élimine tous les termes sauf $c_j$. On a donc, pour tout $P$ de degré au plus $n$,
+$$\boxed{P=\sum_{j=0}^n P(x_j)L_j}.$$
 
 ### Q7
 > [!INDICATION]
@@ -135,8 +136,11 @@ $$\boxed{P=\sum_{j=0}^n P(x_j)L_j\qquad(\deg P\le n)}.$$
 
 #### Solution
 
-Les hypothèses sur les moments permettent d'intégrer chaque $L_jw$. Supposons d'abord la formule exacte sur $\mathbb R_n[X]$. En l'appliquant à $L_j$, on trouve
-$$\int_I L_j(x)w(x)\,dx=\sum_{i=0}^n\lambda_i\delta_{ij}=\lambda_j.$$
+Les hypothèses sur les moments permettent d'intégrer chaque $L_jw$. Supposons d'abord la formule exacte sur $\mathbb R_n[X]$. En l'appliquant à $L_j$, qui vaut $1$ en $x_j$ et $0$ aux autres nœuds, on trouve
+$$\begin{aligned}
+\int_I L_j(x)w(x)\,dx&=\sum_{i=0}^n\lambda_iL_j(x_i)\\
+&=\lambda_j.
+\end{aligned}$$
 
 Réciproquement, prenons ces intégrales pour coefficients et considérons $P\in\mathbb R_n[X]$. Intégrer la décomposition de Q6 donne
 $$\int_I P(x)w(x)\,dx=\sum_{j=0}^n P(x_j)\int_I L_j(x)w(x)\,dx.$$
@@ -242,7 +246,7 @@ En répétant cette construction de $a_0=a$ à $a_n=b$, on obtient **l'aire alg�
 La transformation qui envoie $0$ sur $a_i$ et $1$ sur $a_{i+1}$ est $t\mapsto a_i+ht$. Prenons donc $g_i(t)=f(a_i+ht)$. La contribution de la maille à l'intégrale est $h\int_0^1g_i(t)\,dt$. Sa contribution aux trapèzes est $h(g_i(0)+g_i(1))/2$. La différence est exactement $h\,e(g_i)$, où $e$ est l'erreur sur **une maille unité** étudiée en Q11.
 
 Par additivité de l'intégrale et de la somme de trapèzes,
-$$\boxed{e_n(f)=h\sum_{i=0}^{n-1}e(g_i),\qquad g_i(t)=f(a_i+ht)}.$$
+$$\boxed{e_n(f)=h\sum_{i=0}^{n-1}e(g_i)}.$$
 
 ### Q14
 > [!INDICATION]
@@ -411,8 +415,8 @@ $$\boxed{Q_{n+2}(x)=2xQ_{n+1}(x)-Q_n(x)}.$$
 
 Les fonctions initiales $1$ et $x\mapsto x$ sont polynomiales de degrés $0$ et $1$. Si les rangs $n$ et $n+1$ sont polynomiaux, la relation de Q24 montre que le rang suivant l'est aussi. Avec des degrés égaux aux indices, le terme $2XQ_{n+1}$ a degré $n+2$, alors que $Q_n$ n'a que le degré $n$ : il ne peut y avoir d'annulation du terme dominant. Cela établit par récurrence que **$Q_n$ est de degré $n$**.
 
-Le même raisonnement donne $c_{n+2}=2c_{n+1}$ pour les coefficients dominants. Comme $c_1=1$,
-$$\boxed{c_n=2^{n-1}\quad(n\ge1)}.$$
+Le même raisonnement donne $c_{n+2}=2c_{n+1}$ pour les coefficients dominants. Comme $c_1=1$, on obtient, pour tout $n\ge1$,
+$$\boxed{c_n=2^{n-1}}.$$
 Le terme initial est à part : $c_0=1$ et non $2^{-1}$.
 
 ### Q26
@@ -425,8 +429,8 @@ Posons $x=\cos\theta$. Quand $x$ croît de $-1$ à $1$, $\theta$ décroît de $\
 $$\langle Q_i,Q_j\rangle=\int_0^\pi\cos(i\theta)\cos(j\theta)\,d\theta.$$
 Pour $i\ne j$, le produit est la demi-somme de $\cos((i-j)\theta)$ et $\cos((i+j)\theta)$. Les deux fréquences sont des entiers non nuls. Or pour un tel entier $k$, l'intégrale de $\cos(k\theta)$ entre $0$ et $\pi$ est nulle. La famille est donc orthogonale.
 
-Pour obtenir les $p_n$, il ne faut pas imposer une norme égale à $1$, mais un **coefficient dominant égal à $1$**. Q25 et l'unicité admise donnent
-$$\boxed{p_0=Q_0,\qquad p_n=\frac{Q_n}{2^{n-1}}\quad(n\ge1)}.$$
+Pour obtenir les $p_n$, il ne faut pas imposer une norme égale à $1$, mais un **coefficient dominant égal à $1$**. Q25 et l'unicité admise donnent $p_0=Q_0$ et, pour tout $n\ge1$,
+$$\boxed{p_n=\frac{Q_n}{2^{n-1}}}.$$
 
 ### Q27
 > [!INDICATION]
@@ -434,10 +438,10 @@ $$\boxed{p_0=Q_0,\qquad p_n=\frac{Q_n}{2^{n-1}}\quad(n\ge1)}.$$
 
 #### Solution
 
-Les $n+1$ nœuds optimaux sont les racines de $p_{n+1}$, donc celles de $Q_{n+1}$. En posant $x=\cos\theta$, l'équation devient $\cos((n+1)\theta)=0$. Dans l'intervalle requis, les solutions sont
-$$\theta_k=\frac{(2k+1)\pi}{2(n+1)},\qquad k=0,\ldots,n.$$
-Ces angles sont croissants, mais leurs cosinus sont décroissants. Pour respecter $x_0<\cdots<x_n$, on prend $x_j=\cos\theta_{n-j}$. Comme $\theta_{n-j}=\pi-\theta_j$, cela s'écrit
-$$\boxed{x_j=-\cos\left(\frac{(2j+1)\pi}{2(n+1)}\right)\qquad(0\le j\le n)}.$$
+Les $n+1$ nœuds optimaux sont les racines de $p_{n+1}$, donc celles de $Q_{n+1}$. En posant $x=\cos\theta$, l'équation devient $\cos((n+1)\theta)=0$. Dans l'intervalle requis, les solutions sont, pour $k=0,\ldots,n$,
+$$\theta_k=\frac{(2k+1)\pi}{2(n+1)}.$$
+Ces angles sont croissants, mais leurs cosinus sont décroissants. Pour respecter $x_0<\cdots<x_n$, on prend $x_j=\cos\theta_{n-j}$. Comme $\theta_{n-j}=\pi-\theta_j$, cela s'écrit, pour $0\le j\le n$,
+$$\boxed{x_j=-\cos\left(\frac{(2j+1)\pi}{2(n+1)}\right)}.$$
 Tous ces points sont strictement intérieurs à $]-1,1[$ ; avec les poids de Q7, l'ordre est $2n+1$.
 
 ## Partie III — Accélération de la méthode des trapèzes
@@ -499,8 +503,8 @@ La série candidate converge donc absolument si $|z|<1/(2q)$. Sur le disque comm
 
 Pour $z\ne0$, la série de l'exponentielle donne
 $$\frac{e^z-1}{z}=\sum_{k=0}^{\infty}\frac{z^k}{(k+1)!}.$$
-La série de droite converge partout et vaut $1$ à l'origine. Sa somme satisfait donc exactement aux hypothèses de Q30. Son inverse admet sur un disque de rayon $r>0$ un développement $\sum_{n\ge0}\beta_n z^n$. Pour $z\ne0$ dans ce disque, l'inverse est la fonction demandée. En posant $b_n=n!\beta_n$, on trouve
-$$\boxed{\frac{z}{e^z-1}=\sum_{n=0}^\infty\frac{b_n}{n!}z^n\qquad(0<|z|<r)}.$$
+La série de droite converge partout et vaut $1$ à l'origine. Sa somme satisfait donc exactement aux hypothèses de Q30. Son inverse admet sur un disque de rayon $r>0$ un développement $\sum_{n\ge0}\beta_n z^n$. Pour $z\ne0$ dans ce disque, l'inverse est la fonction demandée. En posant $b_n=n!\beta_n$, on trouve, pour $0<|z|<r$,
+$$\boxed{\frac{z}{e^z-1}=\sum_{n=0}^\infty\frac{b_n}{n!}z^n}.$$
 Deux développements vérifiant cette identité coïncident près de zéro hors de l'origine, donc aussi à l'origine par continuité. L'unicité des coefficients entraîne l'unicité de la suite. Le rayon $r$ est seulement un rayon convenable : on peut toujours le diminuer.
 
 ### Q32
@@ -511,8 +515,8 @@ Deux développements vérifiant cette identité coïncident près de zéro hors 
 
 Sur un disque assez petit, le produit de la série de Q31 par $\sum_{k\ge1}z^k/k!$ a pour somme $z$. Pour former le coefficient de $z^n$, on prend $p$ dans la série des $b_p$ et $n-p\ge1$ dans l'autre série. Le coefficient est donc
 $$\sum_{p=0}^{n-1}\frac{b_p}{p!(n-p)!}.$$
-Pour $n=1$, cette somme se réduit à $b_0$, tandis que le coefficient de $z$ au second membre vaut $1$. Ainsi $b_0=1$. Pour $n\ge2$, le coefficient de $z^n$ au second membre vaut zéro. Après multiplication par $n!$,
-$$\boxed{\sum_{p=0}^{n-1}\binom np b_p=0\qquad(n\ge2)}.$$
+Pour $n=1$, cette somme se réduit à $b_0$, tandis que le coefficient de $z$ au second membre vaut $1$. Ainsi $b_0=1$. Pour $n\ge2$, le coefficient de $z^n$ au second membre vaut zéro. Après multiplication par $n!$, pour tout $n\ge2$,
+$$\boxed{\sum_{p=0}^{n-1}\binom np b_p=0}.$$
 
 ### Q33
 > [!INDICATION]
@@ -541,8 +545,8 @@ $$\begin{aligned}
 F(-z)&=\frac{ze^z}{e^z-1}\\
 &=z+F(z).
 \end{aligned}$$
-La fonction $H(z)=F(z)+z/2$ vérifie donc $H(-z)=H(z)$. Par unicité du développement en série entière, tous ses coefficients d'indices impairs sont nuls. Aux degrés impairs au moins égaux à $3$, les coefficients de $H$ sont exactement $b_{2p+1}/(2p+1)!$. On obtient
-$$\boxed{b_{2p+1}=0\qquad(p\ge1)}.$$
+La fonction $H(z)=F(z)+z/2$ vérifie donc $H(-z)=H(z)$. Par unicité du développement en série entière, tous ses coefficients d'indices impairs sont nuls. Aux degrés impairs au moins égaux à $3$, les coefficients de $H$ sont exactement $b_{2p+1}/(2p+1)!$. On obtient, pour tout $p\ge1$,
+$$\boxed{b_{2p+1}=0}.$$
 
 > [!PIEGE]
 > La fonction $F$ elle-même n'est pas paire : son coefficient linéaire vaut $-1/2$. Il ne faut donc pas inclure $p=0$ dans la conclusion.
@@ -616,7 +620,9 @@ $$\frac{B_p(1)g^{(p-1)}(k+1)-B_p(0)g^{(p-1)}(k)}p.$$
 Cette fois, Q36 donne la **même valeur $b_p$ aux deux extrémités**. Ainsi, après sommation en $k$, toutes les contributions aux points intérieurs s'annulent deux à deux. Il ne reste que $b_p D_{p-1}/p$. L'intégrale qui suit l'intégration par parties est $-J_p/p$. En résumé,
 $$J_{p-1}=\frac{b_p}pD_{p-1}-\frac1pJ_p.$$
 
-Au départ, Q37 donne $\int_0^n g=U_n(g)-J_1$. La première substitution donne le terme de bord $-b_2D_1/2$ et le reste $+J_2/2$. Plus généralement, si le reste au rang $p-1$ est $(-1)^{p-1}J_{p-1}/(p-1)!$, la substitution produit le terme de bord $(-1)^{p-1}b_pD_{p-1}/p!$ et le nouveau reste $(-1)^pJ_p/p!$. D'où, pour tout $m\ge2$,
+Au départ, Q37 donne $\int_0^n g=U_n(g)-J_1$. La première substitution donne le terme de bord $-b_2D_1/2$ et le reste $+J_2/2$.
+
+Plus généralement, si le reste au rang $p-1$ est $(-1)^{p-1}J_{p-1}/(p-1)!$, la substitution produit le terme de bord $(-1)^{p-1}b_pD_{p-1}/p!$ et le nouveau reste $(-1)^pJ_p/p!$. D'où, pour tout $m\ge2$,
 $$\boxed{\int_0^n g(x)\,dx=U_n(g)+\sum_{p=2}^m\frac{(-1)^{p-1}b_p}{p!}D_{p-1}+\frac{(-1)^m}{m!}J_m}.$$
 
 ### Q39
