@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2018/ena/ena_externe_economie_2018/brut.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/db857a9bd74019c974e66c1ecd7f2510255e04ca#diff-9570b2aecb718995844e8cbdae25d86fd3fb48bf7817a8a67db8a44c118ae1e6) |
 
 **Problématique** : Comment la puissance publique peut-elle rendre la croissance compatible avec la préservation du capital naturel sans faire supporter le coût de cette transformation à ceux qui ont le moins de moyens de s’y adapter ?
 
