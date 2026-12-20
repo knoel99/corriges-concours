@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | Claude Haiku 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/bts/bts_cim_e51-bts-cim-juin-sujet-e51-2021_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -142,7 +143,7 @@ $$n_{3/2}=\frac{6\,000}{\frac{347}{3\,000}-\frac{11}{240}}$$
 
 $$n_{3/2}\simeq 85\,918{,}85.$$
 
-**S3 devient moins chère que S1 à partir de 38 510 roues et moins chère que S2 à partir de 85 919 roues.** S2 coûte moins cher que S1 pour tout volume positif ou nul, car son coût fixe et son coût unitaire sont inférieurs. À 50 000 assemblages, S2 vaut 5 783,33 €, contre 8 291,67 € pour S3 et 9 885 € pour S1. **Retenir S2 pour la série annuelle.** Sur les séries renouvelées, S3 devient la moins chère dès 85 919 assemblages cumulés pour une même modification du moule. Ce seuil est franchi sur les 500 000 imprimantes du programme à dix ans décrit au DT10 si le même choix s’applique à toute la série.
+**S3 devient moins chère que S1 à partir de 38 510 roues et moins chère que S2 à partir de 85 919 roues.** S2 coûte moins cher que S1 pour tout volume positif ou nul, car son coût fixe et son coût unitaire sont inférieurs. À 50 000 assemblages, S2 vaut 5 783,33 €, contre 8 291,67 € pour S3 et 9 885 € pour S1. **Retenir S2 pour la série annuelle.** Sur les séries renouvelées, S3 devient la moins chère dès 85 919 assemblages cumulés pour une même modification du moule. Sur les 500 000 imprimantes du programme à dix ans (DT10), S3 coûte 28 916,67 €, contre 57 833,33 € pour S2 et 92 910 € pour S1 : sur toute la série, S3 serait donc la moins chère. L’entreprise retient pourtant S2, car son délai de retour impose une solution sans modification de moule (Q6).
 
 ### Q6
 
