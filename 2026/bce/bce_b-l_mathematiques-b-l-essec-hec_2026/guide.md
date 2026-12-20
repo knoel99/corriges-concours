@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d6c95b1f39d0140f60256f056cb9406171a8f7a2#diff-a857240b220ece60607d8ca66780c899c97c02fcd2e99e5da695c79e3335646a) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2184dd5e04c3b44a5b826edf4fa156b45ebce17e#diff-a857240b220ece60607d8ca66780c899c97c02fcd2e99e5da695c79e3335646a) |
 
 ## Présentation du sujet
 
@@ -24,7 +25,7 @@ Le sujet définit le produit vectoriel et l'exponentielle de la matrice $M$. Il 
 
 On cherche une densité en dérivant $F_Y$ sur les intervalles où elle est de classe $C^1$. Il faut vérifier la continuité de $F_Y$ aux points de raccord et retrouver $F_Y$ en intégrant la densité proposée.
 
-Changement de variable dans une intégrale impropre : poser $t = \sqrt{y-1}$ (soit $y = t^2 + 1$, $\mathrm{d}y = 2t\,\mathrm{d}t$). Intégrale de Gauss : $\int_{-\infty}^{+\infty} e^{-t^2/2}\,\mathrm{d}t = \sqrt{2\pi}$ et $\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{\pi}}{2}$.
+Changement de variable dans une intégrale impropre : on l'effectue entre bornes finies, puis on passe à la limite. Ici, on posera $y = t^2$ (Q7, Q10) et $y = 2t^2+1$ (Q10). Intégrale de Gauss : $\int_{-\infty}^{+\infty} e^{-t^2/2}\,\mathrm{d}t = \sqrt{2\pi}$ et $\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{\pi}}{2}$.
 
 Si $\int_{\mathbb R}|y|f_Y(y)\,\mathrm{d}y$ est finie, alors $Y$ admet une espérance et $E[Y] = \int_{\mathbb R} y f_Y(y)\,\mathrm{d}y$.
 
@@ -73,11 +74,11 @@ Comme $f'(x)=-xf(x)$, la courbe monte jusqu'en $0$ puis redescend. Les ordonnée
 > Quelle valeur particulière obtient-on en prenant $x = 0$ ?
 
 #### Solution
-Pour tout $x \in \mathbb{R}$ :
+La densité $f$ est paire. Par le changement de variable $t \mapsto -t$, pour tout $x \in \mathbb{R}$ :
 
 $$\Phi(-x) = \int_{-\infty}^{-x} f(t)\,\mathrm{d}t = \int_{x}^{+\infty} f(t)\,\mathrm{d}t = 1 - \Phi(x)$$
 
-En particulier :
+On retient cette relation de symétrie. En $x = 0$, elle donne $\Phi(0) = 1 - \Phi(0)$, d'où la seconde valeur :
 
 $$\boxed{\Phi(-x) = 1 - \Phi(x)}$$
 
@@ -136,7 +137,7 @@ Ainsi $F_Y(y)=\int_{-\infty}^y f_Y(t)\,\mathrm{d}t$, égalité également vraie 
 > Comparer l'intégrande à $f_Y(y)$ pour $y>1$. Quelle est la masse totale de cette densité sur $]1,+\infty[$ ?
 
 #### Solution
-Pour $y > 1$, $\frac{e^{-(y-1)/2}}{\sqrt{y-1}} = \sqrt{2\pi}\, f_Y(y)$. L'intégrale est donc convergente et :
+Pour $y > 1$, $\frac{e^{-(y-1)/2}}{\sqrt{y-1}} = \sqrt{2\pi}\, f_Y(y)$. Or $f_Y$ est une densité, nulle sur $]-\infty,1]$. Son intégrale sur $]1,+\infty[$ converge donc et vaut $1$. L'intégrale demandée est ainsi convergente et :
 
 $$\boxed{\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}\int_1^{+\infty} f_Y(y)\,\mathrm{d}y = \sqrt{2\pi}}$$
 
@@ -174,15 +175,17 @@ $$\boxed{\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}}$$
 > Justifier l'existence de $E[Y]$ : $X$ admet un moment d'ordre 2, et $Y = X^2 + 1 \geqslant 1$.
 
 #### Solution
-$X$ admet un moment d'ordre 2, donc $Y$ admet une espérance, et $E[X^2] = \mathrm{Var}(X) + (E[X])^2 = 1 + 0 = 1$ :
+$X$ admet un moment d'ordre 2, donc $X^2$ admet une espérance : $E[X^2] = \mathrm{Var}(X) + (E[X])^2 = 1 + 0 = 1$. Par linéarité, $Y = X^2 + 1$ admet une espérance et $E[Y] = E[X^2] + 1$ :
 
 $$\boxed{E[Y] = 2}$$
 
 ### Q9
 > [!INDICATION]
-> Écrire $E[Y] = \int_1^{+\infty} y f_Y(y)\,\mathrm{d}y$ (transfert), puis couper $y = (y-1) + 1$ et utiliser Q6 ($\int f_Y = 1$) et Q8 ($E[Y] = 2$).
+> Écrire $E[Y] = \int_1^{+\infty} y f_Y(y)\,\mathrm{d}y$ (définition de l'espérance d'une variable à densité), puis couper $y = (y-1) + 1$ et utiliser Q6 ($\int f_Y = 1$) et Q8 ($E[Y] = 2$).
 
 #### Solution
+D'après Q8, $Y$ admet une espérance. Comme $f_Y$ est nulle sur $]-\infty,1]$, elle s'écrit $E[Y] = \int_1^{+\infty} y f_Y(y)\,\mathrm{d}y$, intégrale convergente. En écrivant $y = (y-1) + 1$ :
+
 $$\int_1^{+\infty} (y-1) f_Y(y)\,\mathrm{d}y = E[Y] - \int_1^{+\infty} f_Y(y)\,\mathrm{d}y = 2 - 1 = 1$$
 
 La convergence découle de $0\leqslant (y-1)f_Y(y)\leqslant yf_Y(y)$ pour $y>1$ et de Q8. D'après Q5, pour $y>1$,
@@ -226,9 +229,9 @@ $$\boxed{\int_0^{+\infty} \sqrt{y}\, e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}}
 
 **Densité d'une variable transformée.** Dans cet exercice, $F_Y$ est continue partout mais n'est pas dérivable en $1$. L'intégration de $F_Y'$ sur $]1,y]$ est donc impropre en $1$ (Q5). Attention aux facteurs de dérivation : ici $\frac{\mathrm{d}}{\mathrm{d}y}\Phi(\sqrt{y-1}) = \varphi(\sqrt{y-1}) \cdot \frac{1}{2\sqrt{y-1}}$.
 
-**Intégrales de Gauss généralisées.** Les deux intégrales de référence sont $\int_{-\infty}^{+\infty} e^{-t^2/2}\,\mathrm{d}t = \sqrt{2\pi}$ et $\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{\pi}}{2}$. Les changements de variable $t = \sqrt{y-1}$ (soit $y = t^2+1$) et $y = t^2$ ramènent les intégrales de l'exercice à ces deux-là.
+**Intégrales de Gauss généralisées.** Les deux intégrales de référence sont $\int_{-\infty}^{+\infty} e^{-t^2/2}\,\mathrm{d}t = \sqrt{2\pi}$ et $\int_0^{+\infty} e^{-t^2}\,\mathrm{d}t = \frac{\sqrt{\pi}}{2}$. Le changement de variable $y = t^2$ ramène l'intégrale de Q7 à la seconde. Celles de Q6 et Q9 se lisent sur la densité de $Y$ (masse totale, espérance), et celle de Q10 se déduit de Q9 par $y = 2t^2+1$ puis $y = t^2$.
 
-**Espérance par transfert.** Pour $Y$ à densité $f_Y$ positive, $E[Y] = \int_{\mathbb{R}} y f_Y(y)\,\mathrm{d}y$ dès que l'intégrale converge absolument. Ici, plutôt que de calculer, on utilise la linéarité $E[Y] = E[X^2] + 1$ avec $E[X^2] = \mathrm{Var}(X) + (E[X])^2 = 1$ ; le transfert sert surtout à « en déduire » les intégrales de Q9 et Q10.
+**Espérance d'une variable à densité.** Pour $Y$ de densité $f_Y$, $E[Y] = \int_{\mathbb{R}} y f_Y(y)\,\mathrm{d}y$ dès que l'intégrale converge absolument : c'est la définition. Ici, plutôt que de calculer cette intégrale, on utilise la linéarité $E[Y] = E[X^2] + 1$ avec $E[X^2] = \mathrm{Var}(X) + (E[X])^2 = 1$ ; l'égalité des deux expressions de $E[Y]$ sert ensuite à « en déduire » les intégrales de Q9 et Q10.
 
 ## Problème
 
@@ -262,7 +265,7 @@ $$\varepsilon_1 \wedge \varepsilon_3 = (0,-1,0) = -\varepsilon_2$$
 > Calcul direct avec la définition, deux fois : d'abord $u \wedge v$ puis son produit vectoriel avec $w$ ; puis $v \wedge w$ et $u \wedge (v \wedge w)$. Comparer.
 
 > [!INDICATION]
-> Ne pas conclure à l'associativité sur un seul exemple : comparer explicitement les deux vecteurs obtenus.
+> Comparer explicitement les deux vecteurs obtenus. Un seul exemple où ils diffèrent suffit à écarter l'associativité, alors qu'un exemple où ils coïncident ne prouverait rien.
 
 #### Solution
 **a)** $u \wedge v = (0\times0 - 2\times1,\ 2\times2 - 1\times0,\ 1\times1 - 0\times2) = (-2, 4, 1)$, puis :
@@ -333,7 +336,7 @@ Puis $(x \wedge y) \wedge z = -z \wedge (x \wedge y) = -(\langle z,y\rangle x - 
 $$\boxed{(x \wedge y) \wedge z = \langle x, z\rangle\, y - \langle y, z\rangle\, x}$$
 
 > [!PIEGE]
-> « bac-cab » : $x \wedge (y \wedge z) = \langle x,z\rangle y - \langle x,y\rangle z$ — l'ordre des termes du membre de droite est contre-intuitif (c'est $z$ avec $y$, pas l'inverse).
+> « bac-cab » : $x \wedge (y \wedge z) = \langle x,z\rangle y - \langle x,y\rangle z$. L'ordre des termes du membre de droite est contre-intuitif. Le vecteur $y$ y est multiplié par $\langle x,z\rangle$. Le vecteur $z$, précédé du signe moins, l'est par $\langle x,y\rangle$.
 
 #### Compléments de cours — Partie I (produit vectoriel)
 
@@ -345,7 +348,7 @@ $$\boxed{(x \wedge y) \wedge z = \langle x, z\rangle\, y - \langle y, z\rangle\,
 
 Dans la suite, $u=(p,q,r)$ est un vecteur unitaire. La lettre $p$ désigne aussi la projection à partir de Q7.
 
-**Rappel de cours.** Matrice d'un endomorphisme dans une base : les colonnes sont les coordonnées des images des vecteurs de la base. Théorème du rang : $\dim E = \dim\ker f + \mathrm{rg}(f)$. Un endomorphisme $p$ est une projection si $p \circ p = p$ ; on a alors $\mathrm{Im}(p) = \ker(p - \mathrm{id})$ et $E = \ker p \oplus \mathrm{Im}(p)$. La projection est orthogonale si $\ker p \perp \mathrm{Im}(p)$. Pour une matrice colonne $u$, $(u\,{}^t u)x = \langle u, x\rangle u$.
+**Rappel de cours.** Matrice d'un endomorphisme dans une base : les colonnes sont les coordonnées des images des vecteurs de la base. Théorème du rang : $\dim E = \dim\ker f + \mathrm{rg}(f)$. Un endomorphisme $p$ est une projection si $p \circ p = p$ ; on a alors $\mathrm{Im}(p) = \ker(p - \mathrm{id})$ et $E = \ker p \oplus \mathrm{Im}(p)$. La projection est orthogonale si $\ker p \perp \mathrm{Im}(p)$. Pour une matrice colonne $u$, $(u\,u^T)x = \langle u, x\rangle u$.
 
 Cette partie est le cœur du sujet : on étudie $f(x) = u \wedge x$ ($u$ unitaire) et la projection $p$ sur $u^\perp$, on exprime la matrice $M$ de $f$ et toutes ses puissances grâce à la relation $M^2 = -P$.
 
@@ -404,7 +407,7 @@ $$\boxed{\mathrm{Im}(p) = u^\perp = (\mathrm{Vect}(u))^\perp}$$
 #### Solution
 **a)** Avec $u$ matrice-colonne $(p,q,r)^T$ :
 
-$$\boxed{P = I_3 - u\,{}^t u = \begin{pmatrix} 1-p^2 & -pq & -pr \\ -pq & 1-q^2 & -qr \\ -pr & -qr & 1-r^2 \end{pmatrix}}$$
+$$\boxed{P = I_3 - u\,u^T = \begin{pmatrix} 1-p^2 & -pq & -pr \\ -pq & 1-q^2 & -qr \\ -pr & -qr & 1-r^2 \end{pmatrix}}$$
 
 **b)** $f^2(x) = u \wedge (u \wedge x) = \langle u,x\rangle u - \langle u,u\rangle x = \langle u,x\rangle u - x = -p(x)$, donc :
 
@@ -430,13 +433,17 @@ $$\boxed{\forall n \in \mathbb{N},\quad M^{2n+2} = (-1)^n M^2}$$
 > (a) $P$ est la matrice d'une projection : tester $P$ sur $u$ et sur les vecteurs de $u^\perp$ ; conclure avec la décomposition $\mathbb{R}^3 = \mathrm{Vect}(u) \oplus u^\perp$. (b) Si $Mx=\lambda x$ pour un vecteur non nul, calculer $\langle x,Mx\rangle$ à l'aide de Q3(f). Comparer ensuite la dimension du sous-espace propre à celle de $\mathbb R^3$.
 
 #### Solution
-**a)** $Pu = 0$ et $Px = x$ pour $x \in u^\perp$ : $\mathrm{sp}_{\mathbb{R}}(P) = \{0,1\}$ avec $E_0 = \mathrm{Vect}(u)$, $E_1 = u^\perp$. Comme $\mathbb{R}^3 = E_0 \oplus E_1$, **$P$ est diagonalisable sur $\mathbb{R}$** (oui).
+**a)** $Pu = 0$ et $Px = x$ pour $x \in u^\perp$ : $0$ et $1$ sont valeurs propres.
 
-**b)** $M$ est antisymétrique : pour $x \neq 0$ vecteur propre réel, $\lambda\|x\|^2 = \langle x, Mx\rangle = 0$ (car ${}^t x M x = -{}^t x M x$), donc $\lambda = 0$. Avec $Mu = 0$ :
+Il n'y en a pas d'autre. Soit $x \neq 0$ tel que $Px = \lambda x$. Comme $P^2 = P$, on a $\lambda^2 x = \lambda x$, donc $\lambda \in \{0,1\}$.
+
+Ainsi $\mathrm{sp}_{\mathbb{R}}(P) = \{0,1\}$ avec $E_0 = \mathrm{Vect}(u)$, $E_1 = u^\perp$. Comme $\mathbb{R}^3 = E_0 \oplus E_1$, **$P$ est diagonalisable sur $\mathbb{R}$** (oui).
+
+**b)** Soit $x \neq 0$ un vecteur propre réel de $M$, associé à $\lambda$. Alors $\lambda\|x\|^2 = \langle x, Mx\rangle = \langle x, u \wedge x\rangle = 0$ d'après Q3(f), donc $\lambda = 0$. C'est aussi ce que donne l'antisymétrie de $M$, puisque $x^T M x = -x^T M x$. Avec $Mu = 0$ :
 
 $$\boxed{\mathrm{sp}_{\mathbb{R}}(M) = \{0\}}$$
 
-**$M$ n'est pas diagonalisable sur $\mathbb{R}$** : seule valeur propre réelle $0$, donc si elle était diagonalisable elle serait semblable à $0_3$, donc nulle — contredit par $\mathrm{rg}(M) = 2$.
+**$M$ n'est pas diagonalisable sur $\mathbb{R}$** : son seul sous-espace propre réel, $\ker f = \mathrm{Vect}(u)$, est de dimension $1 < 3$. Autre rédaction : diagonalisable avec la seule valeur propre $0$, elle serait semblable à $0_3$, donc nulle, ce que contredit $\mathrm{rg}(M) = 2$.
 
 > [!PIEGE]
 > Avoir une valeur propre réelle ne garantit pas l'existence d'une base de vecteurs propres. Ici tous les vecteurs propres réels appartiennent à la même droite.
@@ -447,7 +454,7 @@ $$\boxed{\mathrm{sp}_{\mathbb{R}}(M) = \{0\}}$$
 
 **Rang et noyau.** Théorème du rang : $\dim E = \dim\ker f + \mathrm{rg} f$. Ici $\ker f = \{x : u \wedge x = 0\} = \mathrm{Vect}(u)$ (Q4(b)), de dimension 1, donc rang 2. De plus $\mathrm{Im}(f) \subset u^\perp$ (Q3(f)) et $\dim u^\perp = 2$ : égalité.
 
-**Projections.** Un endomorphisme $p$ est une projection si $p \circ p = p$ ; on a alors $E = \ker p \oplus \mathrm{Im}(p)$ et $\mathrm{Im}(p) = \ker(p - \mathrm{id})$. La projection est dite orthogonale lorsque $\ker p \perp \mathrm{Im}(p)$. Ici $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,{}^t u$, symétrique, de noyau $\mathrm{Vect}(u)$ et d'image $u^\perp$ : c'est la projection orthogonale sur $u^\perp$. Son spectre est $\{0, 1\}$ et elle est diagonalisable grâce à la somme directe des deux sous-espaces propres.
+**Projections.** Un endomorphisme $p$ est une projection si $p \circ p = p$ ; on a alors $E = \ker p \oplus \mathrm{Im}(p)$ et $\mathrm{Im}(p) = \ker(p - \mathrm{id})$. La projection est dite orthogonale lorsque $\ker p \perp \mathrm{Im}(p)$. Ici $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,u^T$, symétrique, de noyau $\mathrm{Vect}(u)$ et d'image $u^\perp$ : c'est la projection orthogonale sur $u^\perp$. Son spectre est $\{0, 1\}$ et elle est diagonalisable grâce à la somme directe des deux sous-espaces propres.
 
 **Matrice antisymétrique.** Si $M^T = -M$, alors pour tout $x$, $\langle x, Mx\rangle = 0$ ; les valeurs propres réelles sont nulles. Ici, $0$ est la seule valeur propre réelle de $M$ et son sous-espace propre est de dimension $1$. Ainsi $M$ n'est pas diagonalisable sur $\mathbb R$.
 
@@ -511,7 +518,11 @@ Pour $x=0$, le reste est nul. Ainsi, pour tout réel $x$,
 
 $$\boxed{\left|\cos(x) - \sum_{k=0}^{n}\frac{\cos^{(k)}(0)}{k!}x^k\right| \leqslant \frac{|x|^{n+1}}{(n+1)!}}$$
 
-**e)** Pour $x$ fixé, la série $\sum_{k=0}^{+\infty} |x|^k/k!$ converge vers $e^{|x|}$. Son terme général tend donc vers zéro, ce qui donne $\frac{|x|^{n+1}}{(n+1)!}\to 0$. Pour $n=2m$, le polynôme de (d) est la somme des termes d'indices pairs jusqu'à $2m$ d'après (c). Le reste tendant vers zéro, on obtient en faisant tendre $m$ vers $+\infty$
+**e)** Pour $x$ fixé, la série $\sum_{k=0}^{+\infty} |x|^k/k!$ converge vers $e^{|x|}$. Son terme général tend donc vers zéro, ce qui donne $\frac{|x|^{n+1}}{(n+1)!}\to 0$. Pour $n=2m$, le polynôme de (d) est la somme des termes d'indices pairs jusqu'à $2m$ d'après (c) :
+
+$$\left|\cos(x) - \sum_{k=0}^{m}\frac{(-1)^k x^{2k}}{(2k)!}\right| \leqslant \frac{|x|^{2m+1}}{(2m+1)!}$$
+
+Le majorant tend vers zéro quand $m$ tend vers $+\infty$. Les sommes partielles de la série convergent donc vers $\cos(x)$ : la série converge et
 
 $$\boxed{\cos(x) = \sum_{k=0}^{+\infty}\frac{(-1)^k x^{2k}}{(2k)!}}$$
 
@@ -550,7 +561,7 @@ $$\boxed{\exp(f) = \mathrm{id}_{\mathbb{R}^3} + \sin(1) f + (1-\cos(1)) f^2}$$
 
 #### Compléments de cours — Partie III (Taylor, séries entières)
 
-**Formule de Taylor avec reste intégral.** Si $g$ est de classe $C^{n+1}$ sur un intervalle contenant 0 et $x$, alors $g(x) = \sum_{k=0}^n \frac{g^{(k)}(0)}{k!}x^k + R_n(x)$ avec $R_n(x) = \int_0^x \frac{(x-t)^n}{n!}g^{(n+1)}(t)\,\mathrm{d}t$. La preuve est une récurrence sur $n$ avec une intégration par parties du reste (Q10(a)). Si de plus $|g^{(n+1)}| \leqslant M$ sur tout le segment d'extrémités $0$ et $x$, on a la majoration $|R_n(x)| \leqslant M\frac{|x|^{n+1}}{(n+1)!}$ (Taylor-Lagrange).
+**Formule de Taylor avec reste intégral.** Si $g$ est de classe $C^{n+1}$ sur un intervalle contenant 0 et $x$, alors $g(x) = \sum_{k=0}^n \frac{g^{(k)}(0)}{k!}x^k + R_n(x)$ avec $R_n(x) = \int_0^x \frac{(x-t)^n}{n!}g^{(n+1)}(t)\,\mathrm{d}t$. La preuve est une récurrence sur $n$ avec une intégration par parties du reste (Q10(a)). Si de plus $|g^{(n+1)}| \leqslant K$ sur tout le segment d'extrémités $0$ et $x$, on a la majoration $|R_n(x)| \leqslant K\frac{|x|^{n+1}}{(n+1)!}$ (Taylor-Lagrange).
 
 **Série entière de cosinus.** Les dérivées successives de cosinus sont $\cos^{(k)}(x) = \cos(x + k\pi/2)$ ; en 0, seules les dérivées d'ordre pair sont non nulles, $\cos^{(2m)}(0) = (-1)^m$. Comme $\frac{|x|^{n+1}}{(n+1)!} \to 0$ pour tout $x$ fixé, le reste tend vers 0 et $\cos x = \sum_{k=0}^{+\infty} \frac{(-1)^k x^{2k}}{(2k)!}$ sur $\mathbb{R}$. On admet de même $\sin x = \sum_{k=0}^{+\infty} \frac{(-1)^k x^{2k+1}}{(2k+1)!}$.
 
@@ -607,7 +618,7 @@ $$\boxed{g(w) = -\sin(1)\, v + \cos(1)\, w}$$
 
 ### Q15
 > [!INDICATION]
-> (a) Les colonnes de la matrice de $g$ dans $U$ sont les coordonnées de $g(u), g(v), g(w)$ (Q14). (b) Calculer ${}^t G G$ bloc par bloc avec $\cos^2 + \sin^2 = 1$ ; conclure sur la nature de $G$ et de $g$.
+> (a) Les colonnes de la matrice de $g$ dans $U$ sont les coordonnées de $g(u), g(v), g(w)$ (Q14). (b) Calculer $G^T G$ bloc par bloc avec $\cos^2 + \sin^2 = 1$ ; conclure sur la nature de $G$ et de $g$.
 
 > [!INDICATION]
 > Pour interpréter le bloc $2\times2$, calculer l'image de $\cos(t)v+\sin(t)w$ et utiliser les formules d'addition.
@@ -619,7 +630,7 @@ $$\boxed{G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos(1) & -\sin(1) \\ 0 & \sin(1) 
 
 **b)** En développant avec $\cos^2(1) + \sin^2(1) = 1$ et les compensations des termes croisés :
 
-$$\boxed{{}^t G\, G = I_3}$$
+$$\boxed{G^T\, G = I_3}$$
 
 Ainsi $G$ est orthogonale et $G^{-1}=G^T$. Soient $X$ et $Y$ les colonnes des coordonnées de $x$ et $y$ dans la base orthonormée $U$. On a
 
@@ -641,13 +652,13 @@ $$g(\cos(t)v+\sin(t)w)=\cos(t+1)v+\sin(t+1)w.$$
 On reconnaît la **rotation d'axe dirigé par $u$ et d'angle $1$ radian**, l'angle étant mesuré de $v$ vers $w$.
 
 > [!METHODE]
-> Pour reconnaître une isométrie : écrire sa matrice dans une base orthonormée et vérifier ${}^t G G = I$ ; ici la base $U$ fait apparaître un bloc de rotation d'angle 1 dans le plan $(v,w)$ et le vecteur $u$ fixe.
+> Pour reconnaître une isométrie : écrire sa matrice dans une base orthonormée et vérifier $G^T G = I$ ; ici la base $U$ fait apparaître un bloc de rotation d'angle 1 dans le plan $(v,w)$ et le vecteur $u$ fixe.
 
 #### Compléments de cours — Partie IV (isométries, rotations)
 
 **Produits des vecteurs de la base.** La relation $v\wedge w=u$ est donnée par le sujet. La Q12 fournit $u\wedge v=w$ et, par antisymétrie, $w\wedge u=v$.
 
-**Endomorphismes orthogonaux de l'espace.** Un endomorphisme $g$ conserve le produit scalaire si et seulement si sa matrice $G$ dans une base orthonormée vérifie ${}^t G G = I$ ($G$ orthogonale).
+**Endomorphismes orthogonaux de l'espace.** Un endomorphisme $g$ conserve le produit scalaire si et seulement si sa matrice $G$ dans une base orthonormée vérifie $G^T G = I$ ($G$ orthogonale).
 
 **Lien avec l'exponentielle.** La Q11(c) a montré que $g=\exp(f)$. Sur le plan $u^\perp$, les Q12 et Q13 donnent $f^2(x)=-x$ par linéarité. Ainsi $g(x)=\cos(1)x+\sin(1)f(x)$ sur ce plan, tandis que $g$ fixe chaque multiple de $u$.
 
@@ -655,11 +666,11 @@ On reconnaît la **rotation d'axe dirigé par $u$ et d'angle $1$ radian**, l'ang
 
 **Méthodes à retenir**
 
-- **Exercice (probabilités)** : pour $g(x)=x^2+1$ et $y>1$, $F_Y(y) = P(g(X) \leqslant y)$ s'obtient en écrivant l'événement sur $X$ comme un intervalle ; $\Phi(-a) = 1 - \Phi(a)$ ; dériver $F_Y$ par morceaux pour la densité (attention à la dérivée de $\sqrt{y-1}$). Changements de variable $t = \sqrt{y-1}$, $y = t^2$ pour ramener aux intégrales de Gauss ($\sqrt{2\pi}$, $\sqrt{\pi}$). Espérance par transfert $E[Y] = \int y f_Y$ ou par linéarité. Valeurs : $\sqrt{2\pi}$, $\sqrt{\pi}$, $\sqrt{2\pi}$, $\frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
+- **Exercice (probabilités)** : pour $g(x)=x^2+1$ et $y>1$, $F_Y(y) = P(g(X) \leqslant y)$ s'obtient en écrivant l'événement sur $X$ comme un intervalle ; $\Phi(-a) = 1 - \Phi(a)$ ; dériver $F_Y$ par morceaux pour la densité (attention à la dérivée de $\sqrt{y-1}$). Les intégrales de Q6 et Q9 se lisent sur la densité de $Y$ (masse totale, espérance) ; les changements de variable $y = t^2$ et $y = 2t^2+1$ donnent celles de Q7 et Q10. Espérance par linéarité, égale par définition à $\int y f_Y(y)\,\mathrm{d}y$. Valeurs : $\sqrt{2\pi}$, $\sqrt{\pi}$, $\sqrt{2\pi}$, $\frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
 - **Produit vectoriel** : bilinéarité, antisymétrie, $x \wedge y \perp x, y$, $x \wedge a = 0 \iff x \in \mathrm{Vect}(a)$ ($a \neq 0$), double produit vectoriel $x \wedge (y \wedge z) = \langle x,z\rangle y - \langle x,y\rangle z$. Le produit vectoriel n'est pas associatif.
-- **Endomorphismes de $\mathbb{R}^3$** : matrice (colonnes = images des vecteurs de la base), théorème du rang, projection ($p^2 = p$, $\mathrm{Im}(p) = \ker(p - \mathrm{id})$), projection orthogonale. Pour $f(x) = u \wedge x$ avec $\|u\| = 1$ : $\ker f = \mathrm{Vect}(u)$, rang 2, $M$ antisymétrique, spectre réel $\{0\}$, non diagonalisable sur $\mathbb{R}$ ; $P = I_3 - u\,{}^t u$ symétrique, spectre $\{0,1\}$, diagonalisable ; **$M^2 = -P$** d'où $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
+- **Endomorphismes de $\mathbb{R}^3$** : matrice (colonnes = images des vecteurs de la base), théorème du rang, projection ($p^2 = p$, $\mathrm{Im}(p) = \ker(p - \mathrm{id})$), projection orthogonale. Pour $f(x) = u \wedge x$ avec $\|u\| = 1$ : $\ker f = \mathrm{Vect}(u)$, rang 2, $M$ antisymétrique, spectre réel $\{0\}$, non diagonalisable sur $\mathbb{R}$ ; $P = I_3 - u\,u^T$ symétrique, spectre $\{0,1\}$, diagonalisable ; **$M^2 = -P$** d'où $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
 - **Analyse** : Taylor avec reste intégral (récurrence + parties), $\cos^{(k)}(x) = \cos(x + k\pi/2)$, reste $\leqslant \frac{|x|^{n+1}}{(n+1)!}$, série $\cos x = \sum \frac{(-1)^k x^{2k}}{(2k)!}$ ; sur une matrice dont on connaît les puissances : $\exp(M) = I_3 + \sin(1) M + (1-\cos(1)) M^2$.
-- **Géométrie** : dans une base orthonormée directe avec $v \wedge w = u$, $f(v) = w$, $f(w) = -v$ ; $g = \exp(f)$ a pour matrice $\begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 1 & -\sin 1 \\ 0 & \sin 1 & \cos 1 \end{pmatrix}$, orthogonale (${}^t G G = I_3$) : rotation d'axe $\mathrm{Vect}(u)$, d'angle 1.
+- **Géométrie** : dans une base orthonormée $(u,v,w)$ avec $v \wedge w = u$, $f(v) = w$, $f(w) = -v$ ; $g = \exp(f)$ a pour matrice $\begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 1 & -\sin 1 \\ 0 & \sin 1 & \cos 1 \end{pmatrix}$, orthogonale ($G^T G = I_3$) : rotation d'axe $\mathrm{Vect}(u)$, d'angle 1.
 
 **Prérequis à revoir** — Loi normale et espérance, changements de variable, intégration par parties, séries numériques, rang, projections, valeurs propres, diagonalisation et calculs dans une base orthonormée.
 

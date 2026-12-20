@@ -1,0 +1,26 @@
+{
+  "slug": "bts_cim_e51-bts-cim-juin-e51-td-2019_2019",
+  "epreuve": {
+    "concours": "BTS",
+    "filiere": "CIM",
+    "matiere": "e51 bts cim juin — e51 td 2019",
+    "annee": 2019
+  },
+  "questions": 19,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-fable-5-2",
+      "provider": "claude-code",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "claude-code",
+    "model": "claude-fable-5-2"
+  }
+}

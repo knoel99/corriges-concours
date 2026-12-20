@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0e90badfcbb71491fa659d9ac4adb4d1a998a319#diff-426f4202e99f09f5e0af4862743f4c8fb0a51ab0494a4fcc2e734fe379f2078d) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ef57f24aef7fc704c18d108e1c823b4ddb1e8f70#diff-426f4202e99f09f5e0af4862743f4c8fb0a51ab0494a4fcc2e734fe379f2078d) |
 
 ## Présentation du sujet
 
@@ -35,7 +36,7 @@ Commencer par ce qui s’impose à tous les acteurs du marché. Repérer ensuite
 
 #### Solution
 
-**Le macro-environnement.** Sur le plan économique, les ménages peuvent s’équiper à moindre coût. Les prix pratiqués par Remob sont de 30 à 50 % inférieurs à ceux du neuf (doc. 2). Les tensions commerciales et les perturbations de la production de composants entre 2020 et 2022 ont aussi limité la disponibilité du neuf et favorisé le report vers l’occasion (doc. 1).
+**Le macro-environnement (grille PESTEL).** Sur le plan économique, les ménages peuvent s’équiper à moindre coût. Les prix pratiqués par Remob sont de 30 à 50 % inférieurs à ceux du neuf (doc. 2). Les tensions commerciales et les perturbations de la production de composants entre 2020 et 2022 ont aussi limité la disponibilité du neuf et favorisé le report vers l’occasion (doc. 1).
 
 La volonté de préserver les ressources, relayée dans les discours politiques, favorise la seconde vie des appareils. Le télétravail et les engagements de responsabilité sociétale des organisations ouvrent un débouché pour l’équipement des salariés (doc. 6 et 7). La confiance reste fragile. Dans l’enquête du document 1, 37 % des personnes qui n’ont pas acheté de smartphone reconditionné citent le manque de confiance.
 
@@ -43,13 +44,15 @@ Sur le plan technologique, la possibilité de mettre à jour un appareil ou d’
 
 Le décret présenté dans le document 3 encadre l’appellation « reconditionné ». Il impose des tests de toutes les fonctionnalités et interdit les mentions comme « à neuf ». Pour revendiquer un reconditionnement en France, les interventions doivent avoir lieu sur le territoire français. Les contrôles ont un coût, auquel s’ajoute la redevance pour copie privée. En contrepartie, l’encadrement de l’appellation aide les professionnels rigoureux à rassurer leurs clients.
 
-**L’environnement concurrentiel.** Le document 1 fait état de 2,6 millions de smartphones reconditionnés vendus en France en un an, en hausse de 20 %, soit 14 % des ventes en volume. L’attractivité du marché attise la concurrence. Les professionnels interrogés estiment les marges de l’activité entre 15 et 20 %.
+**L’environnement concurrentiel (cinq forces de Porter).** Le document 1 fait état de 2,6 millions de smartphones reconditionnés vendus en France en un an, en hausse de 20 %, soit 14 % des ventes en volume. L’attractivité du marché attise la concurrence. Les professionnels interrogés estiment les marges de l’activité entre 15 et 20 %.
 
 - **La rivalité est forte.** YesYes développe des ateliers-boutiques, Recommerce opère à grande échelle et les places de marché exposent Remob à des offres étrangères. La comparaison des prix est facile.
 - **La menace de nouveaux entrants est réelle.** Les plateformes facilitent l’accès aux clients, mais la difficulté à obtenir des lots réguliers et le savoir-faire exigé pour les contrôles freinent l’arrivée de nouveaux reconditionneurs.
 - **Les fournisseurs disposent d’un fort pouvoir de négociation.** La collecte française est insuffisante. Les opérateurs et courtiers qui détiennent les appareils en bon état sont très sollicités. Le rapprochement entre United.b et Largo assure à un concurrent un accès privilégié aux reprises de Boulanger (doc. 4).
 - **Les clients peuvent faire jouer la concurrence.** Les grandes enseignes négocient les conditions de référencement. Les particuliers peuvent changer de vendeur si la garantie, le prix ou le service les déçoivent.
 - **Les substituts limitent le prix acceptable.** Le client peut choisir un smartphone neuf à moins de 300 € ou acheter d’occasion à un particulier.
+
+**Opportunités et menaces.** Remob peut s’appuyer sur un marché en forte croissance, des acheteurs sensibles au prix et à l’écologie, un cadre légal favorable aux reconditionneurs rigoureux et la demande des organisations. Elle est exposée à la rareté des appareils à reconditionner, à une concurrence intense, à des marges faibles, à la méfiance d’une partie des consommateurs et au neuf à bas prix.
 
 **Deux facteurs clés de succès se dégagent** des documents 1 à 4. Il faut sécuriser un approvisionnement de qualité à un coût maîtrisé et rassurer les acheteurs sur la fiabilité et le suivi des appareils.
 
@@ -71,7 +74,7 @@ Le décret présenté dans le document 3 encadre l’appellation « reconditionn
 
 L’avantage recherché repose sur une **différenciation par la maîtrise du reconditionnement et des services**, à un prix accessible par rapport au neuf.
 
-- **Savoir-faire industriel.** Les fondateurs viennent des télécommunications. À Bègles, Remob réunit sur un même site le reconditionnement, la réparation et le service après-vente. Elle réalise elle-même les opérations techniques. Back Market met en relation acheteurs et vendeurs, tandis que Recommerce recourt à la sous-traitance (doc. 1 et 2). La maîtrise du diagnostic, du remplacement des pièces et du contrôle final permet de suivre la qualité et de traiter les retours.
+- **Savoir-faire industriel.** Les fondateurs viennent des télécommunications. À Bègles, Remob réunit sur un même site le reconditionnement, la réparation et le service après-vente. Elle réalise elle-même les opérations techniques. Back Market met en relation acheteurs et vendeurs, tandis que Recommerce recourt à la sous-traitance (doc. 1 et 2). La maîtrise du diagnostic, du remplacement des pièces et du contrôle final permet de suivre la qualité et de traiter les retours. Comme ces interventions ont lieu en France, Remob peut revendiquer un reconditionnement « 100 % Made in France » (doc. 3, 7 et 8), argument hors de portée des revendeurs qui reconditionnent à l’étranger.
 - **Accès aux appareils.** Les achats auprès de courtiers, notamment américains, complètent les accords de reprise avec des opérateurs et distributeurs. Remob prévoit aussi d’équiper des distributeurs en outils de collecte (doc. 2). Diversifier les sources réduit le risque de rupture et la dépendance envers un fournisseur.
 - **Relations commerciales et services.** Remob combine la présence en magasin, sa marque commune et la vente en ligne. Remob Pro associe terminaux, reprise des flottes, forfaits, gestion du parc, assistance et location (doc. 7 et 8). Le client professionnel réduit le nombre de prestataires à coordonner. Remob peut le fidéliser et récupérer des appareils lors des renouvellements.
 
@@ -90,7 +93,7 @@ C’est la **combinaison** de ces compétences qui est difficile à reproduire r
 
 #### Solution
 
-Remob veut être perçue comme un industriel français proposant une alternative au neuf **économique, fiable et responsable**. Sa distribution **multicanale** associe une large couverture en magasin, dans une logique de distribution intensive, aux places de marché et à la vente directe.
+Remob veut être perçue comme un industriel français proposant une alternative au neuf **économique, fiable et responsable**. Sa distribution **multicanale** associe une large couverture en magasin, dans une logique de distribution intensive, aux places de marché et à la vente directe. Sa spécificité tient au poids du magasin. Remob vend d’abord par des enseignes partenaires, alors que Back Market est une place de marché en ligne et que YesYes exploite ses propres ateliers-boutiques (doc. 1 et 2).
 
 - **En grandes surfaces et magasins spécialisés**, le circuit court, avec un détaillant comme Système U ou Bureau Vallée, rend l’offre accessible. Le réseau physique représente plus de 62 % des ventes de 2023 (doc. 2). Le conseil en magasin rassure sur l’état, l’origine et le suivi du téléphone.
 - **Sur les places de marché**, Back Market, Fnac.com et Cdiscount donnent accès à un large public qui compare prix et caractéristiques. La présence d’autres vendeurs risque toutefois de réduire la visibilité du travail de l’atelier.
@@ -104,7 +107,7 @@ La vente physique répond au manque de confiance. L’enquête du document 1 rel
 > Distinguer la longueur du circuit, le format de vente et l’étendue de la diffusion. Le magasin est un format. Si le détaillant achète à Remob et revend au particulier, il y a un seul intermédiaire. La présence dans de nombreuses enseignes traduit une logique de diffusion intensive.
 
 > [!PIEGE]
-> Une marque commune ne démontre pas à elle seule un parcours omnicanal. Il faudrait par exemple pouvoir commencer la commande sur un canal et l’achever sur un autre. Les documents attestent la coexistence de plusieurs canaux.
+> Une marque commune ne démontre pas à elle seule une distribution cross-canal ou omnicanale. Il faudrait par exemple pouvoir commencer la commande sur un canal et l’achever sur un autre. Les documents attestent la coexistence de plusieurs canaux, donc une distribution multicanale.
 
 ### 1.4. Expliquer en quoi l’économie circulaire modifie la vision habituelle du cycle de vie d’un produit technologique
 
@@ -325,7 +328,7 @@ La VAN baisse et reste positive. Au bout de deux ans, les flux actualisés cumul
 
 ## Dossier 3 — Enjeux et impacts des projets de développement de Remob
 
-Le document 16 décrit l’atelier, le 17 ses transformations, les 18 et 19 les engagements de Remob et leur effet sur le travail. Pour la dernière question, partir du sens précis donné à la rétroaction par le document 20.
+Le document 16 décrit l’atelier, le 17 ses transformations, le 18 les engagements de Remob et le 19 les effets de la croissance sur l’organisation et les salariés. Pour la dernière question, partir du sens précis donné à la rétroaction par le document 20.
 
 ### 3.1. Apprécier les enjeux de l’automatisation des tests des smartphones en lien avec les engagements RSE de Remob
 
@@ -417,7 +420,7 @@ Remob étudie une meilleure transmission de ses valeurs dès l’intégration et
 
 Dans le document 20, la **boucle de rétroaction** désigne la réintroduction dans le circuit économique des produits, composants ou matières issus d’un usage antérieur. Chez Remob, le téléphone qui sort du parc d’un utilisateur devient une ressource pour l’atelier. Sa valeur dépend de la capacité à le remettre en service en consommant moins de ressources que pour fabriquer un appareil neuf. Les sept piliers du document 20 éclairent les pratiques actuelles de Remob et les prolongements possibles.
 
-- **Écoconception.** Les diagnostics pourraient renseigner les fabricants sur les pièces difficiles à remplacer. Remob peut privilégier les modèles réparables, mais la conception initiale du téléphone lui échappe.
+- **Écoconception.** Remob complète son offre par des accessoires éco-responsables (doc. 7). Les diagnostics pourraient renseigner les fabricants sur les pièces difficiles à remplacer. Remob peut privilégier les modèles réparables, mais la conception initiale du téléphone lui échappe.
 - **Écologie industrielle.** La reprise des parcs fait des appareils sortant d’une organisation les approvisionnements d’une autre. Les accords de reprise organisent cette coopération en amont de la réception chez Remob (doc. 2 et 16).
 - **Économie de fonctionnalité.** La location proposée par Remob Pro (doc. 7) permet au client de payer pour l’usage. La restitution peut alimenter un nouveau cycle.
 - **Réemploi.** Un appareil encore fonctionnel peut être réaffecté après effacement des données, mise à jour et vérification. Un ancien téléphone professionnel pourrait par exemple servir de terminal de prise de commandes.

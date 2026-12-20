@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/725c10a0721f9155b69481b66a1076d9378d8e74#diff-197d01bca1910bd3007f0f75de69c69fdef0ab6d04279ecd3b042b63c74bd4cc) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/95c7556d715a2468829df97154afa6ed8e835bfb#diff-197d01bca1910bd3007f0f75de69c69fdef0ab6d04279ecd3b042b63c74bd4cc) |
 
 ## Présentation du sujet
 
@@ -67,8 +68,19 @@ FROM NAVIRES AS n;
 
 La requête extérieure fournit une ligne par navire. Pour chacun, la sous-requête compte les conteneurs dont l’identifiant de navire est égal à `n.idN`. Elle exclut la valeur `0`, réservée aux conteneurs en attente. Si aucune ligne ne satisfait ces conditions, `COUNT(*)` vaut **0**.
 
+Si l’on ne retient que les navires ayant reçu au moins un conteneur, l’agrégation avec `GROUP BY`, au programme, suffit :
+
+```sql
+SELECT idN, COUNT(*) AS nb_conteneurs
+FROM CONTENEURS
+WHERE idN <> 0
+GROUP BY idN;
+```
+
+Chaque groupe réunit les conteneurs attribués à un même navire, et `COUNT(*)` en donne l’effectif.
+
 > [!PIEGE]
-> Un groupement sur la seule table `CONTENEURS` ne permettrait pas de faire apparaître les navires sans attribution.
+> Dans cette seconde requête, oublier `WHERE idN <> 0` ajouterait une ligne d’identifiant 0 : elle compterait les conteneurs en attente, qui ne sont attribués à aucun navire. Par ailleurs, un groupement sur la seule table `CONTENEURS` ne fait pas apparaître les navires sans attribution.
 
 ## Partie 2 — Structure de données pour l’espace des objets
 
@@ -230,6 +242,8 @@ while j < len(Li):                     # ligne 4
 Sans l’objet 2, les deux autres tiennent ensemble et leur profit total vaut 7. C’est le meilleur profit de cette première famille. Avec l’objet 2, la capacité restante vaut 1 : seul l’objet 1 peut encore être ajouté. Les deux objets de profit 4 tiennent alors exactement dans le sac.
 
 Le meilleur résultat des deux familles est donc **`S = [0, 1, 1]`, de profit 8**. Le glouton de Q7 avait engagé deux unités de poids dans l’objet 0 après avoir pris l’objet 1 ; il ne pouvait plus revenir sur cette décision pour prendre l’objet 2.
+
+L’approche gloutonne ne garantit donc pas l’optimum : ici, 7 au lieu de 8. Elle reste pertinente pour obtenir rapidement une solution réalisable approchée, puisque son coût se réduit à un tri et à un parcours des objets.
 
 > [!METHODE]
 > Trouver mieux que le glouton suffit pour le réfuter comme méthode exacte. Pour affirmer que la nouvelle solution est *optimale*, il faut aussi exclure toute solution encore meilleure : c’est le rôle des deux familles ci-dessus.
@@ -488,7 +502,7 @@ candidats.remove(oi)
 miseAjourCandidats(obj, candidats, b2)
 ```
 
-Le tirage renvoie l’indice dans `obj`. `remove(oi)` retire cet indice **par sa valeur**, quelle que soit sa position dans `candidats`. Cette suppression est indispensable même si l’objet serait encore assez léger pour tenir une deuxième fois. Le filtrage suivant agit en place avec la nouvelle capacité. Au prochain tour, on recalcule les probabilités sur la liste ainsi réduite.
+Le tirage renvoie l’indice dans `obj`. `remove(oi)` retire cet indice **par sa valeur**, quelle que soit sa position dans `candidats`. Cette suppression est indispensable même si l’objet est encore assez léger pour tenir une deuxième fois. Le filtrage suivant agit en place avec la nouvelle capacité. Au prochain tour, on recalcule les probabilités sur la liste ainsi réduite.
 
 > [!PIEGE]
 > Ne pas écrire `candidats = miseAjourCandidats(...)` : le contrat annonce une modification de la liste, pas le retour d’une nouvelle liste. La mise à jour des phéromones, elle, doit attendre que toutes les fourmis du cycle aient fini.

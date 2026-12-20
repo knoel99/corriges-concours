@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1880cb8611731e72434a47328d456f4d4ecc59db#diff-0b041eb5b03237ec852b5164d702413357ff2ac5bc4f1e4b02dc0c5436c0e84f) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c1b0c4279943fe89fcded9961081fe1cfb78aa81#diff-0b041eb5b03237ec852b5164d702413357ff2ac5bc4f1e4b02dc0c5436c0e84f) |
 
 ## Présentation du sujet
 
@@ -51,7 +52,7 @@ Le programme commun de 2026 associe trois domaines, « le merveilleux », « l'�
 
 **Le Merveilleux.** La majuscule attire l'attention sur ce qui prendrait la place des rapports ordinaires. Leiris raisonne ici à partir du désir humain d'absolu. La distinction proposée par Todorov entre fantastique et merveilleux pourra servir à éprouver cette hypothèse en partie II. Elle ne donne pas à elle seule le sens de la majuscule chez Leiris. Une expérience de lecture peut bouleverser nos repères jusque dans un récit de voyage.
 
-**Les bornes du sujet.** Le propos de Leiris porte sur « le merveilleux dans la littérature occidentale » : les exemples doivent être littéraires (épopée, roman, poésie, théâtre), de l'Antiquité à aujourd'hui ; aucune borne historique n'est imposée. Ce qui est hors sujet : raconter des histoires étranges sans les problématiser, confondre Merveilleux et fantastique, ou réduire le sujet à une dissertation sur « l'imagination » en général.
+**Les bornes du sujet.** Le propos de Leiris porte sur « le merveilleux dans la littérature occidentale » : les exemples doivent être littéraires (épopée, conte, récit de voyage, roman, poésie, théâtre), de l'Antiquité à aujourd'hui ; aucune borne historique n'est imposée. Ce qui est hors sujet : raconter des histoires étranges sans les problématiser, confondre Merveilleux et fantastique, ou réduire le sujet à une dissertation sur « l'imagination » en général.
 
 **La forme du sujet.** « Que pensez-vous de ce propos » : on peut défendre la thèse de Leiris, la nuancer, ou la déplacer — à condition de discuter réellement le mécanisme qu'il décrit (ruse → désordre → Merveilleux) et le doute qu'il émet sur l'absolu.
 
@@ -198,7 +199,7 @@ Le domaine commun de philosophie en 2026 est **la science**. Le désaccord entre
 > « Résister » : sens propre (tenir ferme, ne pas céder) et sens figuré (s'opposer, faire obstacle, mettre à l'épreuve). Où rencontre-t-on une résistance dans l'expérience ordinaire ?
 
 > [!INDICATION]
-> Quelles bornes donner au sujet ? Quelles lectures seraient hors sujet (la Résistance historique, la résistance d'un matériau en physique, la résistance psychologique) ?
+> Quelles bornes donner au sujet ? Quelles lectures deviendraient hors sujet si on les traitait pour elles-mêmes (la Résistance historique, la résistance d'un matériau en physique, la résistance psychologique) ?
 
 ##### Solution
 
@@ -337,7 +338,7 @@ Le plan part de la résistance éprouvée, dont la source reste incertaine. Il c
 > **Énumérer des exemples sans problématisation** (la résistance électrique, la Résistance de 1940-1944, la maladie). Hors sujet si l'exemple n'est pas repris dans une réflexion philosophique sur la connaissance, l'action ou l'existence.
 
 > [!PIEGE]
-> **Restreindre l'intitulé sans le justifier.** Le programme invite à examiner la connaissance scientifique. Si l'on élargit l'enquête au désir ou à l'action, montrer ce qui change lorsqu'on passe d'une prévision démentie à une volonté contrariée.
+> **Restreindre ou élargir l'intitulé sans le justifier.** Le programme invite à examiner la connaissance scientifique. Si l'on élargit l'enquête au désir ou à l'action, montrer ce qui change lorsqu'on passe d'une prévision démentie à une volonté contrariée.
 
 ### Bilan
 

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b6872660468561de1191de31e0b8447752a258f3#diff-c64a7a1994936432397c6dbb75d7211a2bb32d4f17f213d79044e14f9cfbd8f9) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4db3c36d6db264d0f5bf372619dcf2ebe95c2695#diff-c64a7a1994936432397c6dbb75d7211a2bb32d4f17f213d79044e14f9cfbd8f9) |
 
 ## Présentation du sujet
 
@@ -432,7 +433,7 @@ Lorsque le centre se déplace, le terme de translation subsiste même si la vite
 **Portée limitée.** Connaître un bit détermine entièrement son complément. Les deux seuls couples idéaux sont $(0,1)$ et $(1,0)$. Il y a donc deux états distincts, soit autant qu’avec un seul bit. **La complémentation n’augmente pas la résolution.** La logique de diagnostic du composant de l’arme n’est pas fournie.
 
 > [!PIEGE]
-> Les barres de complémentation ont disparu dans le texte extrait. La page 9 du PDF distingue bien $A$ et son complément $\overline A$. Il en va de même pour $B$ et $\overline B$.
+> Sur la page 9, seule une barre distingue $A$ de son complément $\overline A$. Il en va de même pour $B$ et $\overline B$. Une lecture rapide laisse croire que l’énoncé cite deux fois les mêmes signaux.
 
 ### Q27
 > [!INDICATION]
@@ -709,7 +710,7 @@ $$\boxed{M_\varphi=180^\circ+\varphi(\omega_c)}.$$
 
 $$\boxed{M_G=-G_{\mathrm{dB}}(\omega_\pi)}.$$
 
-Ces définitions supposent les croisements usuels uniques. Les asymptotes approchent les courbes réelles loin des cassures. Le document réponse DR1 annoncé est absent du dossier. Le tracé et les marges propres à la visée sont exclus.
+Ces définitions supposent les croisements usuels uniques. Les asymptotes approchent les courbes réelles loin des cassures. Le document réponse DR1, annoncé en page 1, est distinct du livret de seize pages et n’est pas reproduit ici. Le tracé et les marges propres à la visée sont exclus.
 
 > [!METHODE]
 > Pour un facteur passe-bas du premier ordre de gain statique unité, la courbe réelle à la cassure vaut environ $-3\,\mathrm{dB}$ et sa phase vaut $-45^\circ$. Les deux asymptotes de gain s’y coupent à $0\,\mathrm{dB}$. Lire une marge sur les seules asymptotes peut donc introduire une erreur sensible.

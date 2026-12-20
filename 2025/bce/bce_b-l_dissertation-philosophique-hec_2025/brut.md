@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1f73b79eb74e1ce5dee290d416890e420a9312c0#diff-148f88e2deb95ce6735586949d9ed2dac258a28d2b0635f0a34fec24b7fa3ed2) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e262d2e956a54b3454d087ba3fe409af556bd9b8#diff-148f88e2deb95ce6735586949d9ed2dac258a28d2b0635f0a34fec24b7fa3ed2) |
 
 **Sujet** · L’inhumanité
 

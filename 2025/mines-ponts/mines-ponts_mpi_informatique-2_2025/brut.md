@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a04d25121cfc0bd27afc9e9580b6ce2753534b34#diff-7f57a6d2a978b9abb68e6efec28b3041b8f9e7a6a623021e3d52630cad49b06f) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1cee1027011b95ad3d23f3fb45adb0855f4f9f0c#diff-7f57a6d2a978b9abb68e6efec28b3041b8f9e7a6a623021e3d52630cad49b06f) |
 
 ## Présentation du sujet
 
@@ -35,6 +36,8 @@ void gm_init(int n) {
 
 ### Q2
 #### Solution
+
+`add_arc(u, v)` insère en tête de la liste de `u` un maillon désignant `v`.
 
 ```c
 void add_arc(int u, int v) {
@@ -267,7 +270,7 @@ Si $\alpha\notin T'$, l'échange est nécessairement non trivial. Si $\alpha\in 
 ### Q20
 #### Solution
 
-Pour $\alpha=(a,T[a])$, une composante de la coupe est le sous-arbre de racine $a$. On cherche une arête de $T'$ dont une seule extrémité y appartient.
+Pour $\alpha=(a,T[a])$, une composante de la coupe est le sous-arbre de racine $a$. On cherche une arête de $T'$ dont une seule extrémité y appartient. `below(T, u, a)` teste cette appartenance en remontant les parents de `u` jusqu'à `a` ou jusqu'à la racine.
 
 ```c
 bool below(int *T, int u, int a) {
@@ -324,7 +327,9 @@ void edge_swap(int n, int *T, pair_t alpha, pair_t beta) {
 
 Notons $\mathcal I_k$ l'assertion du sujet. Si Minus joue $\alpha\in T_k$, alors $\alpha\notin T'_k$ : l'intersection est déjà marquée par Positus.
 
-Par Q19, une arête $\beta$ de $T'_k$ traverse la coupe de $T_k-\alpha$. Elle n'est pas dans $T_k$, donc pas marquée par Positus ; elle n'est pas marquée par Minus non plus.
+Par Q19, une arête $\beta$ de $T'_k$ traverse la coupe de $T_k-\alpha$.
+
+Comme $\alpha\notin T'_k$, elle diffère de $\alpha$, seule arête de $T_k$ à traverser cette coupe : elle est hors de $T_k$, donc non marquée par Positus. Étant dans $T'_k$, elle n'est pas non plus un ancien coup de Minus.
 
 Positus joue $\beta$, conserve $T'_k$ et remplace $T_k$ par $(T_k\setminus\{\alpha\})\cup\{\beta\}$.
 
@@ -353,12 +358,12 @@ Dans $\widehat G$, on simule comme premier coup de Minus la prise de l'arête aj
 
 **3.1 — Une condition suffisante pour $\mathcal I_0$**
 
-On travaille sur $\widehat E=E\cup\{\{s,t\}\}$. On note $\vartheta(T,T')=|T\cap T'|$.
+On travaille sur $\widehat E=E\cup\{\{s,t\}\}$. On note $\delta(T,T')=|T\cap T'|$.
 
 ### Q26
 #### Solution
 
-Poser $\widetilde T=(T\setminus\{\alpha_1\})\cup\{\alpha_0\}$ et conserver $T'$. On a brisé le cycle de $T+\alpha_0$, donc obtenu un arbre couvrant. L'arête retirée était commune, l'arête ajoutée était hors des deux arbres. Ainsi **$\vartheta$ diminue de un**.
+Poser $\widetilde T=(T\setminus\{\alpha_1\})\cup\{\alpha_0\}$ et conserver $T'$. On a brisé le cycle de $T+\alpha_0$, donc obtenu un arbre couvrant. L'arête retirée était commune, l'arête ajoutée était hors des deux arbres. Ainsi **$\delta$ diminue de un**.
 
 ### Q27
 #### Solution
@@ -369,7 +374,7 @@ Sinon $e\in T\setminus T'$ puisque $L_1$ ne contient pas d'arête commune.
 
 Dans $T$, échanger $e$ contre $\alpha_0$ ; dans $T'$, échanger $\alpha_2$ contre $e$.
 
-Chaque arête retirée est sur le cycle créé dans l'arbre concerné. À la fin, $e$ a seulement changé d'arbre et $\alpha_2$ n'est plus commune. **Dans les deux cas, $\vartheta$ diminue de un.**
+Chaque arête retirée est sur le cycle créé dans l'arbre concerné. À la fin, $e$ a seulement changé d'arbre et $\alpha_2$ n'est plus commune. **Dans les deux cas, $\delta$ diminue de un.**
 
 ### Q28
 #### Solution
@@ -388,16 +393,16 @@ Lorsqu'on traite $i$, aucune de ses arêtes n'a donc été retirée. Ce chemin e
 
 Finalement, $e_0$ entre dans un seul arbre, chaque arête intermédiaire change d'arbre et $e_p$ perd une de ses deux occurrences. **L'intersection diminue de un.**
 
-**Cas sans arrêt.** Les $L_k$ forment une suite croissante de parties de l'ensemble fini $\widehat E$. Il n'y a qu'un nombre fini de croissances strictes : **la suite est stationnaire**, de valeur notée $\Omega(\alpha_0)$. Cet ensemble évite $T\cap T'$ et est fermé sous les chemins $D_T$ et $D_{T'}$.
+**Cas sans arrêt.** Les $L_k$ forment une suite croissante de parties de l'ensemble fini $\widehat E$. Il n'y a qu'un nombre fini de croissances strictes : **la suite est stationnaire**, de valeur notée $\Lambda(\alpha_0)$. Cet ensemble évite $T\cap T'$ et est fermé sous les chemins $D_T$ et $D_{T'}$.
 
 ### Q29
 #### Solution
 
-Prenons un couple éloigné omettant $e_*=\{s,t\}$. La suite issue de $e_*$ ne peut s'arrêter sur une arête commune, par minimalité et Q28. Soit $U$ l'ensemble des extrémités des arêtes de $\Omega(e_*)$. Il contient $s,t$. Le graphe de ces arêtes est connexe : on est parti d'une arête et chaque chemin ajouté rattache ses sommets à des sommets déjà présents.
+Prenons un couple éloigné omettant $e_*=\{s,t\}$. La suite issue de $e_*$ ne peut s'arrêter sur une arête commune, par minimalité et Q28. Soit $U$ l'ensemble des extrémités des arêtes de $\Lambda(e_*)$. Il contient $s,t$. Le graphe de ces arêtes est connexe : on est parti d'une arête et chaque chemin ajouté rattache ses sommets à des sommets déjà présents.
 
-Pour $A=T$ ou $T'$, tout chemin dans $\Omega(e_*)$ peut être remplacé par une marche de $A\cap\Omega(e_*)$, en substituant $D_A(e)$ à chaque arête $e$.
+Pour $A=T$ ou $T'$, tout chemin dans $\Lambda(e_*)$ peut être remplacé par une marche de $A\cap\Lambda(e_*)$, en substituant $D_A(e)$ à chaque arête $e$.
 
-Cette restriction est donc connexe sur $U$ et sans cycle. Les deux arbres couvrants ainsi obtenus sont disjoints puisque $\Omega(e_*)$ évite l'intersection. Aucun n'utilise $e_*$. **Ce sont des témoins de $\mathcal I_0$ même sur le graphe initial $G$.**
+Cette restriction est donc connexe sur $U$ et sans cycle. Les deux arbres couvrants ainsi obtenus sont disjoints puisque $\Lambda(e_*)$ évite l'intersection. Aucun n'utilise $e_*$. **Ce sont des témoins de $\mathcal I_0$ même sur le graphe initial $G$.**
 
 **3.2 — Recherche des arêtes principales**
 
@@ -411,27 +416,27 @@ Un **parcours en largeur** depuis un sommet, retenant l'arête de première déc
 
 En Q31–Q32, les arbres sont ceux de $\widehat G$. On lit donc $F=\widehat E$ à la place de $E$ dans les définitions de $P$, de $c$ et de $\widetilde c_1$ pour inclure toutes les arêtes susceptibles d'être omises.
 
-Notons $U$ l'ensemble des **sommets** incidents à $P$ et $\rho$ le nombre de composantes de $(U,P)$. Posons $r=n_U-\rho$.
+Notons $U$ l'ensemble des **sommets** incidents à $P$ et $\kappa$ le nombre de composantes de $(U,P)$. Posons $r=n_U-\kappa$.
 
-Dans chaque composante de $(U,P)$, les arêtes de $T\cap P$ relient tous les sommets : chaque arête de $P$ appartient à un ensemble $\Omega$ fermé sous les chemins de $T$, et on remplace les arêtes d'un chemin comme en Q29. Il en va de même pour $T'$.
+Dans chaque composante de $(U,P)$, les arêtes de $T\cap P$ relient tous les sommets : chaque arête de $P$ appartient à un ensemble $\Lambda$ fermé sous les chemins de $T$, et on remplace les arêtes d'un chemin comme en Q29. Il en va de même pour $T'$.
 
 Chacune de ces deux forêts a donc $r$ arêtes. Elles sont disjointes ; toutes les arêtes hors du couple appartiennent à $P$ puisque chacune est une arête initiale $\alpha_0$. Il vient
 $$c=m_P-2r.$$
 
 Pour n'importe quel autre couple, chaque arbre utilise dans $P$ au plus $r$ arêtes, par acyclicité sur chaque composante. Il laisse donc avec l'autre arbre au moins $m_P-2r$ arêtes de $P$ hors de leur union. D'autre part, le nombre total d'arêtes hors d'un couple vaut
-$$|F|-2(n-1)+\vartheta(T,T').$$
+$$|F|-2(n-1)+\delta(T,T').$$
 Ce total est donc le même $c$ pour tout couple éloigné. Pour le couple éloigné tildé, on obtient
-$$\boxed{c\geq\widetilde c_1\geq m_P-2(n_U-\rho)}$$
+$$\boxed{c\geq\widetilde c_1\geq m_P-2(n_U-\kappa)}$$
 avec en fait égalité partout.
 
-**Réciproque :** si un couple quelconque donne le cas stationnaire pour toute arête hors de son union, le raisonnement sur ses ensembles $\Omega$ donne encore $c=m_P-2r$. Tout autre couple laisse au moins ce nombre d'arêtes non couvertes, déjà dans $P$. Le premier minimise donc le nombre total non couvert, donc $\vartheta$ : **il est éloigné**.
+**Réciproque :** si un couple quelconque donne le cas stationnaire pour toute arête hors de son union, le raisonnement sur ses ensembles $\Lambda$ donne encore $c=m_P-2r$. Tout autre couple laisse au moins ce nombre d'arêtes non couvertes, déjà dans $P$. Le premier minimise donc le nombre total non couvert, donc $\delta$ : **il est éloigné**.
 
 ### Q32
 #### Solution
 
 Par l'égalité de Q31, les $c$ arêtes omises par un couple éloigné quelconque sont toutes dans $P$. Par définition, **toute arête principale appartient à $P$**.
 
-Inversement, soit $f\in\Omega(\alpha_0)\subseteq P$ pour un couple éloigné fixé. Si $f=\alpha_0$, elle est déjà omise par ce couple. Sinon, prenons dans le graphe d'échanges de Q28 un plus court chemin de $\alpha_0$ à $f$. Il reste dans $\Omega(\alpha_0)$ par fermeture ; aucune de ses arêtes n'est commune.
+Inversement, soit $f\in\Lambda(\alpha_0)\subseteq P$ pour un couple éloigné fixé. Si $f=\alpha_0$, elle est déjà omise par ce couple. Sinon, prenons dans le graphe d'échanges de Q28 un plus court chemin de $\alpha_0$ à $f$. Il reste dans $\Lambda(\alpha_0)$ par fermeture ; aucune de ses arêtes n'est commune.
 
 Effectuons les mêmes échanges à rebours qu'en Q28. La preuve par absence de raccourci reste valable. Cette fois, la dernière arête $f$ n'avait qu'une occurrence : elle est libérée, les intermédiaires changent d'arbre et $\alpha_0$ prend une occurrence. L'intersection est inchangée. Un couple encore éloigné omet donc $f$. **$P$ est exactement l'ensemble des arêtes principales.**
 
@@ -454,7 +459,7 @@ répéter :
         sortir de la boucle
 ```
 
-Chaque reprise diminue $\vartheta$ de un. Dans la branche finale, aucune arête commune n'est accessible ; chaque source donne le cas stationnaire. L'ensemble accessible est la réunion des $\Omega$ : chaque niveau est accessible et chaque limite est fermée sous tous les pas d'échange. Par Q31 et Q32, **l'ensemble renvoyé est celui des arêtes principales**.
+Chaque reprise diminue $\delta$ de un. Dans la branche finale, aucune arête commune n'est accessible ; chaque source donne le cas stationnaire. L'ensemble accessible est la réunion des $\Lambda$ : chaque niveau est accessible et chaque limite est fermée sous tous les pas d'échange. Par Q31 et Q32, **l'ensemble renvoyé est celui des arêtes principales**.
 
 Si $e_*=\{s,t\}\in P$, libérer $e_*$ par Q32 si nécessaire, puis construire les deux arbres de Q29 depuis cette source. Sur $G$, Positus répond à Minus par les échanges de Q22–Q23 jusqu'à la connexion : **il gagne en second et, par Q17, aussi en premier**. Si l'on dispose seulement d'un témoin de $\mathcal I_0$ dans $\widehat G$ utilisant l'arête ajoutée, Q25 donne la stratégie en premier sur $G$.
 

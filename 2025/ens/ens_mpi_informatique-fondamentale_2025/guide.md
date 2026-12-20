@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6297ec492b32d327b1af269adc5a3d6aa19b1032#diff-2da572388348173713fbbf3a6136206a8ec95d1799ceef6d03ad27e89b8611d2) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1a4eb3aef776919434afc02cb5e8f5650a2031f0#diff-2da572388348173713fbbf3a6136206a8ec95d1799ceef6d03ad27e89b8611d2) |
 
 ## Présentation du sujet
 
@@ -29,7 +30,7 @@ Dans tout le corrigé, $w[i..j]$ contient les deux lettres d'extrémité et la p
 
 **Rappel de cours.** Dans un semi-groupe, l'associativité autorise à déplacer les parenthèses d'un produit en conservant l'ordre des facteurs. Un neutre agit sur tous les éléments des deux côtés. L'idempotence d'un élément $e$ se vérifie sur le seul produit $e^2$.
 
-Ici $u\mathbin{\#}v$ signifie que l'on applique d'abord $u$, puis $v$. Ce choix permettra de lire les mots de gauche à droite.
+La loi de $T(X)$, que le sujet note par un point-virgule épais, est écrite ici $\#$. Ainsi $u\mathbin{\#}v=v\circ u$. On applique d'abord $u$, puis $v$. Ce choix permettra de lire les mots de gauche à droite.
 
 ### Q1
 
@@ -69,7 +70,7 @@ La permutation $f$ échange les deux points, donc $f\circ f=\mathrm{id}$. Avec l
 | $\mathrm{id}$ | $\mathrm{id}$ | $f$ |
 | $f$ | $f$ | $\mathrm{id}$ |
 
-Les quatre produits appartiennent à $B$ et l'associativité est héritée de $T(X)$. **$(B,\#)$ est un semi-groupe.**
+Les quatre produits appartiennent à $\mathbb B$ et l'associativité est héritée de $T(X)$. **$(\mathbb B,\#)$ est un semi-groupe.**
 
 En écrivant 0 à la place de l'identité et 1 à la place de l'échange, on lit la table du OU exclusif. Le bit de sortie indique si la transformation résultante échange les deux points.
 
@@ -409,7 +410,7 @@ La partie III établit la borne de hauteur pour ces groupes. La partie V utilise
 
 ## Partie IV — Semi-groupe de Brandt
 
-Les éléments non nuls de $B_n$ sont des matrices qui possèdent un unique coefficient non nul, égal à 1. Leur produit peut donner la matrice nulle.
+Les éléments non nuls de $\mathcal B_n$ sont des matrices qui possèdent un unique coefficient non nul, égal à 1. Leur produit peut donner la matrice nulle.
 
 **Rappel de cours.** Pour retenir la formule (2), représenter $M_{i,j}$ par une flèche allant de $i$ à $j$. Deux flèches se suivent si l'arrivée de la première est le départ de la seconde. Dans ce cas le produit conserve les extrémités du trajet. Sinon il est nul, et tout produit plus long qui le contient reste nul. Cette description s'étend à une suite de matrices par associativité.
 
@@ -422,7 +423,7 @@ Les éléments non nuls de $B_n$ sont des matrices qui possèdent un unique coef
 
 La matrice nulle est absorbante, donc idempotente. Par (2), le carré de $M_{i,j}$ vaut $M_{i,i}$ si $i=j$. Sinon il vaut $0_n$ et diffère de la matrice initiale.
 
-**Les idempotents de $B_n$ sont exactement $0_n$ et les $M_{i,i}$.**
+**Les idempotents de $\mathcal B_n$ sont exactement $0_n$ et les $M_{i,i}$.**
 
 > [!PIEGE]
 > Une matrice dont le carré est nul n'est idempotente que si elle est elle-même nulle. Il faut comparer le carré à la matrice initiale.
@@ -486,9 +487,9 @@ Par (2), $AB$ vaut cette matrice si $j=k$ et vaut zéro sinon. Pour $x=0_n$, le 
 
 Si $x=M_{p,q}$, un produit non nul exige à la fois $j=p$ et $q=k$. Ces deux conditions réunies donnent précisément $M_{i,\ell}$. Les deux produits appartiennent bien à $\{0_n,M_{A,B}\}$.
 
-Enfin, $BA\ne 0_n$ impose $\ell=i$. La matrice choisie est alors $M_{i,i}$, **idempotente** par Q19.
+Enfin, si $BA\ne 0_n$, alors $A$ et $B$ sont non nuls et (2) impose $\ell=i$. La matrice choisie est alors $M_{i,i}$, **idempotente** par Q19.
 
-Dans $B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut pourtant intercaler $M_{2,3}$ et obtenir $M_{1,1}$.
+Dans $\mathcal B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut pourtant intercaler $M_{2,3}$ et obtenir $M_{1,1}$.
 
 Le produit $BA$ vaut $M_{3,2}$, ce qui est compatible avec l'idempotence de la matrice choisie.
 
@@ -505,14 +506,14 @@ Le produit $BA$ vaut $M_{3,2}$, ce qui est compatible avec l'idempotence de la m
 
 #### Solution
 
-Tout facteur non vide de $w$ a une image non nulle, car un facteur d'image nulle annulerait le produit entier. En particulier, $\varphi(ab)\ne 0_n$. Il existe donc des indices $s,t,u$ tels que $\varphi(a)=M_{s,t}$ et $\varphi(b)=M_{t,u}$.
+Tout facteur non vide de $w$ a une image non nulle, car un facteur d'image nulle annulerait le produit entier. En particulier, $\varphi(ab)\ne 0_n$. Il existe donc des indices $r,s,t$ tels que $\varphi(a)=M_{r,s}$ et $\varphi(b)=M_{s,t}$.
 
 Appliquons Q22 avec $A=\varphi(b)$ et $B=\varphi(a)$. Chacun des $k$ facteurs $bu_i a$ va de la seconde lettre d'une occurrence choisie de $ab$ à la première de la suivante.
 
 Son image est $AB$ si $u_i$ est vide, et $A\varphi(u_i)B$ sinon. Comme elle est non nulle, Q22 donne
 
 $$
-\boxed{\varphi(bu_i a)=M_{t,t}}.
+\boxed{\varphi(bu_i a)=M_{s,s}}.
 $$
 
 Cette valeur est idempotente et indépendante de $u_i$. Le raisonnement vaut aussi si $a=b$.
@@ -766,7 +767,7 @@ $$
 
 Or $\Psi_a(ba)=1$. Ce contre-exemple satisfait bien les hypothèses sur les enfants, car toute requête dans $ab$ porte sur le nœud entier ou sur une feuille.
 
-**On corrige la ligne 15 en testant $r=\ell+1$**, conformément à son commentaire. Pour deux enfants adjacents, la ligne 16 renvoie alors le produit des images des deux morceaux contigus. Par Q30 et la propriété de morphisme, ce produit est l’image du facteur demandé.
+**On corrige la ligne 15 en testant $r=\ell+1$**, conformément à son commentaire. Pour deux enfants adjacents, la ligne 16 renvoie alors le produit des images des deux morceaux contigus. Par Q30 et la propriété de morphisme, ce produit est l'image du facteur demandé.
 
 À la ligne 18 ainsi atteinte, $r\ge\ell+2$. Le nœud a au moins trois enfants. Leurs images sont donc toutes égales à un même idempotent $e$. Le morceau central $w[p+1..q-1]$ est constitué des $r-\ell-1$ enfants entiers intermédiaires. Ce nombre est au moins 1. Comme chaque multiplication par une nouvelle copie de $e$ conserve $e$, on a
 

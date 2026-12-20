@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/591ac69ab5f12d4e08f0bc17d9528896ab3da100#diff-6f2c4b0477148914a490f4501116978e3fe3e8a3f0741fb53beda889afe0516a) |
 
 ## Présentation du sujet
 
@@ -384,7 +385,7 @@ $$\boxed{Q \approx 7\times 10^1}$$
 
 $$\ddot r_1+\omega_0^2\,r_1 = 0$$
 
-C'est l'équation de I.6. Dans cette limite, $p_1=\varphi(t)/r$ n'a plus de retard, avec $\varphi=-\rho_0R_0^2\omega_0^2r_1=\rho_0R_0^2\ddot r_1$ : on retrouve aussi le champ de pression de II.2 pour $p_e=0$.
+C'est l'équation de I.6. Dans cette limite, $p_1=\varphi(t)/r$ n'a plus de retard. Comme $\ddot r_1=-\omega_0^2r_1$, la relation de III.6 s'écrit $\varphi=\rho_0R_0^2\,\ddot r_1$ : on retrouve aussi le champ de pression de II.2 pour $p_e=0$.
 
 ### Q25
 #### Solution
@@ -427,7 +428,7 @@ $$\boxed{\rho_0R_0^2\,\ddot r_1 = \varphi+\frac{\dot\varphi}{Q\,\omega_0}}$$
 
 $$\boxed{\varphi = -\rho_0R_0^2\,\omega_0^2\,r_1-R_0\,p_{e0}\cos(\omega t)}$$
 
-En éliminant $\varphi$, on obtient un oscillateur amorti forcé :
+Seule la première est différentielle ; la seconde relie $\varphi$ et $r_1$ au même instant. En éliminant $\varphi$, on obtient un oscillateur amorti forcé :
 
 $$\ddot r_1+\frac{\omega_0}{Q}\,\dot r_1+\omega_0^2\,r_1 = -\frac{p_{e0}}{\rho_0R_0}\left(\cos(\omega t)-\frac{\omega}{Q\,\omega_0}\sin(\omega t)\right)$$
 

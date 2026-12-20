@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/80f155f13629af1a837fe3ccf6107cf98dc2fe50#diff-0fb688d4a92a8454abeb99192297f7a6b3d3036cfdeb0fc48d5c941d97956b20) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c46e28d2857acd863a938eed5b4825666736a105#diff-0fb688d4a92a8454abeb99192297f7a6b3d3036cfdeb0fc48d5c941d97956b20) |
 
 ## Présentation du sujet
 
@@ -26,7 +27,11 @@ Le **graphe aléatoire d’Erdős–Rényi** $G(n,p)$ a pour sommets $\llbracket
 
 ## Partie I — Nombre aléatoire de triangles
 
-Cette partie met en place le modèle $G(n,p)$ et calcule les deux premiers moments de $Z_n$. **Rappel de cours** : si $Y=\mathbf 1_A$ est une indicatrice, $Y$ suit la Bernoulli$(P(A))$, $E(Y)=P(A)$ et $V(Y)=P(A)(1-P(A))$. **Variance d'une somme** : $V(\sum_i Y_i)=\sum_i V(Y_i)+2\sum_{i<j}\operatorname{cov}(Y_i,Y_j)$, ou directement $V(\sum_i Y_i)=\sum_{(i,j)}\operatorname{cov}(Y_i,Y_j)$ par bilinéarité ; deux variables indépendantes ont une covariance nulle.
+Cette partie met en place le modèle $G(n,p)$ et calcule les deux premiers moments de $Z_n$.
+
+**Rappel de cours** : la variable de Bernoulli associée à un événement $A$ vaut 1 si cet événement est réalisé et 0 sinon. On l'appelle aussi son indicatrice, notée $\mathbf 1_A$. Elle suit la loi de Bernoulli de paramètre $P(A)$, d'où $E(\mathbf 1_A)=P(A)$ et $V(\mathbf 1_A)=P(A)(1-P(A))$.
+
+**Variance d'une somme** : $V(\sum_i Y_i)=\sum_i V(Y_i)+2\sum_{i<j}\operatorname{cov}(Y_i,Y_j)$, ou directement $V(\sum_i Y_i)=\sum_{(i,j)}\operatorname{cov}(Y_i,Y_j)$ par bilinéarité ; deux variables indépendantes ont une covariance nulle.
 
 ### Q1
 > [!INDICATION]
@@ -69,20 +74,26 @@ $$\boxed{E(Z_n)=\binom{n}{3}p^3}$$
 > Écrire la variance de la somme comme une double somme de covariances (bilinéarité).
 
 > [!INDICATION]
-> Pour $(i,j)\in F$ : comparer les ensembles d'arêtes de $t_i$ et $t_j$ ; conclure à l'indépendance, donc à une covariance nulle.
+> Pour $(i,j)\in\mathcal F$ : comparer les ensembles d'arêtes de $t_i$ et $t_j$ ; conclure à l'indépendance, donc à une covariance nulle.
 
 #### Solution
-a) Par bilinéarité de la covariance :
+a) On a $V(Z_n)=\operatorname{cov}(Z_n,Z_n)$ et $Z_n=\sum_{k=1}^{r}Y_k$ (Q2c), donc :
 
 $$V(Z_n)=\operatorname{cov}\!\left(\sum_{i=1}^{r}Y_i,\ \sum_{j=1}^{r}Y_j\right)$$
 
+puis, par bilinéarité de la covariance :
+
 $$V(Z_n)=\sum_{(i,j)\in\llbracket 1,r\rrbracket^2}\operatorname{cov}(Y_i,Y_j)$$
 
-b) Si $(i,j)\in F$, $t_i$ et $t_j$ ont au plus un sommet commun, donc les variables $T$ définissant $Y_i$ et $Y_j$ sont deux à deux distinctes ; par indépendance globale des $T_{u,v}$, $Y_i\perp Y_j$ et $\operatorname{cov}(Y_i,Y_j)=0$. Il reste :
+b) Si $(i,j)\in\mathcal F$, $t_i$ et $t_j$ ont au plus un sommet commun, donc aucune arête commune : les trois variables $T$ qui définissent $Y_i$ sont distinctes des trois qui définissent $Y_j$.
 
-$$V(Z_n)=\sum_{i=1}^{r}V(Y_i)+\sum_{(i,j)\in E}\operatorname{cov}(Y_i,Y_j)$$
+Les $T_{u,v}$ étant mutuellement indépendantes, $Y_i$ et $Y_j$ sont indépendantes (lemme des coalitions), d'où $\operatorname{cov}(Y_i,Y_j)=0$.
 
-c) Pour $(i,j)\in E$, $\operatorname{cov}(Y_i,Y_j)=E(Y_iY_j)-p^6$ et $V(Y_i)=p^3(1-p^3)$. Avec $a_n=\mathrm{Card}(E)$ et $\Delta_n=\sum_{(i,j)\in E}E(Y_iY_j)$ :
+Les couples de $\llbracket 1,r\rrbracket^2$ se répartissent entre la diagonale $i=j$, où $\operatorname{cov}(Y_i,Y_i)=V(Y_i)$, l'ensemble $\mathcal E$ et l'ensemble $\mathcal F$, où la covariance est nulle. La somme de a) se réduit donc à :
+
+$$V(Z_n)=\sum_{i=1}^{r}V(Y_i)+\sum_{(i,j)\in\mathcal E}\operatorname{cov}(Y_i,Y_j)$$
+
+c) Pour $(i,j)\in\mathcal E$, $\operatorname{cov}(Y_i,Y_j)=E(Y_iY_j)-p^6$ et $V(Y_i)=p^3(1-p^3)$. Avec $a_n=\mathrm{Card}(\mathcal E)$ et $\Delta_n=\sum_{(i,j)\in\mathcal E}E(Y_iY_j)$ :
 
 $$\boxed{V(Z_n)=r\,p^3(1-p^3)+\Delta_n-a_n p^6}$$
 
@@ -121,14 +132,14 @@ $$\boxed{V(Z_n)=\binom{n}{3}\left(p^3-p^6\right)+a_n\left(p^5-p^6\right)}$$
 > Compter les triplets $(\{u,v\},w,y)$ : choisir d'abord la paire non ordonnée, puis $w$ et $y$ ordonnés parmi les sommets restants.
 
 > [!INDICATION]
-> Pour $a_n$ : associer à chaque couple $(i,j)\in E$ le triplet $(t_i\cap t_j, w, y)$ et vérifier que c'est une bijection.
+> Pour $a_n$ : associer à chaque couple $(i,j)\in\mathcal E$ le triplet $(t_i\cap t_j, w, y)$ et vérifier que c'est une bijection.
 
 #### Solution
 a) Nombre de triplets $(\{u,v\},w,y)$ avec $u,v,w,y$ distincts dans $\llbracket 0,n-1\rrbracket$ : $\binom{n}{2}$ choix de $\{u,v\}$, puis $(n-2)(n-3)$ choix ordonnés de $(w,y)$ :
 
 $$\binom{n}{2}(n-2)(n-3)=\frac{n(n-1)(n-2)(n-3)}{2}$$
 
-b) L'application $(i,j)\mapsto (\{u,v\},w,y)$, où $t_i\cap t_j=\{u,v\}$, $t_i=\{u,v,w\}$, $t_j=\{u,v,y\}$, est bijective de $E$ sur l'ensemble des triplets de a). En effet, les deux parties ainsi reconstruites déterminent un unique couple ordonné d'indices. On en déduit
+b) L'application $(i,j)\mapsto (\{u,v\},w,y)$, où $t_i\cap t_j=\{u,v\}$, $t_i=\{u,v,w\}$, $t_j=\{u,v,y\}$, est bijective de $\mathcal E$ sur l'ensemble des triplets de a). En effet, les deux parties ainsi reconstruites déterminent un unique couple ordonné d'indices. On en déduit
 
 $$\boxed{a_n=\frac{n(n-1)(n-2)(n-3)}{2}}$$
 
@@ -192,12 +203,15 @@ Un triangle $\{u,v,w\}$ avec $u<v<w$ est compté exactement une fois, au moment 
 > [!METHODE]
 > Suppression successive du dernier sommet : technique générale pour compter des sous-structures « une fois chacune » (le plus grand élément joue le rôle de témoin).
 
+> [!PIEGE]
+> `supprimeDer` modifie `L` en place : après l'appel `nbTriangles(L)`, la liste est vide. C'est sans conséquence dans `fonctionMystere`, qui construit un nouveau graphe à chaque tour de boucle.
+
 ### Q8
 > [!INDICATION]
 > Lire la fonction ligne à ligne : que vaut `graphe(n, 1/n)` ? que teste `nbTriangles(L) == 0` ? que renvoie `cpt/1000` ?
 
 #### Solution
-`fonctionMystere(n)` effectue 1000 tirages indépendants de $G(n,1/n)$ et renvoie la fréquence empirique `cpt/1000` de l'événement « aucun triangle ». C'est une **estimation de Monte-Carlo de $P(Z_n=0)$ pour $p=\dfrac{1}{n}$**.
+`fonctionMystere(n)` effectue 1000 tirages indépendants de $G(n,1/n)$ et renvoie la fréquence empirique `cpt/1000` de l'événement « aucun triangle ». D'après la loi faible des grands nombres, cette fréquence est une **valeur approchée de $P(Z_n=0)$ pour $p=\dfrac{1}{n}$** (estimation de Monte-Carlo).
 
 En posant $q=P(Z_n=0)$, le compteur suit la loi binomiale de paramètres $1000$ et $q$. La fréquence a donc pour écart-type $\sqrt{q(1-q)/1000}$.
 
@@ -209,7 +223,7 @@ En posant $q=P(Z_n=0)$, le compteur suit la loi binomiale de paramètres $1000$ 
 
 `nbTriangles(L)` somme sur les sommets supprimés un à un : chaque triangle $\{u,v,w\}$ n'est compté qu'au passage du plus grand des trois sommets.
 
-**Monte-Carlo.** Estimer $P(A)$ par la fréquence empirique sur $N$ tirages indépendants : l'erreur standard vaut $\sqrt{P(A)(1-P(A))/N}$, soit environ $0{,}011$ pour $N=1000$ et $P(A)\approx 0{,}85$ comme en Q19.
+**Monte-Carlo.** Estimer $P(A)$ par la fréquence empirique sur $N$ tirages indépendants : l'écart-type de cette fréquence vaut $\sqrt{P(A)(1-P(A))/N}$, soit environ $0{,}011$ pour $N=1000$ et $P(A)\approx 0{,}85$ comme en Q19.
 
 ## Partie 3 — Inégalité de Harris
 
@@ -227,7 +241,7 @@ a) Si $x\geq y$ : $f(x)\geq f(y)$ et $g(x)\geq g(y)$ ; si $x\leq y$ : $f(x)\leq 
 
 $$(f(x)-f(y))(g(x)-g(y))\geq 0$$
 
-b) À $y$ fixé, on développe le produit, on multiplie l'inégalité par $P(X=x)$ et on somme sur $x\in X(\Omega)$. Il vient
+b) En développant le produit : $f(x)g(x)+f(y)g(y)\geq g(y)f(x)+f(y)g(x)$. À $y$ fixé, on multiplie par $P(X=x)\geq 0$ et on somme sur $x\in X(\Omega)$. Comme $\sum_{x\in X(\Omega)}P(X=x)=1$, le théorème de transfert donne
 
 $$E(f(X)g(X))+f(y)g(y)\geq g(y)E(f(X))+f(y)E(g(X))$$
 
@@ -242,17 +256,19 @@ $(H_1)$ est vraie.
 
 ### Q10
 > [!INDICATION]
-> Transfert d'ordre $k+1$ sur $fg$, regrouper selon $x=X_{k+1}$, utiliser l'indépendance pour faire apparaître un transfert d'ordre $k$.
+> Transfert d'ordre $k+1$ sur $fg$, regrouper selon la valeur $x$ de $X_{k+1}$, utiliser l'indépendance pour faire apparaître un transfert d'ordre $k$.
 
 > [!INDICATION]
 > Pour b) : à $x$ fixé, les fonctions partielles sont $k$-croissantes, appliquer $(H_k)$. Pour c) : la $(k+1)$-croissance dans la dernière coordonnée passe à l'espérance. Pour d) : appliquer $(H_1)$ à $u(X_{k+1})$ et $v(X_{k+1})$.
 
 #### Solution
-a) Posons $U=(X_1,\dots,X_k)$. Par transfert d'ordre $k+1$ et indépendance de $U$ et $X_{k+1}$, on obtient
+a) Posons $U=(X_1,\dots,X_k)$. Pour $z=(x_1,\dots,x_k)$, on note $[U=z]$ l'événement $[X_1=x_1]\cap\dots\cap[X_k=x_k]$.
 
-$$E(Y_{k+1}Z_{k+1})=\sum_{x\in X_{k+1}(\Omega)}P(X_{k+1}=x)\sum_{z\in U(\Omega)} f(z,x)g(z,x)P(U=z).$$
+On applique le théorème de transfert d'ordre $k+1$ à la fonction $fg$. Par indépendance mutuelle des $k+1$ variables, la probabilité de $[U=z]\cap[X_{k+1}=x]$ est le produit $P(U=z)\,P(X_{k+1}=x)$. En regroupant les termes selon la dernière coordonnée $x$, on obtient
 
-Le transfert d'ordre $k$ identifie la somme intérieure à l'espérance du produit à $x$ fixé. Ainsi,
+$$E(Y_{k+1}Z_{k+1})=\sum_{x\in X_{k+1}(\Omega)}P(X_{k+1}=x)\sum_{z\in X_1(\Omega)\times\dots\times X_k(\Omega)} f(z,x)g(z,x)P(U=z).$$
+
+À $x$ fixé, le théorème de transfert d'ordre $k$, appliqué à la fonction $z\mapsto f(z,x)g(z,x)$, identifie la somme intérieure à l'espérance du produit. Ainsi,
 
 $$E(Y_{k+1}Z_{k+1})=\sum_{x\in X_{k+1}(\Omega)}E\!\left(f(X_1,\dots,X_k,x)g(X_1,\dots,X_k,x)\right)P(X_{k+1}=x)$$
 
@@ -260,7 +276,11 @@ b) Pour $x$ fixé, les fonctions $z\mapsto f(z,x)$ et $z\mapsto g(z,x)$ sont $k$
 
 $$E\!\left(f(X_1,\dots,X_k,x)g(X_1,\dots,X_k,x)\right)\geq E\!\left(f(X_1,\dots,X_k,x)\right)E\!\left(g(X_1,\dots,X_k,x)\right)$$
 
-c) $u(x)=E(f(X_1,\dots,X_k,x))$, $v(x)=E(g(X_1,\dots,X_k,x))$. Si $x\leq x'$, alors $f(x_1,\dots,x_k,x)\leq f(x_1,\dots,x_k,x')$ pour tout $(x_1,\dots,x_k)$ (dernière coordonnée), donc $u(x)\leq u(x')$ : $u$ et $v$ sont croissantes. De a) et b) :
+c) $u(x)=E(f(X_1,\dots,X_k,x))$, $v(x)=E(g(X_1,\dots,X_k,x))$.
+
+Si $x\leq x'$, alors $f(x_1,\dots,x_k,x)\leq f(x_1,\dots,x_k,x')$ pour tout $(x_1,\dots,x_k)$ (croissance en la dernière coordonnée), donc $u(x)\leq u(x')$ par croissance de l'espérance. Le même raisonnement vaut pour $v$ : les deux fonctions sont croissantes sur $X_{k+1}(\Omega)$.
+
+D'après a) et b), puisque $P(X_{k+1}=x)\geq 0$, on a $E(Y_{k+1}Z_{k+1})\geq\sum_{x\in X_{k+1}(\Omega)}u(x)v(x)P(X_{k+1}=x)$. Le théorème de transfert, appliqué à $X_{k+1}$, reconnaît dans cette somme l'espérance de $u(X_{k+1})v(X_{k+1})$ :
 
 $$E(Y_{k+1}Z_{k+1})\geq E(u(X_{k+1})v(X_{k+1}))$$
 
@@ -313,7 +333,7 @@ Si tous les $T_{u,v}$ valent 0, le graphe n'a aucune arête, donc aucun triangle
 
 $$\bigcap_{0\leq u<v\leq n-1}[T_{u,v}=0]\subset[Z_n=0]$$
 
-D'où, par croissance de $P$ et indépendance :
+D'où, par croissance de $P$ puis indépendance des $\binom{n}{2}$ variables $T_{u,v}$, qui vérifient $P(T_{u,v}=0)=1-p>0$ :
 
 $$\boxed{P(Z_n=0)\geq(1-p)^{\binom{n}{2}}>0}$$
 
@@ -325,9 +345,9 @@ $$\boxed{P(Z_n=0)\geq(1-p)^{\binom{n}{2}}>0}$$
 > $Z_{n,i}=0$ équivaut à « tous les $Y_k$, $k\leq i$, valent 0 » ; écrire l'indicatrice de cet événement comme un produit.
 
 #### Solution
-Comme $Y_k\in\{0,1\}$, $1-Y_k=\mathbf 1_{[Y_k=0]}$, donc $P(Y_i=0)=E(1-Y_i)$.
+Comme $Y_i$ ne prend que les valeurs 0 et 1, la variable $1-Y_i$ vaut 1 si $Y_i=0$ et 0 sinon : c'est l'indicatrice de $[Y_i=0]$. Son espérance est la probabilité de cet événement, donc $P(Y_i=0)=E(1-Y_i)$.
 
-Comme $Z_{n,i}$ est la somme des $i$ premières indicatrices, il est nul exactement quand elles sont toutes nulles. Le produit $\prod_{k=1}^i(1-Y_k)$ est donc l'indicatrice de $[Z_{n,i}=0]$. Ainsi,
+Comme $Z_{n,i}$ est la somme des $i$ premières indicatrices, qui sont positives, il est nul exactement quand elles sont toutes nulles. Le produit $\prod_{k=1}^i(1-Y_k)$ est donc l'indicatrice de $[Z_{n,i}=0]$. Ainsi,
 
 $$P(Z_{n,i}=0)=E\!\left(\prod_{k=1}^{i}(1-Y_k)\right)$$
 
@@ -363,22 +383,32 @@ $$\boxed{P(Z_n=0)\geq\prod_{k=1}^{r}P(Y_k=0)=(1-p^3)^{\binom{n}{3}}}$$
 > Récurrence sur $k$ ; au rang $k+1$, écrire $\bigcup_{i=1}^{k+1}B_i=\left(\bigcup_{i=1}^{k}B_i\right)\cup B_{k+1}$ et utiliser $P(A\cup B)\leq P(A)+P(B)$.
 
 #### Solution
-Initialisation ($k=2$) : $P(B_1\cup B_2)=P(B_1)+P(B_2)-P(B_1\cap B_2)\leq P(B_1)+P(B_2)$. Hérédité : si le rang $k$ est acquis :
+Initialisation ($k=2$) : $P(B_1\cup B_2)=P(B_1)+P(B_2)-P(B_1\cap B_2)\leq P(B_1)+P(B_2)$.
+
+Hérédité : supposons l'inégalité vraie au rang $k\geq 2$ et soit $B_1,\dots,B_{k+1}$ des événements. Le cas de deux événements, appliqué à $\bigcup_{i=1}^{k}B_i$ et à $B_{k+1}$, donne :
 
 $$P\!\left(\bigcup_{i=1}^{k+1}B_i\right)\leq P\!\left(\bigcup_{i=1}^{k}B_i\right)+P(B_{k+1})$$
 
+puis l'hypothèse de récurrence :
+
 $$P\!\left(\bigcup_{i=1}^{k+1}B_i\right)\leq\sum_{i=1}^{k+1}P(B_i)$$
+
+ce qui conclut la récurrence.
 
 ### Q15
 > [!INDICATION]
 > Tout exprimer avec $P(A\cap B\cap C)$, $P(B\cap C)$ et $P(C)$ ; conclure par l'inclusion $B\cap C\subset C$.
 
 #### Solution
+Les trois probabilités conditionnelles sont bien définies, car $P(C)\geq P(A\cap C)>0$. Par définition :
+
 $$P_{B\cap C}(A)=\frac{P(A\cap B\cap C)}{P(B\cap C)}$$
+
+Dans le produit, les facteurs $P(A\cap C)$ se simplifient :
 
 $$P_C(A)P_{A\cap C}(B)=\frac{P(A\cap B\cap C)}{P(C)}$$
 
-Comme $P(B\cap C)\leq P(C)$ :
+Comme $B\cap C\subset C$, on a $0<P(B\cap C)\leq P(C)$. Le numérateur commun étant positif ou nul, on en déduit :
 
 $$\boxed{P_{B\cap C}(A)\geq P_C(A)P_{A\cap C}(B)}$$
 
@@ -394,7 +424,13 @@ Rappel : $A_i=[Y_i=0]$, $B_i=\bigcap_{j\in I_i}A_j$, $C_i=\bigcap_{j\in J_i}A_j$
 
 Le complémentaire $\overline{A_i}$ du sujet est noté $A_i^c=[Y_i=1]$.
 
-a) $A_i$ ne dépend que des trois arêtes de $t_i$ ; chaque $t_j$ ($j\in J_i$) partage au plus un sommet avec $t_i$, donc aucune arête : $C_i$ ne dépend que de variables $T$ disjointes. Par indépendance des $T_{u,v}$, $A_i\perp C_i$. Q15 appliquée à $(A_i^c,B_i,C_i)$ donne $P_{B_i\cap C_i}(A_i^c)\geq P(A_i^c)P_{A_i^c\cap C_i}(B_i)$.
+a) $A_i$ ne dépend que des variables $T$ des trois arêtes de $t_i$. Chaque $t_j$ ($j\in J_i$) partage au plus un sommet avec $t_i$, donc aucune arête.
+
+Ainsi $C_i$ ne dépend que de variables $T$ distinctes de celles de $t_i$. Les $T_{u,v}$ étant mutuellement indépendantes, le lemme des coalitions montre que $A_i$ et $C_i$ sont indépendants.
+
+Il en va de même de $A_i^c$ et $C_i$, donc $P_{C_i}(A_i^c)=P(A_i^c)$. Q15 appliquée à $(A_i^c,B_i,C_i)$ donne alors
+
+$$P_{B_i\cap C_i}(A_i^c)\geq P(A_i^c)\,P_{A_i^c\cap C_i}(B_i)$$
 
 b) On applique l'inégalité de Boole à $B_i^c=\bigcup_{j\in I_i}A_j^c$ sous $P_{A_i^c\cap C_i}$. Par passage au complémentaire, on obtient $P_{A_i^c\cap C_i}(B_i)\geq 1-\sum_{j\in I_i}P_{A_i^c\cap C_i}(A_j^c)$.
 
@@ -431,7 +467,7 @@ $$P(Z_n=0)\leq\exp\!\left(-\sum_{i=1}^{r}P(Y_i=1)+\sum_{i=2}^{r}\sum_{j\in I_i}P
 
 La première somme vaut $E(Z_n)$ par Q2c. La double somme parcourt chaque paire non ordonnée $\{i,j\}$, $i\equiv j$, une fois puisque $j<i$.
 
-Comme $P(Y_i=1,Y_j=1)=E(Y_iY_j)$, elle vaut $\Delta_n/2$ (car $E$ compte les couples ordonnés). Donc :
+Comme $P(Y_i=1,Y_j=1)=E(Y_iY_j)$, elle vaut $\Delta_n/2$, car $\mathcal E$ contient à la fois $(i,j)$ et $(j,i)$. Donc :
 
 $$\boxed{P(Z_n=0)\leq\exp\!\left(-E(Z_n)+\frac{\Delta_n}{2}\right)}$$
 
@@ -451,7 +487,7 @@ a) $\binom{n}{3}/n^3\to 1/6$, $a_n/n^5\to 0$, donc :
 
 $$\lim_{n\to+\infty}\left[-\binom{n}{3}\frac{c^3}{n^3}+\frac{a_nc^5}{2n^5}\right]=-\frac{c^3}{6}$$
 
-b) Par $\ln(1-x)\sim -x$ :
+b) Comme $c^3/n^3\to 0$ et $\ln(1-x)\sim -x$ au voisinage de $0$, on a $\ln(1-c^3/n^3)\sim -c^3/n^3$. Avec $\binom{n}{3}\sim n^3/6$, il vient par produit :
 
 $$\binom{n}{3}\ln\left(1-\frac{c^3}{n^3}\right)\underset{+\infty}{\sim}-\frac{c^3}{6}$$
 
@@ -488,13 +524,19 @@ Avec $q=P(Z_{100}=0)$ estimé à environ $0{,}85$, l'écart-type de la fréquenc
 > Pour c), écrire $A_i^c$ à l'aide des trois variables d'arête du triangle, puis identifier l'indicatrice de $A_j^c\cap C_i$. Pour d), repérer le sens de variation de chacun des deux facteurs avant d'appliquer Harris sous $P_{A_i^c}$.
 
 #### Solution
-a) Posons $E_x=\bigcap_{\ell=1}^m[X_\ell=x_\ell]$. Comme les $X_\ell$ valent $0$ ou $1$, on a $A=\bigcap_{\ell\in I}[X_\ell=1]$, avec $P(A)>0$ comme admis dans le sujet.
+a) Pour $x=(x_1,\dots,x_m)\in\{0,1\}^m$, posons $D_x=\bigcap_{\ell=1}^m[X_\ell=x_\ell]$. Comme les $X_\ell$ valent 0 ou 1, on a $A=\bigcap_{\ell\in I}[X_\ell=1]$, avec $P(A)>0$ comme admis dans le sujet.
 
-Si $x_i=0$ pour un $i\in I$, $E_x\cap A=\varnothing$ donc $P_A(E_x)=0$. Sinon $P(E_x\cap A)=P(A)\prod_{i\in J}P(X_i=x_i)$ par indépendance, d'où $P_A(E_x)=\prod_{i\in J}P(X_i=x_i)$.
+Si $x_i=0$ pour un $i\in I$, $D_x\cap A=\varnothing$ donc $P_A(D_x)=0$.
 
-b) Pour $\ell\in I$, on a $P_A(X_\ell=1)=1$. Pour $\ell\in J$, l'indépendance de $X_\ell$ et des variables qui définissent $A$ donne $P_A(X_\ell=x_\ell)=P(X_\ell=x_\ell)$. Dans les deux cas de a), on a donc
+Sinon $D_x\cap A=\bigcap_{i\in J}[X_i=x_i]\cap A$, et $P(D_x\cap A)=P(A)\prod_{i\in J}P(X_i=x_i)$ par indépendance, d'où $P_A(D_x)=\prod_{i\in J}P(X_i=x_i)$.
 
-$$P_A(E_x)=\prod_{\ell=1}^m P_A(X_\ell=x_\ell).$$
+b) Pour $\ell\in I$, on a $A\subset[X_\ell=1]$, donc $P_A(X_\ell=1)=1$ et $P_A(X_\ell=0)=0$.
+
+Pour $\ell\in J$, $X_\ell$ est indépendante de $A$, qui ne dépend que des variables d'indice dans $I$ (lemme des coalitions), donc $P_A(X_\ell=x_\ell)=P(X_\ell=x_\ell)$.
+
+Dans les deux cas de a), on a donc
+
+$$P_A(D_x)=\prod_{\ell=1}^m P_A(X_\ell=x_\ell).$$
 
 C'est l'indépendance des $X_1,\ldots,X_m$ sous $P_A$.
 
@@ -526,14 +568,16 @@ d'où $P_{A_i^c\cap C_i}(A_j^c)\leq P_{A_i^c}(A_j^c)$ : c'est l'inégalité (1) 
 #### Compléments de cours — Partie 4 (Janson, conditionnement, gendarmes)
 
 **Inégalité de Janson (résultat).** Pour $Z_n=\sum Y_k$ somme d'indicatrices de triangles de $G(n,p)$ :
+
 $$(1-p^3)^{\binom{n}{3}}\leq P(Z_n=0)\leq\exp\!\left(-\binom{n}{3}p^3+\frac{a_np^5}{2}\right)$$
+
 La minoration vient de Harris (Q13) ; la majoration de la chaîne conditionnelle Q15–Q17 : $P(Z_n=0)=P(A_1)\prod_{i=2}^rP_{B_i\cap C_i}(A_i)$, chaque facteur conditionnel étant majoré via Boole, la corrélation (1) et $1-x\leq e^{-x}$.
 
 **Conditionnement et indépendance (Q20).** Si $X_1,\dots,X_m$ sont des Bernoulli indépendantes et si $A=\bigcap_{i\in I}[X_i=1]$ est de probabilité strictement positive, les variables restent indépendantes sous $P_A$.
 
-Pour $i\in I$, la variable $X_i$ vaut alors $1$ presque sûrement. Comme $A_i^c=[Y_i=1]$ est de cette forme, on peut appliquer Harris sous $P_{A_i^c}$ en Q20d.
+Pour $i\in I$, on a alors $P_A(X_i=1)=1$. Comme $A_i^c=[Y_i=1]$ est de cette forme, on peut appliquer Harris sous $P_{A_i^c}$ en Q20d.
 
-**Absence de triangles (Q18–Q19).** Pour $p=c/n$ : $E(Z_n)=\binom{n}{3}(c/n)^3\to c^3/6$ et $\Delta_n/2=a_n(c/n)^5/2\to 0$, donc $P(Z_n=0)\to e^{-c^3/6}$.
+**Absence de triangles (Q18–Q19).** Pour $p=c/n$ : $E(Z_n)=\binom{n}{3}(c/n)^3\to c^3/6$ et $\Delta_n/2=a_n(c/n)^5/2\to 0$, donc la majoration tend vers $e^{-c^3/6}$. La minoration $(1-c^3/n^3)^{\binom{n}{3}}$ a la même limite, d'où $P(Z_n=0)\to e^{-c^3/6}$ par encadrement.
 
 Numériquement, $e^{-1/6}\approx 0{,}8465$ (et $1-\frac16+\frac{1}{72}\approx 0{,}8472$), cohérent avec la fréquence observée $0{,}849$ et son écart-type estimé à $0{,}011$.
 

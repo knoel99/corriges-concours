@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3c6dc7e6d6e5b2ca4b4b4d9bd9e9ff2812486bde#diff-e67d34e8205c06eb3a3f7dd27cd6d286da728d0cdd1d3cd9443431c3ff7e6910) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1bc4d74824de45a73a1c1e8e9b563cd95b4aa504#diff-e67d34e8205c06eb3a3f7dd27cd6d286da728d0cdd1d3cd9443431c3ff7e6910) |
 
 ## Présentation du sujet
 
@@ -14,12 +15,12 @@
 - **Partie I — Semi-groupes (Q1–Q7)** : unicité de l'élément neutre, idempotents, semi-groupe de transition $T(X)$ (composition dans l'ordre inversé), morphismes de semi-groupes ; exemple fil rouge $\Psi_a : \{a,b\}^* \to (\mathbb{B},\oplus)$ (parité du nombre de $a$) ; lien automates finis–semi-groupes finis : $L = \psi^{-1}(F')$, qui illustre le lemme 1 (caractérisation des langages réguliers).
 - **Partie II — Forêts de factorisation (Q8–Q10)** : définition des arbres de factorisation d'un mot pour un morphisme $\varphi : \Sigma^+ \to S$ (règle de l'idempotence pour les nœuds à au moins 3 enfants), exemples sur $\Psi_a$, énoncé du théorème 1 (hauteur $\le 3|S|$, construction en temps linéaire).
 - **Partie III — Cas des groupes (Q11–Q18)** : preuve de la borne de hauteur du théorème 1 pour $S = \mathbb{Z}/k\mathbb{Z}$ : récurrence sur $p = |P(w)|$ (valeurs des préfixes stricts), construction d'arbres de hauteur $\le 3p$, d'où hauteur $\le 3|S|$.
-- **Partie IV — Semi-groupe de Brandt (Q19–Q25)** : idempotents de $B_n$, cas $\varphi(a) = M_{1,2}$, $\varphi(b) = M_{2,1}$ (reconnaissance de $(ab)^+$), décomposition selon les facteurs $ab$, et borne de hauteur $C = 3|\Sigma|$ pour les mots d'image non nulle.
+- **Partie IV — Semi-groupe de Brandt (Q19–Q25)** : idempotents de $\mathcal{B}_n$, cas $\varphi(a) = M_{1,2}$, $\varphi(b) = M_{2,1}$ (reconnaissance de $(ab)^+$), décomposition selon les facteurs $ab$, et borne de hauteur $C = 3|\Sigma|$ pour les mots d'image non nulle.
 - **Partie V — Recherche infixe (Q26–Q34)** : problème $\text{RECHERCHE-INFIXE}_L$ (tester si des facteurs $w[i..j]$ appartiennent à un langage régulier $L$) ; solution naïve en $O(|Q|\,|w|^2 + n)$ par programmation dynamique sur un AFD, puis solution en $O(|w| + |I|)$ par forêts de factorisation et descente dans l'arbre (`CalculePhi`).
 
 Notions mobilisées : semi-groupes et morphismes, automates finis déterministes, langages réguliers, arbres étiquetés et récurrence structurelle, arithmétique modulaire, matrices élémentaires, complexité algorithmique.
 
-**Lecture du sujet.** On note $\#$ la composition dans l'ordre de lecture, $f\#g=g\circ f$. En Q26, le tableau $T_w$ est l'objet à calculer. En Q31, le test de la ligne 15 de la figure 1 est rectifié conformément au commentaire. La ligne 18 est conservée.
+**Lecture du sujet.** La loi de $T(X)$, que le sujet imprime comme un point-virgule gras, est notée ici $\#$ : $f\#g=g\circ f$ (composition dans l'ordre de lecture). En Q26, le tableau $T_w$ est l'objet à calculer. En Q31, le test de la ligne 15 de la figure 1 est rectifié conformément au commentaire. La ligne 18 est conservée.
 
 ## Partie I — Semi-groupes
 
@@ -37,7 +38,7 @@ Donc $e = e'$. **L'élément neutre, s'il existe, est unique.**
 
 ### Q2
 #### Solution
-Pour tout $h \in T(X)$ : $\mathrm{id} \# h = h \circ \mathrm{id} = h$ et $h \# \mathrm{id} = \mathrm{id} \circ h = h$, donc **id est neutre** de $T(X)$.
+Pour tout $s \in T(X)$ : $\mathrm{id} \# s = s \circ \mathrm{id} = s$ et $s \# \mathrm{id} = \mathrm{id} \circ s = s$, donc **id est neutre** de $T(X)$.
 
 $g$ est constante égale à $a$, donc pour tout $x \in X$, $g(g(x)) = g(x)$, d'où $g \# g = g \circ g = g$ : **g est idempotent**.
 
@@ -45,9 +46,9 @@ $g$ n'est pas neutre : $g \# f = f \circ g$, et $(f \circ g)(b) = f(g(b)) = f(a)
 
 ### Q3
 #### Solution
-$B = \{\mathrm{id}, f\}$ est stable pour $\#$.
+$\mathbb{B} = \{\mathrm{id}, f\}$ est stable pour $\#$.
 
-Pour tout $h\in B$, $\mathrm{id}\#h = h\#\mathrm{id} = h$ et $f\#f = f \circ f = \mathrm{id}$ car $f$ est une involution ($f(f(a)) = a$, $f(f(b)) = b$). Table de multiplication :
+Pour tout $s\in \mathbb{B}$, $\mathrm{id}\#s = s\#\mathrm{id} = s$ et $f\#f = f \circ f = \mathrm{id}$ car $f$ est une involution ($f(f(a)) = a$, $f(f(b)) = b$). Table de multiplication :
 
 $$
 \begin{array}{c|cc}
@@ -57,7 +58,7 @@ f & f & \mathrm{id}
 \end{array}
 $$
 
-La loi $\#$ est associative (restriction de la loi associative de $T(X)$) et $\mathrm{id} \in B$ en est le neutre : **$(B, \#)$ est un semi-groupe**.
+La loi $\#$ est associative (restriction de la loi associative de $T(X)$) et $\mathrm{id} \in \mathbb{B}$ en est le neutre : **$(\mathbb{B}, \#)$ est un semi-groupe**.
 
 Sa table est celle du OU exclusif $\oplus$ en identifiant $\mathrm{id} \leftrightarrow 0$ et $f \leftrightarrow 1$.
 
@@ -238,7 +239,7 @@ C'est la borne de hauteur du théorème 1 pour les groupes cycliques considéré
 - $M_{i,i}^2 = M_{i,i}$ par la formule (2) avec $j = k = i$ : **les $M_{i,i}$ sont idempotents** ;
 - si $i \neq j$, $M_{i,j}^2 = 0_n$ par (2) avec $j \neq k = i$, et $0_n \neq M_{i,j}$ : **$M_{i,j}$ n'est pas idempotent**.
 
-$$\boxed{\{x\in B_n\mid x^2=x\}=\{0_n\}\cup\{M_{i,i}\mid i\in\{1,\ldots,n\}\}}$$
+$$\boxed{\{x\in \mathcal{B}_n\mid x^2=x\}=\{0_n\}\cup\{M_{i,i}\mid i\in\{1,\ldots,n\}\}}$$
 
 ### Q20
 #### Solution
@@ -280,13 +281,15 @@ $$M_{A,B} = M_{i,\ell}$$
 
 Par la formule (2), $AB = M_{i,\ell}$ si $j = k$, et $AB = 0_n$ sinon ; dans les deux cas $AB \in \{0_n, M_{A,B}\}$.
 
-Pour $x \in B_n$ : si $x = 0_n$, $AxB = 0_n$.
+Pour $x \in \mathcal{B}_n$ : si $x = 0_n$, $AxB = 0_n$.
 
 Si $x = M_{p,q}$, alors $AxB = M_{i,j} M_{p,q} M_{k,\ell}$, qui vaut $M_{i,\ell}$ si $j = p$ et $q = k$, et $0_n$ sinon.
 
 Donc $AxB \in \{0_n, M_{i,\ell}\} = \{0_n, M_{A,B}\}$.
 
-Si de plus $BA \neq 0_n$ : avec $B = M_{k,\ell}$ et $A = M_{i,j}$, on a $BA \neq 0_n$ si et seulement si $\ell = i$, donc $M_{A,B} = M_{i,\ell} = M_{i,i}$, qui est idempotent d'après Q19.
+Si de plus $BA \neq 0_n$, alors $A$ et $B$ sont non nulles, car $0_n$ est absorbant : $A = M_{i,j}$ et $B = M_{k,\ell}$.
+
+D'après (2), $BA = M_{k,\ell}M_{i,j}$ est non nul si et seulement si $\ell = i$. Donc $M_{A,B} = M_{i,\ell} = M_{i,i}$, qui est idempotent d'après Q19.
 
 **Ainsi, si $BA \neq 0_n$, $M_{A,B}$ est idempotent.**
 
@@ -296,7 +299,7 @@ On récrit $w = a \cdot (b u_1 a) \cdot (b u_2 a) \cdots (b u_k a) \cdot (b u_{k
 
 $$\varphi(w) = \varphi(a)\,\varphi(b u_1 a) \cdots \varphi(b u_k a)\,\varphi(b u_{k+1})$$
 
-Dans $B_n$, un produit de matrices est nul dès qu'un facteur est nul ; comme $\varphi(w) \neq 0_n$, chaque $\varphi(b u_i a) \neq 0_n$. Posons $A=\varphi(b)$ et $B=\varphi(a)$.
+Dans $\mathcal{B}_n$, un produit de matrices est nul dès qu'un facteur est nul ; comme $\varphi(w) \neq 0_n$, chaque $\varphi(b u_i a) \neq 0_n$. Posons $A=\varphi(b)$ et $B=\varphi(a)$.
 
 La Q22 s'applique dans les deux cas, sans avoir à définir $\varphi(\varepsilon)$.
 
@@ -371,7 +374,7 @@ M_{r,c} &= \varphi(w[1..j_{i+1}])\\
 \end{aligned}
 $$
 
-Comme $\varphi(v_i) \neq 0_n$ (sinon le produit serait nul), écrivons $\varphi(v_i) = M_{d,q}$ avec $c = d$ ; alors $M_{r,c} M_{d,q} = M_{r,q} = M_{r,c}$ donne $q = c$, donc :
+Comme $\varphi(v_i) \neq 0_n$ (sinon le produit serait nul), écrivons $\varphi(v_i) = M_{d,q}$. D'après (2), ce produit non nul impose $d = c$ et vaut $M_{r,q}$ ; l'égalité $M_{r,q} = M_{r,c}$ donne $q = c$, donc :
 
 $$\varphi(v_i) = M_{c,c} \quad \text{pour tout } i$$
 
@@ -386,6 +389,14 @@ Chaque bloc a donc au plus $p-1$ valeurs de préfixes stricts et une image non n
 En appliquant $H'(|\Sigma|)$, on obtient une borne indépendante de $n$, de $\varphi$ et de $w$.
 
 $$\boxed{C=3|\Sigma|}$$
+
+**Variante par la récurrence de l'énoncé.** Notons $d(w)$ le nombre de facteurs distincts de longueur 2 de $w$. Montrons par récurrence sur $d(w)$ qu'un mot d'image non nulle admet un arbre de hauteur au plus $5\,d(w)$.
+
+Si $d(w)=0$, $w$ est une lettre et la hauteur est nulle. Sinon, on écrit la décomposition (3).
+
+Chaque $u_i$ non vide est un facteur de $w$, donc d'image non nulle, et il ne contient pas le facteur $ab$ : $d(u_i)\le d(w)-1$.
+
+Par hypothèse de récurrence, ces $u_i$ ont un arbre de hauteur au plus $5(d(w)-1)$. La Q24 et le résultat admis qui la suit donnent alors un arbre de $w$ de hauteur au plus $5\,d(w)$. Comme $d(w)\le|\Sigma|^2$, la constante $5|\Sigma|^2$ convient aussi.
 
 ## Partie V — Recherche infixe
 
@@ -452,7 +463,7 @@ $$
 
 ### Q29
 #### Solution
-Soit $n$ une feuille de $T_w$. Une feuille correspond à une lettre : $\mathrm{Indices}(n) = (I, J)$ avec $I = J$.
+Soit $n$ une feuille de $T_w$. Seule la règle 1 produit un nœud sans enfants, donc une feuille correspond à une lettre : $\mathrm{Indices}(n) = (I, J)$ avec $I = J$.
 
 Pour tout $(i, j)$ tel que $I \le i \le j \le J$, on a donc $i = j = I = J$. L'algorithme atteint alors la ligne 3 ($i = I$ et $j = J$) et renvoie $\mathrm{Val}(n) = \varphi(w[I..J]) = \varphi(w[i..j])$. Ainsi :
 
@@ -464,7 +475,7 @@ Atteindre la ligne 13 signifie que les lignes 3 et 7 n'ont pas renvoyé : $(i,j)
 
 Le nœud $f = \mathrm{Enfant}(n, \ell)$ est l'enfant dont l'intervalle contient $i$ : $\mathrm{Indices}(f) = (I_f, p)$ avec $I_f \le i \le p$ et $p \le J$.
 
-Par hypothèse de récurrence $\mathrm{HR}_w(f)$ (f est un enfant de n, donc de hauteur strictement inférieure), appliquée aux indices $(i, p)$ de l'intervalle $[I_f,p]$ :
+Par hypothèse de récurrence $\mathrm{HR}_w(f)$ ($f$ est un enfant de $n$, donc de hauteur strictement inférieure), appliquée aux indices $(i, p)$ de l'intervalle $[I_f,p]$ :
 
 $$\mathrm{CalculePhi}(f, i, p) = \varphi(w[i..p])$$
 
@@ -506,7 +517,11 @@ $$\boxed{v_f\cdot\mathrm{Val}(\mathrm{Enfant}(n,\ell+1))\cdot v_g=\varphi(w[i..j
 
 ### Q32
 #### Solution
-Soit $C(h)$ le temps maximal d'un appel $\mathrm{CalculePhi}(n, i, j)$ où $n$ est de hauteur $\le h$. Un appel effectue un travail $O(1)$ (appels à `Indices`, `EnfantIndice`, `Enfant`, `Val`, tous en temps constant) grâce, en particulier, à l'unique lecture de la valeur intermédiaire en Q31. Il n'y a aucun appel récursif en cas de retour à la ligne 4. Sinon, il y en a soit un seul (ligne 8), soit deux (lignes 13–14), toujours sur des enfants de hauteur $\le h-1$. Donc :
+Soit $C(h)$ le temps maximal d'un appel $\mathrm{CalculePhi}(n, i, j)$ où $n$ est de hauteur $\le h$.
+
+Hors appels récursifs, un appel effectue un travail $O(1)$ : un nombre borné d'appels à `Indices`, `EnfantIndice`, `Enfant` et `Val` et au plus deux produits dans $S$, tous en temps constant. En particulier, la ligne 18 ne lit qu'une valeur intermédiaire (Q31), quel que soit le nombre d'enfants du nœud.
+
+Il n'y a aucun appel récursif en cas de retour à la ligne 4. Sinon, il y en a soit un seul (ligne 8), soit deux (lignes 13–14), toujours sur des enfants de hauteur $\le h-1$. Donc :
 
 $$C(h) \le 2\,C(h-1) + O(1)$$
 
@@ -546,8 +561,8 @@ $$\boxed{\text{RECHERCHE-INFIXE}_L \text{ se résout en temps } O(|w| + |I|)}$$
 - **Partie I (semi-groupes)** : l'élément neutre, s'il existe, est unique (Q1) ; dans $T(X)$, la loi $\#$ compose dans l'ordre inversé de $\circ$, ce qui est décisif en Q5 ; $\psi : w \mapsto (q \mapsto \delta^*(q,w))$ est un morphisme $\Sigma^* \to T(Q)$ grâce à l'identité (1), et $L = \psi^{-1}(F')$ (Q6–Q7), prototype du lemme 1.
 - **Partie II (forêts de factorisation)** : un nœud à 2 enfants n'exige aucune condition (règle 2), un nœud à au moins 3 enfants exige que toutes les valeurs $\varphi$ des enfants soient égales et idempotentes (règle 3) ; sur $\Psi_a$, la valeur $0$ est idempotente, la valeur $1$ ne l'est pas (Q8–Q10) ; théorème 1 : hauteur $\le 3|S|$, calcul en temps $O(|w|)$.
 - **Partie III (groupes)** : lemmes clés Q12 ($\varphi(y) = \varphi(xy) - \varphi(x)$), Q14 ($\varphi(v_i) = 0$), Q15–Q16 (décroissance stricte de $|P|$) ; la récurrence H($p$) de Q17 donne hauteur $\le 3p$, d'où $\le 3|S|$ en Q18. La construction d'arbre (nœud d'idempotence sur les blocs intermédiaires, puis deux nœuds binaires) est à retenir.
-- **Partie IV (Brandt)** : idempotents de $B_n$ = $0_n$ et les $M_{i,i}$ (Q19).
+- **Partie IV (Brandt)** : idempotents de $\mathcal{B}_n$ = $0_n$ et les $M_{i,i}$ (Q19).
   $M_{A,B} = M_{i,\ell}$ pour $A = M_{i,j}$, $B = M_{k,\ell}$, idempotent si $BA \neq 0_n$ (Q22).
-  $\varphi(w) = M_{1,1} \iff w \in (ab)^+$ (Q20), hauteur $\le 2$ (Q21) ; $\varphi(b u_i a)$ idempotent constant (Q23) ; arbre de hauteur $\le 5 + \max h_i$ (Q24). La colonne du produit dépend de la dernière lettre, d'où $C=3|\Sigma|$ en Q25.
+  $\varphi(w) = M_{1,1} \iff w \in (ab)^+$ (Q20), hauteur $\le 2$ (Q21) ; $\varphi(b u_i a)$ idempotent constant (Q23) ; arbre de hauteur $\le 5 + \max h_i$ (Q24). La colonne du produit dépend de la dernière lettre, d'où $C=3|\Sigma|$ en Q25 ; la récurrence de l'énoncé sur Q24 donne $5|\Sigma|^2$.
 - **Partie V (recherche infixe)** : table $T_w[q,i,j] = \delta^*(q, w[i..j])$ en $O(|Q||w|^2)$ par programmation dynamique (Q26), solution naïve en $O(|Q||w|^2 + n)$ (Q27).
   Avec les forêts de factorisation, `CalculePhi` avec le test de Q31 descend dans l'arbre, est correct ($\mathrm{HR}_w$, Q29–Q31) et coûte $O(2^h)$ (Q32), donc $O(1)$ par requête puisque $h \le 3|S|$ (Q33), d'où RECHERCHE-INFIXE en $O(|w| + |I|)$ (Q34).

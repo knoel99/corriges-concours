@@ -1,0 +1,26 @@
+{
+  "slug": "bel_bl_sociologie-oral-commun-14-juin-dossier-2_2024",
+  "epreuve": {
+    "concours": "BEL",
+    "filiere": "BL",
+    "matiere": "Sociologie (oral commun) — 14 juin, dossier 2",
+    "annee": 2024
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-fable-5-2",
+      "provider": "claude-code",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session Claude Code à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "claude-code",
+    "model": "claude-fable-5-2"
+  }
+}

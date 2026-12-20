@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e326ba083b599ded930a8522b8a8fb91c825c206#diff-d31f89af32232bb21769b737865798a2cc51333da3ae877d24f3bacc87aabb42) |
 
 ## Présentation du sujet
 
@@ -258,7 +259,7 @@ C'est une oscillation amortie en $1/x$, qui s'annule en chaque $n\pi$ ($n\geq1$)
 - **Existence** : $f$ est dérivable et s'annule en $n\pi$ et en $(n+1)\pi$ ; d'après le théorème de Rolle, $f'$ s'annule au moins une fois dans $]n\pi,(n+1)\pi[$.
 - **Unicité** : la fonction $g(x) = x\cos x-\sin x$ a pour dérivée $g'(x) = -x\sin x$, de signe constant sur chaque intervalle $]n\pi,(n+1)\pi[$ ; elle y est strictement monotone et ne s'annule qu'une fois. Sur $]0,\pi]$, elle est strictement négative : la seule autre solution est $x = 0$, qui correspond à une pulsation nulle.
 
-Il existe donc une infinité discrète de solutions $x_n$ ($n\geq1$), et les pulsations $\omega_n = c\,x_n/R_c$. Comme $g(n\pi) = (-1)^nn\pi$ et $g(n\pi+\pi/2) = -(-1)^n$ sont de signes opposés :
+Il existe donc une infinité discrète de solutions $x_n$ ($n\geq1$), auxquelles correspondent les pulsations $\omega_n = c\,x_n/R_c$. Comme $g(n\pi) = (-1)^nn\pi$ et $g(n\pi+\pi/2) = -(-1)^n$ sont de signes opposés :
 
 $$\boxed{x_n\in\left]n\pi,\ n\pi+\frac{\pi}{2}\right[}$$
 
@@ -470,7 +471,7 @@ Elle tend vers $+\pi/2$ en dessous de la résonance, vaut 0 à la résonance (pr
 
 Elle vaut $\mp\pi/4$ en $\omega_n\pm\Delta\omega$ : la rotation de phase de $\pi$ se fait sur une largeur de l'ordre de $2\Delta\omega$.
 
-Le facteur $\omega\rho_0/k$ n'ajoute qu'un déphasage constant $-\omega\tau_r/2$, négligeable.
+Le facteur $\omega\rho_0/k$ n'ajoute à cette phase qu'un terme constant $+\omega\tau_r/2$, l'avance de la pression sur la vitesse vue en Q25 ; il est négligeable.
 
 ## 5 — Dispositif expérimental
 
@@ -579,7 +580,7 @@ C'est une **méthode de zéro** :
 
 - à l'équilibre, $R_T = mR_S$ ne dépend ni de l'amplitude ni de la stabilité de $U_E$, ni de l'étalonnage, du gain ou de la linéarité du voltmètre, qui sert seulement de détecteur de zéro : il doit être sensible, pas exact ;
 - la précision repose sur la résistance étalon $R_S$ et sur $m$, rapport de nombres de spires réglable à $10^{-6}$ près et très stable, car géométrique ;
-- avec un rapport fixe, il faudrait connaître $U_E$ et mesurer $U_S$ avec une exactitude relative meilleure que $10^{-7}$, ce qu'aucun voltmètre ne permet, et toute dérive de la source se reporterait sur $R_T$.
+- avec un rapport fixe, $R_T$ se déduirait du rapport $U_S/U_E$, à connaître à $2\times10^{-7}$ près pour résoudre 100 µK (Q33) : l'étalonnage et la linéarité du voltmètre, comme toute dérive de la source, se reporteraient sur $R_T$.
 
 ### Q41
 #### Solution
@@ -849,7 +850,7 @@ Dans le plan $(X,Y)$, le point décrit le cercle de centre $(V_0/(2\epsilon),0)$
 
 ### Q60
 #### Solution
-Une rotation d'angle $\theta_0$ autour de 0 revient à multiplier l'amplitude complexe par $e^{i\theta_0}$ : le signal mesuré présente, par rapport à la référence, un **déphasage supplémentaire constant** $\theta_0$ que le modèle (16) ne contient pas. Sur la figure 5, le centre du cercle est vers $(-1{,}5\,;\,-2{,}4)$ au lieu d'être sur l'axe réel positif, ce qui correspond à $\theta_0\approx-120°$ (à $2\pi$ près).
+Une rotation d'angle $\theta_0$ autour de 0 revient à multiplier l'amplitude complexe par $e^{i\theta_0}$ : le signal mesuré présente, par rapport à la référence, un **déphasage supplémentaire constant** $\theta_0$ que le modèle (16) ne contient pas. Sur la figure 5, le centre du cercle est vers $(-1{,}45\,;\,-2{,}4)$ au lieu d'être sur l'axe réel positif, ce qui correspond à $\theta_0\approx-120°$ (à $2\pi$ près).
 
 Explication plausible : la chaîne d'excitation et de détection introduit des déphasages, constants sur la largeur du pic (environ 1 Hz) :
 

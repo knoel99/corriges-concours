@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6216d752aacd4ac86bb5d0847dbf0a71c5ecc8c1#diff-f47a97a9b2b3438c5437fcff2939b229860946b2a9c272cb51b185441e43fdb9) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/86e1086bd7a02b3b6a1b7df347b81645e2828f8b#diff-f47a97a9b2b3438c5437fcff2939b229860946b2a9c272cb51b185441e43fdb9) |
 
 ## Présentation du sujet
 
@@ -178,16 +179,19 @@ Le dénominateur comprend **tous les foyers estimés éligibles** sur ce champ, 
 
 ## Références et exemples
 
-- **I.1** · Richard Musgrave, *The Theory of Public Finance* (1959) — Choix du critère selon la fonction de l’intervention.
-- **I.3** · France, rationalisation des choix budgétaires (1968), décret du 22 janvier 1990, LOLF du 1er août 2001 — Passage de la comparaison des projets au suivi des résultats par programme.
-- **II.1** · Arthur C. Pigou, *The Economics of Welfare* (1920) et composante carbone française (2014) — Écart entre coûts privé et social, calcul du gain collectif.
-- **II.2** · John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) — Demande effective, multiplicateur, rôle de l'investissement.
-- **II.2** · Olivier Blanchard et Daniel Leigh, *Growth Forecast Errors and Fiscal Multipliers* (2013) — Écarts entre prévisions et réalisations en Europe.
-- **II.3** · Bruno Crépon, Esther Duflo, Marc Gurgand, Roland Rathelot et Philippe Zamora, *Do Labor Market Policies Have Displacement Effects? Evidence from a Clustered Randomized Experiment* (2013) — Effets directs et déplacements au détriment d’autres demandeurs d’emploi.
-- **III.1** · Amartya Sen, *Development as Freedom* (1999) — Capabilités, libertés réelles.
-- **III.2** · Philippe Warin, *Le non-recours : définition et typologies* (2010, actualisé en 2016) — Choix d’une réponse adaptée à la cause du non-recours.
-- **Introduction et III.2** · DREES, *Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats*, dossier n° 92 (2022) — Estimation du non-recours trimestriel en 2018.
-- **III.3** · Cour des comptes, *Le revenu de solidarité active (RSA)* (2022) — Enquêtes territoriales et proposition à expérimenter.
+| Référence ou exemple | Ce qu’il apporte | Place dans le plan |
+|---|---|---|
+| Richard Musgrave, *The Theory of Public Finance* (1959) | Choix du critère selon la fonction de l’intervention. | I.1 |
+| France, rationalisation des choix budgétaires (1968), décret du 22 janvier 1990, LOLF du 1er août 2001 | Passage de la comparaison des projets au suivi des résultats par programme. | I.3 |
+| Arthur C. Pigou, *The Economics of Welfare* (1920) et composante carbone française (2014) | Écart entre coûts privé et social, calcul du gain collectif. | II.1 |
+| John Maynard Keynes, *Théorie générale de l'emploi, de l'intérêt et de la monnaie* (1936) | Multiplicateur : effet d’une commande publique sur le revenu, réduit par les importations. | II.2 |
+| Olivier Blanchard et Daniel Leigh, *Growth Forecast Errors and Fiscal Multipliers* (2013) | Écarts entre prévisions et réalisations en Europe. | II.2 |
+| Bruno Crépon, Esther Duflo, Marc Gurgand, Roland Rathelot et Philippe Zamora, *Do Labor Market Policies Have Displacement Effects? Evidence from a Clustered Randomized Experiment* (2013) | Effets directs et déplacements au détriment d’autres demandeurs d’emploi. | II.3 |
+| Amartya Sen, *Development as Freedom* (1999) | Capabilités, libertés réelles. | III.1 |
+| Philippe Warin, *Le non-recours : définition et typologies* (2010, actualisé en 2016) | Choix d’une réponse adaptée à la cause du non-recours. | III.2 |
+| DREES, *Mesurer régulièrement le non-recours au RSA et à la prime d’activité : méthode et résultats*, dossier n° 92 (2022) | Estimation du non-recours trimestriel en 2018. | Introduction et III.2 |
+| Constitution, articles 24 et 47-2 (révision du 23 juillet 2008) | Le Parlement évalue les politiques publiques, avec l’assistance de la Cour des comptes. | III.3 |
+| Cour des comptes, *Le revenu de solidarité active (RSA)* (2022) | Enquêtes territoriales et proposition à expérimenter. | III.3 |
 
 ## Introduction et conclusion rédigées
 

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eddce5d1c601b43ab7ba7b569cdddeb603b18212#diff-edf71518d9118947c3617352c89481971e20cf5a3f9654689745835af353d731) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0f6cf45b364592457acffbaee22031af4091f9d4#diff-edf71518d9118947c3617352c89481971e20cf5a3f9654689745835af353d731) |
 
 ## Présentation du sujet
 
@@ -27,9 +28,9 @@ Il faut préparer une décision, pas seulement rendre compte des lectures. Le Ha
 
 Le chef de projet conseille le Haut-Commissaire. Le HCSP peut cadrer des travaux, éclairer l’arbitrage du Premier ministre et organiser une restitution ; il n’est ni une caisse liquidatrice ni le financeur départemental du RSA. La note doit donc désigner, pour chaque action, un responsable en mesure de l’exécuter. Les partenaires sociaux et les responsables des partis politiques sont les interlocuteurs de la concertation, pas les destinataires de fichiers individuels d’allocataires.
 
-Les objets centraux sont le **RSA** et l’**APL**. La prime d’activité intervient pour comprendre l’histoire du RSA et les projets de simplification. Les autres aides au logement interviennent parce que les données disponibles les regroupent souvent avec l’APL. Il ne s’agit pas de réformer l’ensemble de la protection sociale.
+Les objets centraux sont le **RSA** et l’**APL**. La prime d’activité intervient pour comprendre l’histoire du RSA et les projets de simplification. Les autres aides au logement interviennent parce que les données disponibles les regroupent souvent avec l’APL. Le sujet écrit d’ailleurs « les APL » au pluriel, comme le rapport parlementaire du document 5, qui désigne ainsi les trois aides personnelles au logement : annoncer le périmètre retenu et préciser la base de tout chiffrage. Il ne s’agit pas de réformer l’ensemble de la protection sociale.
 
-La commande comporte deux exigences faciles à perdre de vue. D’une part, réduire l’**incidence** ne consiste pas seulement à retrouver des foyers déjà non-recourants : il faut empêcher l’apparition de nouveaux épisodes. D’autre part, la conclusion doit donner au Haut-Commissaire des paroles utilisables et une demande d’accord précise. « Il faudra bien communiquer » ne remplit pas cette fonction.
+La commande comporte deux exigences faciles à perdre de vue. D’une part, réduire l’**incidence** ne consiste pas seulement à retrouver des foyers déjà non-recourants : il faut empêcher l’apparition de nouveaux épisodes. Le mot peut aussi se lire au sens courant de conséquences du non-recours ; raccourcir les épisodes et en limiter les effets pour le ménage répond à cette seconde lecture. D’autre part, la conclusion doit donner au Haut-Commissaire des paroles utilisables et une demande d’accord précise. « Il faudra bien communiquer » ne remplit pas cette fonction.
 
 ## Analyse du dossier
 
@@ -40,7 +41,7 @@ La commande comporte deux exigences faciles à perdre de vue. D’une part, réd
 
 #### Solution
 
-Les cartes indiquent des taux moyens de non-recours de **37 % pour l’ensemble des aides au logement** et de **35 % pour le RSA**. Pour le logement, les valeurs mises en avant sont celles de la Creuse (66 %) et du Cantal (67 %). Pour le RSA, ce sont celles de la Vendée (71 %) et de la Haute-Savoie (72 %). L’article de janvier 2022 ne précise dans cet extrait ni la période observée ni la méthode de reconstitution des éligibles. Ces écarts invitent à enquêter sur les conditions locales d’accès aux droits. Ils ne permettent ni d’isoler l’APL ni de classer les caisses selon leur efficacité.
+Les cartes indiquent des taux moyens de non-recours de **37 % pour l’ensemble des aides au logement** et de **35 % pour le RSA**. Pour le logement, les valeurs mises en avant sont celles de la Creuse (66 %) et du Cantal (67 %). Pour le RSA, ce sont celles de la Vendée (71 %) et de la Haute-Savoie (72 %). L’article de janvier 2022 ne précise dans cet extrait ni la période observée ni la méthode de reconstitution des éligibles. La première carte annonce « 12 millions de foyers allocataires », alors que le bilan du document 7 compte 5,8 millions de ménages allocataires d’une aide au logement, pour 11,5 millions de personnes couvertes : l’unité de l’infographie est incertaine. Ces écarts invitent à enquêter sur les conditions locales d’accès aux droits. Ils ne permettent ni d’isoler l’APL ni de classer les caisses selon leur efficacité.
 
 ### Document 2 — DREES, « Prestations sociales : pour quatre personnes sur dix, le non-recours est principalement lié au manque d’information », avril 2023
 
@@ -49,7 +50,11 @@ Les cartes indiquent des taux moyens de non-recours de **37 % pour l’ensemble 
 
 #### Solution
 
-Près des trois quarts des répondants adultes de France métropolitaine estiment le non-recours élevé. Près de quatre sur dix avancent le manque d’information comme première raison et près d’un sur quatre la complexité des démarches. Cela renseigne sur la **perception publique**, importante pour la réunion, pas sur la fréquence réelle de chaque motif parmi les non-recourants. Les connaissances diffèrent aussi selon les prestations et les publics : connaître le nom du RSA n’implique pas de savoir qu’une baisse de revenu peut en ouvrir le bénéfice.
+Près des trois quarts des répondants adultes de France métropolitaine estiment le non-recours élevé. Près de quatre sur dix avancent le manque d’information comme première raison et près d’un sur quatre la complexité des démarches. Cela renseigne sur la **perception publique**, importante pour la réunion, pas sur la fréquence réelle de chaque motif parmi les non-recourants.
+
+Les deux graphiques des pages 8 et 9 complètent le texte. Le graphique 2 suit les raisons citées de 2016 à 2021 : le manque d’information recule de 56 % à 39 % et la complexité reste proche d’un quart. La crainte de conséquences négatives (contrôle, perte d’autres droits) passe de 8 % à 18 %, la volonté de s’en sortir seul de 12 % à 16 %. Une campagne d’information ne répond donc pas aux motifs qui progressent. Le graphique 1 montre que le jugement dépend du rapport à l’intervention publique : 38 % des personnes aux attentes fortes envers l’État sont tout à fait d’accord avec l’idée d’un non-recours important, contre 17 % de celles aux attentes limitées.
+
+Les connaissances diffèrent aussi selon les prestations et les publics : connaître le nom du RSA n’implique pas de savoir qu’une baisse de revenu peut en ouvrir le bénéfice.
 
 ### Document 3 — DREES, « Les dépenses de protection sociale accélèrent en 2023 en France », mise à jour du 7 mai 2025
 
@@ -58,7 +63,7 @@ Près des trois quarts des répondants adultes de France métropolitaine estimen
 
 #### Solution
 
-En 2023, les prestations de protection sociale atteignent **888 milliards d’euros**, soit 31,5 % du PIB. Leur croissance en valeur passe de 1,7 % en 2022 à 3,8 % en 2023, en deçà de l’inflation de 4,9 %. Les prestations liées au logement progressent de 1,0 % et celles du risque pauvreté et exclusion sociale reculent de 0,1 %. Chacun de ces postes regroupe plusieurs aides. La DREES relève que la dépense de RSA augmente légèrement sous l’effet des revalorisations malgré la baisse du nombre d’allocataires. Une hausse de dépense ne démontre donc pas que les foyers jusque-là privés d’un droit l’ont obtenu.
+En 2023, les prestations de protection sociale atteignent **888 milliards d’euros**, soit 31,5 % du PIB. Leur croissance en valeur passe de 1,7 % en 2022 à 3,8 % en 2023, en deçà de l’inflation de 4,9 %. Les prestations liées au logement progressent de 1,0 % et celles du risque pauvreté et exclusion sociale reculent de 0,1 %. En niveau, le tableau donne 15,7 milliards d’euros pour le logement et 34,9 milliards pour la pauvreté et l’exclusion sociale, soit 1,8 % et 3,9 % des prestations : les deux risques où se rangent l’APL et le RSA pèsent ensemble 5,7 % de la dépense sociale, loin derrière la vieillesse-survie (45,1 %) et la santé (36,4 %). Chacun de ces postes regroupe plusieurs aides. La DREES relève que la dépense de RSA augmente légèrement sous l’effet des revalorisations malgré la baisse du nombre d’allocataires. Une hausse de dépense ne démontre donc pas que les foyers jusque-là privés d’un droit l’ont obtenu.
 
 ### Document 4 — DREES, « Le non-recours aux prestations sociales, mise en perspective et données disponibles », juin 2020
 
@@ -73,6 +78,8 @@ La DREES décrit aussi l’enquête spécifique de la Dares auprès de 15 000 m�
 
 L’enquête explique aussi **pourquoi il faut valider une simulation** : 11 % des bénéficiaires déclarés ne sont pas reconstitués comme éligibles. Ce chiffre n’a pas le même dénominateur que les 11 % de non-recourants ignorant l’existence du RSA. Le champ fiscal incomplet, la non-réponse et le classement des demandes en cours pèsent sur le résultat. Un chantier annoncé dans une publication de 2020 ne vaut pas publication d’un taux pour 2026.
 
+Ce chantier a toutefois abouti, ce que le dossier ne dit pas. En février 2022, la DREES a estimé pour 2018 à 34 % la part des foyers éligibles ne recourant pas au RSA un trimestre donné, soit environ 750 millions d’euros non versés par trimestre ; 20 % n’y recourent pas trois trimestres de suite. Le sujet autorise les connaissances personnelles : ce repère plus récent peut être cité, à condition de le dater et de le distinguer des données du dossier.
+
 ### Document 5 — Assemblée nationale, rapport d’information sur le calcul des aides au logement et les dispositifs anti-fraude de la Cnaf, juillet 2025
 
 > [!INDICATION]
@@ -82,7 +89,7 @@ L’enquête explique aussi **pourquoi il faut valider une simulation** : 11 % d
 
 La réforme poursuivait notamment des objectifs d’équité et d’économies. Or les limites du dispositif de ressources mensuelles ont conduit à utiliser trois bases avec des périodes différentes, contre une précédemment. Le déclaratif et les indus ont augmenté ; le rapport n’établit pas que toute anomalie relève de la fraude. Le contrôle de l’occupation et des revenus conserve sa place, de même que la vérification des obligations du bailleur. La leçon pour l’accès aux droits est précise : **réutiliser une donnée n’est une simplification que si sa période, sa signification et sa procédure de correction sont claires**.
 
-Les 5,87 millions de foyers bénéficiaires en 2023 et les 17 milliards d’euros en 2024 cadrent l’importance des aides personnelles au logement. Ces deux millésimes ne permettent pas de calculer une aide moyenne annuelle cohérente.
+Les 5,87 millions de foyers bénéficiaires en 2023 et les 17 milliards d’euros en 2024 cadrent l’importance des aides personnelles au logement. Le rapport écrit « 5,87 millions de Français, soit 20 % des ménages » : la proportion et le bilan du document 7 (5,8 millions de ménages allocataires, 19,4 % des ménages) montrent qu’il s’agit de foyers, les personnes couvertes étant environ deux fois plus nombreuses. Ces deux millésimes ne permettent pas de calculer une aide moyenne annuelle cohérente.
 
 ### Document 6 — Branche Famille, convention d’objectifs et de gestion 2023-2027, juillet 2023
 
@@ -92,6 +99,8 @@ Les 5,87 millions de foyers bénéficiaires en 2023 et les 17 milliards d’euro
 #### Solution
 
 La convention fournit des appuis opérationnels : délais, qualité de la réponse, démarches proactives, travail social, coopération avec France Services, mutualisation entre caisses et solidarité à la source. Le rapprochement des données de ressources pour le logement, le RSA et la prime d’activité doit faciliter le calcul et le repérage. Mais préremplir une déclaration aide d’abord quelqu’un dont la caisse connaît le dossier. Il faut encore atteindre le foyer sans dossier, vérifier les renseignements absents et garantir un accès humain.
+
+Le sommaire du dossier intitule ce document « Convention d’objectifs et de gestion entre l’Etat et la Cnam 2023-2027 ». C’est une coquille : l’éditeur (Caisse nationale d’allocations familiales), l’adresse caf.fr et le texte renvoient à la branche Famille. Ne pas attribuer le service du RSA ou des aides au logement à l’assurance maladie.
 
 ### Document 7 — Ministère chargé du Logement, « Les aides personnelles au logement, Bilan 2022 », septembre 2023
 
@@ -104,6 +113,8 @@ En 2022, sur **15,4 milliards d’euros** d’aides personnelles au logement, **
 
 Au 30 juin 2022, 2 704 948 des 5 800 241 ménages allocataires d’une aide au logement perçoivent l’APL, soit 46,6 %. Les autres (53,4 %) perçoivent une allocation de logement, sociale ou familiale. Le tableau par revenu situe 90,4 % des ménages qui y figurent dans les deux premiers déciles de revenu déclaré. Ces proportions décrivent les bénéficiaires. Pour mesurer le non-recours, il manque les éligibles sans prestation.
 
+Le bilan renseigne aussi sur les publics. Près de 30 % des ménages allocataires ont un responsable de dossier salarié ou travailleur indépendant, et l’aide s’éteint autour d’un SMIC pour une personne seule. Des travailleurs modestes sont donc concernés, ce qui justifie d’associer les partenaires sociaux au repérage.
+
 La note de zonage montre que le territoire pertinent pour le calcul de l’aide n’est pas nécessairement le département ; elle situe par exemple la Corse en zone II. Il faut intégrer le zonage approprié dans une simulation de droits.
 
 ### Document 8 — Anne Chemin, « Le “cancer” de l’assistanat : origine d’un préjugé », 27 octobre 2017
@@ -113,7 +124,7 @@ La note de zonage montre que le territoire pertinent pour le calcul de l’aide 
 
 #### Solution
 
-L’article analyse le passage de la notion d’assistance au soupçon de passivité ou de ruse. Le rapprochement avec la non-demande est utile : obtenir une somme n’est pas le seul enjeu pour quelqu’un qui redoute d’être identifié comme allocataire. L’article éclaire un mécanisme et la sensibilité politique de la réunion ; il n’en mesure pas l’effet causal. Le registre approprié est celui des règles communes, des droits et de la confidentialité, non celui des pauvres plus ou moins méritants.
+L’article analyse le passage de la notion d’assistance au soupçon de passivité ou de ruse. Le rapprochement avec la non-demande est utile : obtenir une somme n’est pas le seul enjeu pour quelqu’un qui redoute d’être identifié comme allocataire. L’article éclaire un mécanisme et la sensibilité politique de la réunion ; il n’en mesure pas l’effet causal. Il cite une enquête de mars 2017 selon laquelle 71 % des Français tiennent la lutte contre l’« assistanat » pour une priorité. À rapprocher du document 2 : en 2021, près des trois quarts des répondants jugent le non-recours élevé. La réunion devra tenir ensemble ces deux attentes. Le registre approprié est celui des règles communes, des droits et de la confidentialité, non celui des pauvres plus ou moins méritants.
 
 ### Document 9 — Paris Habitat, communiqué sur « Vos droits en direct », 22 mai 2025
 
@@ -200,9 +211,9 @@ Le dossier gagne à être confronté par décision à prendre. Un plan « RSA, p
 
 #### Solution
 
-- **I.1 — Partir des fonctions des prestations.** Pour le RSA, le défaut de paiement atteint le revenu immédiatement disponible et peut distendre le lien avec l’accompagnement. Pour l’APL, il augmente la charge nette de logement. Le budget national des aides au logement décrit l’importance de cette protection, pas son effectivité pour chaque éligible. L’estimation du RSA de 2010 fournit une preuve historique que l’écart peut être important, non sa valeur actuelle.
+- **I.1 — Partir des fonctions des prestations.** Pour le RSA, le défaut de paiement atteint le revenu immédiatement disponible et peut distendre le lien avec l’accompagnement. Pour l’APL, il augmente la charge nette de logement. Le budget national des aides au logement décrit l’importance de cette protection, pas son effectivité pour chaque éligible. L’estimation du RSA de 2010 fournit une preuve historique que l’écart peut être important, non sa valeur actuelle ; l’estimation de la DREES pour 2018, extérieure au dossier, donne un ordre de grandeur plus récent.
 - **I.2 — Apparier chaque obstacle à une réponse.** La non-connaissance appelle une information sur l’existence de l’aide. Pour prévenir la non-demande, proposer une simulation personnalisée et une démarche courte en respectant le choix de l’intéressé. La non-proposition appelle la formation et l’organisation des services ; la non-réception, une vérification du traitement et du paiement. Une personne peut connaître le RSA tout en s’en croyant exclue. Un dossier complet peut rester sans effet si personne n’en suit l’instruction. Une même campagne de communication ne résout pas les deux problèmes.
-- **I.3 — Exposer les enjeux sans promettre des gains fictifs.** Le ménage supporte la privation de revenu ; des tiers peuvent supporter des impayés ou des dépenses d’urgence. Il s’agit de coûts possibles à documenter, non d’une économie budgétaire immédiatement récupérable. À cette question d’efficacité s’ajoute une question d’égalité devant les droits. La stigmatisation de l’assistance peut miner la confiance, y compris chez des personnes qui travaillent et dont les ressources sont faibles.
+- **I.3 — Exposer les enjeux sans promettre des gains fictifs.** Le ménage supporte la privation de revenu ; des tiers peuvent supporter des impayés ou des dépenses d’urgence. Il s’agit de coûts possibles à documenter, non d’une économie budgétaire immédiatement récupérable. À cette question d’efficacité s’ajoute une question d’égalité devant les droits. La stigmatisation de l’assistance peut miner la confiance, y compris chez des personnes qui travaillent et dont les ressources sont faibles. Vérifier que les quatre adjectifs de la commande sont couverts : économique (accès à l’emploi, impayés reportés sur des tiers), financier (droits non versés, poids limité des deux risques dans la dépense sociale), politique (soupçon d’assistanat et attente d’accès aux droits), social (privation de revenu, inégalité d’accès).
 - *Transition :* les fichiers administratifs voient bien les prestations versées. Ils voient beaucoup moins bien les foyers qui n’ont jamais demandé ; or c’est précisément leur nombre qui manque pour apprécier l’effectivité.
 
 > [!METHODE]
@@ -251,6 +262,8 @@ Le dossier gagne à être confronté par décision à prendre. Un plan « RSA, p
 - Avec **0,5 %** de versements supplémentaires, le surcoût annuel hors gestion serait de 49,5 M€ pour le RSA et de 34 M€ pour l’APL, soit **83,5 M€**.
 - À **1 %**, il atteindrait 99 M€ pour le RSA et 68 M€ pour l’APL, soit **167 M€**.
 - À **2 %**, il atteindrait 198 M€ pour le RSA et 136 M€ pour l’APL, soit **334 M€**.
+
+Le périmètre change le résultat. Si l’on retient les trois aides personnelles au logement (15 400 M€), comme le rapport parlementaire et les estimations de non-recours du dossier, le surcoût logement à 1 % passe de 68 à 154 M€ et le total de 167 à **253 M€**. Pour situer l’hypothèse : 99 M€ représentent environ 3 % des quelque 3 milliards d’euros de RSA non versés par an d’après l’estimation de la DREES pour 2018 (quatre trimestres à 750 M€).
 
 Les pourcentages sont des hypothèses de calcul. Pour prévoir la dépense des territoires pilotes, il faudra estimer les paiements supplémentaires par rapport à la situation de référence, puis ajouter les frais de mise en œuvre propres à ces territoires.
 

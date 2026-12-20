@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/68e84e76e8bb52670269613a4683427525596693#diff-528d5f7ef820391fe976d3dc0c2e6f94f8162861bbf75c63c681101afcc1801d) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c1737d72fd2b07d1e80a82c649cf410676cb329b#diff-528d5f7ef820391fe976d3dc0c2e6f94f8162861bbf75c63c681101afcc1801d) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@
 
 **« Sois sage, Ô ma violence. »**
 
-L’énoncé valorise le plan, l’exposition et la correction de la langue. Aucun document, aucune calculatrice ni aucun matériel électronique ne sont autorisés. Il n’y a pas de longueur imposée. Le plan proposé ici est une possibilité. Dans la copie, les transitions rendent la progression sensible sans titres ni numérotation.
+L’énoncé valorise le plan, l’exposition et la correction de la langue. Aucun document, aucune calculatrice ni aucun matériel électronique ne sont autorisés. Il n’y a pas de longueur imposée. La difficulté tient à la forme de l’énoncé : une phrase à l’impératif, sans question posée, dont il faut tirer soi-même le problème. Le plan proposé ici est une possibilité. Dans la copie, les transitions rendent la progression sensible sans titres ni numérotation.
 
 **Gestion du temps** — Sur les quatre heures, on peut réserver 30 minutes à l’analyse de la formule, 30 minutes à la construction du raisonnement et au choix des exemples, 2 h 45 à la rédaction et 15 minutes à la relecture. Au brouillon, écrire en regard de chaque exemple la difficulté qu’il permet de résoudre. Si deux exemples font le même travail, garder le plus précis.
 
@@ -129,11 +130,12 @@ La progression suit ce qui arrive à la parole adressée à soi. Elle suspend un
 | Référence ou exemple | Détail à exploiter | Place dans le raisonnement |
 |---|---|---|
 | Charles Baudelaire, « Recueillement », *Les Fleurs du mal*, édition posthume de 1868, vers 1 et 8 | Le poète demande à sa douleur de se calmer puis de lui donner la main. | Introduction et conclusion |
-| Une dispute entre amis | Une confidence permettrait de priver l’autre de toute réplique. Que devient la dispute si j’accepte de l’écouter ? | I.1, I.2, II.1 et III.4 |
+| Une dispute entre amis | Une confidence permettrait de priver l’autre de toute réplique. Que devient la dispute si j’accepte de l’écouter ? | I.1 à I.3, II.1 et III.4 |
 | Sénèque, *De la colère*, livre II, chapitres 1 à 4 et 29, Ier siècle apr. J.-C. | Entre l’impression d’avoir subi une offense et le jugement qui autorise la vengeance, il y a place pour l’examen. | I.3 |
 | Homère, *Odyssée*, chant XX, début du chant | Ulysse rappelle à son cœur l’épisode du Cyclope. Sa patience laisse subsister sa volonté de vengeance. | I.4 et III.3 |
 | Friedrich Nietzsche, *La Généalogie de la morale*, 1887, deuxième dissertation, paragraphes 16 à 18 | La cruauté peut se retourner contre celui qui l’exerce et contribuer à former sa vie intérieure. | II.2 |
 | Jean-Jacques Rousseau, *Les Confessions*, première partie, publiée en 1782, livres I et II | Du peigne de Bossey au ruban de Turin, le récit fait passer Jean-Jacques de la place de l’accusé à celle de l’accusateur. | II.3, II.4 et III.1 |
+| Une agression que j’interromps | La contrainte qui protège la victime peut tourner à la punition de l’agresseur. La révolte qui m’a fait intervenir peut aussi m’arrêter. | III.2 |
 | Homère, *Iliade*, chant XXIV, rencontre sous la tente d’Achille | La colère survit aux larmes. Achille laisse Priam préciser le temps qu’il lui faut pour honorer Hector. | III.3 et conclusion |
 
 ## Introduction et conclusion rédigées

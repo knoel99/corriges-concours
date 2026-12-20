@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6b4ab99569c0be3c1a2458a165614309916a8dd9#diff-22d403cfcd6d99bb11f320590b82eba496fa53fe3420dfb4146e4c0bdcc9df5d) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@
 - **Partie 1 — Ondes de surface (Q1 à Q25).** Un cylindre flotte à moitié immergé dans un canal. On établit la pulsation de ses oscillations verticales (analyse dimensionnelle, puis poussée d'Archimède), on exploite un enregistrement $Y(t)$, on montre que la traînée n'explique pas l'amortissement, puis on l'attribue au rayonnement d'ondes de surface : chronophotographie, relation de dispersion $\omega^2 = gk\tanh(kH)$, bilan d'énergie et facteur de qualité.
 - **Partie 2 — Ondes internes (Q26 à Q42).** Dans une eau linéairement stratifiée, un cylindre oscille entre deux eaux. Les équations linéarisées donnent la relation de dispersion $\omega^2(k_x^2+k_y^2) = \alpha^2k_x^2$, d'où des vitesses de phase et de groupe orthogonales ; on interprète une croix de Saint-André, puis on étudie la réflexion sur une paroi verticale et sur une pente critique.
 
-Valeurs usuelles non fournies par l'énoncé : $g \approx 9{,}8\ \text{m}\cdot\text{s}^{-2}$ et $\rho = 1{,}0\times10^3\ \text{kg}\cdot\text{m}^{-3}$ pour l'eau. Les figures 2, 3 et 5 ne figurent pas dans le texte extrait de l'énoncé : elles ont été lues sur le PDF du sujet, et les valeurs graphiques sont des estimations dont la précision est indiquée. Les schémas demandés sont donnés sous forme de tracés textuels.
+Valeurs usuelles non fournies par l'énoncé : $g \approx 9{,}8\ \text{m}\cdot\text{s}^{-2}$ et $\rho = 1{,}0\times10^3\ \text{kg}\cdot\text{m}^{-3}$ pour l'eau. Les valeurs lues sur les figures 2, 3 et 5 de l'énoncé sont des estimations, dont la précision est indiquée. Les schémas demandés sont donnés sous forme de tracés textuels.
 
 ## Partie 1 — Ondes de surface
 
@@ -223,7 +224,7 @@ en accord avec $f_{\text{exp}}$ (Q6).
 
 On procède de même le long d'une horizontale, c'est-à-dire à un instant donné : la distance entre deux bandes consécutives de même teinte, du même côté du flotteur, est la longueur d'onde. On prolonge au besoin les bandes, qui sont rectilignes. L'échelle des longueurs est fournie par la largeur de la trace du flotteur, égale à $D = 15$ cm, puisque la ligne de pixels passe presque par l'axe du cylindre au repos.
 
-Cette distance vaut environ 4 à 5 fois la largeur de la trace, d'où, à 0,1 m près (lecture sur le PDF) :
+Cette distance vaut environ 4 à 5 fois la largeur de la trace, d'où, à 0,1 m près :
 
 $$\boxed{\lambda_{\text{exp}} \approx 0{,}65\ \text{m}}$$
 
@@ -247,27 +248,26 @@ Contrôle par la pente des lignes obliques : une crête franchit les quelque 0,6
 $\omega(k) = \sqrt{gk\tanh(kH)}$ est croissante et concave.
 
 - **Quand $k \to 0$** ($kH \ll 1$) : $\tanh(kH) \approx kH$, donc $\omega \approx k\sqrt{gH}$. La courbe part de l'origine avec la tangente $\omega = k\sqrt{gH}$.
-- **Quand $k \to \infty$** ($kH \gg 1$) : $\tanh(kH) \to 1$, donc $\omega \approx \sqrt{gk}$. C'est une branche en racine carrée, sans asymptote oblique, puisque $\omega/k \to 0$.
+- **Quand $k \to \infty$** ($kH \gg 1$) : $\tanh(kH) \to 1$, donc $\omega \approx \sqrt{gk}$. C'est une branche en racine carrée : $\omega$ croît sans borne, de plus en plus lentement, sans asymptote horizontale ni oblique, puisque $\omega/k \to 0$.
 - Comme $\tanh x < x$ et $\tanh x < 1$, la courbe reste sous sa tangente à l'origine et sous la courbe $\sqrt{gk}$. Le changement de régime a lieu pour $kH \sim 1$.
 
 ```text
   ω
-  ^             tangente à l'origine : ω = k √(gH)
-  |            /
-  |           /
-  |          /                         ω ≈ √(g k)  (kH >> 1)
-  |         /                  . . . . . . . . . . . .
-  |        /           . . . .
-  |       /       . . .
-  |      /    . .
-  |     /  . .          courbe ω(k)
-  |    / .
+  ^            /  tangente à l'origine : ω = k √(gH)
+  |           /               . . .   ω ≈ √(g k)  (kH >> 1)
+  |          /            . .
+  |         /         . .
+  |        /      . .
+  |       /   . .
+  |      /  .            courbe ω(k)
+  |     / .
+  |    /.
   |   /.
   |  /.
   | /.
   |/.
   +------------------------------------------------------> k
-  0       k ~ 1/H
+  0    k ~ 1/H
 ```
 
 ### Q17
@@ -296,7 +296,7 @@ $$\boxed{c = \sqrt{gH}}$$
 
 Numériquement, $gH \approx 1{,}96\ \text{m}^2\cdot\text{s}^{-2}$, d'où $c \approx 1{,}4\ \text{m}\cdot\text{s}^{-1}$. L'écart avec $c_{\text{exp}} \approx 1{,}3\ \text{m}\cdot\text{s}^{-1}$ est d'environ 7 %, inférieur à l'incertitude de lecture (environ 15 %) : **les deux valeurs sont compatibles.**
 
-Remarque : avec $\lambda_{\text{exp}} \approx 0{,}65$ m, le produit $kH = 2\pi H/\lambda_{\text{exp}}$ vaut environ 1,9, et la condition $kH \ll 1$ n'est que grossièrement remplie. À cette longueur d'onde, la relation (1) complète donnerait $\sqrt{(g/k)\tanh(kH)} \approx 1{,}0\ \text{m}\cdot\text{s}^{-1}$. L'accord avec $\sqrt{gH}$ est donc un accord d'ordre de grandeur, et le modèle d'eau peu profonde adopté par l'énoncé pour la suite reste une approximation.
+Remarque : avec $\lambda_{\text{exp}} \approx 0{,}65$ m, le produit $kH = 2\pi H/\lambda_{\text{exp}}$ vaut environ 1,9 : la condition $kH \ll 1$ n'est pas remplie. À cette longueur d'onde, la relation (1) complète donnerait $\sqrt{(g/k)\tanh(kH)} \approx 1{,}0\ \text{m}\cdot\text{s}^{-1}$. L'accord avec $\sqrt{gH}$ n'est donc qu'un accord d'ordre de grandeur, et le modèle d'eau peu profonde, que l'énoncé adopte pour la suite, est une approximation grossière.
 
 ### Q20
 
@@ -480,10 +480,10 @@ $\vec u$ fait avec $(Ox)$ l'angle $\theta = \arctan(1/2)$, environ 27°, vers la
    y
    ^
 λy +         \         \         \
-   |\         \         \         \
-   | \         \         \         \
-   |  \         \         \         \
-   |   \         \         \         \
+   |\         \         \         \                .-> u
+   | \         \         \         \           .-'
+   |  \         \         \         \      .-'
+   |   \         \         \         \ .-'
    |    \         \         \         \
    |     \         \         \         \
    |      \         \         \         \
@@ -493,7 +493,7 @@ $\vec u$ fait avec $(Ox)$ l'angle $\theta = \arctan(1/2)$, environ 27°, vers la
    0         λx        2λx       3λx       4λx
 ```
 
-Les traits sont des plans d'égale phase (par exemple des crêtes), de pente $-2$, donc perpendiculaires à $\vec u$, qui pointe vers le haut et la droite.
+Les traits sont des plans d'égale phase (par exemple des crêtes), de pente $-2$, donc perpendiculaires à $\vec u$ (flèche), qui pointe vers le haut et la droite.
 
 - $\lambda_x$ est la distance entre deux plans consécutifs mesurée le long de $(Ox)$ : à $y$ et $t$ fixés, le champ est périodique en $x$, de période $2\pi/k_x$.
 - $\lambda_y$ s'obtient de même le long de $(Oy)$.

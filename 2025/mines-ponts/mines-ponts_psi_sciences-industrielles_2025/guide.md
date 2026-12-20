@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0937e5c0c4bed877aa9fb66566ec9b6ec91dfdfa#diff-74ff3958613b26e2ea347d3ad7a6256d487d9822d3e8b50f98df7b14065de818) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ddc64a9ece96e61cf13db56131811aa0f1d30318#diff-74ff3958613b26e2ea347d3ad7a6256d487d9822d3e8b50f98df7b14065de818) |
 
 ## Présentation du sujet
 
@@ -128,7 +129,7 @@ $$
 \end{array}
 $$
 
-L'arrêt de 4 vaut dans la position dessinée. Au cours d'une rotation finie, $E$ change de hauteur par rapport à $C$.
+L'arrêt de 4 vaut dans la position dessinée. Au cours d'une rotation finie, $E$ change de hauteur par rapport à $C$. Le point $E$ étant à droite de $C$, on a $g>0$. Avec $v'=g$, il vient $g''=-g<0$ : la projection $g$ est maximale dans cette position. L'abscisse $\lambda_4=x_E-g$ n'augmente donc qu'au second ordre, alors que 2 recule au premier ordre.
 
 ### Q6
 > [!INDICATION]

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/38d4ecb81a1bca4af525947dd16a7e72ddc46bb6#diff-b546efb214fe32c173d73d06546d41bd96f6a8baf9eac8742d9d2ecf894254b4) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0c489d858d4c00e57494850a0a37e258caabdd2a#diff-b546efb214fe32c173d73d06546d41bd96f6a8baf9eac8742d9d2ecf894254b4) |
 
 ## Présentation du sujet
 
@@ -33,7 +34,7 @@ L’interpolation d’Hermite permet d’imposer en un même point la valeur de 
 
 #### Solution
 
-**1a.** Soient $c_1<\cdots<c_m$ les points d’annulation retenus pour $h$. Les ordres $k_i$ ont pour somme $N+1$. Considérons un nœud $c_i$ tel que $k_i\ge 2$. En ce point, les dérivées de $h'$ d’ordres $0$ à $k_i-2$ s’annulent. De plus, le théorème de Rolle donne un zéro de $h'$ dans chaque intervalle ouvert $]c_i,c_{i+1}[$. Ces nouveaux points sont distincts entre eux et des $c_i$. Il y en a $m-1$, alors que les nœuds anciens fournissent ensemble $N+1-m$ annulations. Si $m=1$, les annulations viennent toutes du nœud unique. L’ordre total ainsi obtenu est
+**1a.** Soient $c_1<\cdots<c_m$ les points d’annulation retenus pour $h$. Les ordres $k_i$ ont pour somme $N+1$. Considérons un nœud $c_i$ tel que $k_i\ge 2$. En ce point, les dérivées de $h'$ d’ordres $0$ à $k_i-2$ s’annulent. De plus, comme $h(c_i)=h(c_{i+1})=0$, le théorème de Rolle donne un zéro de $h'$ dans chaque intervalle ouvert $]c_i,c_{i+1}[$. Ces nouveaux points sont distincts entre eux et des $c_i$. Il y en a $m-1$, alors que les nœuds anciens fournissent ensemble $N+1-m$ annulations. Si $m=1$, les annulations viennent toutes du nœud unique. L’ordre total ainsi obtenu est
 
 $$\sum_{i=1}^m(k_i-1)+(m-1)=N.$$
 
@@ -41,7 +42,7 @@ $$\sum_{i=1}^m(k_i-1)+(m-1)=N.$$
 
 **1b.** On applique 1a successivement à $h$ puis à ses dérivées jusqu’à $h^{(N-1)}$. On obtient pour $h^{(N)}$ une annulation d’ordre un. Il existe donc $c\in[a,b]$ tel que
 
-$$\boxed{h^{(N)}(c)=0}$$
+$$\boxed{h^{(N)}(c)=0.}$$
 
 > [!PIEGE]
 > L’ordre du sujet compte des annulations garanties. Il n’impose aucune condition de non-annulation à la dérivée suivante. La fonction nulle satisfait donc la définition pour tout ordre.
@@ -91,7 +92,7 @@ Si $P$ est constant non nul, l’espace de départ est réduit à zéro et la fa
 
 $$g(x)=\int_{t_i}^x\frac{(x-u)^{k_i-1}}{(k_i-1)!}\,g^{(k_i)}(u)\,du.$$
 
-Pour $x\ne t_i$, posons $u=t_iv+x(1-v)$. Les bornes en $v$ sont alors $1$ et $0$, dans cet ordre. Il donne $x-u=v(x-t_i)$ et $du=-(x-t_i)\,dv$. L’inversion des bornes absorbe le signe moins. Ce calcul fonctionne de part et d’autre de $t_i$ car l’intégrale de départ est orientée. On obtient, avec égalité aussi en $x=t_i$,
+Pour $x\ne t_i$, posons $u=t_iv+x(1-v)$. Les bornes en $v$ sont alors $1$ et $0$, dans cet ordre. Ce changement de variable donne $x-u=v(x-t_i)$ et $du=-(x-t_i)\,dv$. L’inversion des bornes absorbe le signe moins. Ce calcul fonctionne de part et d’autre de $t_i$ car l’intégrale de départ est orientée. On obtient, avec égalité aussi en $x=t_i$,
 
 $$\boxed{g(x)=(x-t_i)^{k_i}\int_0^1\frac{v^{k_i-1}}{(k_i-1)!}\,g^{(k_i)}(t_iv+x(1-v))\,dv.}$$
 
@@ -473,7 +474,7 @@ Posons $(\lambda)_0=1$ et $(\lambda)_k=\lambda(\lambda+1)\cdots(\lambda+k-1)$ po
 
 $$(1-u)^{-\lambda}=\sum_{k=0}^\infty\frac{(\lambda)_k}{k!}u^k.$$
 
-Prenons $u=2xr-r^2$. Par exemple, pour $|r|\le 1/4$, la quantité $2|x||r|+|r|^2$ est majorée par $9/16$. Après développement de chaque puissance de $u$, la somme des valeurs absolues des termes est majorée par la série précédente évaluée en $2|x||r|+|r|^2$. On peut donc regrouper les termes par puissances de $r$. **La fonction $r\mapsto F_\lambda(x,r)$ est développable en série entière au voisinage de zéro.**
+Prenons $u=2xr-r^2$. Par exemple, pour $|r|\le 1/4$, la quantité $2|x||r|+|r|^2$ est majorée par $9/16$. Après développement de chaque puissance de $u$, la somme des valeurs absolues des termes est majorée par la série précédente évaluée en $2|x||r|+|r|^2$. La famille de ces termes est donc sommable et le théorème de sommation par paquets permet de les regrouper par puissances de $r$. **La fonction $r\mapsto F_\lambda(x,r)$ est développable en série entière au voisinage de zéro.**
 
 > [!PIEGE]
 > La régularité de Q14, même à tout ordre, ne garantit pas qu’une fonction coïncide avec la somme de sa série de Taylor. Le développement binomial fournit ici cette égalité.
@@ -619,7 +620,7 @@ Ainsi $A_n$ est orthogonal à tout polynôme de degré inférieur à $n$. Les de
 
 La positivité demandée se teste sur toutes les familles finies de points de la sphère. Les Q18 et Q19 donnent deux façons de produire des matrices qui satisfont ce test.
 
-**Rappel de cours.** Soit $M$ la matrice des produits scalaires de vecteurs $v_1,\ldots,v_k$. Pour une colonne $z$ de coordonnées $z_i$, sa forme quadratique s’écrit
+**Résultat classique, à redémontrer si on l’utilise.** Soit $M$ la matrice des produits scalaires de vecteurs $v_1,\ldots,v_k$. Pour une colonne $z$ de coordonnées $z_i$, sa forme quadratique s’écrit
 
 $$z^TMz=\left\|\sum_{i=1}^k z_iv_i\right\|^2.$$
 
@@ -747,7 +748,7 @@ Ce poids continu s’annule aux deux extrémités mais reste strictement positif
 
 **Conductivité des facteurs.** Pour tout $r\in{]-1,1[}$, le polynôme $X-r$ est $N$-conductif. En effet, l’interpolant $H(f,X-r)$ est la constante $f(r)\ge 0$. Pour une famille de $k$ points, notons $\mathbf 1$ la colonne de taille $k$ dont chaque composante vaut un. La matrice obtenue est $f(r)\mathbf 1\mathbf 1^T$, positive par 18a.
 
-**Ordre des facteurs.** Les racines sont numérotées par ordre décroissant. Les produits $P_j$ pour lesquels nous connaissons le type positif rassemblent les plus petites racines. On commence donc avec $P_{n-1}=X-r_n$, qui est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
+**Ordre des facteurs.** Les racines sont numérotées par ordre décroissant. Les produits $P_j$ pour lesquels nous connaissons le type positif rassemblent les plus petites racines. On commence donc avec $P_{n-1}=X-r_n$, qui est $N$-conductif. Soit $1\le j\le n-1$ tel que $P_j$ soit $N$-conductif. Son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
 
 $$P_{j-1}=P_j\cdot(X-r_j)$$
 

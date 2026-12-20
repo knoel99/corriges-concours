@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6b4ab99569c0be3c1a2458a165614309916a8dd9#diff-7c718afe93bfab73314898452837411b0560992b19a7005a79c6782e70182b81) |
 
 ## Présentation du sujet
 
@@ -30,7 +31,7 @@
 
 **Données.** $D = 15$ cm, $L = 15$ cm, $H = 20$ cm. L'énoncé ne fournit ni $g$ ni la masse volumique de l'eau : on prend $g \approx 9{,}8\ \text{m}\cdot\text{s}^{-2}$ et $\rho = 1{,}0\times10^3\ \text{kg}\cdot\text{m}^{-3}$.
 
-**Limite de la source.** Les figures 2, 3 et 5 ne figurent pas dans le texte extrait de l'énoncé : elles ont été lues sur le PDF du sujet. Les valeurs graphiques sont des estimations, dont la précision est indiquée. Les schémas sont donnés sous forme de tracés textuels.
+**Lectures graphiques.** Les valeurs lues sur les figures 2, 3 et 5 de l'énoncé sont des estimations, dont la précision est indiquée. Les schémas sont donnés sous forme de tracés textuels.
 
 **Mode d'emploi.** Chercher chaque question seul, ouvrir une indication en cas de blocage, réessayer, puis seulement lire la solution.
 
@@ -219,7 +220,7 @@ $$\boxed{Q \approx 2{,}5}$$
 > Deux estimations rapides de $Q$ : le décrément logarithmique ($Q \approx \pi/\delta$) et le « nombre d'oscillations visibles » (l'amplitude est divisée par environ 23 en $Q$ pseudo-périodes). Utiliser des extremums éloignés améliore la précision, tant que les petites amplitudes restent lisibles au-dessus du bruit.
 
 > [!PIEGE]
-> Mesurer l'amplitude depuis le minimum précédent (crête à crête) ou prendre comme référence une valeur autre que la position d'équilibre fausse le décrément. Les extremums se repèrent par rapport à $Y_0 = 0$.
+> Prendre comme référence une valeur autre que la position d'équilibre (par exemple le palier initial), ou comparer un écart crête à crête à une amplitude simple, fausse le décrément. Les extremums se repèrent par rapport à $Y_0 = 0$.
 
 > [!JURY]
 > L'énoncé demande de préciser la méthode adoptée pour estimer $Q$ : une valeur seule, sans la relation utilisée ni les points lus, ne répond pas à la consigne.
@@ -378,7 +379,7 @@ en accord avec $f_{\text{exp}}$ (Q6).
 
 On procède de même le long d'une horizontale, c'est-à-dire à un instant donné : la distance entre deux bandes consécutives de même teinte, du même côté du flotteur, est la longueur d'onde. On prolonge au besoin les bandes, qui sont rectilignes. L'échelle des longueurs est fournie par la largeur de la trace du flotteur, égale à $D = 15$ cm, puisque la ligne de pixels passe presque par l'axe du cylindre au repos.
 
-Cette distance vaut environ 4 à 5 fois la largeur de la trace, d'où, à 0,1 m près (lecture sur le PDF) :
+Cette distance vaut environ 4 à 5 fois la largeur de la trace, d'où, à 0,1 m près :
 
 $$\boxed{\lambda_{\text{exp}} \approx 0{,}65\ \text{m}}$$
 
@@ -414,27 +415,26 @@ Contrôle par la pente des lignes obliques : une crête franchit les quelque 0,6
 $\omega(k) = \sqrt{gk\tanh(kH)}$ est croissante et concave.
 
 - **Quand $k \to 0$** ($kH \ll 1$) : $\tanh(kH) \approx kH$, donc $\omega \approx k\sqrt{gH}$. La courbe part de l'origine avec la tangente $\omega = k\sqrt{gH}$.
-- **Quand $k \to \infty$** ($kH \gg 1$) : $\tanh(kH) \to 1$, donc $\omega \approx \sqrt{gk}$. C'est une branche en racine carrée, sans asymptote oblique, puisque $\omega/k \to 0$.
+- **Quand $k \to \infty$** ($kH \gg 1$) : $\tanh(kH) \to 1$, donc $\omega \approx \sqrt{gk}$. C'est une branche en racine carrée : $\omega$ croît sans borne, de plus en plus lentement, sans asymptote horizontale ni oblique, puisque $\omega/k \to 0$.
 - Comme $\tanh x < x$ et $\tanh x < 1$, la courbe reste sous sa tangente à l'origine et sous la courbe $\sqrt{gk}$. Le changement de régime a lieu pour $kH \sim 1$.
 
 ```text
   ω
-  ^             tangente à l'origine : ω = k √(gH)
-  |            /
-  |           /
-  |          /                         ω ≈ √(g k)  (kH >> 1)
-  |         /                  . . . . . . . . . . . .
-  |        /           . . . .
-  |       /       . . .
-  |      /    . .
-  |     /  . .          courbe ω(k)
-  |    / .
+  ^            /  tangente à l'origine : ω = k √(gH)
+  |           /               . . .   ω ≈ √(g k)  (kH >> 1)
+  |          /            . .
+  |         /         . .
+  |        /      . .
+  |       /   . .
+  |      /  .            courbe ω(k)
+  |     / .
+  |    /.
   |   /.
   |  /.
   | /.
   |/.
   +------------------------------------------------------> k
-  0       k ~ 1/H
+  0    k ~ 1/H
 ```
 
 Remarque : dans le cas général, les vitesses de phase et de groupe valent
@@ -492,7 +492,7 @@ $$\boxed{c = \sqrt{gH}}$$
 
 Numériquement, $gH \approx 1{,}96\ \text{m}^2\cdot\text{s}^{-2}$, d'où $c \approx 1{,}4\ \text{m}\cdot\text{s}^{-1}$. L'écart avec $c_{\text{exp}} \approx 1{,}3\ \text{m}\cdot\text{s}^{-1}$ est d'environ 7 %, inférieur à l'incertitude de lecture (environ 15 %) : **les deux valeurs sont compatibles.**
 
-Remarque : avec $\lambda_{\text{exp}} \approx 0{,}65$ m, le produit $kH = 2\pi H/\lambda_{\text{exp}}$ vaut environ 1,9, et la condition $kH \ll 1$ n'est que grossièrement remplie. À cette longueur d'onde, la relation (1) complète donnerait $\sqrt{(g/k)\tanh(kH)} \approx 1{,}0\ \text{m}\cdot\text{s}^{-1}$. L'accord avec $\sqrt{gH}$ est donc un accord d'ordre de grandeur, et le modèle d'eau peu profonde adopté par l'énoncé pour la suite reste une approximation.
+Remarque : avec $\lambda_{\text{exp}} \approx 0{,}65$ m, le produit $kH = 2\pi H/\lambda_{\text{exp}}$ vaut environ 1,9 : la condition $kH \ll 1$ n'est pas remplie. À cette longueur d'onde, la relation (1) complète donnerait $\sqrt{(g/k)\tanh(kH)} \approx 1{,}0\ \text{m}\cdot\text{s}^{-1}$. L'accord avec $\sqrt{gH}$ n'est donc qu'un accord d'ordre de grandeur, et le modèle d'eau peu profonde, que l'énoncé adopte pour la suite, est une approximation grossière.
 
 > [!PIEGE]
 > Conclure à la compatibilité sans vérifier l'hypothèse qui fonde le calcul. Ici, $kH \approx 1{,}9$. Autre contrôle : en eau profonde, $\omega^2 = gk$ donnerait à 2 Hz une longueur d'onde $gT^2/(2\pi) \approx 0{,}39$ m ; l'écart avec la lecture de la figure 3 rappelle que ces valeurs ne sont cohérentes qu'en ordre de grandeur.
@@ -763,10 +763,10 @@ $\vec u$ fait avec $(Ox)$ l'angle $\theta = \arctan(1/2)$, environ 27°, vers la
    y
    ^
 λy +         \         \         \
-   |\         \         \         \
-   | \         \         \         \
-   |  \         \         \         \
-   |   \         \         \         \
+   |\         \         \         \                .-> u
+   | \         \         \         \           .-'
+   |  \         \         \         \      .-'
+   |   \         \         \         \ .-'
    |    \         \         \         \
    |     \         \         \         \
    |      \         \         \         \
@@ -776,7 +776,7 @@ $\vec u$ fait avec $(Ox)$ l'angle $\theta = \arctan(1/2)$, environ 27°, vers la
    0         λx        2λx       3λx       4λx
 ```
 
-Les traits sont des plans d'égale phase (par exemple des crêtes), de pente $-2$, donc perpendiculaires à $\vec u$, qui pointe vers le haut et la droite.
+Les traits sont des plans d'égale phase (par exemple des crêtes), de pente $-2$, donc perpendiculaires à $\vec u$ (flèche), qui pointe vers le haut et la droite.
 
 - $\lambda_x$ est la distance entre deux plans consécutifs mesurée le long de $(Ox)$ : à $y$ et $t$ fixés, le champ est périodique en $x$, de période $2\pi/k_x$.
 - $\lambda_y$ s'obtient de même le long de $(Oy)$.

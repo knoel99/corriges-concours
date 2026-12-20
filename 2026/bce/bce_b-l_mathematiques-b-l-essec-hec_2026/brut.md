@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d6c95b1f39d0140f60256f056cb9406171a8f7a2#diff-b930e19108b3e949b26d7ce56c057b9a2f09436aff47292ffdbb0a06e1624883) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2184dd5e04c3b44a5b826edf4fa156b45ebce17e#diff-b930e19108b3e949b26d7ce56c057b9a2f09436aff47292ffdbb0a06e1624883) |
 
 ## Présentation du sujet
 
@@ -48,7 +49,9 @@ La densité $f$ de $X$ est paire. Par le changement de variable $t \mapsto -t$, 
 
 $$\Phi(-x) = \int_{-\infty}^{-x} f(t)\,\mathrm{d}t = \int_{x}^{+\infty} f(t)\,\mathrm{d}t = 1 - \Phi(x)$$
 
-En particulier, en $x = 0$ :
+$$\boxed{\forall x \in \mathbb{R},\quad \Phi(-x) = 1 - \Phi(x)}$$
+
+En particulier, en $x = 0$, $\Phi(0) = 1 - \Phi(0)$ :
 
 $$\boxed{\Phi(0) = \frac{1}{2}}$$
 
@@ -334,7 +337,7 @@ $$\boxed{\mathrm{Im}(p) = (\mathrm{Vect}(u))^\perp = u^\perp}$$
 
 ### Q8
 #### Solution
-**a)** Pour tout $x$, $p(x) = x - \langle u, x\rangle u = (I_3 - u\, {}^t u)\, x$ (en voyant $u$ comme la matrice-colonne $(p,q,r)^T$), donc :
+**a)** Pour tout $x$, $p(x) = x - \langle u, x\rangle u = (I_3 - u\, u^T)\, x$ (en voyant $u$ comme la matrice-colonne $(p,q,r)^T$), donc :
 
 $$\boxed{P = I_3 - \begin{pmatrix} p^2 & pq & pr \\ pq & q^2 & qr \\ pr & qr & r^2 \end{pmatrix} = \begin{pmatrix} 1-p^2 & -pq & -pr \\ -pq & 1-q^2 & -qr \\ -pr & -qr & 1-r^2 \end{pmatrix}}$$
 
@@ -346,7 +349,7 @@ Donc $f^2 = -p$, et au niveau des matrices :
 
 $$\boxed{M^2 = -P}$$
 
-**c)** On a $M^3 = M \cdot M^2 = -M P$. Or $M u = 0$, donc $M P = M(I_3 - u\,{}^t u) = M - (M u)\,{}^t u = M$. Ainsi $M^3 = -M$. De plus $M^4 = M^2 \cdot M^2 = (-P)^2 = P^2 = P$ (projection), donc :
+**c)** On a $M^3 = M \cdot M^2 = -M P$. Or $M u = 0$, donc $M P = M(I_3 - u\,u^T) = M - (M u)\,u^T = M$. Ainsi $M^3 = -M$. De plus $M^4 = M^2 \cdot M^2 = (-P)^2 = P^2 = P$ (projection), donc :
 
 $$\boxed{M^3 = -M}$$
 
@@ -362,13 +365,15 @@ Pour $n = 0$ : $M^1 = M$ et $M^2 = M^2$, c'est vrai. Si c'est vrai au rang $n$, 
 
 ### Q9
 #### Solution
-**a)** D'après Q7, $P$ est la matrice d'une projection : $P u = 0$ et $P x = x$ pour tout $x \in u^\perp$. Les valeurs propres réelles de $P$ sont donc :
+**a)** D'après Q7, $P$ est la matrice d'une projection : $P u = 0$ et $P x = x$ pour tout $x \in u^\perp$. Les réels $0$ et $1$ sont donc valeurs propres.
+
+Il n'y en a pas d'autre. Soit $x \neq 0$ tel que $Px = \lambda x$. Comme $P^2 = P$, on a $\lambda^2 x = \lambda x$, donc $\lambda \in \{0, 1\}$. Ainsi :
 
 $$\boxed{\mathrm{sp}_{\mathbb{R}}(P) = \{0, 1\}}$$
 
 avec $E_0(P) = \mathrm{Vect}(u)$ et $E_1(P) = u^\perp$. Comme $\mathbb{R}^3 = \mathrm{Vect}(u) \oplus u^\perp$, la matrice $P$ est diagonalisable sur $\mathbb{R}$ (**oui**).
 
-**b)** La matrice $M$ est antisymétrique ($M^T = -M$). Si $\lambda \in \mathbb{R}$ est valeur propre de $M$ avec vecteur propre $x \neq 0$, alors $\lambda \|x\|^2 = \langle x, M x\rangle = 0$ car $\langle x, M x\rangle = {}^t x M x$ est un scalaire égal à sa transposée ${}^t x M^T x = -{}^t x M x$. Donc $\lambda = 0$. Comme $M u = 0$ avec $u \neq 0$, $0$ est bien valeur propre, et :
+**b)** La matrice $M$ est antisymétrique ($M^T = -M$). Si $\lambda \in \mathbb{R}$ est valeur propre de $M$ avec vecteur propre $x \neq 0$, alors $\lambda \|x\|^2 = \langle x, M x\rangle = 0$ car $\langle x, M x\rangle = x^T M x$ est un scalaire égal à sa transposée $x^T M^T x = -x^T M x$. Donc $\lambda = 0$. Comme $M u = 0$ avec $u \neq 0$, $0$ est bien valeur propre, et :
 
 $$\boxed{\mathrm{sp}_{\mathbb{R}}(M) = \{0\}}$$
 
@@ -412,7 +417,11 @@ $$\left|\int_0^x \frac{(x-t)^n}{n!}\, \cos^{(n+1)}(t)\,\mathrm{d}t\right| \leqsl
 
 $$\boxed{\left|\cos(x) - \sum_{k=0}^{n} \frac{\cos^{(k)}(0)}{k!}\, x^k\right| \leqslant \frac{|x|^{n+1}}{(n+1)!}}$$
 
-**e)** Pour $x$ fixé, la série $\sum_{k=0}^{+\infty} |x|^k/k!$ converge vers $e^{|x|}$. Son terme général tend donc vers zéro, ce qui donne $\frac{|x|^{n+1}}{(n+1)!}\to 0$. En prenant $n=2m$ dans **d)** et en utilisant **c)**, seuls les termes d'indice pair subsistent. Lorsque $m\to +\infty$, on obtient
+**e)** Pour $x$ fixé, la série $\sum_{k=0}^{+\infty} |x|^k/k!$ converge vers $e^{|x|}$. Son terme général tend donc vers zéro, ce qui donne $\frac{|x|^{n+1}}{(n+1)!}\to 0$. En prenant $n=2m$ dans **d)** et en utilisant **c)**, seuls les termes d'indice pair subsistent :
+
+$$\left|\cos(x) - \sum_{k=0}^{m} \frac{(-1)^k x^{2k}}{(2k)!}\right| \leqslant \frac{|x|^{2m+1}}{(2m+1)!}$$
+
+Le majorant tend vers zéro lorsque $m\to +\infty$. Les sommes partielles de la série convergent donc vers $\cos(x)$ : la série converge et
 
 $$\boxed{\forall x \in \mathbb{R},\quad \cos(x) = \sum_{k=0}^{+\infty} \frac{(-1)^k x^{2k}}{(2k)!}}$$
 
@@ -496,9 +505,9 @@ $$\boxed{g(w) = -\sin(1)\, v + \cos(1)\, w}$$
 
 $$\boxed{G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos(1) & -\sin(1) \\ 0 & \sin(1) & \cos(1) \end{pmatrix}}$$
 
-**b)** On a ${}^t G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos(1) & \sin(1) \\ 0 & -\sin(1) & \cos(1) \end{pmatrix}$, puis en développant (avec $\cos^2(1) + \sin^2(1) = 1$ et les termes croisés qui se compensent) :
+**b)** On a $G^T = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos(1) & \sin(1) \\ 0 & -\sin(1) & \cos(1) \end{pmatrix}$, puis en développant (avec $\cos^2(1) + \sin^2(1) = 1$ et les termes croisés qui se compensent) :
 
-$$\boxed{{}^t G\, G = I_3}$$
+$$\boxed{G^T\, G = I_3}$$
 
 Ainsi $G$ est orthogonale et $G^{-1}=G^T$. Soient $X$ et $Y$ les colonnes des coordonnées de $x$ et $y$ dans la base orthonormée $U$. On a
 
@@ -521,8 +530,8 @@ On reconnaît la **rotation d'axe dirigé par $u$ et d'angle $1$ radian**, l'ang
 
 ## Bilan
 
-- **Exercice (probabilités)** : pour $Y = g(X)$ avec $g(x)=x^2+1$ et $X$ de loi normale centrée réduite, revenir à la définition $F_Y(y) = P(g(X) \leqslant y)$ et discuter selon le signe de $y - 1$ ; la densité s'obtient en dérivant $F_Y$ par morceaux ($\Phi(-a) = 1 - \Phi(a)$, $\Phi(0) = \frac12$). Les intégrales se ramènent à l'intégrale de Gauss par les changements de variable $t = \sqrt{y-1}$ ou $y = t^2$ ; l'espérance de $Y$ se calcule par transfert ($E[Y] = \int y f_Y$) ou par linéarité ($E[X^2] = 1$). Valeurs obtenues : $\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}$, $\int_1^{+\infty} \sqrt{y-1}\,e^{-(y-1)/2}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \sqrt{y}\,e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
+- **Exercice (probabilités)** : pour $Y = g(X)$ avec $g(x)=x^2+1$ et $X$ de loi normale centrée réduite, revenir à la définition $F_Y(y) = P(g(X) \leqslant y)$ et discuter selon le signe de $y - 1$ ; la densité s'obtient en dérivant $F_Y$ par morceaux ($\Phi(-a) = 1 - \Phi(a)$, $\Phi(0) = \frac12$). Les intégrales de Q6 et Q9 se lisent sur la densité de $Y$ (masse totale, espérance). Celle de Q7 se ramène à la densité normale par $y = t^2$, celle de Q10 à celle de Q9 par $y = 2t^2+1$ puis $y = t^2$. L'espérance de $Y$ se calcule par linéarité ($E[X^2] = 1$) ; par définition, elle vaut aussi $\int y f_Y(y)\,\mathrm{d}y$. Valeurs obtenues : $\int_1^{+\infty} \frac{e^{-(y-1)/2}}{\sqrt{y-1}}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \frac{e^{-y}}{\sqrt{y}}\,\mathrm{d}y = \sqrt{\pi}$, $\int_1^{+\infty} \sqrt{y-1}\,e^{-(y-1)/2}\,\mathrm{d}y = \sqrt{2\pi}$, $\int_0^{+\infty} \sqrt{y}\,e^{-y}\,\mathrm{d}y = \frac{\sqrt{\pi}}{2}$, $E[Y] = 2$.
 - **Partie I (produit vectoriel)** : bilinéarité et antisymétrie de $\wedge$ (Q3), $x \wedge a = 0 \iff x \in \mathrm{Vect}(a)$ pour $a \neq 0$ (Q4), orthogonalité de $x$ et $y$ à $x \wedge y$, et **double produit vectoriel** $x \wedge (y \wedge z) = \langle x, z\rangle y - \langle x, y\rangle z$ (Q5) — le produit vectoriel n'est pas associatif (Q2).
-- **Partie II (endomorphismes)** : pour $u$ unitaire, $f(x) = u \wedge x$ a pour matrice $M$ antisymétrique, $\ker f = \mathrm{Vect}(u)$, rang 2, $\mathrm{sp}_{\mathbb{R}}(M) = \{0\}$, non diagonalisable sur $\mathbb{R}$ ; la projection $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,{}^t u$ (projection orthogonale sur $u^\perp$, spectre $\{0,1\}$, diagonalisable) ; **$M^2 = -P$**, d'où $M^3 = -M$, $M^4 = -M^2$ et par récurrence $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
+- **Partie II (endomorphismes)** : pour $u$ unitaire, $f(x) = u \wedge x$ a pour matrice $M$ antisymétrique, $\ker f = \mathrm{Vect}(u)$, rang 2, $\mathrm{sp}_{\mathbb{R}}(M) = \{0\}$, non diagonalisable sur $\mathbb{R}$ ; la projection $p(x) = x - \langle u,x\rangle u$ a pour matrice $P = I_3 - u\,u^T$ (projection orthogonale sur $u^\perp$, spectre $\{0,1\}$, diagonalisable) ; **$M^2 = -P$**, d'où $M^3 = -M$, $M^4 = -M^2$ et par récurrence $M^{2n+1} = (-1)^n M$, $M^{2n+2} = (-1)^n M^2$.
 - **Partie III (analyse)** : Taylor avec reste intégral (récurrence + IPP), dérivées de cosinus $\cos^{(k)}(x) = \cos(x + k\pi/2)$, reste majoré par $\frac{|x|^{n+1}}{(n+1)!}$, d'où la série entière $\cos(x) = \sum \frac{(-1)^k x^{2k}}{(2k)!}$ ; en évaluant les séries du sinus et du cosinus en $1$ et en utilisant Q8(d) : $\exp(M) = I_3 + \sin(1) M + (1 - \cos(1)) M^2$.
-- **Partie IV (géométrie)** : dans une base orthonormée directe $U = (u,v,w)$ avec $v \wedge w = u$, on a $f(v) = w$, $f(w) = -v$ ; alors $g = \mathrm{id} + \sin(1) f + (1-\cos(1)) f^2$ a pour matrice $G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 1 & -\sin 1 \\ 0 & \sin 1 & \cos 1 \end{pmatrix}$, qui vérifie ${}^t G G = I_3$ : **$g$ est la rotation d'axe $\mathrm{Vect}(u)$ et d'angle $1$ radian**.
+- **Partie IV (géométrie)** : dans une base orthonormée $U = (u,v,w)$ avec $v \wedge w = u$, on a $f(v) = w$, $f(w) = -v$ ; alors $g = \mathrm{id} + \sin(1) f + (1-\cos(1)) f^2$ a pour matrice $G = \begin{pmatrix} 1 & 0 & 0 \\ 0 & \cos 1 & -\sin 1 \\ 0 & \sin 1 & \cos 1 \end{pmatrix}$, qui vérifie $G^T G = I_3$ : **$g$ est la rotation d'axe $\mathrm{Vect}(u)$ et d'angle $1$ radian**.

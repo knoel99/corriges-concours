@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2df9fcafcfaaae3d562e17d8560b45e5e7aa22ae#diff-2baf2f55498218cf81a4ebbf1cbca1c28b93ff0e7453d7b8caf41e827f2250b8) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/82f9344bae859741d5a8fa9dad458fb44d740767#diff-2baf2f55498218cf81a4ebbf1cbca1c28b93ff0e7453d7b8caf41e827f2250b8) |
 
 ## Présentation du sujet
 
@@ -159,8 +160,8 @@ Pour chaque référence, repérez le mécanisme qu’elle permet d’expliquer e
 | John Maynard Keynes, *Théorie générale de l’emploi, de l’intérêt et de la monnaie* (1936) | Relier demande effective, emploi et multiplicateur à l’impact d’un ajustement budgétaire. | II.1 |
 | Olivier Blanchard et Daniel Leigh, *Growth Forecast Errors and Fiscal Multipliers* (2013) | Confronter les effets anticipés de la restriction budgétaire aux résultats observés en Europe. | II.1 |
 | BCE, décisions du 18 mars 2020 et du 21 juillet 2022 | Distinguer les achats de titres destinés à préserver la transmission monétaire et la hausse des taux face à l’inflation. | II.2 et II.3 |
-| Cour des comptes, *Les prêts garantis par l’État* (2022) | Au 31 décembre 2021, les banques avaient accordé 137 milliards d’euros de prêts. Le coût final pour l’État dépend des appels en garantie et des recouvrements. | Introduction et II.4 |
-| Mécanisme européen de stabilité, échange de titres grecs de mars 2012 | La décote porte sur les titres échangés par les investisseurs privés. L’appliquer à la totalité de la dette grecque surestimerait l’allégement. | II.4 |
+| Cour des comptes, *Les prêts garantis par l’État* (2022) | À la fin de 2021, les banques avaient accordé de l’ordre de 140 milliards d’euros de prêts. Le coût final pour l’État dépend des appels en garantie et des recouvrements. | Introduction et II.4 |
+| Grèce, échange de titres publics avec les créanciers privés (mars 2012) | La décote porte sur les titres échangés par les investisseurs privés. L’appliquer à la totalité de la dette grecque surestimerait l’allégement. | II.4 |
 | Jeanne Lazarus, *L’Épreuve de l’argent* (2012) et décision du Haut Conseil de stabilité financière de septembre 2021 | Distinguer l’enquête sur les relations entre banquiers et clients de l’encadrement ultérieur du crédit immobilier. | III.1 |
 | Conseil d’orientation des retraites, rapport annuel de juin 2024 | Examiner l’effet du report de l’âge de départ sur les cotisations et les prestations hors retraite. | III.2 |
 | Nicholas Stern (dir.), *The Economics of Climate Change*, rapport au gouvernement britannique (2006) | Éclairer le rôle de l’actualisation dans la comparaison des coûts présents et futurs. | III.3 |
@@ -181,7 +182,7 @@ En mars 2020, pour éviter que des entreprises françaises cessent de payer leur
 
 Une dette financière est, pour le débiteur, un engagement de paiement et, pour le créancier, un actif. La liquidité permet de régler la prochaine échéance. La solvabilité suppose que les ressources mobilisables dans la durée couvrent les engagements. La soutenabilité exige en outre de se demander à quelles conditions ces ressources seront effectivement réunies. Au sens retenu par le Fonds monétaire international, les administrations publiques doivent pouvoir honorer leurs engagements présents et futurs sans défaut ni aide exceptionnelle, moyennant des mesures économiquement réalisables et politiquement acceptables. Elles peuvent donc renouveler des emprunts à échéance sans avoir à éteindre toute leur dette.
 
-Les politiques économiques regroupent les décisions par lesquelles les pouvoirs publics agissent sur la conjoncture et sur les structures de l’économie. En France et plus largement dans la zone euro, la politique budgétaire, la politique monétaire et les règles du crédit influencent les revenus et les coûts de financement de l’État, des entreprises et des ménages. Or une dépense que l’un supprime pour rembourser est souvent une recette que l’autre perd. L’arbitrage engage aussi les générations futures, qu’il s’agisse du financement des retraites ou des conséquences des émissions actuelles.
+Les politiques économiques regroupent les décisions par lesquelles les pouvoirs publics agissent sur la conjoncture et sur les structures de l’économie. On les étudiera surtout en France et dans la zone euro, depuis la crise financière ouverte aux États-Unis en 2007. La politique budgétaire, la politique monétaire et les règles du crédit y influencent les revenus et les coûts de financement de l’État, des entreprises et des ménages. Or une dépense que l’un supprime pour rembourser est souvent une recette que l’autre perd. L’arbitrage engage aussi les générations futures, qu’il s’agisse du financement des retraites ou des conséquences des émissions actuelles.
 
 Comment les politiques économiques, elles-mêmes contraintes par les dettes accumulées, peuvent-elles en améliorer la soutenabilité sans tarir les revenus nécessaires à leur service ni simplement déplacer la charge ? On examinera d’abord comment les conditions de financement délimitent les choix publics, puis dans quelles circonstances une intervention en période de crise restaure la capacité de paiement. Il faudra enfin déterminer qui supporte le risque quand les pouvoirs publics cherchent à le prévenir.
 

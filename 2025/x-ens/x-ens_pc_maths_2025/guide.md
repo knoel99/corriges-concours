@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/be076d896385de4c49e4037dea0cd007393f3d0c#diff-72f63026a0c7fb3cca2dcf961c89b3b8d9410e6b56eb659bde9cbec0acceeac7) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/05239f95b402b3096bbce2173b08af7b60f4a56b#diff-72f63026a0c7fb3cca2dcf961c89b3b8d9410e6b56eb659bde9cbec0acceeac7) |
 
 ## Présentation du sujet
 
@@ -553,7 +554,9 @@ Enfin, à gauche de $\lambda_1$, toutes les fractions sont négatives. Il n’y 
 
 **(c)** *Identification des valeurs propres.* Les $n-1$ intervalles bornés et le dernier intervalle fournissent $n$ solutions distinctes. En chacune, le facteur $1-f(x)$ s’annule dans Q17. Ce sont donc $n$ racines du polynôme $\chi_B$.
 
-Un polynôme de degré $n$ ayant déjà $n$ racines distinctes n’en possède aucune autre, et elles sont toutes simples. En particulier, aucune des valeurs propres de $A$ ne peut s’ajouter à cette liste. Notons $\mu_k$ la $k$-ième solution dans l’ordre croissant. Pour tout indice $k$ de $1$ à $n$, sa position dans son intervalle donne
+Un polynôme de degré $n$ ayant déjà $n$ racines distinctes n’en possède aucune autre, et elles sont toutes simples. En particulier, aucune des valeurs propres de $A$ ne peut s’ajouter à cette liste.
+
+Ces solutions sont donc exactement les valeurs propres de $B$. La $k$-ième dans l’ordre croissant est le $\mu_k$ de l’énoncé. Pour tout indice $k$ de $1$ à $n$, sa position dans son intervalle donne
 
 $$\boxed{\lambda_k<\mu_k}.$$
 

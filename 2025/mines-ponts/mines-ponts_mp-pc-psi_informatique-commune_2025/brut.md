@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/725c10a0721f9155b69481b66a1076d9378d8e74#diff-116374b0313f4568d687be5efe6c828caa6e42ed0685fff2b97bbee224b10998) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/95c7556d715a2468829df97154afa6ed8e835bfb#diff-116374b0313f4568d687be5efe6c828caa6e42ed0685fff2b97bbee224b10998) |
 
 ## Présentation du sujet
 
@@ -41,6 +42,15 @@ FROM NAVIRES AS n;
 ```
 
 Pour chaque navire, la sous-requête compte ses conteneurs et donne **0** en l’absence d’attribution. La valeur sentinelle `0` côté conteneurs ne constitue pas une attribution.
+
+Si l’on ne retient que les navires ayant reçu au moins un conteneur, l’agrégation avec `GROUP BY` suffit :
+
+```sql
+SELECT idN, COUNT(*) AS nb_conteneurs
+FROM CONTENEURS
+WHERE idN <> 0
+GROUP BY idN;
+```
 
 ## Partie 2 — Structure de données pour l’espace des objets
 
@@ -125,7 +135,7 @@ while j < len(Li):                     # ligne 4
 ### Q11
 #### Solution
 
-Sans l’objet 2, le meilleur profit est 7, obtenu avec les objets 0 et 1. Avec l’objet 2, il reste une unité de capacité : on peut y ajouter l’objet 1, mais pas l’objet 0. On obtient **`S = [0, 1, 1]`**, de poids **5** et de profit **8**, qui est donc optimale. Le glouton fournit une solution réalisable, **pas nécessairement optimale**.
+Sans l’objet 2, le meilleur profit est 7, obtenu avec les objets 0 et 1. Avec l’objet 2, il reste une unité de capacité : on peut y ajouter l’objet 1, mais pas l’objet 0. On obtient **`S = [0, 1, 1]`**, de poids **5** et de profit **8**, qui est donc optimale. Le glouton fournit une solution réalisable, **pas nécessairement optimale**. Il reste pertinent pour obtenir rapidement une solution approchée : son coût se réduit à un tri et à un parcours des objets.
 
 ## Partie 5 — Résolution exacte par un algorithme de programmation dynamique
 

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3ccf7b0280f31c3efec4f37ddac31c03ec503691#diff-21fa3575f9a7d102e42d287f9cef920e126152097ab3b5100938c0e7a8a234d5) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9cd07965b0ba75fb59b3d0e17ed95a85b35c132#diff-21fa3575f9a7d102e42d287f9cef920e126152097ab3b5100938c0e7a8a234d5) |
 
 ## Présentation du sujet
 
@@ -244,7 +245,7 @@ let automaton_of_disctree (t:disctree) : automaton =
 ### Q23
 #### Solution
 
-Soit `b0 = Oracle.mem []`. On soumet à `Oracle.equiv` l’automate à un état renvoyant toujours `b0`. Comme $L$ n’est pas constant, on reçoit un mot $w$ d’appartenance opposée à celle de $\varepsilon$. On met le discriminant $\varepsilon$ à la racine, le mot accepté à gauche et le mot refusé à droite.
+Soit `b0 = Oracle.mem []`. On soumet à `Oracle.equiv` l’automate à un état renvoyant toujours `b0`. Comme $L$ n’est ni vide ni plein, cet automate ne le reconnaît pas : on reçoit un contre-exemple $w$, d’appartenance opposée à celle de $\varepsilon$. On met le discriminant $\varepsilon$ à la racine, le mot accepté à gauche et le mot refusé à droite.
 
 ```ocaml
 let constant b0 : automaton =
@@ -335,7 +336,7 @@ Modifier la feuille $p_{j+1}$ ne change donc pas le parcours de `pp` dans l’an
 
 Sous les deux admissions, la boucle attendue consiste à proposer l’automate de Q22 et, à chaque contre-exemple, à recommencer sur `substitute t (split t c)`. **Pour obtenir un algorithme valide avec les définitions données**, on conserve la substitution et on corrige la coupure.
 
-Posons $B_i=1_L(\widehat p_i\rho_i)$ avec le reste à lire de Q24. Alors $B_0=1_L(c)$, tandis que $B_\gamma=1_{L_A}(c)$. Il existe donc deux termes consécutifs différents.
+Posons $B_i=1_L(\widehat p_i\rho_i)$ avec le reste à lire de Q24. Alors $B_0=1_L(c)$, tandis que $B_\gamma=1_{L_A}(c)$. Ces deux valeurs diffèrent, car $c$ est un contre-exemple. Il existe donc deux termes consécutifs différents.
 
 À un tel indice $i$, posons `pp` égal à $\widehat p_i c_i$ et `p` égal à $\widehat p_{i+1}$. La différence des deux termes signifie exactement que $\sigma_i$ sépare `pp` et `p`. De plus, **le criblat de `pp` est `p`**, par définition de la transition.
 

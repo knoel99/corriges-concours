@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 | Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0a372a0438be9cb0ab472df60bd05fd8a73e0d7f#diff-881b453485839d47bcf844254150b89cb2a865c858d7922d1f0e6b7f4a88fc91) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5d276389f80207add079c170b0398d8a238b7a3d#diff-881b453485839d47bcf844254150b89cb2a865c858d7922d1f0e6b7f4a88fc91) |
 
 ## Présentation du sujet
 
@@ -13,7 +14,7 @@ Cette épreuve de spécialité de l’ENS de Lyon, série Lettres et arts, dure 
 
 Le récit va de la propagation de la nouvelle à la confirmation du maquignon (l. 1–16), puis du premier décès jusqu’aux funérailles (l. 17–35). La renommée de l’animal rapporte ensuite des bénéfices à Claquebue (l. 36–44) et suscite le débat des savants, jusqu’à la réplique de l’Empereur (l. 45–54). Ce parcours donne des points de repère pour rapprocher les procédés à l’échelle de l’extrait.
 
-Au brouillon, réserver du temps pour distinguer les voix, rapprocher les passages et choisir les citations. Formuler ensuite la problématique à partir d’un fait d’écriture avant de construire le plan.
+Au brouillon, réserver du temps pour distinguer les voix, rapprocher les passages et choisir les citations. Formuler ensuite la problématique à partir d’un fait d’écriture avant de construire le plan. Dans la solution, les titres de parties sont des repères de lecture : la copie n’en porte pas, son plan se lit dans l’annonce et les transitions.
 
 ### Q1
 
@@ -29,9 +30,9 @@ Au brouillon, réserver du temps pour distinguer les voix, rapprocher les passag
 
 #### Solution
 
-**Problématique** · Comment Aymé fait-il d’une naissance invraisemblable le révélateur comique des comportements et des discours qui règlent la vie de Claquebue ?
+**Problématique** · Comment Aymé fait-il d’une naissance invraisemblable le révélateur comique des comportements et des discours qui règlent la vie sociale, de Claquebue à la Cour ?
 
-Près du début de *La Jument verte* (1933), Marcel Aymé fait surgir une curiosité dans un village des dernières années du Second Empire. Une jument verte est née chez le maquignon Jules Haudouin. La nouvelle précipite la commune vers l’écurie, le rassemblement tourne à la fête macabre, puis la renommée de l’animal gagne les environs, l’Académie des sciences et la Cour. Le récit et les paroles rapportées donnent à cette montée en importance une allure comique. Il faut d’abord examiner comment le narrateur installe l’invraisemblable, puis comment le rassemblement fait éclater les convenances, enfin comment la circulation de la nouvelle met au jour les intérêts et les prétentions des autorités.
+Près du début de *La Jument verte* (1933), Marcel Aymé fait surgir une curiosité dans un village du Second Empire. Une jument verte est née chez le maquignon Jules Haudouin. La nouvelle précipite la commune vers l’écurie, le rassemblement tourne à la fête macabre, puis la renommée de l’animal gagne les environs, l’Académie des sciences et la Cour. Le récit et les paroles rapportées donnent à cette montée en importance une allure comique. Comment cette naissance invraisemblable devient-elle le révélateur comique des comportements et des discours qui règlent la vie sociale, de Claquebue à la Cour ? Il faut d’abord examiner comment le narrateur installe l’invraisemblable, puis comment le rassemblement fait éclater les convenances, enfin comment la circulation de la nouvelle met au jour les intérêts et les prétentions des autorités.
 
 **I. Une voix narrative qui accueille l’invraisemblable**
 
@@ -57,7 +58,7 @@ La dispute académique transpose ce jeu d’intérêts dans le domaine du savoir
 
 Le discours direct revient avec Napoléon III dans la dernière ligne. Sa question étonnée conduit à une comparaison dont le second terme, le « ministre vertueux », assimile la probité politique à une rareté. Le trait fait porter le comique sur le gouvernement que l’Empereur dirige lui-même. À l’autre bout du passage, les républicains de Claquebue avaient déjà profité de la nouvelle pour lancer leur cri contre l’Empire. La fin reprend cette rencontre inattendue entre la jument et la politique, à une autre échelle et sur le mode du mot d’esprit.
 
-**L’incipit tire ainsi son comique du sérieux avec lequel sont racontés des événements incongrus et de la diversité des discours qu’ils suscitent.** La rumeur, la farce collective et les échanges entre notables font apparaître, à partir de la même naissance, les conduites et les intérêts que les rôles sociaux recouvrent d’ordinaire.
+**Le passage tire ainsi son comique du sérieux avec lequel sont racontés des événements incongrus et de la diversité des discours qu’ils suscitent.** La rumeur, la farce collective et les échanges entre notables font apparaître, à partir de la même naissance, les conduites et les intérêts que les rôles sociaux recouvrent d’ordinaire.
 
 **Rappels de cours**
 

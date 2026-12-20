@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/10c1f88648243804b26168137c4b15037f588a04#diff-226c6a5268df21b34dd3f6392b3be6a287d948756af888d2e84531ebada48d70) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/24afcb34277a75efe2a5139741cd2cf3cb5554a0#diff-226c6a5268df21b34dd3f6392b3be6a287d948756af888d2e84531ebada48d70) |
 
 ## Présentation du sujet
 
@@ -111,7 +112,10 @@ Soit $i$ le courant arrivant en A par la branche $RC$ série depuis la sortie. E
 
 Pour le condensateur série de tension $u_C$, on a $u_1-u_0=Ri+u_C$ et $\dot u_C=i/C$. En dérivant la loi de maille puis en substituant $i$ :
 
-$$\dot u_1-\dot u_0=R\dot i+i/C.$$
+$$\begin{aligned}
+\dot u_1-\dot u_0&=R\dot i+\frac{i}{C}\\
+&=RC\ddot u_0+2\dot u_0+\frac{u_0}{RC}.
+\end{aligned}$$
 
 Il vient
 
@@ -276,7 +280,7 @@ Les deux bornes d’entrée du convertisseur sont au même potentiel alors qu’
 
 $$\boxed{R_{\text{entrée}}=0}.$$
 
-En régime linéaire idéal, le secondaire fonctionne donc comme en court-circuit, mais la sortie délivre **une tension mesurable proportionnelle au courant**, sans insérer de résistance de mesure en série.
+En régime linéaire idéal, le secondaire fonctionne donc comme en court-circuit, mais la sortie délivre **une tension mesurable proportionnelle au courant**, sans que le secondaire voie la résistance $R_M$.
 
 ### Q27
 #### Solution
@@ -462,7 +466,7 @@ $$v_r=-\frac{rR_T\omega\sin\theta}{d}.$$
 
 **À l’approche, $v_r<0$ ; à la verticale, $v_r=0$ ; à l’éloignement, $v_r>0$.** La distance minimale est $h_s$ à $t=T/2\simeq404\ \mathrm s$. La courbe est antisymétrique par rapport à ce passage.
 
-Aux horizons, $d=r\sin\theta_h$ : les vitesses radiales extrêmes valent environ $-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$. C’est la projection de la vitesse qui change, non sa norme orbitale.
+Aux horizons, $d=r\sin\theta_h$ : les vitesses radiales extrêmes valent environ $-6{,}83$ et $+6{,}83\ \mathrm{km\,s^{-1}}$. Ce sont les valeurs lues aux deux bords de la figure 12, dont la courbe s’annule bien vers 400 s. C’est la projection de la vitesse qui change, non sa norme orbitale.
 
 ### III – Communication et localisation du flotteur
 

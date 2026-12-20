@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9f01037fa3fdcac86afc26afb0786671683ca0ca#diff-c8558a847060b922204057506100da8165f8a3b98c5aa5246715c47e29222d9e) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0a5099401ef01ac724429d1cddbd6647c73df133#diff-c8558a847060b922204057506100da8165f8a3b98c5aa5246715c47e29222d9e) |
 
 ## Présentation du sujet
 
@@ -31,7 +32,7 @@ PRC_{\text{électricité}}&=E_c e_r=31\,995\ \mathrm{kg\,CO_2e},\\
 PRC_c&=9\,880+31\,995=41\,875\ \mathrm{kg\,CO_2e}.
 \end{aligned}$$
 
-La valeur $2{,}61\times10^6$ concerne les **autres** matériaux et équipements, malgré la répétition de l’indice $b$ dans l’énoncé. D’où :
+La valeur $PRC_{\bar b}=2{,}61\times10^6\ \mathrm{kg\,CO_2e}$ concerne les **autres** matériaux et équipements : l’indice $\bar b$ de l’énoncé désigne ce qui n’est pas le béton. D’où :
 
 $$\boxed{PRC_{\mathrm{total}}=1{,}15\times10^6+2{,}61\times10^6+41\,875\simeq3{,}80\times10^6\ \mathrm{kg\,CO_2e}}$$
 
@@ -243,7 +244,7 @@ Sur la courbe en trait plein pour $K_i=1$, on reporte les intersections avec les
 | $-135^\circ$ | 2,89 | $+35{,}5$ dB | 0 dB |
 | $-180^\circ$ | 21,7 | $+3{,}6$ dB | $-31{,}9$ dB |
 
-La translation de $-35{,}5\ \mathrm{dB}$ impose **$K_i=10^{-35{,}5/20}\simeq1{,}68\times10^{-2}$** dans la convention du document réponse. La marge de phase est alors $45^\circ$ et la **marge de gain voisine de $32\ \mathrm{dB}$**.
+La translation de $-35{,}5\ \mathrm{dB}$ impose **$K_i=10^{-35{,}5/20}\simeq1{,}68\times10^{-2}\ \mathrm{V\,W^{-1}}$**, dans l’unité de l’énoncé. La marge de phase est alors $45^\circ$ et la **marge de gain voisine de $32\ \mathrm{dB}$**.
 
 ### Q22
 #### Solution
@@ -380,6 +381,8 @@ Dans la géométrie donnée, un effort du tube qui pousse la plaque en s’éloi
 À sections identiques, le plus sollicité est **$T_4$, avec $\lvert N_4\rvert=56\ \mathrm{kN}$**.
 
 Réserve sur les données : la troisième ligne de $[F][Y]=[G]$ telle que transcrite imposerait $0{,}7(Y_{5P}+Y_{7P})=0$, incompatible avec les deux valeurs $+37\ \mathrm{kN}$. La classification ci-dessus exploite les efforts fournis, sans prétendre les retrouver à partir de cette ligne.
+
+Sur la figure 15, les tubes 5 et 7 rejoignent le même point d’ancrage depuis $C$ et depuis $A$, de part et d’autre de $B$ : leurs composantes selon $\vec z_1$ sont de signes opposés. Avec $-0{,}7\,Y_{7P}$ pour le tube 7, la troisième ligne donne $Y_{5P}=Y_{7P}$, ce que vérifient les valeurs fournies. L’écart tient donc vraisemblablement à une coquille de signe de l’énoncé, sans effet sur le classement.
 
 ### Q35
 #### Solution

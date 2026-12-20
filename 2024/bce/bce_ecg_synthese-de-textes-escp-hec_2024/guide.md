@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f2b3366f7c2a7cf53ffa47a072b965dbefb69a7c#diff-2851942f82075f34275dba82d60d34565a1c6852d923be37326193e986176ad1) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f1afb52edca8415defaf0754d524b091ceacdf9#diff-2851942f82075f34275dba82d60d34565a1c6852d923be37326193e986176ad1) |
 
 ## Présentation du sujet
 
@@ -170,5 +171,5 @@ Le plan suit trois questions distinctes. On identifie d’abord ceux que le mot 
 
 - **Méthode de la synthèse de textes** : lire les trois textes avec une fiche structurée (auteur/titre/date, thèse, mouvement, notions, ton) → dresser convergences et divergences → formuler une problématique de confrontation couvrant tout le dossier → plan en deux ou trois parties dialoguées → rédaction impersonnelle de 270 à 330 mots, repères par 50 mots, total en dernière ligne.
 - **Gestion du nombre de mots** : un mot est une suite de lettres ou de chiffres ; l’apostrophe coupe (« l’homme » = 2), le trait d’union ne coupe pas (« peut-être » = 1) ; un nombre ou une date compte pour un mot ; chaque nom d’auteur du dossier compte pour un mot, prénom compris ; la question initiale de la ligne `**Problématique**` compte sans son libellé ; hors décompte, le titre, la mention non officielle, la signature, les séparateurs `* * *` et les repères `(50)`, `(100)`… ou `//`.
-- **Consignes sûres du code 304** : 300 mots ± 10 % ; trois textes confrontés sans aucune appréciation personnelle et en évitant autant que possible les citations ; décompte par 50 mots ; total en fin de copie ; aucun document autorisé ; 4 heures.
+- **Consignes du sujet (p. 1)** : 300 mots ± 10 % ; trois textes confrontés sans aucune appréciation personnelle et en évitant autant que possible les citations ; décompte par 50 mots ; total en fin de copie ; aucun document autorisé ; 4 heures.
 - **Décompte du corrigé brut.** La question initiale compte 12 mots. Les trois paragraphes, questions comprises, en comptent respectivement 80, 93 et 115. La synthèse compte donc 300 mots au total. Les repères tombent après *révolutionnaire* (50), *égalité* (100), *métier* (150), *fraternité* (200), *masculine* (250) et *civique* (300).

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bb780345ef89ac04abb3a3e791b2988705e4bcf9#diff-b756f684808017b69e550ff4c28d39fc527e5eac6757b2445fb9278a377e31f9) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/971d778cae8eb30bc8f799bf53c2563e009c1e21#diff-b756f684808017b69e550ff4c28d39fc527e5eac6757b2445fb9278a377e31f9) |
 
 ## Présentation du sujet
 
@@ -618,7 +619,7 @@ s a b
 t d c
 ```
 
-prendre $s$ noir et $C=\{a-b,c-d\}$. On peut aller de $s$ à $a$, parcourir le cycle orienté $a,b,c,d,a$, puis suivre $a,b,c,d,t$. Cette suite orientée n'est pas un chemin augmentant au sens de l'énoncé, car elle répète des sommets. Pour la **recherche d'existence** cela ne change rien : un plus court trajet orienté entre les deux ensembles de sommets libres ne comporte pas de boucle.
+prendre $s$ noir et $C=\{a-b,c-d\}$. On peut aller de $s$ à $a$ et parcourir le cycle orienté $a,b,c,d,a$. On suit ensuite $a,b,c,d,t$. Cette suite orientée n'est pas un chemin augmentant au sens de l'énoncé, car elle répète des sommets. Pour la **recherche d'existence** cela ne change rien : un plus court trajet orienté entre les deux ensembles de sommets libres ne comporte pas de boucle.
 
 ### Q25
 > [!INDICATION]
@@ -789,7 +790,7 @@ On passe de la recherche d'un optimum à une question oui/non : « peut-on attei
 
 Un problème de décision appartient à **NP** s'il existe un algorithme déterministe de vérification en temps polynomial et une borne polynomiale sur la longueur des certificats, avec la propriété suivante : pour une instance positive, il existe au moins un certificat accepté dans cette borne ; pour une instance négative, aucun certificat ainsi borné n'est accepté. La taille de référence est la longueur de l'instance encodée.
 
-Une réduction polynomiale de $P$ vers $Q$ calcule une instance de $Q$ à partir d'une instance de $P$, en temps polynomial, en conservant la réponse. **NP-difficile** veut dire que tout problème de NP se réduit au problème considéré. Par composition, il suffit de réduire vers lui un problème déjà NP-difficile. **NP-complet** ajoute l'appartenance à NP.
+Une réduction polynomiale d'un problème $P$ vers un problème $Q$ calcule, en temps polynomial, une instance du second à partir de toute instance du premier, en conservant la réponse. **NP-difficile** veut dire que tout problème de NP se réduit au problème considéré. Par composition, il suffit de réduire vers lui un problème déjà NP-difficile. **NP-complet** ajoute l'appartenance à NP.
 
 > [!PIEGE]
 > Donner un vérificateur ne prouve pas la difficulté. Réduire le *nouveau* problème à SAT ne prouverait pas non plus sa NP-difficulté : le sens de la flèche compte.
@@ -857,7 +858,7 @@ Si $n$ dépasse le tiers du nombre de cases du terrain, aucune instance positive
 
 #### Solution
 
-Le gadget a une barre de cinq cases et une branche verticale de trois cases attachée au milieu. Tous les triples horizontaux utilisent le milieu, et le triple vertical également. Il est donc impossible de poser deux camions appartenant à ce gadget, quelles que soient les protrusions.
+Le gadget a une barre de cinq cases et, sous sa case du milieu, une branche verticale de deux cases : sept cases en tout. Tous les triples horizontaux utilisent le milieu, et l'unique triple vertical également. Il est donc impossible de poser deux camions appartenant à ce gadget, quelles que soient les protrusions.
 
 Il reste à caractériser la possibilité d'en poser un :
 
@@ -1000,19 +1001,19 @@ Les fils droits à $3h+1$ cases ont quota $h$ : en bloquant la première case, o
 
 **4. Contrôler le coût du dessin.** Dans l'utilisation ordinaire de la réduction, on suit un tracé planaire sur grille de taille polynomiale. Il importe que la réduction ne demande pas un terrain de taille exponentielle et qu'elle fonctionne aussi quand le dessin n'est pas joint à la formule. Voici, pour ce dernier point, une construction élémentaire de présentation logique planaire de taille polynomiale. Elle évite de faire appel à un théorème de dessin de graphes.
 
-- Réserver une rangée horizontale et une colonne verticale par occurrence. À gauche, regrouper les rangées par variable ; en bas, regrouper les colonnes par clause. Acheminer chaque occurrence vers la droite sur sa rangée puis vers le bas sur sa colonne. Pour $s$ occurrences il y a $O(s^2)$ emplacements et au plus autant de croisements.
-- On n'autorise **aucun croisement physique de deux fils de camions**. Au niveau de la formule, remplacer chaque croisement du dessin auxiliaire par un petit réseau planaire. Une valeur $u$ entre par l'ouest, $v$ par le nord. Au centre on calcule le ou exclusif $h=u\oplus v$.
+- Réserver une rangée horizontale et une colonne verticale par occurrence. À gauche, regrouper les rangées par variable ; en bas, regrouper les colonnes par clause. Acheminer chaque occurrence vers la droite sur sa rangée puis vers le bas sur sa colonne. Pour $m$ occurrences il y a $O(m^2)$ emplacements et au plus autant de croisements.
+- On n'autorise **aucun croisement physique de deux fils de camions**. Au niveau de la formule, remplacer chaque croisement du dessin auxiliaire par un petit réseau planaire. Une valeur $u$ entre par l'ouest, $v$ par le nord. Au centre on calcule le ou exclusif $s=u\oplus v$.
 
-  Les copies des entrées longent les bords nord-est pour $v$ et sud-ouest pour $u$. Comme le ou exclusif est l'addition modulo 2, on retrouve $h\oplus v=u$ à l'est et $h\oplus u=v$ au sud, sans croisement.
+  Les copies des entrées longent les bords nord-est pour $v$ et sud-ouest pour $u$. Comme le ou exclusif est l'addition modulo 2, on retrouve $s\oplus v=u$ à l'est et $s\oplus u=v$ au sud, sans croisement.
 
-- Pour réaliser un ou exclusif avec des clauses planaires, on utilise quatre portes NAND, chacune donnant la négation du « et » de ses entrées. Avec $a,b$ en haut, calculer $d=a\mathbin{\mathrm{NAND}}b$ au milieu. Placer $e=a\mathbin{\mathrm{NAND}}d$ à gauche et $f=b\mathbin{\mathrm{NAND}}d$ à droite. En bas, la sortie $e\mathbin{\mathrm{NAND}}f$ vaut $(a\lor b)\land d$.
+- Pour réaliser un ou exclusif avec des clauses planaires, on utilise quatre portes NAND, chacune donnant la négation du « et » de ses entrées. Avec $u,v$ en haut, calculer $g=u\mathbin{\mathrm{NAND}}v$ au milieu. Placer $e=u\mathbin{\mathrm{NAND}}g$ à gauche et $f=v\mathbin{\mathrm{NAND}}g$ à droite. En bas, la sortie $e\mathbin{\mathrm{NAND}}f$ vaut $(u\lor v)\land g$.
 
   Elle est donc vraie quand au moins une des entrées est vraie et qu'elles ne le sont pas toutes les deux. Le dessin en losange laisse les trois terminaux accessibles de l'extérieur.
 
-  Une NAND de résultat $z$ et d'entrées $a,b$ est définie par les trois clauses suivantes.
+  Une NAND de résultat $z$ et d'entrées $u,v$ est définie par les trois clauses suivantes.
 
   $$
-  (\neg a\lor\neg b\lor\neg z)\land(a\lor z)\land(b\lor z).
+  (\neg u\lor\neg v\lor\neg z)\land(u\lor z)\land(v\lor z).
   $$
 
   Dans le triangle des trois variables, la première clause se place au centre et les deux autres sur les côtés aboutissant à $z$. Si deux extrémités de fil portent des noms distincts, on exprime leur égalité par les deux implications opposées, de part et d'autre du fil.

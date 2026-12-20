@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7939b5eb2e0d3eda902ad87c3f476f94de9b41be#diff-53437f2ec43e3696e48617fe3457e67f3446bcca1aede38b618616805e62d21d) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6a51a78beced0bf23bb7dbb2f4b4b5f530838eaa#diff-53437f2ec43e3696e48617fe3457e67f3446bcca1aede38b618616805e62d21d) |
 
 ## Présentation du sujet
 
@@ -127,7 +128,7 @@ On précise d’abord ce qui distingue les langues et les usages, puis ce que le
 #### Solution
 
 - **III.1 — Une réconciliation toujours inachevée.** Pour Benjamin, le temps transforme à la fois l’œuvre et la langue d’accueil. L’original survit à ces transformations, mais toute traduction vieillit. La réconciliation des langues reste un horizon.
-- **III.2 — Des échanges plus nombreux, des usages moins variés.** Yannic rappelle que le plurilinguisme ne suffit pas à faire coexister les cultures. La recherche de débouchés commerciaux favorise même des traductions simplifiées. Larsonneur distingue deux mécanismes. Les plateformes privilégient les clics au risque de négliger la fidélité au texte, tandis que les utilisateurs simplifient leurs requêtes pour être compris des machines. Ce dernier exemple permet de répondre à la question initiale en montrant comment la facilité des échanges peut réduire la variété de l’expression.
+- **III.2 — Des échanges plus nombreux, des usages moins variés.** Yannic rappelle que le multilinguisme ne suffit pas à faire coexister les cultures. La recherche de débouchés commerciaux favorise même des traductions simplifiées. Larsonneur décrit plusieurs mécanismes, dont deux concernent directement la traduction. Les plateformes privilégient les clics au risque de négliger la fidélité au texte, tandis que les utilisateurs simplifient leurs requêtes pour être compris des machines. Ce dernier exemple permet de répondre à la question initiale en montrant comment la facilité des échanges peut réduire la variété de l’expression.
 
 ## Pièges à éviter
 

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8cf55d5fefe782c270c2c23127778ddc722c4fc3#diff-80aa9b1916cacc86e9c384fe54283483175d25bee8c3707e37dae1e80aa79c26) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3539a225c7a68808bb53aec147f51af1cd937e9f#diff-80aa9b1916cacc86e9c384fe54283483175d25bee8c3707e37dae1e80aa79c26) |
 
 ## Présentation du sujet
 
@@ -199,7 +200,7 @@ Cette égalité valant pour tout $X$, **$BA$ est la matrice du projecteur annonc
 
 ### IV – Un deuxième exemple
 
-Pour cette matrice creuse, calculer des produits de matrices entières serait inutile. On peut identifier chaque application par son action sur les vecteurs de la base canonique $B_c=(e_1,\ldots,e_n)$.
+Pour cette matrice creuse, calculer des produits de matrices entières serait inutile. On peut identifier chaque application par son action sur les vecteurs de la base canonique $\mathcal B_c=(e_1,\ldots,e_n)$.
 
 ### Q15
 > [!INDICATION]
@@ -531,11 +532,12 @@ $$\begin{aligned}
 &=n\left(\sum_i a_i^2-nm_a^2\right)\\
 &=nS_{a,a}.
 \end{aligned}$$
-Q39 garantit que ce nombre est non nul. Pour inverser cette matrice d’ordre $2$, on échange les termes diagonaux, on change le signe des termes hors diagonale et on divise par le déterminant. Ainsi
+Q39 garantit que ce nombre est non nul : $A^\top A$ est inversible. Pour inverser cette matrice d’ordre $2$, on échange les termes diagonaux, on change le signe des termes hors diagonale et on divise par le déterminant. Ainsi
 $$(A^\top A)^{-1}=\frac{1}{n S_{a,a}}\begin{pmatrix}
 \sum_i a_i^2&-\sum_i a_i\\
 -\sum_i a_i&n
 \end{pmatrix}.$$
+On le contrôle par un produit : $A^\top A$ multipliée par la matrice entre parenthèses donne $nS_{a,a}I_2$. Les deux coefficients diagonaux du produit valent le déterminant et les deux autres sont nuls.
 
 ### Q41
 > [!INDICATION]
@@ -580,6 +582,8 @@ i & a_i & b_i & a_i^2 & a_i b_i\\ \hline
 \text{Somme} & 0 & 5 & 16 & 2
 \end{array}$$
 
+Les abscisses ne sont pas toutes égales, donc $a$ n’est pas colinéaire à $u$ : les résultats de la partie C s’appliquent avec $n=5$.
+
 On a $m_a=0$ et $m_b=1$. Par Q37, le centrage ne modifie ici ni la somme des produits $a_i b_i$, ni la somme des carrés $a_i^2$. La pente est donc $2/16=1/8$ ; l’ordonnée à l’origine est $m_b$, puisque $m_a=0$. Par Q36, le point de minimum est unique :
 $$\boxed{(x_1,x_2)=(1,1/8)}.$$
 
@@ -605,7 +609,7 @@ $$\boxed{\mathbb E[B_i]=x_1+x_2a_i}.$$
 
 #### Solution
 
-Par Q43, soustraire son espérance à $B_i$ laisse exactement $\mathcal{E}_i$. Puisque $\mathcal{E}_i$ est centrée, son moment d’ordre deux est sa variance. Son écart type étant $\sigma$, il vient
+Par Q43, soustraire son espérance à $B_i$ laisse exactement $\mathcal{E}_i$. Puisque $\mathcal{E}_i$ est centrée, l’espérance de son carré est sa variance. Son écart type étant $\sigma$, il vient
 $$\boxed{\operatorname{Var}(B_i)=\sigma^2}.$$
 Aucune hypothèse d’indépendance entre observations n’intervient dans ce calcul pour une seule observation.
 
@@ -642,7 +646,7 @@ Ce sont bien des identités entre variables aléatoires. La division est toujour
 > Distinguer ce qui est aléatoire et ce qui est déterministe dans le quotient de Q46.
 
 > [!INDICATION]
-> Dans le numérateur, calculer l’espérance de chaque différence $B_i-m_B$ avec Q43 et Q45, sans essayer de séparer des produits de variables aléatoires.
+> Dans le numérateur, les facteurs $a_i-m_a$ sont des constantes : il reste à calculer l’espérance de chaque différence $B_i-m_B$ avec Q43 et Q45.
 
 #### Solution
 

@@ -6,6 +6,7 @@
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 | Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a798a806cd1adbbe46bbc5e25d69dc0f58182a03#diff-38738658b0d6d9f954531f316b771ed3277803b6922366d14a943bbd02721f6f) |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e027e9682205f1ed30fcade5c7fcc646162561d4#diff-38738658b0d6d9f954531f316b771ed3277803b6922366d14a943bbd02721f6f) |
 
 ## Présentation du sujet
 
@@ -271,7 +272,7 @@ Si $v=a^h b^\ell c^m\in L_2$ vérifie $v\preceq u$, son premier $b$ ne peut tomb
 
 $$\boxed{\min(L_2)=\{a^i b^j c^i\mid 1\leq j\leq i\}}$$
 
-**(b)** Si un automate fini déterministe reconnaissait $L_2$, deux préfixes $a^r,a^s$, avec $1\leq r<s$, mèneraient au même état. Le suffixe $bc^r$ devrait alors donner le même verdict, alors que $a^rbc^r\in L_2$ et $a^sbc^r\notin L_2$. Le même suffixe distingue ces deux préfixes pour $\min(L_2)$. **Aucun des deux langages n'est régulier.**
+**(b)** Si un automate fini déterministe complet reconnaissait $L_2$, il n'aurait qu'un nombre fini d'états. Par le principe des tiroirs, deux préfixes $a^r,a^s$, avec $1\leq r<s$, mèneraient au même état. Le suffixe $bc^r$ devrait alors donner le même verdict, alors que $a^rbc^r\in L_2$ et $a^sbc^r\notin L_2$. Le même suffixe distingue ces deux préfixes pour $\min(L_2)$. **Aucun des deux langages n'est régulier.**
 
 ### Q26
 #### Solution
