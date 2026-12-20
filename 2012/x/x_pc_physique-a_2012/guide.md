@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2012/x/x_pc_physique-a_2012/guide.md) |
 
 ## Présentation du sujet
 
@@ -31,7 +32,7 @@ La partie écrit l'énergie mécanique de l'eau comme celle d'un oscillateur mas
 
 - **Loi de Laplace** : pour un gaz parfait de rapport $\gamma$ constant subissant une transformation adiabatique réversible, $PV^{\gamma}$ reste constant.
 - **Linéarisation** : pour $|u|\ll 1$, $(1+u)^{n}\simeq 1+nu$ ; une grandeur du second ordre (produit de deux petites quantités) est négligée devant une grandeur du premier ordre.
-- **Écoulement incompressible** : $\operatorname{div}\vec v=0$ ; le débit volumique se conserve à travers toute surface fermée qui n'enferme pas de source.
+- **Écoulement incompressible** : $\operatorname{div}\vec v=0$ ; le débit volumique est le même à travers toutes les surfaces fermées qui entourent la même source, car rien ne s'accumule dans le fluide compris entre elles.
 - **Divergence en sphériques** pour un champ radial $v(r)\,\vec u_r$ : $\operatorname{div}\vec v=\frac{1}{r^2}\frac{\partial\left(r^2v\right)}{\partial r}$.
 - **Théorème de l'énergie cinétique** pour un système fermé : $dE_c=\delta W_{\text{ext}}+\delta W_{\text{int}}$ ; pour un fluide parfait incompressible, les forces intérieures ne travaillent pas.
 
@@ -252,7 +253,7 @@ L'ordre de grandeur est le kilohertz, au milieu du domaine audible (de 20 Hz à 
 > Pour justifier une approximation quasi statique (pression homogène, état uniforme), comparez un temps de propagation ou de relaxation au temps caractéristique d'évolution. Le rapport doit être petit devant 1.
 
 > [!PIEGE]
-> Avec un seul chiffre significatif, gardez des puissances de dix cohérentes : $2\pi\approx 6$ et $\sqrt{420}\approx 20$ suffisent. Une erreur d'un facteur $2\pi$ entre $f_0$ et $\omega_0$ est l'erreur la plus fréquente ici.
+> Avec un seul chiffre significatif, gardez des puissances de dix cohérentes : $2\pi\approx 6$ et $\sqrt{420}\approx 20$ suffisent. Confondre $f_0$ et $\omega_0$, soit un facteur $2\pi$, est une erreur classique ici.
 
 ## Partie II — Oscillations forcées
 
@@ -296,7 +297,7 @@ $$\boxed{\rho_0\,\frac{\partial v_1}{\partial t} = -\frac{\partial p_1}{\partial
 
 $$\frac{\partial p_1}{\partial r} = -\frac{\rho_0R_0^2\,\ddot r_1(t)}{r^2}$$
 
-On intègre de $r$ à l'infini :
+On intègre de $r$ à l'infini, où $p_1$ tend vers $p_e(t)$ :
 
 $$p_e(t)-p_1(r,t) = -\frac{\rho_0R_0^2\,\ddot r_1(t)}{r}$$
 
@@ -396,14 +397,14 @@ $$\boxed{p_{m0} = p_{e0}\,\frac{\left|\omega_0^2-\left(1-\dfrac{R_0}{d}\right)\o
 ### Q15
 
 > [!INDICATION]
-> Posez $x=\omega/\omega_0$ et étudiez $f(x)=\left|1-x^2/2\right|/\left|1-x^2\right|$ : valeurs remarquables, zéros du numérateur et du dénominateur, limite à l'infini.
+> Reportez $d=2R_0$ dans le résultat de II.6 et posez $x=\omega/\omega_0$ : la fonction à tracer ne dépend plus que de $x$. Cherchez sa valeur en 0, sa limite à l'infini, puis les zéros de son numérateur et de son dénominateur.
 
 > [!INDICATION]
-> Découpez l'étude en trois intervalles, séparés par $x=1$ et $x=\sqrt2$, et écrivez $f$ sans valeur absolue sur chacun.
+> Ces zéros découpent l'axe en trois intervalles : écrivez la fonction sans valeur absolue sur chacun pour obtenir son sens de variation.
 
 #### Solution
 
-**II.7** — Pour $d=2R_0$ :
+**II.7** — Pour $d=2R_0$, en posant $x=\omega/\omega_0$ :
 
 $$\frac{p_{m0}}{p_{e0}} = \frac{\left|1-x^2/2\right|}{\left|1-x^2\right|}$$
 
@@ -630,7 +631,7 @@ Remarque : $1/Q=\omega_0R_0/c_s$ est le produit du nombre d'onde dans l'eau à l
 
 $$\ddot r_1+\omega_0^2\,r_1 = 0$$
 
-C'est l'équation de I.6. Dans cette limite, $p_1=\varphi(t)/r$ n'a plus de retard, avec $\varphi=-\rho_0R_0^2\omega_0^2r_1=\rho_0R_0^2\ddot r_1$ : on retrouve aussi le champ de pression de II.2 pour $p_e=0$.
+C'est l'équation de I.6. Dans cette limite, $p_1=\varphi(t)/r$ n'a plus de retard. Comme $\ddot r_1=-\omega_0^2r_1$, la relation de III.6 s'écrit $\varphi=\rho_0R_0^2\,\ddot r_1$ : on retrouve aussi le champ de pression de II.2 pour $p_e=0$.
 
 ### Q25
 
@@ -711,7 +712,7 @@ $$\boxed{\rho_0R_0^2\,\ddot r_1 = \varphi+\frac{\dot\varphi}{Q\,\omega_0}}$$
 
 $$\boxed{\varphi = -\rho_0R_0^2\,\omega_0^2\,r_1-R_0\,p_{e0}\cos(\omega t)}$$
 
-En éliminant $\varphi$, on obtient un oscillateur amorti forcé :
+Seule la première est différentielle ; la seconde relie $\varphi$ et $r_1$ au même instant. En éliminant $\varphi$, on obtient un oscillateur amorti forcé :
 
 $$\ddot r_1+\frac{\omega_0}{Q}\,\dot r_1+\omega_0^2\,r_1 = -\frac{p_{e0}}{\rho_0R_0}\left(\cos(\omega t)-\frac{\omega}{Q\,\omega_0}\sin(\omega t)\right)$$
 
@@ -842,7 +843,7 @@ $$|\vec k|\,R_0 \approx 1\times 10^{-2}$$
 La phase de l'onde incidente varie d'environ $10^{-2}$ rad sur la bulle : la surpression imposée est uniforme à sa surface, l'hypothèse est légitime. De même, $|\vec k|\,d\approx 4\times 10^{-2}\ll 1$ justifie l'approximation de IV.5.
 
 > [!METHODE]
-> À la résonance, $|\vec k|R_0=c/c_s=1/Q_{\text{ray}}$ ne dépend pas de la taille de la bulle : toute bulle résonante est environ 70 fois plus petite que $\lambda/(2\pi)$. Une même petite quantité règle à la fois l'uniformité du forçage et la faiblesse de l'amortissement par rayonnement.
+> À la résonance, $|\vec k|R_0$ vaut $c/c_s$, c'est-à-dire $1/Q_{\text{ray}}$, et ne dépend pas de la taille de la bulle. Toute bulle résonante est environ 70 fois plus petite que $\lambda/(2\pi)$. Une même petite quantité règle à la fois l'uniformité du forçage et la faiblesse de l'amortissement par rayonnement.
 
 ### Q33
 
@@ -868,7 +869,7 @@ Le rayonnement acoustique n'explique qu'environ la moitié des pertes. D'autres 
 > Une transformation adiabatique suppose qu'aucune chaleur ne traverse la paroi. Est-ce plausible pour un gaz au contact d'une grande masse d'eau ? Quel phénomène de transport intervient ?
 
 > [!INDICATION]
-> Comparez l'épaisseur de diffusion thermique pendant une période, $\sqrt{D/\omega_0}$, au rayon de la bulle, puis dites ce qu'un échange de chaleur irréversible fait à l'énergie mécanique et à la raideur du gaz.
+> Comparez au rayon de la bulle la longueur sur laquelle la chaleur diffuse dans l'air pendant une oscillation, de l'ordre de $\sqrt{D/\omega_0}$ où $D$ est la diffusivité thermique de l'air, puis dites ce qu'un échange de chaleur irréversible fait à l'énergie mécanique et à la raideur du gaz.
 
 #### Solution
 
@@ -931,4 +932,4 @@ Conséquences sur la dynamique :
 - La superposition onde incidente plus onde diffusée, qui donne résonance et antirésonance au point de mesure (II.7, IV.5).
 - L'analogie avec la diffusion Rayleigh et Thomson par l'électron élastiquement lié (IV.10).
 
-**Limite de lecture.** Les valeurs de IV.6 viennent d'une lecture graphique de la figure 1, faite sur le PDF : $f_0\approx 1$ kHz, $Q\approx 30$ et $d/R_0\approx 3$ sont des ordres de grandeur, cohérents entre eux et avec les ailes de la courbe.
+**Limite de lecture.** Les valeurs de IV.6 viennent d'une lecture graphique de la figure 1 : $f_0\approx 1$ kHz, $Q\approx 30$ et $d/R_0\approx 3$ sont des ordres de grandeur, cohérents entre eux et avec les ailes de la courbe.
