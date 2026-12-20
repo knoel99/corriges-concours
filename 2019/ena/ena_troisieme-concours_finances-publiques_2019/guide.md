@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ena/ena_troisieme-concours_finances-publiques_2019/guide.md) |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a94a8a511338dccd6fdb33ac615b8d4e572807ae#diff-bad1f8eefa439d7e963f42fc6d17b885ceb605ceeae98d1f9d81eae056535aee) |
 
 ## Présentation du sujet
 
