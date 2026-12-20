@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Sonnet 5.5 | max · standard | 20/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_mp_physique-2_2021/guide.md) |
 
 ## Présentation du sujet
 
@@ -17,7 +18,7 @@ Comment passer d'un spectre mesuré par satellite à une description de la mati�
 
 **Organisation possible des 3 h :** 10 min pour I, 55 min pour II, 40 min pour III, 60 min pour IV et 15 min de vérification. Les comptages (Q11, Q16), l'analyse dimensionnelle (Q12) et le théorème de Gauss (Q17) sont accessibles indépendamment des calculs plus longs. Deux passages demandent davantage d'attention : conserver le bon signe dans le travail de gravitation et distinguer, à la fin, moyenne temporelle et moyenne sur les noyaux.
 
-Les calculs se font sans calculatrice, à un chiffre significatif. Dans l'extrait fourni, les légendes des figures spectrales sont présentes mais pas les courbes graduées : une longueur d'onde calculée ne sera pas présentée comme une mesure.
+Les calculs se font sans calculatrice, à un chiffre significatif. Deux figures sont à lire : le spectre de la figure 2 (positions des raies, maximum de l'ajustement de Planck) et les largeurs à mi-hauteur indiquées sur la figure 3. Une longueur d'onde calculée ne se confond pas avec une lecture graphique : le corrigé distingue les deux.
 
 ## Partie I — Le marteau
 
@@ -80,14 +81,14 @@ $$\lambda_\infty=\frac{(6{,}6\times10^{-34})(3{,}0\times10^8)}{13{,}6\times1{,}6
 
 Pour distinguer les raies sans perdre leur séparation par arrondi, calculons leur écart à la limite :
 
-| Raie théorique | $\lambda_n/\lambda_\infty$ | $\lambda_n-\lambda_\infty$ |
-|---|---:|---:|
-| Ly$\alpha$, $2\to1$ | $4/3$ | $3\times10^1\,\mathrm{nm}$ |
-| Ly$\beta$, $3\to1$ | $9/8$ | $1\times10^1\,\mathrm{nm}$ |
-| Ly$\gamma$, $4\to1$ | $16/15$ | $6\,\mathrm{nm}$ |
-| Ly$\delta$, $5\to1$ | $25/24$ | $4\,\mathrm{nm}$ |
+| Raie théorique | $\lambda_n/\lambda_\infty$ | $\lambda_n-\lambda_\infty$ | $\lambda_n$ |
+|---|---:|---:|---:|
+| Ly$\alpha$, $2\to1$ | $4/3$ | $3\times10^1\,\mathrm{nm}$ | $121\,\mathrm{nm}$ |
+| Ly$\beta$, $3\to1$ | $9/8$ | $1\times10^1\,\mathrm{nm}$ | $102\,\mathrm{nm}$ |
+| Ly$\gamma$, $4\to1$ | $16/15$ | $6\,\mathrm{nm}$ | $97\,\mathrm{nm}$ |
+| Ly$\delta$, $5\to1$ | $25/24$ | $4\,\mathrm{nm}$ | $95\,\mathrm{nm}$ |
 
-Le groupe de raies attendu se trouve bien autour de $10^2\,\mathrm{nm}$. **L'attribution est compatible avec l'UV lointain.** Sur la figure originale, le test plus précis consiste à comparer les abscisses des raies visibles aux $\lambda_n$ calculées ; les abscisses ne sont pas lisibles ici.
+Le groupe de raies attendu se trouve bien autour de $10^2\,\mathrm{nm}$. **L'attribution est compatible avec l'UV lointain.** Le test plus précis compare ces valeurs aux positions lues sur les figures : la figure 3 détaille deux raies centrées vers $102{,}58\,\mathrm{nm}$ et $97{,}26\,\mathrm{nm}$, qui correspondent à Ly$\beta$ et Ly$\gamma$ ; Ly$\delta$ est annotée sur la figure 2 entre $92$ et $96\,\mathrm{nm}$. Ly$\alpha$ ($\simeq121\,\mathrm{nm}$) sort de la fenêtre tracée, qui s'arrête vers $118\,\mathrm{nm}$.
 
 ### Q4
 > [!INDICATION]
@@ -95,15 +96,15 @@ Le groupe de raies attendu se trouve bien autour de $10^2\,\mathrm{nm}$. **L'att
 
 #### Solution
 
-La distance à la limite vaut
+Physiquement, les niveaux $E_n=-E_0/n^2$ se resserrent vers $E=0$ quand $n$ augmente : les photons de Lyman, d'énergie $E_0(1-1/n^2)$, s'accumulent vers $E_0$. En longueur d'onde, la distance à la limite vaut
 $$\lambda_n-\lambda_\infty=\frac{\lambda_\infty}{n^2-1}.$$
 
-Les raies arrivent donc du côté des grandes longueurs d'onde. Pour voir qu'elles se rapprochent aussi **les unes des autres**, on peut directement calculer la séparation :
+Les raies s'étagent donc du côté des grandes longueurs d'onde à partir de $\lambda_\infty$ et convergent vers elle. Pour voir qu'elles se rapprochent aussi **les unes des autres**, on peut directement calculer la séparation :
 $$\lambda_n-\lambda_{n+1}=\lambda_\infty\frac{2n+1}{(n^2-1)((n+1)^2-1)}.$$
 
-Elle décroît avec $n$ : la fonction $x\mapsto1/(x^2-1)$ a une pente négative dont la valeur absolue $2x/(x^2-1)^2$ décroît pour $x>1$. Numériquement, passer de Ly$\beta$ à Ly$\gamma$ représente environ $5\,\mathrm{nm}$, contre $2\,\mathrm{nm}$ entre Ly$\gamma$ et Ly$\delta$ et $2\times10^1\,\mathrm{nm}$ entre Ly$\alpha$ et Ly$\beta$.
+Elle décroît avec $n$ : la fonction $x\mapsto1/(x^2-1)$ a une pente négative dont la valeur absolue $2x/(x^2-1)^2$ décroît pour $x>1$. Pour le triplet de l'énoncé, Ly$\beta$ ($n=3$), Ly$\gamma$ ($n=4$) et Ly$\delta$ ($n=5$), passer de Ly$\beta$ à Ly$\gamma$ représente $\frac{7}{120}\lambda_\infty\simeq5\,\mathrm{nm}$, contre $\frac{3}{120}\lambda_\infty\simeq2\,\mathrm{nm}$ entre Ly$\gamma$ et Ly$\delta$ (et $2\times10^1\,\mathrm{nm}$ entre Ly$\alpha$ et Ly$\beta$). **Ly$\delta$ est donc plus proche de Ly$\gamma$ que Ly$\gamma$ ne l'est de Ly$\beta$.**
 
-Ainsi, **quel que soit le triplet consécutif considéré, la paire de plus grands indices est la plus rapprochée**. Le calcul répond à la comparaison même si les lettres grecques désignant le triplet ont disparu de l'extrait.
+Plus généralement, **quel que soit le triplet consécutif considéré, la paire de plus grands indices est la plus rapprochée**.
 
 ### Q5
 > [!INDICATION]
@@ -121,11 +122,14 @@ Les vitesses d'approche et de récession se compensent en moyenne mais pas en va
 $$\frac12m_{\mathrm H}\langle v_\parallel^2\rangle=\frac12k_BT.$$
 
 Le décalage est proportionnel à cette composante : on trouve un profil gaussien, compatible avec le type d'ajustement mentionné en figure 3. Son écart-type vérifie
-$$\boxed{\frac{\sigma_\lambda}{\lambda_0}=\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}},$$
-avec $m_{\mathrm H}\simeq m_p$. Si $\Delta\lambda$ désigne la largeur totale à mi-hauteur, la gaussienne atteint sa demi-hauteur aux décalages $\pm\sqrt{2\ln2}\,\sigma_\lambda$. La relation utilisable comme thermomètre devient
-$$\boxed{T=\frac{m_{\mathrm H}c^2}{8k_B\ln2}\left(\frac{\Delta\lambda}{\lambda_0}\right)^2}.$$
+$$\frac{\sigma_\lambda}{\lambda_0}=\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}},$$
+avec $m_{\mathrm H}\simeq m_p$. La largeur $\delta\lambda$ indiquée par les flèches de la figure 3 est la largeur totale à mi-hauteur de la gaussienne ajustée : celle-ci atteint sa demi-hauteur aux décalages $\pm\sqrt{2\ln2}\,\sigma_\lambda$, donc $\delta\lambda=2\sqrt{2\ln2}\,\sigma_\lambda$. La relation utilisable comme thermomètre est
+$$\boxed{\frac{\delta\lambda}{\lambda}=2\sqrt{2\ln2}\sqrt{\frac{k_BT}{m_{\mathrm H}c^2}}}$$
+$$\boxed{T=\frac{m_{\mathrm H}c^2}{8k_B\ln2}\left(\frac{\delta\lambda}{\lambda}\right)^2}.$$
 
-C'est la température du gaz d'hydrogène, sous l'hypothèse que l'élargissement thermique domine. La résolution instrumentale ou les collisions peuvent également contribuer à une largeur mesurée.
+C'est la température du gaz d'hydrogène, sous l'hypothèse que l'élargissement thermique domine.
+
+**Application.** La figure 3 donne $\delta\lambda\simeq0{,}036\,\mathrm{nm}$ pour la raie centrée vers $102{,}58\,\mathrm{nm}$ et $0{,}034\,\mathrm{nm}$ pour celle de $97{,}26\,\mathrm{nm}$ : dans les deux cas $\delta\lambda/\lambda\simeq3{,}5\times10^{-4}$, d'où $T\simeq2\times10^5\,\mathrm K$. Cet ordre de grandeur dépasse la température du continu trouvée en Q9 : l'élargissement thermique n'est pas seul en cause (collisions, mouvements d'ensemble, résolution instrumentale), ou les raies se forment dans une couche plus chaude.
 
 > [!PIEGE]
 > La vitesse quadratique moyenne **totale** ferait apparaître un facteur 3. L'effet Doppler au premier ordre ne sonde que la projection sur la visée.
@@ -199,9 +203,12 @@ Le caractère entier de la valeur de $x$ n'est qu'une approximation, à la diff�
 #### Solution
 
 Il faut relever $\lambda_{\max}$ au sommet du **continu ajusté**, sans utiliser le sommet ni le creux d'une raie de Lyman. Si la lecture est en nanomètres, la formule directement exploitable est
-$$\boxed{T_s\simeq\frac{3\times10^6}{\lambda_{\max}/(1\,\mathrm{nm})}\,\mathrm K}.$$
+$$T_s\simeq\frac{3\times10^6}{\lambda_{\max}/(1\,\mathrm{nm})}\,\mathrm K.$$
 
-L'échelle de l'UV lointain, de l'ordre de $10^2\,\mathrm{nm}$, suggère donc une température de l'ordre de quelques $10^4\,\mathrm K$. Il s'agit d'une **échelle**, pas d'une lecture de $10^2\,\mathrm{nm}$ sur la figure 2. Faute d'abscisse du maximum dans la source fournie, on ne peut pas donner la température numérique propre à l'ajustement.
+Sur la figure 2, la courbe d'ajustement de Planck passe par son maximum vers $\lambda_{\max}\simeq108\,\mathrm{nm}$ (lecture graphique). Donc
+$$\boxed{T_s\simeq\frac{3\times10^6}{108}\,\mathrm K\simeq3\times10^4\,\mathrm K}.$$
+
+Cette température est cohérente avec un maximum dans l'UV lointain.
 
 ## Partie III — Estimation du rayon de la naine blanche
 
@@ -216,13 +223,13 @@ Le raisonnement change d'échelle. L'état d'ionisation en surface se discute à
 
 #### Solution
 
-**Estimation par l'agitation thermique.** L'échelle d'énergie est $k_BT_s$, soit environ $(9\times10^{-5}\,\mathrm{eV\,K^{-1}})T_s$. Les températures caractéristiques $E_{ij}/k_B$ associées aux premier, deuxième et dernier seuils valent respectivement environ $10^5\,\mathrm K$, $3\times10^5\,\mathrm K$ et $6\times10^6\,\mathrm K$.
+**Estimation par l'agitation thermique.** L'échelle d'énergie est $k_BT_s$, soit environ $(9\times10^{-5}\,\mathrm{eV\,K^{-1}})T_s$. Les températures caractéristiques $E_{ik}/k_B$ associées aux premier, deuxième et dernier seuils valent respectivement environ $10^5\,\mathrm K$, $3\times10^5\,\mathrm K$ et $6\times10^6\,\mathrm K$.
 
-Avec un maximum du continu voisin de $10^2\,\mathrm{nm}$, la loi de Wien donne quelques eV pour $k_BT_s$. L'énergie cinétique moyenne $3k_BT_s/2$ reste alors elle aussi sous le premier seuil. **Dans l'estimation élémentaire fondée sur cette énergie moyenne, on retient du carbone atomique (degré 0)**, et non des noyaux nus. L'abscisse exacte qui permettrait d'affiner cette comparaison manque en Q9.
+Avec $T_s\simeq3\times10^4\,\mathrm K$ (Q9), $k_BT_s\simeq3\,\mathrm{eV}$. L'énergie cinétique moyenne $3k_BT_s/2\simeq4\,\mathrm{eV}$ reste elle aussi sous le premier seuil ($11\,\mathrm{eV}$) : $T_s$ est bien inférieure à $E_{i1}/k_B$. **Dans l'estimation élémentaire fondée sur cette énergie moyenne, on retient du carbone atomique (degré 0)**, et non des noyaux nus. Au cœur, $T_c\simeq10^7\,\mathrm K$ (donnée de Q23) dépasse le dernier seuil ($6\times10^6\,\mathrm K$) : la même estimation y donne une ionisation totale, ce qui justifie l'hypothèse de Q11.
 
 **Estimation par irradiation.** Le photon au maximum du continu a pour énergie environ $5k_BT_s$, et non $k_BT_s$. Lorsque sa longueur d'onde vérifie
 $$\frac{hc}{E_{i2}}<\lambda_{\max}\leq\frac{hc}{E_{i1}},$$
-ce photon est capable d'ioniser $\mathrm{C}$ mais pas $\mathrm{C}^+$. On dispose d'ailleurs d'un exemple indépendant de la lecture du maximum : un photon Ly$\beta$ a l'énergie $(8/9)E_0$, supérieure à $11\,\mathrm{eV}$ et inférieure à $24\,\mathrm{eV}$. **Une ionisation simple est accessible** à ce rayonnement.
+ce photon est capable d'ioniser $\mathrm{C}$ mais pas $\mathrm{C}^+$. Ici $hc/E_{i2}\simeq52\,\mathrm{nm}$ et $hc/E_{i1}\simeq113\,\mathrm{nm}$ : avec $\lambda_{\max}\simeq108\,\mathrm{nm}$ (énergie $\simeq11\,\mathrm{eV}$), la condition est remplie de peu. On dispose d'ailleurs d'un exemple indépendant de cette lecture : un photon Ly$\beta$ a l'énergie $(8/9)E_0$, supérieure à $11\,\mathrm{eV}$ et inférieure à $24\,\mathrm{eV}$. **Une ionisation simple est accessible** à ce rayonnement.
 
 Ces comparaisons ne donnent pas des fractions d'ionisation. Une énergie moyenne n'est pas une borne supérieure des énergies de collision, et le continu n'est pas monochromatique. La densité du gaz, le rayonnement et la recombinaison interviennent dans les populations réelles. On ne peut assigner un état de charge certain à chaque atome de la surface avec les seuls seuils.
 
@@ -237,7 +244,7 @@ Le noyau de carbone 12 contient six protons et six neutrons. Puisque $m_n=m_p$ d
 Dans l'étoile neutre, le nombre d'électrons est six fois plus grand ; dans le modèle totalement ionisé, ils sont tous libres :
 $$\boxed{N_e=\frac{6M_\star}{12m_p}=\frac{M_\star}{2m_p}}.$$
 
-On dispose ainsi d'un électron de pression pour deux nucléons de masse.
+On compte donc un électron pour deux nucléons, c'est-à-dire le rapport $Z/A=6/12$ du carbone 12.
 
 ### Q12
 > [!INDICATION]
@@ -302,7 +309,10 @@ $$R_\star=\frac{20\pi}{3}\frac{\pi^{4/3}}{15}\left(\frac{9}{8\pi}\right)^{5/3}\f
 Comme $8^{5/3}=32$, on en déduit
 $$\boxed{R_\star=\frac{(9\pi)^{2/3}}8\frac{\hbar^2}{Gm_e m_p^{5/3}M_\star^{1/3}}}.$$
 
-Pour le calcul mental, $M_\star^{1/3}=10^{10}\,\mathrm{kg^{1/3}}$ et la puissance de dix dans $m_p^{5/3}$ est $10^{-45}$ en unités SI. Avec les constantes données, **$R_\star\sim10^7\,\mathrm m$, soit $10^4\,\mathrm{km}$**.
+Pour le calcul mental, $M_\star^{1/3}=10^{10}\,\mathrm{kg^{1/3}}$ et $m_p^{5/3}=1{,}7^{5/3}\times10^{-45}$ en unités SI. L'indication $\frac18\frac{(9\pi)^{2/3}}{1{,}7^{5/3}}\simeq\frac12$ de l'énoncé absorbe le facteur numérique, il reste
+$$\begin{aligned}R_\star&\simeq\frac12\frac{\hbar^2}{Gm_e\times10^{-45}\times10^{10}}\\&\simeq\frac12\frac{(1{,}1\times10^{-34})^2}{6{,}7\times10^{-11}\times9{,}1\times10^{-31}\times10^{-35}}\\&\simeq10^7\,\mathrm m.\end{aligned}$$
+
+Avec les constantes données, **$R_\star\sim10^7\,\mathrm m$, soit $10^4\,\mathrm{km}$**.
 
 > [!METHODE]
 > Vérifier d'abord la loi d'échelle : à masse constante, la pression électronique augmente plus vite à la compression que la pression gravitationnelle. À l'équilibre, une naine blanche plus massive a ici un rayon plus petit. Ces deux contrôles sont indépendants du calcul des facteurs en $\pi$.
@@ -334,7 +344,7 @@ Le facteur sous la racine est un rapport de masses, sans dimension : c'est bien 
 
 #### Solution
 
-La distribution modélisée est sphérique et uniforme, de masse de charge élémentaire négative au sens où chaque électron porte $-e$. Sa densité de charge est $\rho_e=-6e/a^3$. Par symétrie, le champ est radial et sa composante $E_r(r)$ est constante sur une sphère centrée en $O$.
+La distribution modélisée est sphérique et uniforme ; sa charge est négative puisque chaque électron porte $-e$. Sa densité de charge est $\rho_e=-6e/a^3$ (six électrons par cellule de volume $a^3$). Par symétrie, le champ est radial et sa composante $E_r(r)$ est constante sur une sphère centrée en $O$.
 
 Pour $r<a$, la charge enfermée est $\rho_e\,4\pi r^3/3$. Gauss donne alors
 $$4\pi r^2 E_r(r)=\frac{\rho_e}{\varepsilon_0}\frac{4\pi r^3}{3}.$$
@@ -434,14 +444,14 @@ $$\boxed{E_{\rm qs}=\frac{\hbar\omega}{2}\frac{1}{\tanh\!\left(\hbar\omega/(2k_B
 
 Dans Q19, $s_0^2$ est une moyenne **temporelle pour un noyau**. Les noyaux n'ont pas tous la même amplitude. Lorsqu'on fait aussi la moyenne sur les noyaux du volume $V$, $s_0^2$ est remplacé par $s^2$. La relation étant linéaire en $s_0^2$, l'énergie classique moyenne devient $12m_p\omega^2s^2$.
 
-Définissons le déplacement relatif quadratique par $\delta^2=s^2/a^2$. L'identification à l'énergie moyenne quantique donne
-$$12m_p\omega^2a^2\delta^2=\frac{\hbar\omega}{2\tanh\!\left(\hbar\omega/(2k_BT)\right)}.$$
+Définissons le déplacement relatif quadratique par $\gamma^2=s^2/a^2$ (le rapport de Lindemann de l'énoncé). L'identification à l'énergie moyenne quantique donne
+$$12m_p\omega^2a^2\gamma^2=\frac{\hbar\omega}{2\tanh\!\left(\hbar\omega/(2k_BT)\right)}.$$
 
-On isole $\delta^2$ :
-$$\boxed{\delta^2=\frac{\delta_0^2}{\tanh(\theta/T)}}.$$
+On isole $\gamma^2$ :
+$$\boxed{\gamma^2=\frac{\gamma_0^2}{\tanh(\theta/T)}}.$$
 
-Le facteur indépendant de $T$ est $\delta_0^2=\hbar/(24m_p\omega a^2)$. Avec la pulsation obtenue à partir du champ de rappel,
-$$\boxed{\delta_0^2=\frac{1}{24}\frac{\hbar}{e}\sqrt{\frac{\varepsilon_0}{m_pa}}}.$$
+Le facteur indépendant de $T$ est $\gamma_0^2=\hbar/(24m_p\omega a^2)$. Avec la pulsation obtenue à partir du champ de rappel,
+$$\boxed{\gamma_0^2=\frac{1}{24}\frac{\hbar}{e}\sqrt{\frac{\varepsilon_0}{m_pa}}}.$$
 
 Par identification dans l'argument de la fonction $\tanh$, on a $\theta=\hbar\omega/(2k_B)$, donc
 $$\boxed{\theta=\frac12\frac{\hbar e}{k_B\sqrt{\varepsilon_0m_pa^3}}}.$$
@@ -450,31 +460,29 @@ On lit **$A=1/24$ et $B=1/2$**. Le facteur $1/24$ contient à la fois le $1/2$ d
 
 ### Q23
 > [!INDICATION]
-> Comparer les deux températures à $\theta$ avant d'évaluer la tangente hyperbolique. Pour la surface, une échelle de longueur d'onde suffit à choisir le régime.
+> Comparer les deux températures à $\theta$ avant d'évaluer la tangente hyperbolique. Pour la surface, réutiliser la température trouvée en Q9.
 
 > [!INDICATION]
-> Le nombre fourni pour l'agitation à température nulle est un carré. Avec quel nombre faut-il comparer $\delta^2$ pour décider de la fusion ?
+> Le nombre fourni pour l'agitation à température nulle est un carré. Avec quel nombre faut-il comparer $\gamma^2$ pour décider de la fusion ?
 
 #### Solution
 
-**Surface.** La condition $T_s\ll\theta$ équivaut, d'après la loi de Wien, à $\lambda_{\max}\gg (3\,\mathrm{mm\,K})/\theta$. La longueur d'onde de comparaison est d'environ $5\,\mathrm{nm}$, bien plus petite que l'échelle de l'UV lointain du spectre. Il n'est donc pas nécessaire de connaître précisément le maximum manquant en Q9 pour utiliser $\tanh(\theta/T_s)\simeq1$.
-
-Il reste l'agitation de point zéro :
-$$\boxed{\delta_s\simeq\sqrt{10^{-3}}\simeq3\times10^{-2}}.$$
+**Surface.** Avec $T_s\simeq3\times10^4\,\mathrm K$ (Q9), $\theta/T_s\simeq5{,}5\times10^5/3\times10^4\simeq2\times10^1$ : le rapport est grand devant 1, donc $\tanh(\theta/T_s)\simeq1$. Il reste l'agitation de point zéro :
+$$\boxed{\gamma_s\simeq\sqrt{10^{-3}}\simeq3\times10^{-2}}.$$
 
 Ce déplacement de l'ordre de $3\,\%$ du pas est inférieur au seuil de Lindemann. **Le réseau carboné reste solide dans la couche externe ainsi modélisée.**
 
-**Cœur.** Pour $T_c\simeq10^7\,\mathrm K$, l'argument $\theta/T_c$ est cette fois petit devant 1. L'approximation linéaire de la tangente hyperbolique donne
-$$\delta_c^2\simeq\delta_0^2\frac{T_c}{\theta}\simeq2\times10^{-2}.$$
+**Cœur.** Pour $T_c\simeq10^7\,\mathrm K$, l'argument $\theta/T_c\simeq5{,}5\times10^{-2}$ est cette fois petit devant 1. L'approximation linéaire de la tangente hyperbolique donne
+$$\gamma_c^2\simeq\gamma_0^2\frac{T_c}{\theta}\simeq2\times10^{-2}.$$
 
-Le seuil en carré vaut $(10\,\%)^2=10^{-2}$. Ainsi **$\delta_c$ est de l'ordre d'un dixième du pas, au-dessus du seuil nominal : le réseau est fondu au cœur**. Comparer les carrés évite de décider à partir du seul affichage arrondi de $\delta_c$, trop proche de $0{,}1$.
+Le seuil en carré vaut $(10\,\%)^2=10^{-2}$. Ainsi **$\gamma_c\simeq0{,}13$ est de l'ordre d'un dixième du pas, au-dessus du seuil nominal : le réseau est fondu au cœur**. Comparer les carrés évite de décider à partir du seul affichage arrondi de $\gamma_c$, trop proche de $0{,}1$.
 
 > [!METHODE]
 > Préciser ce qui fond : c'est l'ordre cristallin des noyaux. La conclusion suppose les mêmes paramètres de cellule pour les deux estimations ; elle ne décrit ni une recombinaison des électrons dans le cœur ni la solidification de l'atmosphère d'hydrogène.
 
 ## Bilan
 
-- **Lire un spectre :** une position de raie donne une différence d'énergie ; une largeur Doppler dépend d'une variance de vitesse ; un maximum de Planck donne une température. Une lecture manquante du continu ne doit pas être remplacée par la position d'une raie.
+- **Lire un spectre :** une position de raie donne une différence d'énergie ; une largeur Doppler dépend d'une variance de vitesse ; un maximum de Planck donne une température. Le maximum du continu se lit sur l'ajustement de Planck, jamais sur une raie de Lyman.
 - **Relier énergie et pression :** préciser le sens positif du travail, différentier à masse constante, puis équilibrer la compression gravitationnelle et la poussée électronique. Les puissances du rayon fournissent un contrôle du résultat.
 - **Relier champ et agitation :** la densité uniforme donne un champ intérieur linéaire, donc un oscillateur. Son énergie étant proportionnelle à l'amplitude quadratique moyenne, la statistique des énergies devient une prédiction sur les déplacements.
-- **Décider avec une approximation :** identifier d'abord le petit paramètre ($e^{-x}$, $\theta/T$ ou son inverse), puis comparer des grandeurs de même nature. En Q23, le carré du déplacement relatif tranche mieux que le déplacement arrondi.
+- **Décider avec une approximation :** identifier d'abord le petit paramètre ($e^{-x}$, $\theta/T$ ou son inverse), puis comparer des grandeurs de même nature. En Q23, le carré du rapport de Lindemann $\gamma$ tranche mieux que $\gamma$ arrondi.
