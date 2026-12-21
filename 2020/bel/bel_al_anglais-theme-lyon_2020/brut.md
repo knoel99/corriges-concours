@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 21/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bel/bel_al_anglais-theme-lyon_2020/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 21/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1c6ddaa385b6f711568a3fb2d1cd4bd1986d9bcc#diff-933953fcce225458a405ec0f5264866e3fb3e8e47295fef3b3c47f2b3e27932c) |
 
 ## Présentation du sujet
 
