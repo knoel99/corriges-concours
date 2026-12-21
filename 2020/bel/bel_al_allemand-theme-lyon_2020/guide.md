@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 21/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2020/bel/bel_al_allemand-theme-lyon_2020/guide.md) |
 
 ## Présentation du sujet
 
@@ -21,16 +22,16 @@ Prévoir vingt minutes pour repérer les temps et les personnages, puis garder u
 > Comparer les temps de part et d’autre de « Quelquefois ». Qu’est-ce qui est déjà accompli ? Quels gestes se répètent ?
 
 > [!INDICATION]
-> Masquer les relatives de la première phrase. Quel groupe de mots reprend à lui seul la maison, l’île, le ciel, les arbres et les gens ?
+> Masquer les relatives de la longue énumération du premier paragraphe. Quel groupe de mots reprend à lui seul la maison, l’île, le ciel, les arbres et les gens ?
 
 > [!INDICATION]
 > Dessiner la place des deux sœurs sur la photo. À qui appartient chaque détail ? À quel nom renvoie « ils » dans « ils semblaient avoir été effacés » ?
 
 #### Solution
 
-Es war ein Geheimnis vom anderen Ende der Meere, durch das man seine Wurzeln verloren hatte. Nicht nur Rozilis, das schließlich auch nur ein Haus war wie jedes andere, sondern die ganze Insel Mauritius, der Himmel, die vertrauten alten Bäume, an denen jedes Blatt zu einem sprechen konnte, und all die Menschen, die dort aufgewachsen waren und mit denen man alles hätte teilen sollen – all das war verschwunden, und die Marros zogen seither heimatlos umher. Sie waren während des Krieges nach Europa gekommen, und es hatte sie hart getroffen. Manche waren gleich gestorben, auf dem Felde der Ehre gefallen wie Simon Marro in den ersten Kriegstagen, andere waren vor Kummer gestorben wie Catherines Vater oder bei Kriegsende der Spanischen Grippe erlegen wie ihre Mutter. Cathy und Maud hatten sich in Paris durchgeschlagen, so gut es ging, hatten alles verkauft, was sich nur verkaufen ließ. Catherine, die gern zeichnete, hatte in einer Werkstatt gearbeitet, in der Lampenschirme hergestellt wurden, dann als Filmschneiderin bei Pathé, und als der andere Krieg sie eingeholt hatte, war Mathilde an Tuberkulose gestorben, an Hunger gestorben, weil es keine Medikamente gab, es gab nichts zu essen, keine Kohle mehr zum Heizen.
+Es war ein Geheimnis vom anderen Ende der Meere, durch das man seine Wurzeln verloren hatte. Nicht nur Rozilis, das schließlich auch nur ein Haus war wie jedes andere, sondern die ganze Insel Mauritius, der Himmel, die vertrauten alten Bäume, an denen jedes Blatt zu einem sprechen konnte, und all die Menschen, die dort aufgewachsen waren und mit denen man alles hätte teilen sollen – all das war verschwunden, und die Marros zogen seither heimatlos umher. Sie waren während des Krieges nach Europa gekommen, und es hatte sie hart getroffen. Manche waren gleich gestorben, auf dem Felde der Ehre gefallen wie Simon Marro in den ersten Kriegstagen, andere waren vor Kummer gestorben wie Catherines Vater oder bei Kriegsende der Spanischen Grippe erlegen wie ihre Mutter. Cathy und Maud hatten sich in Paris durchgeschlagen, so gut es ging, hatten alles verkauft, was sich nur verkaufen ließ. Catherine, die gern zeichnete, hatte in einer Werkstatt gearbeitet, in der Lampenschirme hergestellt wurden, dann als Cutterin bei Pathé, und als der andere Krieg sie eingeholt hatte, war Mathilde an Tuberkulose gestorben, an Hunger gestorben, weil es keine Medikamente gab, es gab nichts zu essen, keine Kohle mehr zum Heizen.
 
-Manchmal holte Catherine für Jean das große Fotoalbum mit Goldschnitt und roten Arabesken auf schwarzem Grund hervor, sie legte es auf den Tisch, um es durchzublättern, Seite für Seite, als könnte sie es lesen. Mit den Fingerspitzen strich sie über jedes Foto, sie erinnerte sich daran, was es zeigte. Bei einem der wenigen Fotos von Rozilis hielt sie inne. Darauf sah man sie im Garten neben ihrer Schwester, etwa sieben Jahre alt – sie selbst stand da, mager in einem schwarzen Kleid, mit ihrem Helm aus tiefbraunem Haar, der sie wie eine Gitana aussehen ließ, und neben ihr saß auf einem niedrigen Stuhl Mathilde, blass und blond, mit großen grauen Augen, so sanft, dass es schien, als hätte man sie ausradiert, ihr Blick verloren, unschlüssig, verschreckt.
+Manchmal holte Catherine für Jean das große Fotoalbum mit Goldschnitt und roten Arabesken auf schwarzem Grund hervor, sie legte es auf den Tisch, um es durchzublättern, Seite für Seite, als könnte sie es lesen. Mit den Fingerspitzen strich sie über jedes Foto, sie erinnerte sich daran, was es zeigte. Bei einem der wenigen Fotos von Rozilis hielt sie inne. Darauf sah man sie im Garten neben ihrer Schwester, etwa sieben Jahre alt – sie selbst stand da, mager in einem schwarzen Kleid, mit ihrem Helm aus tiefbraunem Haar, der sie wie eine Gitana aussehen ließ, und neben ihr saß auf einem niedrigen Stuhl Mathilde, blass und blond, mit großen grauen Augen, so sanft, dass sie wirkten, als hätte man sie ausradiert, ihr Blick verloren, unschlüssig, verschreckt.
 
 #### Rappels de cours
 
@@ -48,9 +49,9 @@ Manchmal holte Catherine für Jean das große Fotoalbum mit Goldschnitt und rote
 > Pour traduire « ils avaient été frappés », lire la suite. *Es hatte sie hart getroffen* englobe les trois deuils. Chaque cause appelle ensuite sa construction, notamment *vor Kummer sterben* et *einer Krankheit erliegen*. *Erliegen* commande le datif, ici *der Spanischen Grippe*.
 
 > [!PIEGE]
-> « Monteuse » se rapporte à Pathé. *Filmschneiderin* situe le métier dans le cinéma. *Monteurin* évoquerait l’assemblage de pièces à l’atelier.
+> « Monteuse » se rapporte à Pathé. *Cutterin*, ou *Schnittmeisterin*, désigne la monteuse de cinéma. *Monteurin* évoquerait l’assemblage de pièces à l’atelier.
 
-**Le portrait.** La reprise « elle debout » invite à donner sept ans à Catherine. La proximité de « sa sœur » autorise une autre lecture, d’où l’apposition détachée *etwa sieben Jahre alt*. Les verbes *stand* et *saß* fixent les poses. Le relatif *der* reprend *Helm* et le dernier *sie* reprend *Augen*.
+**Le portrait.** La reprise « elle debout » invite à donner sept ans à Catherine. La proximité de « sa sœur » autorise une autre lecture, d’où l’apposition détachée *etwa sieben Jahre alt*. Les verbes *stand* et *saß* fixent les poses. Le relatif *der* reprend *Helm*. Le pluriel *wirkten* rattache *sie* à *Augen*, comme « ils » en français. *Gitana* est un emprunt à l’espagnol. L’équivalent traditionnel *Zigeunerin* serait compris, mais il est aujourd’hui ressenti comme péjoratif.
 
 ## Bilan
 
