@@ -1,0 +1,26 @@
+{
+  "slug": "ena_archives-des-concours_culture-generale_1962",
+  "epreuve": {
+    "concours": "ENA",
+    "filiere": "Archives des concours",
+    "matiere": "Culture générale",
+    "annee": 1962
+  },
+  "questions": 0,
+  "redaction": "Corrigé rédigé par IA, non officiel.",
+  "contributions": [
+    {
+      "phase": "redaction",
+      "modele": "claude-fable-5-2",
+      "provider": "anthropic-api",
+      "effort": "max",
+      "vitesse": "standard",
+      "perimetre": "Corrigé brut et guidé rédigés par une session agentique sur l'API Anthropic à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    }
+  ],
+  "figures": [],
+  "modele": {
+    "provider": "anthropic-api",
+    "model": "claude-fable-5-2"
+  }
+}
